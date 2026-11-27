@@ -143,6 +143,7 @@ interface SessionRecord {
   type: 'practice' | 'analysis' | 'exercise' | 'video';
   session_category?: 'practice' | 'analysis' | 'exercise' | 'video';
   created_at: string;
+  score_source?: string;
   spoken_text?: string;
   target_text?: string;
   transcript?: string;
@@ -499,6 +500,8 @@ function App() {
   const [streakCount, setStreakCount] = useState(0);
   const [sessionHistory, setSessionHistory] = useState<SessionRecord[]>([]);
   const [exercisesList, setExercisesList] = useState<Exercise[]>([]);
+  const [isExercisesLoading, setIsExercisesLoading] = useState(true);
+  const [exercisesError, setExercisesError] = useState<string | null>(null);
   const [exerciseSearch, setExerciseSearch] = useState('');
   
   // Swappable history tab & detailed expander state
@@ -664,14 +667,23 @@ function App() {
   };
 
   const fetchExercises = async () => {
+    setIsExercisesLoading(true);
+    setExercisesError(null);
     try {
       const res = await fetch(apiUrl('/exercises'));
-      if (res.ok) {
-        const data = await res.json();
-        setExercisesList(data);
+      if (!res.ok) {
+        throw new Error(`Server returned ${res.status}`);
       }
+      const data = await res.json();
+      if (!Array.isArray(data)) {
+        throw new Error('Invalid exercise list response');
+      }
+      setExercisesList(data);
     } catch (e) {
       console.error("Error fetching exercises:", e);
+      setExercisesError(e instanceof Error ? e.message : 'Unable to load exercises');
+    } finally {
+      setIsExercisesLoading(false);
     }
   };
 
@@ -1972,6 +1984,24 @@ function App() {
                                 <span style={{ fontSize: '14px', fontWeight: 'bold', color: 'var(--text-primary)' }}>
                                   {summaryScoreText}
                                 </span>
+                                {session.score_source && (
+                                  <span style={{
+                                    fontSize: '10px',
+                                    fontWeight: 700,
+                                    borderRadius: '999px',
+                                    padding: '3px 8px',
+                                    backgroundColor: session.score_source === 'In-House Speech Scorer'
+                                      ? 'rgba(16, 185, 129, 0.12)'
+                                      : 'rgba(245, 158, 11, 0.12)',
+                                    color: session.score_source === 'In-House Speech Scorer'
+                                      ? 'var(--success)'
+                                      : 'var(--warning)'
+                                  }}>
+                                    {session.score_source === 'In-House Speech Scorer'
+                                      ? 'ML Model'
+                                      : session.score_source}
+                                  </span>
+                                )}
                               </div>
                               <p style={{ fontSize: '12px', color: 'var(--text-muted)', marginTop: '6px' }}>
                                 {session.type === 'practice' ? `Target: "${session.target_text}"`
@@ -2805,6 +2835,26 @@ function App() {
                       <span className="score-label">/ 10</span>
                     </div>
                     <h4 className="score-heading">Overall Fluency Score</h4>
+                    {analysisResult.score_source && (
+                      <span style={{
+                        display: 'inline-block',
+                        margin: '6px 0',
+                        padding: '4px 9px',
+                        borderRadius: '999px',
+                        backgroundColor: analysisResult.score_source === 'In-House Speech Scorer'
+                          ? 'rgba(16, 185, 129, 0.12)'
+                          : 'rgba(245, 158, 11, 0.12)',
+                        color: analysisResult.score_source === 'In-House Speech Scorer'
+                          ? 'var(--success)'
+                          : 'var(--warning)',
+                        fontSize: '11px',
+                        fontWeight: 700
+                      }}>
+                        {analysisResult.score_source === 'In-House Speech Scorer'
+                          ? 'ML Model Score'
+                          : `Score source: ${analysisResult.score_source}`}
+                      </span>
+                    )}
                     <p className="score-desc">
                       Pacing: {analysisResult.wpm} WPM ({analysisResult.duration_sec.toFixed(1)}s)
                     </p>
@@ -3758,6 +3808,26 @@ function App() {
                           <span className="score-label">/ 10</span>
                         </div>
                         <h4 className="score-heading">Overall Fluency Score</h4>
+                        {analysisResult.score_source && (
+                          <span style={{
+                            display: 'inline-block',
+                            margin: '6px 0',
+                            padding: '4px 9px',
+                            borderRadius: '999px',
+                            backgroundColor: analysisResult.score_source === 'In-House Speech Scorer'
+                              ? 'rgba(16, 185, 129, 0.12)'
+                              : 'rgba(245, 158, 11, 0.12)',
+                            color: analysisResult.score_source === 'In-House Speech Scorer'
+                              ? 'var(--success)'
+                              : 'var(--warning)',
+                            fontSize: '11px',
+                            fontWeight: 700
+                          }}>
+                            {analysisResult.score_source === 'In-House Speech Scorer'
+                              ? 'ML Model Score'
+                              : `Score source: ${analysisResult.score_source}`}
+                          </span>
+                        )}
                         <p className="score-desc">
                           Pacing: {analysisResult.wpm} WPM ({analysisResult.duration_sec.toFixed(1)}s)
                         </p>
@@ -3995,8 +4065,19 @@ function App() {
                   </div>
                 </div>
 
-                {filteredExercises.length === 0 ? (
+                {isExercisesLoading ? (
+                  <p style={{ color: 'var(--text-secondary)', textAlign: 'center' }}>Loading exercises...</p>
+                ) : exercisesError ? (
+                  <div role="alert" style={{ color: 'var(--error)', textAlign: 'center' }}>
+                    <p>Could not load exercises from the database: {exercisesError}</p>
+                    <button className="submit-btn" onClick={() => void fetchExercises()}>Retry</button>
+                  </div>
+                ) : filteredExercises.length === 0 ? (
+                  exercisesList.length === 0 ? (
+                    <p style={{ color: 'var(--text-secondary)', textAlign: 'center' }}>No exercises are currently available in the database.</p>
+                  ) : (
                   <p style={{ color: 'var(--text-secondary)', textAlign: 'center' }}>No speech drills match your search criteria. Try a different query!</p>
+                  )
                 ) : (
                   <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fill, minmax(280px, 1fr))', gap: '20px', textAlign: 'left' }}>
                     {filteredExercises.map((ex, idx) => (

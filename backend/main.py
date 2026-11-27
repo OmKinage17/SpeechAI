@@ -523,78 +523,6 @@ def evaluate_condition(condition: str, context: dict) -> bool:
         logger.error(f"Error evaluating condition '{condition}': {e}")
         return False
 
-def seed_exercises():
-    if db is None:
-        return
-    exercises_collection = db["exercises"]
-    
-    if exercises_collection.count_documents({"feedback_message": {"$exists": True}}) == 0:
-        logger.info("Exercises missing feedback messages. Migrating exercises...")
-        exercises_collection.drop()
-        
-        default_exercises = [
-            {
-                "_id": "silent_pause_drill",
-                "title": "Silent Pause Drill",
-                "trigger_condition": "filler_score < 6.0",
-                "feedback_message": "You used filler words frequently (um, uh, like, you know). Try pausing silently instead of filling gaps.",
-                "description": "Read 5 sentences aloud. Replace every urge to say 'um' or 'uh' with a 1-second silent pause.",
-                "difficulty": "beginner"
-            },
-            {
-                "_id": "slow_rate_reading",
-                "title": "Slow-Rate Reading",
-                "trigger_condition": "stammer_score < 6.0",
-                "feedback_message": "Repetition of sounds/syllables was detected — a common stammering pattern.",
-                "description": "Read a paragraph at half your normal speed, elongating the first sound of each word.",
-                "difficulty": "beginner"
-            },
-            {
-                "_id": "sentence_chunking",
-                "title": "Sentence-Chunking Practice",
-                "trigger_condition": "pause_score < 6.0",
-                "feedback_message": "Frequent long hesitations were detected between words.",
-                "description": "Break sentences into 3-4 word phrases and practice delivering them phrase-by-phrase with brief pauses.",
-                "difficulty": "intermediate"
-            },
-            {
-                "_id": "metronome_paced_reading",
-                "title": "Metronome-Paced Reading",
-                "trigger_condition": "wpm > 150.0",
-                "feedback_message": "Your speech rate is faster than typical conversational pace, which can worsen clarity.",
-                "description": "Practice reading a passage to the beat of a metronome set at 120-130 WPM.",
-                "difficulty": "intermediate"
-            },
-            {
-                "_id": "timed_reading_challenge",
-                "title": "Timed Reading Challenge",
-                "trigger_condition": "wpm < 120.0",
-                "feedback_message": "Your speech rate is slower than typical — this may indicate hesitation or over-caution.",
-                "description": "Read a 150-word passage and try to finish it within exactly 60-70 seconds.",
-                "difficulty": "intermediate"
-            },
-            {
-                "_id": "articulation_drill",
-                "title": "Articulation Drill",
-                "trigger_condition": "clarity_score < 6.0",
-                "feedback_message": "Some words were unclear or mumbled. Try articulating consonants more firmly.",
-                "description": "Over-enunciate consonants in a set of selected tongue-twisters for 5 minutes daily.",
-                "difficulty": "beginner"
-            },
-            {
-                "_id": "advanced_impromptu_speaking",
-                "title": "Advanced Impromptu Speaking",
-                "trigger_condition": "filler_score >= 6.0 and stammer_score >= 6.0 and pause_score >= 6.0 and clarity_score >= 6.0 and wpm >= 120.0 and wpm <= 150.0",
-                "feedback_message": "Excellent fluency! Your pace, pause usage, and articulation are in the optimal range.",
-                "description": "Speak impromptu on a random topic for 2 minutes maintaining this excellent flow.",
-                "difficulty": "advanced"
-            }
-        ]
-        exercises_collection.insert_many(default_exercises)
-        logger.info("Successfully seeded and migrated exercises.")
-    else:
-        logger.info("Exercises exist and match schema. Skipping seed.")
-
 def seed_default_user():
     if db is None:
         return
@@ -660,7 +588,6 @@ def update_user_streak(user_id: str) -> int:
 @app.on_event("startup")
 def startup_db_client():
     try:
-        seed_exercises()
         seed_default_user()
         init_video_router(db, get_whisper_model)
     except Exception as e:
@@ -1123,7 +1050,7 @@ async def generate_practice_text(
 @app.get("/exercises")
 def get_exercises():
     if db is None:
-        raise HTTPException(status_code=500, detail="Database not available")
+        raise HTTPException(status_code=503, detail="Exercise database is not available")
     try:
         exercises = list(db["exercises"].find({}))
         for ex in exercises:
@@ -1131,7 +1058,7 @@ def get_exercises():
         return exercises
     except Exception as e:
         logger.error(f"Error fetching exercises: {e}")
-        raise HTTPException(status_code=500, detail=str(e))
+        raise HTTPException(status_code=503, detail="Unable to fetch exercises from database") from e
 
 def compute_user_analytics(sessions: List[Dict[str, Any]], streak_count: int = 0) -> Dict[str, Any]:
     """
