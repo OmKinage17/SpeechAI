@@ -1,8 +1,0 @@
-{
-  "artifact": "checkpoints/best_model.pt",
-  "file_bytes": 379688882,
-  "file_MiB": 362.0995349884033,
-  "serialized_tensor_payload_bytes": 379594780,
-  "logical_tensor_elements_including_buffers": 94898695,
-  "scope": "Stored checkpoint artifact, not runtime RAM/VRAM or a model-to-model comparison"
-}

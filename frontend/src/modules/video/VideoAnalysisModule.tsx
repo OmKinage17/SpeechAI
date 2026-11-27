@@ -238,6 +238,7 @@ export const VideoAnalysisModule: React.FC<VideoAnalysisModuleProps> = ({ curren
                     speech={currentSession.speech}
                     durationSec={currentSession.duration_sec}
                     taskType={currentSession.task_type}
+                    mlSpeech={currentSession.ml_speech}
                   />
                   {currentSession.task_type === 'custom_topic' && currentSession.prompt_text && (
                     <PronunciationHighlight

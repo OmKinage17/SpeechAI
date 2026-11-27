@@ -8,6 +8,8 @@ import sys
 import logging
 from typing import Optional, Dict, Any, Tuple
 
+from ml_model.audio_windows import score_audio_in_windows
+
 logger = logging.getLogger("speech_scorer_service")
 
 CURRENT_DIR = os.path.dirname(os.path.abspath(__file__))
@@ -26,6 +28,7 @@ CANDIDATE_SCALERS = [
 ]
 
 _global_scorer_instance = None
+MODULE1_ML_DURATION_SECONDS = 180
 
 def find_checkpoint_and_scaler() -> Tuple[Optional[str], Optional[str]]:
     for ckpt in CANDIDATE_CHECKPOINTS:
@@ -75,7 +78,7 @@ async def evaluate_speech_with_inhouse_model_result(
     Optional[Dict[str, float]]
 ]:
     """
-    Evaluates speech and returns feedback, predicted parameters, score, and score breakdown.
+    Scores up to the first minute in model-sized chunks and returns feedback and scores.
     Returns:
         (feedback_text, source_name, predicted_parameters, composite_score, sub_scores)
     """
@@ -84,15 +87,24 @@ async def evaluate_speech_with_inhouse_model_result(
         return None, "model_not_found", None, None, None
         
     try:
-        results = scorer.predict(audio_path)
-        params = results["parameters"]
+        results = score_audio_in_windows(
+            audio_path,
+            scorer,
+            max_duration_sec=MODULE1_ML_DURATION_SECONDS,
+            temp_dir=os.path.dirname(os.path.abspath(audio_path)),
+            window_seconds=MODULE1_ML_DURATION_SECONDS,
+        )
+        if not results["windows"]:
+            raise ValueError("No audio frames available for in-house model scoring")
+        window = results["windows"][0]
+        params = window["parameters"]
         
         if wer is not None:
             params["wer"] = round(float(wer), 3)
             
-        feedback_lines = results["feedback"]
+        feedback_lines = scorer.generate_feedback(params)
         feedback_str = (
-            f"Assessment: Composite fluency score is {results['composite_fluency_score']}/10. "
+            f"Assessment: Composite fluency score is {window['composite_fluency_score']}/10. "
             "Actionable Suggestions:\n" + "\n".join(f"- {tip}" for tip in feedback_lines[:3])
         )
         
@@ -100,8 +112,8 @@ async def evaluate_speech_with_inhouse_model_result(
             feedback_str,
             "In-House Speech Scorer",
             params,
-            float(results["composite_fluency_score"]),
-            results["sub_scores"],
+            float(window["composite_fluency_score"]),
+            window["sub_scores"],
         )
     except Exception as e:
         logger.error(f"In-house speech model inference error: {e}")

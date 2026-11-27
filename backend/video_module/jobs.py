@@ -14,6 +14,8 @@ from video_module.vision_features import analyze_frame, aggregate_visual_session
 from video_module.windows import generate_fusion_timeline
 from video_module.scoring import compute_speech_scores, compute_visual_scores, compute_overall_scores
 from video_module.feedback import generate_multimodal_feedback
+from ml_model.audio_windows import score_audio_in_windows
+from ml_model.service import get_scorer_instance
 
 logger = logging.getLogger("Module2_Worker")
 
@@ -94,6 +96,31 @@ async def process_video_job(
                 logger.error(f"Whisper processing error in job {job_id}: {e}")
 
         timings["transcription_sec"] = round(time.time() - t1, 2)
+
+        ml_speech = {
+            "available": False,
+            "window_seconds": 60,
+            "chunk_seconds": 15,
+            "windows": [],
+            "reason": "no_audio",
+        }
+        if has_audio and speech_features["word_count"] > 0:
+            try:
+                scorer = get_scorer_instance()
+                if scorer is None:
+                    ml_speech["reason"] = "model_unavailable"
+                    logger.warning("In-house speech scorer unavailable for Module 2 job %s.", job_id)
+                else:
+                    ml_speech = score_audio_in_windows(
+                        temp_wav_path,
+                        scorer,
+                        temp_dir=os.path.dirname(temp_wav_path),
+                    )
+            except Exception:
+                ml_speech["reason"] = "inference_failed"
+                logger.exception("In-house speech scoring failed for Module 2 job %s.", job_id)
+        elif has_audio:
+            ml_speech["reason"] = "no_transcribed_speech"
 
         # --- Stage 3: Visual Analysis (5 FPS Frames & MediaPipe) ---
         t2 = time.time()
@@ -197,6 +224,7 @@ async def process_video_job(
             "prompt_text": prompt_text,
             "duration_sec": duration_sec,
             "speech": speech_features,
+            "ml_speech": ml_speech,
             "visual": visual_features,
             "timeline": timeline,
             "scores": overall_scores,

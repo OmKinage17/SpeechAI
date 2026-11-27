@@ -13,6 +13,24 @@ export interface SpeechFeatures {
   stammer_details?: Array<{ text: string; type: string; start: number; end: number; duration: number }>;
 }
 
+export interface MlSpeechWindow {
+  start_sec: number;
+  end_sec: number;
+  duration_sec: number;
+  chunk_count: number;
+  parameters: Record<string, number>;
+  composite_fluency_score: number;
+  sub_scores: Record<string, number>;
+}
+
+export interface MlSpeechAnalysis {
+  available: boolean;
+  window_seconds: number;
+  chunk_seconds: number;
+  windows: MlSpeechWindow[];
+  reason?: string | null;
+}
+
 export interface VisualFeatures {
   face_presence_ratio: number;
   camera_facing_ratio: number;
@@ -66,6 +84,7 @@ export interface VideoSessionDetail {
   prompt_text?: string | null;
   duration_sec: number;
   speech?: SpeechFeatures;
+  ml_speech?: MlSpeechAnalysis;
   visual?: VisualFeatures;
   timeline: WindowTimelineItem[];
   scores?: ScoresBreakdown;

@@ -1,6 +1,0 @@
-label_code,label,positive_recordings,all_recordings,fraction,utterance_label_rows
-1,Interjections,0,4736,0.0,0
-2,Sound repetitions,1606,4736,0.3391047297297297,1944
-3,Word repetitions,1597,4736,0.3372043918918919,1953
-4,Phrase repetitions,1537,4736,0.32453547297297297,1877
-5,Prolongations,1601,4736,0.3380489864864865,1954

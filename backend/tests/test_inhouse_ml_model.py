@@ -91,15 +91,19 @@ def test_service_returns_model_composite_and_sub_scores():
     }
 
     class FakeScorer:
-        def predict(self, audio_path):
-            return {
-                "parameters": {"wpm": 130.0},
-                "composite_fluency_score": 8.2,
-                "sub_scores": expected_sub_scores,
-                "feedback": ["Keep practicing."],
-            }
+        def generate_feedback(self, metrics):
+            return ["Keep practicing."]
 
-    with patch("ml_model.service.get_scorer_instance", return_value=FakeScorer()):
+    results = {
+        "windows": [{
+            "parameters": {"wpm": 130.0},
+            "composite_fluency_score": 8.2,
+            "sub_scores": expected_sub_scores,
+        }]
+    }
+
+    with patch("ml_model.service.get_scorer_instance", return_value=FakeScorer()), \
+         patch("ml_model.service.score_audio_in_windows", return_value=results) as score_audio:
         feedback, source, params, score, sub_scores = asyncio.run(
             evaluate_speech_with_inhouse_model_result(
                 audio_path="unused.wav",
@@ -112,6 +116,8 @@ def test_service_returns_model_composite_and_sub_scores():
     assert params == {"wpm": 130.0}
     assert score == 8.2
     assert sub_scores == expected_sub_scores
+    assert score_audio.call_args.kwargs["max_duration_sec"] == 180
+    assert score_audio.call_args.kwargs["window_seconds"] == 180
 
 if __name__ == "__main__":
     print("Testing In-House Speech Scorer ML pipeline...")

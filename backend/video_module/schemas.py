@@ -19,6 +19,22 @@ class SpeechFeatures(BaseModel):
     pause_ratio: float
     clarity_raw: float
 
+class MlSpeechWindow(BaseModel):
+    start_sec: float
+    end_sec: float
+    duration_sec: float
+    chunk_count: int
+    parameters: Dict[str, float]
+    composite_fluency_score: float
+    sub_scores: Dict[str, float]
+
+class MlSpeechAnalysis(BaseModel):
+    available: bool
+    window_seconds: int
+    chunk_seconds: int
+    windows: List[MlSpeechWindow] = []
+    reason: Optional[str] = None
+
 class VisualFeatures(BaseModel):
     face_presence_ratio: float
     camera_facing_ratio: float
@@ -68,6 +84,7 @@ class VideoSessionDetail(BaseModel):
     prompt_text: Optional[str] = None
     duration_sec: float
     speech: Optional[SpeechFeatures] = None
+    ml_speech: Optional[MlSpeechAnalysis] = None
     visual: Optional[VisualFeatures] = None
     timeline: List[WindowTimelineItem] = []
     scores: Optional[ScoresBreakdown] = None

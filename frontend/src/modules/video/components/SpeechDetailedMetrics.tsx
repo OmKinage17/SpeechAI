@@ -1,11 +1,12 @@
 import React from 'react';
-import type { SpeechFeatures } from '../types';
+import type { MlSpeechAnalysis, SpeechFeatures } from '../types';
 import { Mic, Activity, AlignLeft, Clock, BarChart2 } from 'lucide-react';
 
 interface SpeechDetailedMetricsProps {
   speech: SpeechFeatures;
   durationSec: number;
   taskType?: string;
+  mlSpeech?: MlSpeechAnalysis;
 }
 
 const renderHighlightedTranscript = (transcript: string, fillerWords: string[] = []) => {
@@ -43,7 +44,7 @@ const renderHighlightedTranscript = (transcript: string, fillerWords: string[] =
   });
 };
 
-export const SpeechDetailedMetrics: React.FC<SpeechDetailedMetricsProps> = ({ speech, durationSec, taskType }) => {
+export const SpeechDetailedMetrics: React.FC<SpeechDetailedMetricsProps> = ({ speech, durationSec, taskType, mlSpeech }) => {
   const durationMin = durationSec / 60;
   const wordCount = speech.word_count || 1; // avoid div by zero
 
@@ -222,6 +223,47 @@ export const SpeechDetailedMetrics: React.FC<SpeechDetailedMetricsProps> = ({ sp
           </p>
         </div>
       </div>
+
+      {mlSpeech && (
+        <div className="glass-card" style={{ padding: '16px' }}>
+          <h4 style={{ fontSize: '15px', fontWeight: 600, color: 'var(--text-secondary)', margin: '0 0 12px' }}>
+            In-house ML Speech Scores (1-minute windows)
+          </h4>
+          {!mlSpeech.available ? (
+            <p style={{ fontSize: '12px', color: 'var(--text-muted)', margin: 0 }}>
+              Model scores unavailable{mlSpeech.reason ? `: ${mlSpeech.reason.replace(/_/g, ' ')}` : '.'}
+            </p>
+          ) : (
+            <>
+              <p style={{ fontSize: '12px', color: 'var(--text-muted)', margin: '0 0 12px' }}>
+                Each score combines up to four 15-second model predictions. These are additional speech diagnostics; the overall multimodal score is unchanged.
+              </p>
+              <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(220px, 1fr))', gap: '10px' }}>
+                {mlSpeech.windows.map((window) => (
+                  <div
+                    key={window.start_sec}
+                    style={{ background: 'rgba(255,255,255,0.03)', borderRadius: 'var(--radius-md)', padding: '12px' }}
+                  >
+                    <div style={{ fontSize: '13px', fontWeight: 700, marginBottom: '6px' }}>
+                      {Math.floor(window.start_sec / 60)}:{String(Math.floor(window.start_sec % 60)).padStart(2, '0')}
+                      {' – '}
+                      {Math.floor(window.end_sec / 60)}:{String(Math.floor(window.end_sec % 60)).padStart(2, '0')}
+                    </div>
+                    <div style={{ fontSize: '12px', color: 'var(--text-secondary)', lineHeight: 1.7 }}>
+                      Fluency score: <strong>{window.composite_fluency_score}/10</strong><br />
+                      Rate: {window.parameters.wpm?.toFixed(1) ?? '—'} WPM ·
+                      {' '}Clarity: {window.parameters.clarity?.toFixed(1) ?? '—'}/10<br />
+                      Fillers: {window.parameters.filler_count?.toFixed(1) ?? '—'} ·
+                      {' '}Stammers: {window.parameters.stammer_count?.toFixed(1) ?? '—'} ·
+                      {' '}Pauses: {window.parameters.pause_count?.toFixed(1) ?? '—'}
+                    </div>
+                  </div>
+                ))}
+              </div>
+            </>
+          )}
+        </div>
+      )}
 
       {speech.transcript && (
         <div className="glass-card" style={{ marginTop: '20px', padding: '16px' }}>

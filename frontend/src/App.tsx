@@ -1778,18 +1778,18 @@ function App() {
                     Module 1: Fluency
                   </button>
                   <button 
-                    className={`nav-tab-btn ${historyTab === 'exercise' ? 'active' : ''}`}
-                    onClick={() => { setHistoryTab('exercise'); setExpandedSessionId(null); }}
-                    style={{ fontSize: '12px', padding: '6px 12px' }}
-                  >
-                    Exercises
-                  </button>
-                  <button 
                     className={`nav-tab-btn ${historyTab === 'video' ? 'active' : ''}`}
                     onClick={() => { setHistoryTab('video'); setExpandedSessionId(null); }}
                     style={{ fontSize: '12px', padding: '6px 12px' }}
                   >
                     Module 2: Video
+                  </button>
+                  <button 
+                    className={`nav-tab-btn ${historyTab === 'exercise' ? 'active' : ''}`}
+                    onClick={() => { setHistoryTab('exercise'); setExpandedSessionId(null); }}
+                    style={{ fontSize: '12px', padding: '6px 12px' }}
+                  >
+                    Exercises
                   </button>
                 </div>
               </div>
