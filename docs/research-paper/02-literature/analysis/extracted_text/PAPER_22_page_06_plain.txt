@@ -1,0 +1,112 @@
+A. Al-Ali et al.: Detection of Dysarthria Severity Levels Using AI Models: A Review
+the overall correctness of the model’s predictions. Precision
+and Recall are commonly used in binary classification tasks,
+where precision measures the proportion of correctly pre-
+dicted positive instances and recall measures the proportion
+of correctly predicted positive instances among all actual
+positives. The F1 Score combines precision and recall into
+a harmonic mean. Mean Squared Error (MSE) is used for
+regression tasks and measures the average squared difference
+between predicted and actual values. Area Under the Curve
+(AUC) evaluates binary classifiers by calculating the area
+under the ROC curve. Cross-V alidationhelps assess model
+performance across multiple iterations and reduces the risk
+of overfitting. The Confusion Matrix provides a detailed
+evaluation of the model’s performance by showing true
+positives, true negatives, false positives, and false negatives.
+These evaluation techniques assist practitioners in assessing
+model performance, identifying areas for improvement, and
+comparing different models for a given task.
+V. DISCUSSION
+Let’s analyze these categories of features to compare the
+effectiveness of different features for classifying dysarthria
+based on severity levels.
+Table 1 summarizes studies that have used audio-based
+features for dysarthria classification based on severity levels.
+The studies utilize various audio-based features such as
+fundamental frequency (F0), jitter, shimmer, harmonics-
+to-noise ratio (HNR), speech rate, pause duration, stress
+patterns, Mel-Frequency Cepstral Coefficients (MFCCs),
+Linear Predictive Coding (LPC) coefficients, and formant fre-
+quencies (F1, F2, F3, etc.). Different classification techniques
+have been used, including Random Forest (RF), Support
+V ector Machine(SVM), Artificial Neural Network (ANN),
+Classification and Regression Tree (CART), Naive Bayes
+(NB), DNN, CNN, LSTM, Residual Networks (ResNet),
+multi-layer perception(MLP), Extreme Gradient Boosting
+(XGBoost), Gaussian Mixture Model(GMM), Probabilistic
+linear discriminant analysis (PLDA), Hidden Markov Model
+(HMM), and k-nearest neighbor(KNN).
+It can be seen that most of the researchers’ works were
+evaluated based on standard publicly available datasets such
+as TORGO [79], UA Speech [80], Qolt [81], and Numours
+datasets [82], as well as some other locally collected datasets
+or other less common foreign languages datasets.
+Figure 3 shows the distribution of the included papers
+chosen for this study based on Categorized Features and
+Dataset Groups. The figure reveals interesting patterns in the
+distribution of papers across different categorized features
+and dataset groups in dysarthria classification. Among the
+featured categories, audio-based techniques demonstrate the
+highest representation across all dataset groups, including
+TORGO, UA Speech, Nemours, Qolt, and others. This
+indicates the prevalent use of audio features in dysarthria clas-
+sification research across diverse datasets. The prominence
+of audio-based techniques suggests that researchers prioritize
+capturing the acoustic characteristics of dysarthric speech for
+accurate classification.
+In contrast, image-based and text-based features have a
+limited presence, with only a few studies exploring their
+potential within the UA Speech and other dataset groups.
+This highlights a potential research gap and suggests the
+need for further investigation into the utilization of visual
+information for improved dysarthria classification. Video-
+based features, on the other hand, are not extensively explored
+in the selected papers, indicating a less prominent role in
+dysarthria classification across all dataset groups. We added
+the mixed category as well, which incorporates multiple
+feature types and shows a moderate presence in some dataset
+groups, underscoring the potential benefits of integrating
+different modalities to enhance classification performance
+The majority of audio-based features are used due to sev-
+eral advantages. Firstly, they provide a direct measurement of
+speech by capturing important properties of speech signals,
+including pitch, intensity, and spectral characteristics. These
+features are essential in evaluating dysarthria, primarily
+affecting a person’s ability to produce clear and intelligible
+speech.
+Secondly, acoustic features allow for objective and quan-
+titative analysis through signal-processing techniques. This
+objectivity and quantifiability enhance the consistency and
+reliability of dysarthria severity assessments. By relying
+on concrete acoustic properties of speech, these measures
+provide a more robust evaluation of the condition.
+Another benefit is that acoustic analysis is non-invasive
+and accessible. It can be conducted using standard methods
+such as recording speech samples with a microphone. This
+practicality makes acoustic analysis suitable for various
+settings, including clinics, research studies, and telemedicine.
+It eliminates the need for invasive procedures or specialized
+equipment, increasing the ease of implementation.
+Furthermore, acoustic features enable longitudinal mon-
+itoring of dysarthria progression and treatment outcomes.
+By analyzing changes in the acoustic properties of speech
+over time, clinicians and researchers can assess the effec-
+tiveness of interventions and track the impact of dysarthria
+on an individual’s communication abilities. This longitudinal
+perspective provides valuable insights into the management
+and prognosis of dysarthria [83], [84], [85].
+While using acoustic features in dysarthria assessment
+offers several advantages, there are some limitations to
+consider. Acoustic features partially represent dysarthric
+speech, as dysarthria encompasses various communication
+aspects beyond acoustic properties, such as articulation and
+prosody. Additionally, acoustic analysis lacks the broader
+context of communication, failing to capture factors like
+facial expressions or situational cues that influence speech
+intelligibility.
+The generalizability of acoustic features is limited, as they
+are derived from controlled environments and may not
+account for real-world variations in acoustic conditions.
+The acoustic analysis also primarily focuses on objective
+48228 VOLUME 12, 2024

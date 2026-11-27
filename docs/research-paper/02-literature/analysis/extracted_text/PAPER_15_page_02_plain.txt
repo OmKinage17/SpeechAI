@@ -1,0 +1,71 @@
+ 
+ 
+developed using phoneme stems of phonetics. In this work an 
+algorithm is presented to separate the root and stem words in 
+a sentence and store them into corresponding dictio nary. A 
+statistical computational approach is used in this work to 
+generate Kannada speech dictionary. The Acoustic Ph onetic 
+Characteristics of Kannada Language described in [6 ] 
+distinguishes quality and quantity of one sound wit h another 
+in Kannada speech. This paper also classifies vowels into long 
+and short vowels and these categories showed differ ent 
+durations when they are present in the different po sitions in 
+the word. A sound spectrograph for different sound of 
+Kannada language is developed here which is useful to study 
+acoustic energy distribution.  
+A high speech quality database for Kannada text-to-speech 
+system demonstrated in [7] records Kannada phonemes  as 
+they appear at different places in a word. The reco rding of a 
+phoneme is extracted from beginning, middle and end  of the 
+word and stored into database. In this work authors  prepared 
+a modified Unicode format is used to represent indi vidual 
+phonemes to convert it to speech. To do this they c reated six 
+groups of alphabets/symbols with their Unicode valu es. The 
+pre-processed text is then given to text-to-speech system 
+which extracts and concatenates the individual phon emes of 
+the word. Hamming window averaging is used to blend  the 
+boundaries of the words. Speech enhancement techniques are 
+applied finally to enhance the speech quality. 
+Penagarikano et.al [12] explains a technique to per form 
+the speech to text conversion as well as an investigational test 
+carried out over a task oriented Spanish corpus are reported & 
+analytical results also. Here it is found that the whole speech-
+to-text system do better than the word-constrained baseline 
+system. The information loss at the translation sta ge is very 
+less compared to word-constrained baseline system. 
+Sultana, S et.al [13] explores Speech-to-Text (STT)  
+conversion using SAPI for Bangla language. Although  
+achieved performance is promising for STT related s tudies, 
+they identified several elements to recover the per formance 
+and might give better accuracy and assure that the theme of 
+this study will also be helpful for other languages for Speech-
+to-Text conversion and similar tasks.  
+Moulines, E., in [14] presents FFT synthesis algori thms 
+for a French text-to-speech system based on diaphon e 
+concatenation. It is stated that, FFT synthesis tec hniques are 
+capable of producing high quality prosodic adjustme nts of 
+natural speech. Several different approaches are formulated to 
+reduce the distortions due to diaphone concatenation.  
+Decadt, et.al. [15] describe a method to develop th e 
+readability of the textual output in a large vocabu lary 
+continuous speech recognition system when out-of-
+vocabulary words occur. The basic idea is to replace uncertain 
+words in the transcriptions with a phoneme recognition result 
+that is post-processed using a phoneme-to-grapheme 
+converter. This technique uses machine learning concepts. 
+A free high quality multi-speaker speech corpora fo r 
+Gujarati, Kannada, Malayalam, Marathi, Tamil and Te lugu 
+presented in [17] uses the crowd sourcing method to  collect 
+the data. The standard Kannada vowels and consonant s are 
+represented in this work. Here only 45 phonemes out of which 
+34 vowels and 11 consonants are identified. The spe ech data 
+here is collected from at least 9 volunteers for ea ch locale so 
+generated dataset does not contain the speech from general 
+public. The real time speech processing systems needs the data 
+collected from various geographical locations. Henc e this 
+dataset is not suitable for development of ASR system which 
+work with Kannada language spoken in different geographical 
+locations. 
+TABLE I.  KANNADA PHONETIC ALPHABETS USED IN THE DATASET . 
+ 
+Authorized licensed use limited to: GOVERNMENT COLLEGE OF ENGINEERING. Downloaded on March 14,2026 at 07:13:10 UTC from IEEE Xplore.  Restrictions apply. 

@@ -1,0 +1,343 @@
+P001 Real-Time AI-Based Communication Skill Improvement System with Unified Speech Therapy Features
+
+T01
+1Dr. Kavita MoholkarDepartment of Computer Science and Business SystemsJSPM's Rajarshi Shahu College of Engineering,Pune, [CONTACT REDACTED] | 2Bhavesh PatilDepartment of Computer Science and Business SystemsJSPM's Rajarshi Shahu College of Engineering,Pune, [CONTACT REDACTED] | 3Atharva BargeDepartment of Computer Science and Business SystemsJSPM's Rajarshi Shahu College of Engineering,Pune, [CONTACT REDACTED]
+4Radha SupatgaonkarDepartment of Computer Science and Business SystemsJSPM's Rajarshi Shahu College of Engineering,Pune, [CONTACT REDACTED] | 5Om KinageDepartment of Computer Science and Business SystemsJSPM's Rajarshi Shahu College of Engineering,Pune, [CONTACT REDACTED] | 
+
+P002 
+
+P003 Abstract—Efficient communication requires speech fluency, pronunciation, language skills, as well as nonverbal elements of communication, such as facial expression, eye contact, and body language. Numerous works has been done in different parts of the issue – speech recognition, speech fluency estimation, facial emotion recognition, and speech therapy. Nevertheless, these solutions remain isolated from each other and work on distinct models, datasets, and evaluation metrics. This paper presents a literature-based multimodal framework which integrates audio, linguistic, and visual elements into one real-time pipeline for improving communication skills and speech therapy. This paper clearly states which features have and have not been implemented: the entire framework has not been experimentally verified; thus, no end-to-end accuracy or latency can be provided. Nevertheless, the paper contains reproducible formulae and literature benchmarks as well as evaluation protocol.
+
+P004 Keywords—Multimodal AI, Speech Recognition, Natural Language Processing, Communication Skills, Speech Therapy, Speech Disfluency, Facial Emotion Recognition, Real-Time Feedback, Explainable Scoring.
+
+P005 I. INTRODUCTION
+
+P006 Communication plays an important role in various activities such as studying, work, job interviews, public speaking, and daily life communication. Some of the problems which may exist in the area of communication include fluency problems, pronunciation problems, fillers, disfluency, stuttering, insufficient vocabulary and grammar knowledge, communication anxiety, and poor nonverbal communication skills. Professional speech and language pathology is very relevant, though it may not be available to all due to the high costs and inability to reach this kind of treatment if someone lives far away from there. Current studies using artificial intelligence may be helpful in the context of communication.
+
+P007 The literature on the subject under consideration, however, possesses a very powerful modular character. ASR systems transcribe speech, disfluency detection systems identify repetitions, prolongations, blocks and interjections, facial expression analysis systems detect emotional states, communication training systems assess speaking skills, and speech therapy systems offer exercises specific to each of speech disorders. None of these functions is usually integrated into a unified loop processing acoustic, linguistic and visual information and delivering the results of transcription as clear recommendations for communication. This is evident from the literature review performed in the context of this research.
+
+P008 The current paper does not intend to create an established clinical system; rather, the purpose is to turn the current research gaps into an established system architecture. The proposed architecture involves common session layer, parallel processing of audio/video/text analysis, feature normalization and fusion, scoring engine, feedback generator and session persistence. Moreover, the proposed design separates communication coaching from speech therapy, such that any additional functions will be independently validated in the future.
+
+P009 The main contributions of this paper are:
+
+P010 •Structured summary of AI technologies appropriate for ASR, disfluency detection, visual communication analysis, communication skills testing, and speech therapy;
+
+P011 •High-resolution hierarchical multimodal architecture and deployment architecture highlighting data flow between client, backend, AI modules, scoring, feedback, and persistence;
+
+P012 •Implementation status model that avoids treating proposed components as experimentally verified components;
+
+P013 •Mathematical scoring and evaluation framework that covers speech, language, visual, and real-time metrics; and
+
+P014 •Reproducible validation process and limitation analysis specifying the experiments needed prior to making full system claims.
+
+P015 II. LITERATURE SURVEY
+
+P016 A. Automatic Speech Recognition
+
+P017 ASR serves as the foundation for transcriptions analysis. According to research in ASR, there is a trend from the use of traditional pipeline-based approaches for acoustic and language models to transformer and self-supervised approaches. It was shown that Whisper models [27] are resistant to accents and noise, while Wav2Vec2.0 [28] is widely used for learned representations of speech and disfluency classification. WER in the Whisper system was estimated by Batra et al. to be equal to 4.55% in comparison with 29.22% in Wav2Vec2.0 for ASR of stuttered speech [4]. As far as regional language studies show, lack of data results in decreased accuracy of recognition [1], [2]. Xiaoyu created an AI conversation partner for English learning practice using ASR [3].
+
+P018 B. Speech Disfluency and Stuttering Detection
+
+P019 Fluency disorder detection research works include repetition, prolongation, blockage, interjection, and revision. The research of Jouaiti and Dautenhahn has been conducted by designing a real-time system with 88.3% accuracy and 200 ms latency using BiLSTM with MFCC and phoneme probability fusion [5]. A lightweight hybrid model by Abubakar et al. has been designed with 93.84% accuracy using the SMOTE balance technique [6]. Weighted MFCC-based CNN model has been designed by Banerjee et al. to get 92% accuracy [8]. The research of Suketha et al. has been designed ClearFlow architecture together with the CNN-BiLSTM model for Delayed and Altered Auditory Feedback (DAF/AAF) to detect and perform real-time auditory intervention with 89.2% accuracy [7]. Nevertheless, even with better representation learning models like Wav2Vec2.0, there is still an issue of class imbalance in the datasets [9], [10]. Zhou et al. has been designed Stutter-Solver which is an end-to-end approach inspired by YOLO that directly predicts the dysfluency type and time regions using speech and reference text in several languages by introducing dysfluency corpus [11]. StutterAI is able to detect dysfluent speech, its severity and assist conversation [12].
+
+P020 C. Facial Expression and Emotion Recognition
+
+P021 Non-verbal communication contributes with some extra information which is missed with transcription. According to Helen et al., an 82.0% accuracy rate has been achieved by applying the lightweight YOLOv12n model to the AffectNet dataset [14]. According to Jadhav et al., face and speech emotions were used; these researchers managed to achieve an accuracy rate of 67.37% and 90.68% respectively [16]. Thus, the variety of methods used for the face analysis is proved. CNN/TensorFlow technique for the face emotion recognition has been created by Komati et al.; this technique could be used for the context-dependent feedback during interviews and normal communication [15]. SpeechMirror is an example of multimodal self-reflection which is based on analysis of facial, gaze, gesture, and prosodic features of a speaker, though visual analytics is the major contribution to the research [20].
+
+P022 D. Communication-Skills Assessment and Training
+
+P023 The existing approaches to communication skills training consist of scenario-based learning, feedback that is given depending on NLP, and multiple source data analysis. Those that are based on AI and VR involve communication analysis during interviews and presentations [17]. Smart Prep is an example of such communication skills platform that uses conversational AI technology and is used for interview preparation [18]. A cross-cultural communication approach that uses GNN is described in [19], which shows how relationships between the words of the language can be analyzed not as text classification but in some other way. EaseTalk is the name of the speech practice approach that uses LLM and creation of conversation scenarios for the user, proposed by Faggiani et al. [13]. However, all of the mentioned above approaches cover only one area, either educational or working environment.
+
+P024 E. AI-Driven Speech Therapy
+
+P025 Some examples of AI-based therapy applications are connected with such activities as: speech exercises, stuttering therapy, interactive gamification and individualized therapy. The researchers of Kanagamalliga et al. developed a conversational AI application with interactive gamification to motivate children with ASD to learn social and emotional skills, which showed that the good design is the integral part of the therapy, and not just high recognition rates [21]. The self-assessment results of the system for the recognition of speech disorders by Bandhavi et al. are from 89.6% to 94.2%, but not much information about the data set is presented [22]. Azad et al. used audio-to-text transcription and language modeling for recognition of articulation disorders without any benchmarks [23]. Finally, Deng et al. managed to solve the problem of formant correction in vowels and received good results in just three weeks despite the degradation caused by the noise and accent [24].
+
+P026 F. Comprehensive Reviews and Surveys
+
+P027 Furthermore, not only have individual systems been shown to follow this trend of fragmentation, but independent surveys have validated this very fragmentation pattern. In their systematic survey of 231 scientific publications (2007-2024) involving machine learning/deep learning methods used for tackling sixteen speech-language disorders, Raghuraman et al. trace the development from SVM/GMM-based approaches to Transformer-based approaches and identify four recurrent problems, including the lack of longitudinal efficacy studies, the lack of cross-cultural/cross-linguistic generalizability, poor explainability of deep learning approaches, and disorder-specificity [25]. Independently, Al-Ali et al. have carried out a systematic survey of AI-based severity assessment in dysarthria in terms of acoustic, articulatory, and prosodic features and revealed that CNN, LSTM, and hybrid approaches are dominating in this field, although the cross-comparability of various studies in this area remains limited due to dataset and labeling heterogeneity [26]. Thus, alongside with the findings discussed above, these surveys show that separate aspects of communication are maturing, while system-level integration, cross-linguistic generalizability, explainability, and validation remain open questions.
+
+P028 III. RESEARCH GAP AND MOTIVATION
+
+P029 In the literature review in Section II, it becomes clear that each modality by itself is now relatively mature and distinct in its own model and data set, and even distinct in its own evaluation methodology. This section explicitly identifies that fragmentation, and identifies the particular gap which drives the development of the proposed architecture in Section IV.
+
+P030 Table I below presents a summary of fragmentation found in the reviewed literature and the design approach used for this paper.
+
+P031 
+
+P032 The research gap created by this problem is a systems level one, since the requirement is to have a system that can collect data in audio, linguistic, and visual formats and be extendable for multilingual and clinical evaluation. The proposed framework aims at filling this gap at the design level; it does not mean that there is experimental validation of the whole system.
+
+P033 
+
+P034 
+
+P035 TABLE I.  COMPARATIVE RESEARCH-GAP ANALYSIS
+
+T02
+Gap | Evidence from Literature | Motivation
+Fragmented modalities | ASR, disfluency, FER, NLP and therapy are commonly studied separately [1]-[26]. | The system which can observe acoustics, language, and visuals together can provide more complete information than any system which focuses on one modality alone.
+Low-resource languages | Regional-language systems often use small datasets and exhibit higher error rates [1], [2], [4]. | Requirements for communication and speech therapy are not restricted to languages with rich resources; therefore, the architecture needs to be designed in such a way that it is language agnostic.
+Real-time reporting | Only a select few studies measure latency, such as ~200 ms in [5]. | The speed of the system’s communication process being important to both coaching and therapeutic processes means that it should not be an afterthought but a critical performance factor.
+Scoring inconsistency | Communication-training instruments utilize heterogeneous scoring systems that lack validation [17], [18]. | There is a need for reliable scoring that can be compared from session to session, and this calls for an openly understood criterion as opposed to an arbitrary one.
+Closed-loop therapy | Detection and feedback are often kept as separate modules [12], [22], [23]. | In the absence of feedback and monitoring following the assessment process, the value of the process becomes null and void, and therefore the need to incorporate the three into one process cycle.
+
+P036 
+
+P037 
+
+P038 
+
+P039 
+
+P040 IV. PROPOSED MULTIMODAL SYSTEM ARCHITECTURE
+
+P041 A. Layered Architecture and Data Flow
+
+P042 Fig. 1 presents the architecture organized into input, audio processing, language processing, video processing, analysis, fusion, and output layers. The input layer takes microphone input, camera input, and user interaction events. Audio processing gives rise to the transcript and acoustic features simultaneously. The transcript is given to language processing, whereas the visual frames are processed separately to determine facial landmark positions, gaze proxies, head pose proxies, body posture, and emotion features. Analysis layer is responsible for normalization of the heterogeneous features, application of the scoring rule, and computation of feedback signals and score.
+
+P043 This design has been deliberately made modular. Redesigning any other modality would not be required if one of the modalities fails or changes. For example, if the ASR module needs to be changed, there will be no requirement to change the video module and vice versa. Reproducibility becomes very important here since performance varies depending on the dataset and language. 
+
+P044 B. Audio Processing
+
+P045 The input audio signal is normalized according to the format requirements of the model. Then Whisper [27] is utilized to produce an ASR output. In addition to that, Wav2Vec2.0 [28] embeddings and MFCC-derived features can serve to encode acoustic information relevant to the analysis of fluency and disfluency. Such temporal information includes such metrics as speaking rate, pause length, filler occurrences, repetition events, and others. It is assumed that not all types of disfluencies can be detected with equal ease, therefore, the evaluation is required to provide class-wise performance statistics as the blocks and repetitions of sounds are known to be more ambiguous than other disfluency classes [9].
+
+P046 C. Language Processing
+
+P047 The output transcript goes through a bidirectional transformer-based language model, where BERT [29] or RoBERTa is considered as a possible backbone for the model. Language model analyzes grammar issues, richness of vocabulary, syntax, and coherence of the answer. The language score is not supposed to be a clinical test score; rather, it is a communication coaching score. The measurement of relevance of the question prompt can be added in case of its availability.
+
+P048 D. Video Processing
+
+P049 Each video frame is analyzed independent of the audio stream. MediaPipe is recommended for the estimation of facial landmarks, gaze and head pose, and posture-related information, whereas OpenCV will take care of frame acquisition and preprocessing and DeepFace is recommended for emotion-related data. Visual data is regarded in the framework as behavioral data proxy and not as direct measurements of the user’s psychological state. Lighting conditions, camera position, occlusion, skin color variations, and device quality need to be taken into account while validating the system.
+
+P050 
+
+P051 
+
+P052 
+
+P053 
+
+P054 Fig. 1.  Detailed proposed deployment architecture showing client, WebSocket gateway, FastAPI AI server, multimodal processing pipelines, scoring, feedback, and MongoDB persistence
+
+P055 
+
+P056 E. Feature Fusion and Feedback
+
+P057 Score for each modality is given from 0 to 100. Scores of all individual modalities are added up to give a combined score. Suppose that F is fluency, P is pronunciation / ASR, G is grammar, V is vocabulary, N is non-verbal communication, and E is appropriate use of emotions. Final score can be computed through the following linear combination of the six factors:
+
+P058 Sₒᵥₑᵣₐₗₗ = wᵀF + wₘP + wₘG + wᵥV + wₙN + wₑE,  Σwᵢ = 1(1)
+
+P059 These weights are design variables rather than validated experimentally obtained constants. A starting approach will have to employ either equal weights or explicitly mentioned domain-specific weights, which must then be calibrated based on the ratings of experts. A component that carries an error-oriented metric such as the filler rate needs to be changed into a higher is better metric. Such conversion is done for the following metrics:
+
+P060 R_filler = 100 × N_filler / N_words(2)
+
+P061 S_filler = max(0, 100 × (1 − R_filler / R_ref))(3)
+
+P062 where N_filler is the number of fillers, N_words is the number of recognized words, and R_ref is the known reference rate which is used just for normalization. In a similar way, the speech rate could be calculated as:
+
+P063 R_speech = 60 × N_words / T_speech(4)
+
+P064 Where T_speech is the time taken for speech in minutes. The Pause Ratio is the detected pause time divided by the speaking session time. The overall score must be provided together with the component scores to enable the user know why the score changed.
+
+P065 F. Feedback and Persistence
+
+P066 The feedback will be obtained based on the threshold observations from the components rather than the aggregate score alone. This implies that in case of higher filler rate, for example, the feedback will be in the form of pausing suggestion; in case of lower grammar score, the feedback will be in the form of correction suggestion; in case of lower consistency of gaze, the feedback will be in the form of non-verbal suggestion; and in case of disfluency patterns, the feedback will be in the form of slow speaking/repetition suggestion.
+
+P067 
+
+P068 V. DATASET AND REPRODUCIBILITY
+
+P069 A. Dataset Scope
+
+P070 No experimental dataset has been claimed to be employed for the generation of system-level results in this manuscript. The rationale behind this is that this research work is mostly literature and architecture-based. Thus, the datasets in Table II can be taken as potential evaluation datasets as per the literature review done.
+
+P071 
+
+P072 
+
+P073 TABLE II.  CANDIDATE DATASETS 
+
+T03
+Dataset | Reported Use | Relevant Characteristic
+Boli [4] | Indian stuttered-speech analysis | Multilingual Indian stuttered speech; 28 stutterers reported in the survey table
+FluencyBank [5] | Real-time disfluency detection | Used for fluency/disfluency research
+UCLASS [6], [8] | Stuttering classification | Speech clips used for MFCC/deep-learning comparisons
+SEP-28K [9], [10] | Stuttering classification | Self-supervised embedding studies and class-imbalance analysis
+AffectNet [14] | Facial emotion recognition | 5,404 images reported in the reviewed study
+
+P074 
+
+P075 B. Preprocessing and Reproducibility
+
+P076 In future implementation experiments, audio sampling rate, channels, trimming of silent portions, normalization, frame rate, face detection strategy, cleaning of transcripts, tokenization, and split into training, validation, and test sets should be included. Splitting into training/validation/test sets independent of the speaker must be done for the speech disorder experiments in order to prevent leakage between recordings of the same speaker. Imbalance of classes must be reported and, when present, how balancing was performed and what sampling ratio was used.
+
+P077 
+
+P078 C. Quantitative Evaluation Metrics
+
+P079 ASR needs to be measured using the word error rate (WER) measure and possibly even character error rate (CER), if needed. The word error rate is calculated based on three parameters:
+
+P080 WER = (S + D + I) / N(5)
+
+P081 where S, D, and I stand for substitution, deletion, and insertion respectively and N stands for the number of words in the reference. For Classification Models, the following measures have to be taken into account for accuracy, precision, recall, and F1 measure.
+
+P082 Accuracy = (TP+TN) / (TP+TN+FP+FN)(6)
+
+P083 Precision = TP / (TP + FP)(7)
+
+P084 Recall = TP / (TP + FN)(8)
+
+P085 F1 = 2 × Precision × Recall / (Precision + Recall)(9)
+
+P086 Results per class and the corresponding confusion matrices must be provided along with the overall results for the disfluency and emotion classes. Accuracy is not sufficient if the class distribution is not balanced.
+
+P087 D. Scoring Mechanism
+
+P088 There is a need to validate the results of the scoring engine with human evaluation since the former cannot just simply be validated by the fact that the algorithm used is mathematical. Future research that will be carried out would entail gathering scores by various human evaluators using the same rubric. Agreement between the AI and the human scores may be calculated using MAE, RMSE, and Pearson/Spearman correlation:
+
+P089 MAE = (1/N) Σ |S_AI − S_human|(10)
+
+P090 RMSE = √[(1/N) Σ (S_AI − S_human)²](11)
+
+P091 A robust validation methodology must also include an analysis of inter-rater agreement among human raters before considering the mean of humans to be the reference. The weights for the scoring can be adjusted on the development set and then be fixed.
+
+P092 E. Real-Time Performance Evaluation
+
+P093 Feasibility needs to be judged based on the whole pipeline rather than based on the performance of each individual model in the pipeline. End-to-end latency is the time taken between the availability of the input until feedback is received:
+
+P094 L_total = t_feedback − t_input(12)
+
+P095 When it comes to processing videos, frames per second (FPS) must be provided. In the case of processing audio files, the real-time factor (RTF) is calculated as follows:
+
+P096 RTF = T_processing / T_audio(13)
+
+P097 When the RTF ratio is less than 1, the processing speed is higher than that of the audio stream for the particular conditions. But the user experience is also determined by the buffering factor, network delay, time taken to load the model, usage of GPU/ CPU, and the time taken by the fusion and feedback layers.
+
+P098 F. Literature Benchmark Analysis
+
+P099 Since this manuscript does not make any claims regarding the new measurement of system performance, Table III is clearly a list of literature benchmarks. These figures must never be taken as the accomplishments of the proposed system.
+
+P100 TABLE III.  LITERATURE BENCHMARK ANALYSIS
+
+T04
+Study | Task | Dataset | Reported Quantitative Result
+Batra et al. [4] | ASR on stuttered speech | Boli | Whisper WER 4.55%; Wav2Vec2.0 WER 29.22%
+Jouaiti & Dautenhahn [5] | Disfluency detection | FluencyBank / related corpora | 88.3% accuracy; ≈200 ms latency
+Abubakar et al. [6] | Stuttering classification | UCLASS | 93.84% accuracy
+Banerjee et al. [8] | Stuttering classification | UCLASS | 92% accuracy with weighted MFCC CNN
+Helen et al. [14] | Facial emotion recognition | AffectNet | 82.0% accuracy; mAP@50 0.82
+Jadhav et al. [16] | Speech/facial emotion | TESS + FER2013 | 90.68% speech; 67.37% face accuracy
+Huang et al. [20] | Public-speaking analytics | 102 videos | Usefulness ≈6.0/7
+
+P101 
+
+P102 
+
+P103 
+
+P104 G. End-to-End Processing Procedure
+
+P105 The process flow proposed is such that the session ID is maintained across all the three modalities. Once authentication is done, the user asks for the session ID and begins to start microphone and camera captures. Audio chunks and video frames are then timestamped before they are sent. The backend gateway directs the streams to separate workers where processing is done without the need for any serializing the modalities. The audio worker generates the transcript and the acoustic features while the language worker uses the transcript generated by the audio worker.
+
+P106 Fusion Service offers the correlation of the features of a particular time interval that could be customized. It is vital since the speech, face, and eye movement are not synchronized. The normalized features are used as the input to the scoring engine. In the case where one modality is not available, the system identifies such a scenario and calculates the score based on other modalities rather than generating any value. The result of the operation includes the overall score, sub-score, event detection, and suggestion. Session Summary is kept for future reference. Min Max Normalization of any random feature x is as follows: 
+
+P107 x_norm = 100 × (x − x_min) / (x_max − x_min)(14)
+
+P108 
+
+P109 The normalization values should be set using the training/development data and cannot be recalculated using the test data. For a response containing N words and T_pause seconds pause time, pause ratio is:
+
+P110 R_pause = T_pause / T_session(15)
+
+P111 The components for a fluency sub-score can be calculated by inverse filler rate, pause rate, repetition rate, and speech-rate appropriateness:
+
+P112 F = w1 S_filler + w2 S_pause + w3 S_repeat + w4 S_rate(16)
+
+P113 Most importantly, the normalization of speech rate must be done on the basis of a suitable reference range of the task rather than making assumptions about the existence of an optimal speech rate for everyone. In the same vein, the measurement of visual score can only be done on the basis of quantifiable predictors like gaze stability or head stability.
+
+P114 A reproducible approach would record the timestamps for each step, namely capture, reception, preprocessing, inference using the neural model, fusion, and rendering of the feedback. It would then allow the latency to be separated into capture, communication, inference, fusion, and rendering parts. If only the inference latency of the neural model is reported, it would underestimate the latency a user experiences.
+
+P115   VI. LIMITATIONS
+
+P116 The main limitation is that there is no experimental validation of the system as a whole. It provides information about the architecture, scoring equations, and technology stack, but the current paper does not provide the data on accuracy, latency, or efficacy in practice. That is why the numerical results provided in the benchmark table are taken from the earlier studies. The second issue is related to the fact that the proposed weights for scoring were not calibrated according to the expert evaluation. Third, the datasets used for testing the proposed system are heterogeneous in terms of language, speaker, recording conditions, labelling technique, and the task itself. The fourth problem is related to the influence of the camera position, lighting, occlusions, and cultural/contextual peculiarities on the facial/emotion features.
+
+P117 VII. FUTURE WORK
+
+P118 In future research, the design of the architecture will be converted into a working system where each of the components will be validated separately before doing the end-to-end fusion. First, Whisper and Wav2Vec2.0 models will be benchmarked on the independent speech samples and followed by doing disfluency detection through calculating the metrics of class-level precision, recall, F1 score, and latency. Next, validation of language and vision features will be done on the annotated samples and human evaluations scores. Third, the multi-modal score weightings will be optimized on the development data and then frozen before the evaluation process.
+
+P119 However, there are some aspects which need improvement such as the incorporation of Indian languages in order to provide benefit to people who speak other languages. Research could be conducted about the combination of the periods where the person becomes confused about his bodily functions. Individual sessions could be arranged on the basis of the previous performance of the individual. It would be very helpful if an artificial intelligence is used to provide reasons for scoring that particular score. Sessions could also be conducted using virtual and augmented reality. Lastly, longitudinal research could be conducted by the use of speech language pathologists. These are some of the weaknesses found through our survey.
+
+P120 VIII. CONCLUSION
+
+P121 This paper introduces an AI-assisted framework for real-time communication skill development using unified speech-therapy capabilities based on existing literature and technical specifications. The literature analysis demonstrates a considerable advance in ASR, self-supervised speech representations, disfluency detection, facial analysis, communication training, and AI-based therapy but also identifies a number of limitations in terms of disconnected modalities, poor low-resource languages coverage, uncoordinated real-time feedback, different evaluation methods, and the absence of unified closed-loop feedback. The suggested system resolves those limitations by integrating audio, language, and video processing pipelines with the feature normalization, scoring, feedback, and sessions storage.
+
+P122 REFERENCES
+
+P123 [1] N. Praveen and S. Kini, “Phoneme Based Kannada Speech Corpus for Automatic Speech Recognition System,” in Proc. 2022 IEEE Int. Conf. Distributed Computing and Electrical Circuits and Electronics (ICDCECE), 2022, doi: 10.1109/ICDCECE53908.2022.9793010.
+
+P124 [2] S. Bhaskar and C. M. Abraham, “AI-Based Communication Interface for Special Needs Children,” in Proc. 2025 Int. Conf. Information, Implementation, and Innovation in Technology (I2ITCON), Pune, India, 2025, doi: 10.1109/I2ITCON65200.2025.11210575.
+
+P125 [3] W. Xiaoyu, “Virtual Communication Partner for English Learning Based on Speech Recognition,” in Proc. 2024 IEEE 7th Eurasian Conf. Educational Innovation (ECEI), 2024, pp. 365–368, doi: 10.1109/ECEI60433.2024.10510812.
+
+P126 [4] A. Batra, M. Narang, N. K. Sharma, and P. K. Das, “Boli: A Dataset for Understanding Stuttering Experience and Analyzing Stuttered Speech,” in Proc. 2025 IEEE Int. Conf. Acoustics, Speech and Signal Processing (ICASSP), 2025, doi: 10.1109/ICASSP49660.2025.10888349.
+
+P127 [5] M. Jouaiti and K. Dautenhahn, “Dysfluency Classification in Stuttered Speech Using Deep Learning for Real-Time Applications,” in Proc. 2022 IEEE Int. Conf. Acoustics, Speech and Signal Processing (ICASSP), 2022, pp. 6482–6486, doi: 10.1109/ICASSP43922.2022.9746638.
+
+P128 [6] M. Abubakar, M. Mujahid, K. Kanwal, S. Iqbal, M. N. Asghar, and A. Alaulamie, “StutterNet: Stuttering Disfluencies Detection in Synthetic Speech Signals via Mel Frequency Cepstral Coefficients Features Using Deep Learning,” IEEE Access, vol. 12, pp. 99308–99320, 2024, doi: 10.1109/ACCESS.2024.3429343.
+
+P129 [7] Suketha, V. U. N, T. K, B. Hegde, and K. Rai, “ClearFlow: Deep Learning-Based Fluency Enhancer for Stuttered Speech,” in Proc. 2025 Second Int. Conf. Computing, Semiconductor, Mechatronics, Intelligent Systems and Communications (COSMIC), 2025, pp. 263–268, doi: 10.1109/COSMIC67569.2025.11380940.
+
+P130 [8] N. Banerjee, N. Sethi, and S. Borah, “Deep Analysis of MFCC, LPC, MEL Spectrogram, and Weighted Features to Classify Stuttered and Non-Stuttered Speech,” in Proc. 2025 5th Int. Conf. Emerging Research in Electronics, Computer Science and Technology (ICERECT), 2025, doi: 10.1109/ICERECT65215.2025.11376013.
+
+P131 [9] M. Sen and P. K. Das, “Enhancing Stuttering Detection and Classification using Wav2Vec2.0,” in Proc. 2024 4th Int. Conf. Artificial Intelligence and Signal Processing (AISP), 2024, doi: 10.1109/AISP61711.2024.10870651.
+
+P132 [10] M. Sen, A. Batra, and P. K. Das, “Comparative Analysis of Classifiers using Wav2Vec2.0 Layer Embeddings for Imbalanced Stuttering Datasets,” in Proc. 2024 First Int. Conf. Electronics, Communication and Signal Processing (ICECSP), 2024, pp. 1–6, doi: 10.1109/ICECSP61809.2024.10698081.
+
+P133 [11] X. Zhou, C. J. Cho, A. Sharma, B. Morin, D. Baquirin, J. Vonk, Z. Ezzes, Z. Miller, B. L. Tee, M. L. Gorno-Tempini, J. Lian, and G. Anumanchipatla, “Stutter-Solver: End-to-End Multi-Lingual Dysfluency Detection,” in Proc. 2024 IEEE Spoken Language Technology Workshop (SLT), 2024, pp. 1039–1046, doi: 10.1109/SLT61566.2024.10832222.
+
+P134 [12] B. A. T. P. Benthota Arachchi et al., “StutterAI: Virtual Assistant for Stutter Detection and Analysis Through Machine Learning and Natural Language Processing Approaches,” in Proc. 2023 5th Int. Conf. Advancements in Computing (ICAC), 2023, pp. 525–530, doi: 10.1109/ICAC60630.2023.10417150.
+
+P135 [13] M. Faggiani, M. M. Qirtas, P. Frizelle, F. Ryan, N. Muller, and A. Visentin, “DEMO: EaseTalk: An LLM-Driven Speech Practice Tool for Real-Life Scenarios,” in Proc. 2025 IEEE Int. Conf. Smart Computing (SMARTCOMP), 2025, pp. 246–248, doi: 10.1109/SMARTCOMP65954.2025.00045.
+
+P136 [14] H. Helen, M. U. Mia, A. T. A. Ghani, R. Islam, M. S. Hosain, and M. O. Faruk, “Enhancing Real-Time Facial Emotion Detection with YOLOv12 Architecture,” in Proc. 2025 Int. Conf. Electrical Engineering and Informatics (ICEEI), 2025, doi: 10.1109/ICEEI68459.2025.11330266.
+
+P137 [15] R. Komati, S. Shamkuwar, and V. Satfale, “Real Time Analysis and Recognition of Facial Expressions,” in Proc. 2025 Int. Conf. Sustainable Technologies for Humanity and Smart World (HSWTech), 2025, doi: 10.1109/HSWTech64936.2025.11277426.
+
+P138 [16] S. V. Jadhav, S. R. Shinde, D. K. Dalal, T. M. Deshpande, S. A. Dhakne, and Y. M. Gaherwar, “Improve Communication Skills using AI,” in Proc. 2023 Int. Conf. Emerging Smart Computing and Informatics (ESCI), 2023, doi: 10.1109/ESCI56872.2023.10099941.
+
+P139 [17] R. Gomez Tobias, M. L. Martinez Torres, J. Alvarez, and J. A. Gonzalez Lozano, “Enhancing Communication Skills in Higher Education through Artificial Intelligence and Virtual Reality,” in Proc. 2025 Institute for the Future of Education Conf. (IFE), 2025, doi: 10.1109/IFE63672.2025.11024614.
+
+P140 [18] R. M. Marvaniya, V. K. Dabhi, A. S. Acharya, H. B. Prajapati, and D. M. Detroja, “Smart Prep: AI Based Interactive Interview Preparation System,” in Proc. 2025 4th OPJU Int. Technol. Conf. (OTCON) on Smart Computing for Innovation and Advancement in Industry 5.0, 2025, doi: 10.1109/OTCON65728.2025.11070972.
+
+P141 [19] M. S. Devi, B. Pagidipati, K. C. Sekhar, P. Kavitha, K. R. Praneeth, and F. R. Alphonse, “AI-Driven Cross-Cultural Communication Enhancer for English Learners: Bridging Language and Cultural Understanding,” in Proc. 2024 4th Int. Conf. Innovative Sustainable Computational Technologies (CISCT), 2024, doi: 10.1109/CISCT62494.2024.11134221.
+
+P142 [20] Z. Huang, Q. He, K. Maher, X. Deng, Y.-K. Lai, C. Ma, S. Qin, S. Y.-J. Liu, and H. Wang, “SpeechMirror: A Multimodal Visual Analytics System for Personalized Reflection of Online Public Speaking Effectiveness,” IEEE Trans. Visualization and Computer Graphics, vol. 30, no. 1, pp. 606–616, 2024, doi: 10.1109/TVCG.2023.3326932.
+
+P143 [21] S. Kanagamalliga, P. Vinayagam, R. Sowmithra, and S. Reshma, “Gamified Conversational AI Tool for Improving Social and Emotional Skills in Children with Autism Spectrum Disorder,” in Proc. 2025 7th Int. Conf. Innovative Data Communication Technologies and Application (ICIDCA), 2025, pp. 1443–1448, doi: 10.1109/ICIDCA66325.2025.11280424.
+
+P144 [22] M. S. S. Bandhavi, Y. Gireesha, A. Navya Sree, Y. Bhavya Sree, and B. G. Gutam, “Simplifying Techniques For Speech Therapy With Cutting-Edge Application,” in Proc. 2025 3rd Int. Conf. Advancements in Electrical, Electronics, Communication, Computing and Automation (ICAECA), 2025, doi: 10.1109/ICAECA63854.2025.11012593.
+
+P145 [23] Azad, N. Mani, and S. Nimmagadda, “An AI-Driven Approach for Evaluating and Recommending Personalized Therapy for Articulation Speech Disorders Using Audio-to-Text,” in Proc. 2025 7th Int. Conf. Artificial Intelligence and Speech Technology (AIST), 2025, pp. 1–6, doi: 10.1109/AIST68591.2025.11441575.
+
+P146 [24] J. Deng, Z. Zhou, and C. Liu, “AI-Based English Vowel Formant Recognition and Pronunciation Correction Platform,” in Proc. 2024 5th Int. Conf. Information Science and Education (ICISE-IE), 2024, pp. 61–66, doi: 10.1109/ICISE-IE64355.2024.11025451.
+
+P147 [25] M. S. Remya, R. Raman, R. Sankaran, V. Namboodiri, and P. Nedungadi, “Artificial Intelligence for Speech Classification and Enhancement of Speech and Language Disorders: Techniques, Applications, and Future Directions,” IEEE Access, vol. 13, pp. 177136–177159, 2025, doi: 10.1109/ACCESS.2025.3620114.
+
+P148 [26] A. Al-Ali, S. Al-Maadeed, M. Saleh, R. Chinnappa Naidu, Z. C. Alex, P. Ramachandran, R. Khoodeeram, and R. Kumar M, “The Detection of Dysarthria Severity Levels Using AI Models: A Review,” IEEE Access, vol. 12, pp. 48223–48238, 2024, doi: 10.1109/ACCESS.2024.3382574.
+
+P149 [27] A. Radford, J. W. Kim, T. Xu, I. Brockman, C. McLeavey, and I. Sutskever, “Robust Speech Recognition via Large-Scale Weak Supervision,” in Proc. ICML, 2023, doi: 10.48550/arXiv.2212.04356.
+
+P150 [28] A. Baevski, Y. Zhou, A. Mohamed, and M. Auli, “wav2vec 2.0: A Framework for Self-Supervised Learning of Speech Representations,” in Proc. NeurIPS, 2020, doi: 10.48550/arXiv.2006.11477.
+
+P151 [29] J. Devlin, M.-W. Chang, K. Lee, and K. Toutanova, “BERT: Pre-training of Deep Bidirectional Transformers for Language Understanding,” in Proc. NAACL-HLT, 2019, doi: 10.18653/v1/N19-1423.
+
+P152 
+
+P153 
+
+P154 
+
+P155 
+
+P156 
+
+P157 

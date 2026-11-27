@@ -1,0 +1,69 @@
+A. Al-Ali et al.: Detection of Dysarthria Severity Levels Using AI Models: A Review
+FIGURE 2. Taxonomy of the study.
+differences among individual opinions. This gap inspired the
+researchers to seek more accurate models, away from the
+subjective perspective, using AI-based models, as explained
+below.
+A. METHODS
+Machine learning and deep learning-based models have
+shown promise in assessing the severity of dysarthria,
+offering alternative approaches to traditional assessments
+conducted by SLPs. These models leverage the power of
+artificial intelligence to analyze speech patterns and extract
+meaningful information for severity evaluation [30].
+Several common machine learning approaches, such as
+support vector machines (SVM), Random Forests (RF),
+or Artificial Neural Networks (ANN), have been utilized to
+develop predictive models [31]. These models are trained
+on a dataset of acoustic features or other forms of acoustic
+features extracted from speech samples of individuals with
+dysarthria and corresponding severity ratings provided by
+SLPs. The models learn patterns and relationships between
+these features and the severity ratings, enabling them to
+predict/classify the severity of dysarthria in new, unseen
+cases.
+Deep learning, a subset of machine learning, has gained
+attention in dysarthria severity assessment. Deep Neural
+Networks (DNN), specifically Long-Short Term Memory
+(LSTM) [32] and convolutional neural networks (CNNs)
+[33], have been employed to analyze speech signals and
+capture intricate temporal and spectral patterns. These models
+can process raw speech data directly or extract features
+automatically through multiple layers of computation. They
+can learn complex representations and make predictions
+based on the learned patterns, allowing for more accurate
+severity assessment.
+Research studies have demonstrated the potential of these
+machine learning and deep learning models in objectively
+quantifying the severity of dysarthria. These models offer
+advantages such as increased efficiency, consistency, and
+potential for remote or self-administered assessments. How-
+ever, it is essential to note that these models are still evolving.
+Their performance may vary depending on factors such as the
+quality and diversity of training data, feature selection, and
+the complexity of the dysarthria cases [34], [35].
+B. FEATURES
+Machine learning and deep learning models for assessing the
+severity of dysarthria utilize a range of features extracted
+from speech signals. These features capture different aspects
+of speech production and can provide valuable information
+for severity assessment. We can categorize these features into
+four main groups: audio-based, image-based, video-based,
+and text-based. Let’s break it down:
+1) AUDIO-BASED FEATURES
+Audio-based features for dysarthria classification based on
+severity can be broadly categorized into acoustic, prosodic,
+and spectral features [36], [37], [38], [39].
+Acoustic features include the fundamental frequency (F0),
+which corresponds to the pitch of the speech, as well as
+measures of variability such as jitter and shimmer, reflecting
+the stability of vocal fold vibration. The Harmonics-to-Noise
+Ratio (HNR) is another acoustic feature that indicates the
+ratio of energy in the harmonics of the speech signal to the
+energy in the noise. Lower HNR values may indicate poor
+voice quality.
+Prosodic features play a role in dysarthria classification.
+Speech rate, which refers to the number of syllables per unit
+of time, can be affected by the severity of dysarthria. Pause
+duration, or the length of pauses between speech segments,
+48226 VOLUME 12, 2024

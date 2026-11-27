@@ -62,20 +62,26 @@ def get_scorer_instance():
     return None
 
 
-async def evaluate_speech_with_inhouse_model(
+async def evaluate_speech_with_inhouse_model_result(
     audio_path: str,
     transcript: str,
     target_sentence: Optional[str] = None,
     wer: Optional[float] = None
-) -> Tuple[Optional[str], str, Optional[Dict[str, float]]]:
+) -> Tuple[
+    Optional[str],
+    str,
+    Optional[Dict[str, float]],
+    Optional[float],
+    Optional[Dict[str, float]]
+]:
     """
-    Evaluates speech recording using the in-house trained 6-parameter model.
+    Evaluates speech and returns feedback, predicted parameters, score, and score breakdown.
     Returns:
-        (feedback_text, source_name, predicted_parameters)
+        (feedback_text, source_name, predicted_parameters, composite_score, sub_scores)
     """
     scorer = get_scorer_instance()
     if scorer is None:
-        return None, "model_not_found", None
+        return None, "model_not_found", None, None, None
         
     try:
         results = scorer.predict(audio_path)
@@ -90,8 +96,29 @@ async def evaluate_speech_with_inhouse_model(
             "Actionable Suggestions:\n" + "\n".join(f"- {tip}" for tip in feedback_lines[:3])
         )
         
-        return feedback_str, "In-House Speech Scorer", params
+        return (
+            feedback_str,
+            "In-House Speech Scorer",
+            params,
+            float(results["composite_fluency_score"]),
+            results["sub_scores"],
+        )
     except Exception as e:
         logger.error(f"In-house speech model inference error: {e}")
-        return None, "model_error", None
+        return None, "model_error", None, None, None
 
+
+async def evaluate_speech_with_inhouse_model(
+    audio_path: str,
+    transcript: str,
+    target_sentence: Optional[str] = None,
+    wer: Optional[float] = None
+) -> Tuple[Optional[str], str, Optional[Dict[str, float]]]:
+    """Compatibility wrapper returning the original three-value service response."""
+    feedback, source, params, _, _ = await evaluate_speech_with_inhouse_model_result(
+        audio_path=audio_path,
+        transcript=transcript,
+        target_sentence=target_sentence,
+        wer=wer,
+    )
+    return feedback, source, params

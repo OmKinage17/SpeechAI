@@ -1,0 +1,96 @@
+paradigm for speech analysis and processing. These AI
+techniques are capable of learning complex patterns from
+massive datasets, enabling highly accurate speech recognition
+and analysis in real-time applications.
+D. Limitations of Current Methods
+Most current pronunciation scoring systems only provide
+general evaluations of pronunciation quality, rather than
+detailed feedback on specific articulatory features such as
+tongue height, vowel placement, and lip rounding.
+Consequently, learners may not be able to understand the exact
+nature of their pronunciation errors or how to make specific
+corrections, limiting the impact of pronunciation training.
+Additionally, although formant analysis has found applications
+in speech pathology and synthesis, there are few accessible
+tools that utilize formant-based methods for personalized
+language learning. This lack of real-time visual feedback
+remains a significant gap in the field.
+III. THEORETICAL BACKGROUND
+A. Definition and Acoustic Basis of Formants
+Formants are resonant frequencies in the vocal tract that
+correspond to acoustic enhancements at specific frequencies.
+These resonances appear as energy peaks in the speech
+spectrum and are considered one of the primary acoustic
+characteristics of speech signals. Formants occur due to the
+natural resonance of the vocal tract at particular frequency
+ranges, which amplifies specific frequency components of the
+speech signal. On a spectrogram, formants are observed as local
+maxima along the frequency axis, representing frequencies at
+which the sound waves are amplified due to the shape and
+configuration of the vocal tract. By analyzing formant
+frequency values, it is possible to infer changes in the vocal
+tract's shape during speech production [10].
+B. Role of Formants in Pronunciation Analysis
+Formants F1 and F2 constitute fundamental determinants of
+vowel qualities. The distributional analysis of F1 and F2
+parameters facilitates the construction of an acoustic vowel
+mapping system that delineates the distinctive characteristics
+among phonemic elements. As illustrated in Figure 3, within
+the domain of speech recognition, formant frequency
+distributions serve as discriminative features for vowel
+differentiation and consonantal attribute classification, thereby
+enabling the systematic categorization of diverse phonological
+components. This formant-based analytical framework thus
+establishes the methodological foundation for automatic speech
+recognition (ASR) and speech synthesis applications, yielding
+critical parametric data for the development of precise speech
+modeling algorithms.
+Regarding the evaluation of a pronunciation training system,
+quantifying how much learners' F1, F2, and (sometimes) F3
+frequency patterns deviate from native model norms can give
+general feedback about vowel articulations being accurate or
+not. This method applies real-time comparative analysis of
+learner-generated formant frequencies and standardized
+pronunciation exemplars to pinpoint articulatory deviations.
+Specifically, raised F1 values compared to the established
+norms indicate that more elevation of the tongue is needed, and
+reduced F2 values indicate that anterior displacement of the
+lingual high back position needs to be carried out. This data-
+driven analytic model offers measurable and statistically
+accurate corrective instructions to help language learners
+maximize the efficiency of their pronunciation modification
+methods.
+Fig. 3: 3D Vowel Space Based on Formant Frequencies. Adapted from [11].
+C. Innovations in Formant Analysis for This Study
+The new methodological integration of the formant
+physioacoustic properties and AI algorithms in real-time
+dynamics is a quite unusual investigative paradigm, which
+helps to quantify the three essential parameters of F1, F2, and
+F3. This analytical framework is then synthesized for the
+system to produce highly accurate articulatory diagnostics and
+provide individualized remediation plans that allow learners to
+implement targeted modifications in their vowel productions.
+Finally, this methodological innovation introduces grounded
+quantification metrics based on acoustic measures to establish
+an objective evaluation system of vowel articulation instruction,
+which effectively resolves the inherent limitations
+demonstrated in modern pronunciation enhancement methods.
+IV. TECHNICAL IMPLEMENTATION
+This section on methodology elucidates the basic
+technological architecture of the AI-equipped vowel formant
+detection and pronunciation enhancement program. The system
+features a new, integrated approach to acoustic feature
+extraction and deep learning algorithm development that
+supports high-resolution vowel classification using signal-level
+information processed hierarchically in each stage of
+processing. This systematic approach involves two separate
+stages of operation: model training and real-time application.
+A. Dataset Selection and Implementation:
+To enhance the model's ability to generalize and adapt to
+various accents, this study utilizes a combination of datasets.
+The LibriSpeech corpus [12], specifically its high-fidelity train-
+clean-100.tar.gz subset, serves as the primary training dataset
+due to its exceptional acoustic clarity and standardized
+phonological features.
+63
+Authorized licensed use limited to: GOVERNMENT COLLEGE OF ENGINEERING. Downloaded on March 14,2026 at 07:14:44 UTC from IEEE Xplore.  Restrictions apply. 

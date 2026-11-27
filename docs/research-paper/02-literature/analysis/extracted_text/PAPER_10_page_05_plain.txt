@@ -1,0 +1,121 @@
+TABLE 2.  MEAN SCORES FOR EACH COMMUNICATION 
+CRITERION.  
+Criterion Control 
+Group 
+(Pre) 
+Control 
+Group 
+(Post) 
+Experimental 
+ Group (Pre) 
+Experimental 
+Group (Post) 
+Speaking 
+Pace 
+65% 68% 66% 82% 
+Eye Contact 58% 60% 59% 85% 
+Listenability 62% 64% 61% 88% 
+Filler 
+Words 
+55% 57% 56% 84% 
+Content 60% 62% 61% 87% 
+Body 
+Language 
+59% 61% 60% 86% 
+ 
+     This table shows the mean scores for key commu nication 
+skills before and after the intervention in both co ntrol and 
+experimental groups, demonstrating the differences in 
+performance after the AI and VR training. 
+B. Inferential Statistics:  
+ Statistical analysis was conducted using paired t-t ests and 
+independent t-tests to evaluate the significance of  changes 
+observed in the communication skill scores. Paired t-tests 
+compared pre- and post-intervention scores within each group, 
+assessing significant improvements. Independent t-t ests 
+compared post-intervention scores between the contr ol and 
+experimental groups to determine the overall impact of AI and 
+VR training. 
+1)  Control Group: 
+The paired t-test results for the control group indicated 
+significant improvements across all communication 
+criteria, suggesting that traditional methods had a  
+positive impact on student performance though less 
+pronounced than the experimental group. The p-
+values are presented in decimal format for easier 
+interpretation. This standard presentation allows for a 
+clearer and more precise comparison of statistical 
+results. Detailed results are presented in Table 3. 
+TABLE 3. PAIRED T-TEST RESULTS FOR CONTROL GROUP  
+Criterion t-value p-value 
+Speaking Pace  -68.87  6.75 x 10 -36  
+Eye Contact  -58.18  6.07 x 10 -13  
+Listenability  -46.41  4.03 x 10 -11  
+Filler Words  -42.11  6.21 x 10 -12  
+Content  -34.84  6.23 x 10 -12  
+Body Language  -33.34  7.71 x 10 -16  
+     This table presents the statistical significan ce of the 
+improvements in the control group's communication s kills 
+following traditional training methods. 
+2)  Experimental Group: 
+ The paired t-test results for the experimental gro up 
+showed highly significant improvements in all 
+communication criteria (p < 0.01), demonstrating th e 
+effectiveness of AI and VR tools in enhancing 
+communication skills. The immersive and interactive  
+nature of these tools provided students with more engaging 
+and practical learning experiences. Detailed result s are 
+presented in Table 4.  
+TABLE 4. PAIRED T-TEST RESULTS FOR EXPERIMENTAL GROUP  
+Criterion t-value p-value 
+Speaking Pace  -668.81  9.15 x 10 -12  
+Eye Contact  -588.23  2.42 x 10 -22  
+Listenability  -589.11  2.40 x 10 -22  
+Filler Words  -583.24  1.23 x 10 -23  
+Content  -632.44  2.92 x 10 -24  
+Body Language  -524.69  8.07 x 10 -39  
+     This table shows the statistical significance of the 
+improvements in the experimental group's communicat ion 
+skills after training with AI and VR technologies. 
+3)  Independent t-tests Post-Intervention: 
+  Independent t-tests were conducted to compare the 
+post-intervention scores between the control and 
+experimental groups, assessing the overall impact o f the 
+AI and VR intervention. The results indicate that t he 
+experimental group significantly outperformed the control 
+group in all evaluated criteria post-intervention (p < 0.01), 
+confirming the superiority of the AI and VR trainin g 
+methods. These results emphasize the substantial benefits 
+of incorporating AI and VR in communication skills 
+training, as seen in Table 5. 
+ 
+TABLE 5:  INDEPENDENT T-TEST RESULTS POST-INTERVENTION  
+Criterion t-value p-value 
+Speaking Pace  -84.05  9.02 x 10 -34  
+Eye Contact  -103.31  1.22 x 10 -29  
+Listenability  -118.81  1.76 x 10 -32  
+Filler Words  -118.14  7.49 x 10 -36  
+Content  -84.05  9.02 x 10 -34  
+Body Language  -524.69  8.07 x 10 -39  
+     This table compares the post-intervention comm unication 
+skills between the control and experimental groups,  
+highlighting the superior performance of the experi mental 
+group trained with AI and VR. 
+C. Interpretation of Results 
+ The significant improvements observed in the exper imental 
+group across all communication criteria suggest that the AI and 
+VR intervention was highly effective in enhancing 
+communication skills. The experimental group's notable gains 
+in speaking pace, eye contact, listenability, fille r words, 
+content, and body language underscore the potential  of 
+immersive and interactive learning environments. 
+1)  Speaking Pace: The experimental group improved 
+their speaking pace significantly, indicating that the 
+VR environment helped them manage their speech 
+delivery better than traditional methods . 
+2)  Eye Contact : The substantial improvement in eye 
+contact suggests that the VR scenarios effectively 
+simulated real-life interactions, helping students 
+practice and enhance their non-verbal communication 
+skills. 
+Authorized licensed use limited to: GOVERNMENT COLLEGE OF ENGINEERING. Downloaded on March 14,2026 at 07:13:49 UTC from IEEE Xplore.  Restrictions apply. 

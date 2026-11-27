@@ -1,0 +1,7 @@
+parameter,epoch,mae,rmse
+wpm,10,13.431,19.763
+filler_count,10,0.302,0.537
+stammer_count,10,0.413,0.659
+pause_count,10,0.391,0.562
+clarity,10,0.969,1.537
+wer,10,0.116,0.189

@@ -1,0 +1,107 @@
+TABLE V
+OVERALL CLASSIFICATION . METHOD 1: I N THE BINARY AND MULTI -CLASS CLASSIFICATION STAGE W2V2 L XLSR FINETUNING IS USED . METHOD 2: I N
+THE BINARY STAGE , W2V2 B 960 H EMBEDDINGS ALONG WITH TRANSFORMER IS USED , IN THE MULTI -CLASS CLASSIFICATION STAGE , FINETUNING
+OF W2V2 L XLSR IS DONE . BASELINE 1: W2V2 BASE 960 H L1 + L7 + L11 EMBEDDINGS FUSED + NN, B ASELINE 2: MFCC + S INGLE BRANCH
+STUTTERNET , BASELINE 3: MFCC + M ULTI-BRANCH STUTTERNET WITH ADVERSARIAL LEARNING . (R: R ECALL )
+Classiﬁer Split Bl Inj NS PR SR WR F1 UAR TA
+F1 R F1 R F1 R F1 R F1 R F1 R
+Baseline1 [8] 10 68.35
+Baseline2 [7] fold 4.00 25.00 57.00 69.00 73.00 62.00 33.00 42.00 29.00 42.00 29.00 42.00 39.2 48.00 60.33
+Baseline3 [7] CV 12.00 20.00 57.00 58.00 71.00 66.00 34.00 37.00 30.00 35.00 30.00 35.00 40.80 43.20 57.51
+W2V2 L xlsr 37.04 47.83 48.15 50.98 83.07 79.31 63.83 63.29 51.69 45.39 76.22 78.47 60.00 60.88 71.33
+method1 E 37.40 39.83 53.59 80.39 82.90 82.28 59.96 56.3 55.10 53.29 72.33 69.44 60.21 63.59 71.52
+method2 33.13 36.43 41.21 66.67 77.60 77.54 51.64 46.22 53.10 50.66 65.23 63.19 53.65 56.49 65.91
+W2V2 L xlsr 38.31 42.13 44.30 45.52 84.53 84.44 56.67 55.63 55.10 50.63 67.08 66.37 57.66 57.45 70.96
+method1 T 33.30 32.37 51.26 70.34 84.23 84.76 58.30 51.30 51.09 53.16 64.20 62.17 57.06 59.02 70.21
+method2 30.78 33.48 44.30 69.66 76.01 71.94 52.41 50.65 46.42 50.13 52.37 52.19 50.38 54.67 61.58
+W2V2 L xlsr 36.00 35.48 47.21 49.66 83.63 83.66 54.04 43.48 56.45 58.73 64.11 67.43 56.91 57.24 70.10
+method1 D 32.81 32.37 49.52 71.03 83.92 83.86 59.03 54.11 48.71 52.41 61.58 56.67 55.93 58.39 69.25
+method2 34.36 43.24 40.00 63.45 76.27 73.55 52.83 54.55 52.82 49.87 53.05 43.43 51.55 54.68 62.52
+W2V2 L xlsr 38.15 44.03 56.25 54.55 83.86 80.46 60.72 65.27 63.51 64.98 63.72 69.92 61.04 62.20 71.39
+method1 FB 31.54 25.79 55.21 68.18 85.43 86.37 63.12 60.48 59.10 63.59 62.25 59.49 59.44 60.65 72.58
+method2 26.95 35.85 48.65 68.18 72.38 66.43 58.33 62.87 57.63 54.84 52.37 52.43 52.72 56.78 60.74
+method also enhances recall for SR in results on E and
+T splits. Moreover, most classes exhibit reduced confusion
+with Bl since the second phase focuses solely on disﬂuency
+classiﬁcation without the dominant class Fl.
+4) Cross-dataset testing: Cross-dataset testing involved
+ﬁne-tuning the model with SEP-28k and evaluating it on
+FluencyBank. This improved recall for Inj and NS classes,
+while decreasing for Bl Overall recall was 2% lower due to
+Bl, but confusion related to Bl signiﬁcantly reduced and TA
+increased. Results are shown in last 3 rows of the Table V.
+V. C ONCLUSION
+In this study, we found which pre-trained W2V2 model can
+be best suitable for disﬂuency classiﬁcation task in English
+dataset. We also proposed this 2-step approach which deals
+with data imbalance and shows improvement in UAR.
+The most challenging task was handling samples with
+ambiguous labels, which were removed after preliminary
+testing to reduce model confusion. Future research should
+focus on dealing with this data. Stuttering shows speaker-
+speciﬁc patterns, with certain utterances repeated or prolonged
+at speciﬁc locations of a sentence. Analyzing these patterns
+alongside the proposed model could be beneﬁcial. Increasing
+the dataset size and training models speciﬁcally for individual
+speakers may signiﬁcantly improve performance.
+REFERENCES
+[1] A. Baevski, Y . Zhou, A. Mohamed, and M. Auli, “wav2vec 2.0:
+A framework for self-supervised learning of speech representations,”
+Advances in neural information processing systems, vol. 33, pp. 12 449–
+12 460, 2020.
+[2] C. Lea, V . Mitra, A. Joshi, S. Kajarekar, and J. P. Bigham, “Sep-
+28k: A dataset for stuttering event detection from podcasts with people
+who stutter,” in ICASSP 2021-2021 IEEE International Conference on
+Acoustics, Speech and Signal Processing (ICASSP) . IEEE, 2021, pp.
+6798–6802.
+[3] A. Craig, E. Blumgart, and Y . Tran, “The impact of stuttering on the
+quality of life in adults who stutter,”Journal of ﬂuency disorders, vol. 34,
+no. 2, pp. 61–71, 2009.
+[4] S. A. Sheikh, M. Sahidullah, F. Hirsch, and S. Ouni, “Stutternet:
+Stuttering detection using time delay neural network,” in 2021 29th
+European Signal Processing Conference (EUSIPCO) . IEEE, 2021, pp.
+426–430.
+[5] P. Howell, S. Davis, and J. Bartrip, “The university college london
+archive of stuttered speech (uclass),” 2009.
+[6] S. P. Bayerl, D. Wagner, E. N ¨oth, T. Bocklet, and K. Riedhammer,
+“The inﬂuence of dataset partitioning on dysﬂuency detection systems,”
+in International Conference on Text, Speech, and Dialogue . Springer,
+2022, pp. 423–436.
+[7] S. A. Sheikh, M. Sahidullah, F. Hirsch, and S. Ouni, “Robust stuttering
+detection via multi-task and adversarial learning,” in2022 30th European
+Signal Processing Conference (EUSIPCO) . IEEE, 2022, pp. 190–194.
+[8] ——, “Introducing ECAPA-TDNN and Wav2Vec2. 0 embeddings to
+stuttering detection,” arXiv preprint arXiv:2204.01564 , 2022.
+[9] S. P. Bayerl, D. Wagner, E. N ¨oth, and K. Riedhammer, “Detecting
+dysﬂuencies in stuttering therapy using wav2vec 2.0,” arXiv preprint
+arXiv:2204.03417, 2022.
+[10] S. P. Bayerl, A. W. von Gudenberg, F. H ¨onig, E. N ¨oth, and K. Riedham-
+mer, “KSoF: The Kassel State of Fluency Dataset–A Therapy Centered
+Dataset of Stuttering,” arXiv preprint arXiv:2203.05383 , 2022.
+[11] N. B. Ratner and B. MacWhinney, “Fluency Bank: A new resource for
+ﬂuency research and practice,” Journal of ﬂuency disorders, vol. 56, pp.
+69–80, 2018.
+[12] T. Gr ´osz, D. Porjazovski, Y . Getman, S. Kadiri, and M. Kurimo,
+“Wav2vec2-based paralinguistic systems to recognise vocalised emo-
+tions and stuttering,” in Proceedings of the 30th ACM International
+Conference on Multimedia , 2022, pp. 7026–7029.
+[13] A. Conneau, A. Baevski, R. Collobert, A. Mohamed, and M. Auli, “Un-
+supervised cross-lingual representation learning for speech recognition,”
+arXiv preprint arXiv:2006.13979 , 2020.
+[14] K. O’shea and R. Nash, “An introduction to convolutional neural
+networks,” arXiv preprint arXiv:1511.08458 , 2015.
+[15] K. Han, A. Xiao, E. Wu, J. Guo, C. Xu, and Y . Wang, “Transformer
+in transformer,” Advances in neural information processing systems ,
+vol. 34, pp. 15 908–15 919, 2021.
+[16] S. P. Bayerl, M. Gerczuk, A. Batliner, C. Bergler, S. Amiriparian,
+B. Schuller, E. N ¨oth, and K. Riedhammer, “Classiﬁcation of stuttering–
+The ComParE challenge and beyond,” Computer Speech & Language ,
+vol. 81, p. 101519, 2023.
+[17] T. Kourkounakis, A. Hajavi, and A. Etemad, “Fluentnet: End-to-end de-
+tection of stuttered speech disﬂuencies with deep learning,” IEEE/ACM
+Transactions on Audio, Speech, and Language Processing , vol. 29, pp.
+2986–2999, 2021.
+[18] J. Shah, Y . K. Singla, C. Chen, and R. R. Shah, “What all do audio
+transformer models hear? probing acoustic representations for language
+delivery and its structure,” arXiv preprint arXiv:2101.00387 , 2021.
+Authorized licensed use limited to: Govt College of Engineering Karad. Downloaded on March 16,2026 at 11:22:37 UTC from IEEE Xplore.  Restrictions apply. 

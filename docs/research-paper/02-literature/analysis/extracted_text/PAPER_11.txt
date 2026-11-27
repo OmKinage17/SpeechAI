@@ -1,0 +1,421 @@
+===== PDF PAGE 1 =====
+      Enhancing Real-Time Facial Emotion Detection
+                                   with YOLOv12 Architecture
+
+                      Humaira Helen                                     Md. Uzzal Mia                            Ahmad Tarmizi Abdul Ghani
+                    Dept. of ICE, PUST                                Dept. of ICE, PUST                             Center for Cyber Security,
+                     Pabna, Bangladesh                                 Pabna, Bangladesh                       The National University of Malaysia
+           humairahelen.160608@s.pust.ac.bd                       uzzal.220605@s.pust.ac.bd                               Selangor, Malaysia
+                                                                                                                          atag@ukm.edu.my
+
+             Rinku Islam                                       Md. Sarwar Hosain                                Md. Omar Faruk
+Dept. of CSE, Varendra University                               Dept. of ICE, PUST                             Dept. of ICE, PUST
+        Rajshahi, Bangladesh                                     Pabna, Bangladesh                              Pabna, Bangladesh
+    rinku.vu.cse41@gmail.com                                   sarwar.ice@pust.ac.bd                           fom    06@pust.ac.bd
+
+
+
+   Abstract—Facial expression recognition (FER) plays a vital role                 Machine learning has transformed many sectors by enabling
+in  real-time  emotion-aware  systems,  with  applications  in  intelli-        systems  to  learn  from  data  and  make  informed  decisions.
+gence,  healthcare,  and  human-computer  interaction.  However,                Among  the  different  machine  learning  methods,  deep  learn-
+ensuring both high accuracy and real-time performance remains                   ing has demonstrated exceptional success, especially in tasks
+challenging due to factors like lighting variations, occlusion, and             related  to  image  and  video  analysis.  One  of  the  most  so-
+dynamic  expressions.  To  address  this,  we  propose  an  enhanced
+version of the latest YOLOv12 model for real-time FER. The pro-                 phisticated and effective deep learning frameworks for object
+posed model achieves 82.0% accuracy, outperforming CNN-based                    detection is YOLO (You Only Look Once) [5], with YOLOv12
+models while ensuring fast inference and low computational cost.                providing  substantial  enhancements  in  both  speed  and  accu-
+It  accurately  detects  expressions  even  in  complex  scenes.  With          racy.  YOLOv12  is  the  latest  version  of  the  YOLO  architec-
+its lightweight design and high efficiency, YOLOv12n is ideal for               ture, a real-time object detection framework that incorporates
+deployment on low-power devices. Experimental results confirm
+its  superior  trade-off  between  accuracy  and  speed,  highlighting          significant advancements for improved performance, including
+its potential for adaptive, real-world, emotion-aware systems.                  attention mechanisms and efficient computations [6].
+   Index  Terms—YOLOv12,   facial   expression,   FER,   Emotion                   In this reserach, we present a lightweight YOLOv12 model
+Detection, attentation mechanism                                                for  FER  that  is  intended  to  achieve  high  efficiency  with  a
+                          I.  INTRODUCTION                                      much  smaller  parameter  size  and  computational  efficiency.
+                                                                                This model incorporates the Area Attention (A2) module and
+   Facial  expressions  serve  as  a  crucial  component  of  human             Residual  Efficient  Layer  Aggregation  Network  (R-ELAN),
+communication, conveying a wealth of emotional information                      which  contribute  to  lower  computational  overheads  without
+and  directly  reflecting  an  individual’s  internal  feelings  [1].           sacrificing performance in the FER task.
+In areas such as interpersonal communication, mental health,                                             II.  RELATED WORK
+and  social  intelligence,  the  precise  identification  of  facial
+expressions  holds  significant  importance.  Consequently,  the                   FER has witness significant advancements with the emerge
+exploration of facial expression recognition and emotion anal-                  of  deep  learning,  especially  CNN.  Earlier  approaches  relied
+ysis is not only vital for the domains of artificial intelligence               on  handcrafted  features  like  Binary  Patterns  (LBP)  and  His-
+and  computer  vision  but  also  presents  extensive  application              tograms of Oriented Gradients (HOG), which were often lim-
+opportunities in interdisciplinary areas like medicine and psy-                 ited by their inability to generalize under varying lighting and
+chology [2]. By conducting a thorough analysis of facial ex-                    occlusion  conditions.  With  the  rise  of  deep  learning,  models
+pressions, we can acquire valuable insights into an individual’s                such  as  VGGNet  [7],  ResNet  [8],  and  Inception  [9]  offered
+physical  health  and  mental  condition  at  a  particular  moment             substantial  improvements  in  accuracy  by  learning  high  level
+[3].In recent years, the technology for recognizing expressions                 features from large datasets. Despite these successes, real -time
+has been extensively utilized across various sectors, including                 performance  remained  a  challenge  due  to  the  computational
+medical intelligent monitoring, criminal investigations, fatigue                complexity  of  these  models.  The  YOLO  family  of  models
+driving detection, educational assessments, and other human-                    introduced  a  breakthrough  in  real  -time  object  detection  by
+computer  interaction  contexts.  The  swift  advancement  and                  reframing  detection  as  regression  problem,  allowing  high-
+implementation of these technologies have offered substantial                   speed  and  accurate  predictions.  YOLOv5  through  YOLOv11
+support for research and practical applications in related fields               introduced  architectural  improvements  such  as  CSPNet,  mo-
+[4].                                                                            saic  data  augmentation,  and  attention  modules  [10],  [11].
+
+
+
+979-8-3315-9271-4/25/$31.00 ©2025 IEEE
+
+   Authorized licensed use limited to: Govt College of Engineering Karad. Downloaded on March 16,2026 at 11:27:19 UTC from IEEE Xplore.  Restrictions apply.
+
+===== PDF PAGE 2 =====
+For facial emotion detection, researchers have applied earlier                       C.  Model Selection
+versions  of  YOLO,  such  as  YOLOv3  and  YOLov5,  often                              YOLOv12,  the  most  recent  iteration  of  the  YOLO  object
+achieving  strong  real-time  performance  but  modest  accuracy                     detection  framework,  has  been  chosen  for  this  task  because
+compared  to  CNN  based  methods  [12].  However,  improved                         of  its  real-time  capabilities  and  exceptional  accuracy  [6].
+variants  like  YOLOv9  have  shown  promising  results  in  FER                     This model incorporates significant innovations, including the
+by  integration  attention  modules  and  optimizing  for  facial                    Area  Attention  (A2)  module,  the  Residual  Efficient  layer
+landmarks [10]. Earlier all YOLO version have been used for                          Aggregation  Network,  and  7  *  7  depth-wise  separable  con-
+FER,  YOLOv12  introduces  new  innovations,  and  our  work                         volutions.  These  components  improve  the  model’s  capacity
+is  the  first  to  explore  it  in  the  context  of  FER.  The  use  of            to concentrate on emotion areas, enhance feature aggregation,
+YOLOv12  in  this  work  builds  upon  this  trajectory,  aiming                     and ensure computational efficiency.
+to  combine  the  strengths  of  both  CNN  based  accuracy  and
+YOLO’s real time detection efficiency [13]. Moreover, datasets
+such as AffectNet and FER have played crucial role in training                       D.  Progress of YOLOv12 frameworks
+robust  FER  models,  with  affectNet  offering  rich  annotations                      The development of YOLO models has seen significant ad-
+across eight basic emotions, thereby providing an ideal testbed                      vancements, each contributing essential innovations that have
+for real time FER application [11].                                                  enhanced  detection  accuracy,  speed,  and  versatility  across  a
+                          III.  METHODOLOGY                                          range of computer vision applications. Beginning with the fun-
+                                                                                     damental  single-stage  architecture,  the  series  has  evolved  by
+   This study proposes a real – time facial emotion detection                        incorporating  sophisticated  techniques  such  as  self-attention
+framework using the YOLOv12 object detection model trained                           and  transformer  modules.  YOLOv10  and  YOLOv11  have
+on a labeled facial expression dataset.                                              improved performance in intricate scenarios through enhanced
+A.  Dataset                                                                          data augmentation and attention mechanisms. YOLOv12 fur-
+                                                                                     ther  advances  this  with  new  elements  like  FlashAttention,
+   In  this  study,  we  have  used  Facial  Expression  Image  Data                 R-ELAN,  and  7  *  7  separable  convolutions,  which  enhance
+AFFECTNET  YOLO  format  and  taken  from  Kaggle.  Af-                              feature  extraction  and  computational  efficiency  [6].  These
+fectNet  is  a  large  facial  expression  dataset  with  around  0.4                improvements  position  YOLOv12  as  a  formidable  tool  for
+million  images  manually  labeled  for  the  presence  of  eight                    tasks such as object detection.
+anger,  contempt,  disgust,  fear,  happy,  neutral,  sad,  surprise
+facial  expressions  along  with  the  intensity  of  valance  and                   E.  Training Procedure
+arousal.  It  classifies  the  facial  expression  due  to  their  affect
+on  counterpart.  In  order  to  accommodate  common  memory                            The  model  was  developed  using  the  pretrained  weights  of
+constraints,  the  resolution  was  reduced  down  to  96  x  96.                    YOLOv12n, which is a lightweight and effective architecture
+Meaning  that  all  images  are  exactly  96  x  96  pixels.  Further-               for  object  detection.  The  training  process  lasted  for  a  total
+more,  this  dataset  “AFFECTNET  YOLO  Format”  is  aimed                           of  20  epochs.  The  optimization  strategy  utilized  SGD  as  the
+to  be  used  in  facial  expression  detection  for  YOLO  project.                 optimizer,  combined  with  a  cosine  annealing  learning  rate
+Therefore,  whole  dataset  is  divided  into  train-test-validation                 schedule,  starting  with  an  initial  learning  rate  of  0.001  to
+folders  with  edited  image  names  and  corresponding  txt  files                  facilitate smooth convergence and to prevent local minima.
+with annotations. In AFFECTNET, there are 8 emotion classes,                            The   training   configuration   was   established   through   the
+I mapped them such as: anger, contempt, disgust, fear, happy,                        data.yaml file, which outlined the directories for the training,
+neutral, sad, surprise.                                                              validation,  and  test  datasets.  This  arrangement  guaranteed
+                                                                                     proper  segregation  of  the  datasets  and  optimized  the  training
+B.  Data Acquisition Preprocessing                                                   pipeline.  All  training  activities  were  carried  out  on  a  Tesla
+   The  dataset  utilized  in  this  research  was  sourced  from                    T4 GPU with 15095MiB of memory, ensuring enhanced com-
+Kaggle,  comprising  facial  images  annotated  with  a  range  of                   putational  speed  and  reduced  training  duration.  The  training
+emotions  including  anger,  contempt,  disgust,  fear,  happiness,                  process  took  approximately  2.174  hours,  demonstrating  the
+neutrality, sadness, and surprise. It is organized into training,                    model’s  capability  to  manage  high-dimensional  image  data
+validation,  and  testing  subsets.  The  dataset  adheres  to  the                  with relatively low computational demands.
+YOLO  format,  featuring  bounding  box  annotations  that  are                                      TABLE I: Training Hyperparameters
+stored  in  .txt  files  corresponding  to  each  image.  To  meet
+the  input  requirements  of  YOLOv12,  raw  96  x  96  facial                                 Epochs                                                 20
+images  were  upsampled  to  640  x  640  pixels  using  bilinear                              Learning Rate                                      0.001
+interpolation. The annotations consist of the class label along                                Layers                                                  272
+                                                                                               Parameters                                           2569608
+with  normalized  bounding  box  coordinates.  The  annotations                                Graphical Processing Unit (GPU)      Tesla T4, 15095MiB
+consist of the class label along with normalized bounding box                                  Training Time                                      2.174 hours
+coordinates.
+
+
+
+
+
+
+   Authorized licensed use limited to: Govt College of Engineering Karad. Downloaded on March 16,2026 at 11:27:19 UTC from IEEE Xplore.  Restrictions apply.
+
+===== PDF PAGE 3 =====
+F.  Evaluation and Inference
+   Upon  completing  the  training  phase,  the  weights  derived
+from the most effective model are employed to assess the de-
+tection performance on the test images. During this evaluation
+process,  inference  is  conducted  using  a  confidence  threshold
+established at 0.25. The output produced by the model includes
+class predictions along with their respective bounding boxes,
+which  are  then  superimposed  on  the  test  images  to  verify
+their  accuracy.  The  outcomes  of  this  visualization  distinctly
+demonstrated  that  the  model  was  proficient  in  accurately
+recognizing  areas  linked  to  emotions,  attaining  a  significant
+level of precision.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+                                                                                                        Fig. 2: Our Proposed Model
+                        Fig. 1: Sample Emotion
+
+
+                   IV.  RESULT AND DISCUSSION
+   The evaluation of results is conducted through a confusion
+matrix, precision, recall, mean Average Precision (mAP), and
+various performance metrics. Fig.1 illustrates the accuracy and
+effectiveness of the model via precision-recall and precision-
+confidence curves. These curves depict the overall accuracy of
+the model for each emotion category: anger (0.821), contempt
+(0.833),  disgust  (0.791),  fear  (0.844),  happy  (0.950),  neutral
+(0.701), sad (0.776), and surprise (0.849). The mean Average
+Precision  at  0.5  (mAP50)  for  all  classes  is  0.820,  which
+signifies a high degree of precision and recall for the majority
+of  emotion  categories,  although  there  is  potential  for  en-                                     Fig. 3: Precision-Recall Curve
+hancement in the detection of neutral and sad. These findings
+underscore the effectiveness of YOLOv12 in the detection of
+emotional facial expressions, while also pinpointing areas that                    level  of  confusion  between  these  classes.  In  this  normalized
+require further improvement, especially in the identification of                   confusion  matrix  (Fig.6),  the  diagonal  entries  represent  the
+emotions with lower accuracy rates.                                                percentage of correct predictions for each emotion classes. For
+   To asses model performance, both the confusion matrix and                       example,  the  model  classified  89%  of  the  happy  images  and
+the  normalized  confusion  matrix  were  utilized.  In  confusion                 77% of the surprise images. Misclassification patterns are also
+matrix  (Fig.5),  the  model  correctly  classified  705  images                   more clearly visible for example, fear is frequently misclassi-
+labeled as happy and 671 images labeled as surprise. However,                      fied  as  sad,  with  only  61%  of  fear  instances  being  correctly
+there were also notable misclassifications for example, 36 im-                     identified. These matrices offer a comprehensive view of both
+ages of fear were incorrectly predicted as sad, indicating some                    absolute prediction counts and relative classification accuracy
+
+
+
+
+
+
+   Authorized licensed use limited to: Govt College of Engineering Karad. Downloaded on March 16,2026 at 11:27:19 UTC from IEEE Xplore.  Restrictions apply.
+
+===== PDF PAGE 4 =====
+                  Fig. 4: Precision-Confidence Curve
+
+
+emotion classes.                                                                                           Fig. 6: Normalized Confusion matrix
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+                                                                                                             Fig. 7: Performance metrics curve
+
+
+                                                                                          results demonstrate that the model performs well in real time
+                                                                                          scenarios under normal indoor lighting conditions, effectively
+                         Fig. 5: Confusion matrix                                         identified  facial  expression  with  high  accuracy.  This  makes
+                                                                                          model suitable for various human centered applications in the
+   Fig.7  shows  the  training  and  validation  curves  of  the  im-                     future.
+proved  YOLOv12  model.  The  first  three  columns  present                              TABLE II: Data description and classification for our proposed
+the  trends  for  box  loss,  classification  loss,  and  Distribution                    method
+Focal Loss (DFL) during training. As observed, all loss values                                   Class             Images      Box(p)      R            mAP50      mAP50-95
+consistently decrease over time, indicating effective learning,                                  All                 5404          0.737        0.743      0.82           0.82
+high  model  stability,  and  strong  fitting  capability.  The  fourth                          Anger            712            0.716        0.764      0.82           0.82
+and  fifth  columns  depict  the  Precision  and  Recall  metrics,                               Contempt      618            0.702        0.799      0.833         0.833
+                                                                                                 Disgust          672            0.704        0.702      0.791         0.79
+which  show  a  rising  trend  as  training  progress,  with  values                             Fear               622            0.802        0.686      0.843         0.842
+approaching 0.8, reflecting the model’s increasing confidence                                    Happy           791            0.868        0.879      0.85           0.95
+and accuracy in predicting infant facial expressions. The lower                                  Neutral          514            0.648        0.631      0.701         0.7
+                                                                                                 Sad                603            0.725        0.677      0.776         0.776
+row  shows  the  corresponding  validation  losses,  which  also                                 Surprise        874            0.734        0.803      0.849         0.849
+decrease steadily, further supporting the model’s generalization
+of performance.                                                                               Table 02 provides a comprehensive assessment of our pro-
+   After  evaluating  the  proposed  YOLOv12-based  real  time                            posed facial expression detection method based on YOLOv12.
+facial   expression   detection   mode,   we   observed   that   it   is                  The dataset comprises a total of 5404 images categorized into
+capable of accurately recognizing different human emotions.In                             eight emotion classes: Anger, Contempt, Disgust, Fear, Happy,
+fig.8, one test case, the model correctly detected the “Happy”                            Neutral, Sad, and Surprise. The overall bounding box precision
+emotion with a confidence score of 0.99%, indicating a high                               (Box(p))  and  recall  (R)  attained  by  the  model  are  0.737
+level of certainty. In another case, it successfully identified the                       and 0.743, respectively. The model achieved a mean Average
+“Disgust”  emotion  with  a  confidence  score  of  0.86%.  These                         Precision (mAP) of 0.82 at an IoU threshold of 0.50 and sus-
+
+
+
+
+
+
+   Authorized licensed use limited to: Govt College of Engineering Karad. Downloaded on March 16,2026 at 11:27:19 UTC from IEEE Xplore.  Restrictions apply.
+
+===== PDF PAGE 5 =====
+                                                                                           with  several  commonly  utilized  transfer  learning  models,  in-
+                                                                                           cluding  ConvNet,  ResNet,  Inception,  GoogleNet,  and  VGG-
+                                                                                           16.  Among  these  models,  VGG-16  achieved  the  highest  ac-
+                                                                                           curacy  of  73.28%,  closely  followed  by  ResNet  at  72.40%.
+                                                                                           Nevertheless,  our  proposed  YOLOv12  model  attained  the
+                                                                                           highest accuracy of 82.00%, significantly surpassing all base-
+                                                                                           line  architectures.  This  enhancement  illustrates  the  superior
+                                                                                           ability of YOLOv12 to capture intricate facial features in real
+                                                                                           time while ensuring a high degree of precision and robustness.
+
+                                                                                                                          V.  CONCLUSION
+                                                                                              This  paper  presents  a  real-time  facial  expression  detection
+                                                                                           method  based  on  the  YOLOv12  architecture.  Compared  to
+                                                                                           traditional  CNN  based  transfer  learning  model’s  YOLOv12
+                                                                                           demonstrates  superior  performance  in  real  time  object  de-
+                                                                                           tection  capabilities  even  in  complex  and  dynamic  environ-
+                                                                                           ments. The proposed model achieves an accuracy 82.0%. This
+                                                                                           highlights the model’s strong capability in both accuracy and
+                                                                                           real-time  performance.  YOLOv12  lightweight  and  efficient
+                                                                                           design  ensures  fast  processing  with  low  latency,  making  it
+                                                                                           suitable for deployment in real-time applications such as smart
+                                                                                           surveillance,  emotion  –  aware  human  computer  interaction,
+                                                                                           and mental health monitoring. Its ability to balanced speed and
+                                                                                           accuracy makes it a practical solution for real world scenarios.
+                                                                                              Future work will aim to further enhances the model’s robust-
+                                                                                           ness  by  integrating  attention  mechanisms,  improving  anchor
+                                                                                           strategies, and expanding the dataset to better handle complex
+                                                                                           such  as  lighting  changes,  occlusion,  and  subtle  emotional
+                                                                                           variations.
+
+                                                                                                                             REFERENCES
+                                                                                            [1]R.  R.  Adyapady  and  B.  Annappa,  “A  comprehensive  review  of  facial
+                                                                                                 expression recognition techniques,” Multimedia Systems, vol. 29, no. 1,
+                                                                                                 pp. 73–103, 2023.
+                                                                                            [2]H.  M.  Rifat,  M.  U.  Mia,  R.  Islam,  M.  S.  Hosain,  M.  K.  Hasan,  and
+                                                                                                 T.  Shimamura.  ”Facial  Expression  Recognition:  A  Machine  Learning
+                                                                                                 Approach with SVM, Random Forest, KNN, and Decision Tree Using
+                 Fig. 8: Real time emotion Detection                                             Grid Search Method.”
+                                                                                            [3]W. Zhang, X. Zhang, and Y. Tang, “Facial expression recognition based
+                                                                                                 on  improved  residual  network,”  IET  Image  Processing,  vol.  17,  no.  7,
+                     TABLE III: Comparison Table                                                 pp. 2005–2014, 2023.
+                                                                                            [4]Z.  Shi  and  Z.  Tan,  “Expression  recognition  method  based  on  attention
+                         Model                         Accuracy                                  neural network,” in Proc. 33rd Chinese Control and Decision Conference
+                         ConvNet [14]              70.02%                                        (CCDC), IEEE, May 2021, pp. 856–860.
+                         ResNet [15]                72.40%                                  [5]G.  Jocher,  A.  Chaurasia,  and  J.  Qiu,  “Ultralytics  YOLO,”  Jan.  2023.
+                         Inception [16]             71.60%                                       [Online]. Available: https://github.com/ultralytics/ultralytics.
+                         GoogleNet [17]          65.20%                                     [6]Tian,  Yunjie,  Qixiang  Ye,  and  David  Doermann.  ”Yolov12:  Attention-
+                         VGG – 16 [18]          73.28%                                           centric  real-time  object  detectors.”  arXiv  preprint  arXiv:2502.12524
+                         YOLOv12n [ours]      82.0%                                              (2025).
+                                                                                            [7]K. Simonyan and A. Zisserman, “Very deep convolutional networks for
+                                                                                                 large-scale image recognition,” arXiv preprint arXiv:1409.1556, 2014.
+                                                                                            [8]W. Zhang, X. Zhang, and Y. Tang, “Facial expression recognition based
+tained  the  same  score  for  mAP@50-95,  indicating  consistent                                on  improved  residual  network,”  IET  Image  Processing,  vol.  17,  no.  7,
+performance  across  different  localization  thresholds.  Among                                 pp. 2005–2014, 2023.
+                                                                                            [9]C.  Pramerdorfer  and  M.  Kampel,  “Facial  expression  recognition  us-
+all  emotion  classes,  the  highest  mAP  scores  were  recorded                                ing  convolutional  neural  networks:  state  of  the  art,”  arXiv  preprint
+for  the  ”Happy”  (mAP@50=0.85,  mAP@50-90=0.95)  and                                           arXiv:1612.02903, 2016.
+”Surprise” (mAP@50=0.849, mAP@50-95=0.849) categories.                                     [10]A.   Bochkovskiy,   C.-Y.   Wang,   and   H.   Y.   M.   Liao,   “Yolov4:   Op-
+                                                                                                 timal   speed   and   accuracy   of   object   detection,”   arXiv   preprint
+Conversely, the ”Neutral” class exhibited relatively lower per-                                  arXiv:2004.10934, 2020.
+formance, likely due to the subtle differences in facial features                          [11]K.  Meng,  J.  Si,  T.  Yang,  and  H.  Tian,  “Facial  expression  recognition
+that render this expression more challenging to identify.                                        based on YOLOv9 improvement,” in International Conference on Com-
+                                                                                                 puter Vision and Image Processing (CVIP 2024), vol. 13521, SPIE, Jan.
+   Table 03 contrasts the classification accuracy of YOLOv12                                     2025, pp. 247–253.
+
+
+
+
+
+
+   Authorized licensed use limited to: Govt College of Engineering Karad. Downloaded on March 16,2026 at 11:27:19 UTC from IEEE Xplore.  Restrictions apply.
+
+===== PDF PAGE 6 =====
+[12]S. Minaee, M. Minaei, and A. Abdolrashidi, “Deep-emotion: Facial ex-
+       pression recognition using attentional convolutional network,” Sensors,
+       vol. 21, no. 9, p. 3046, 2021.
+[13]Z.  Shi  and  Z.  Tan,  “Expression  recognition  method  based  on  attention
+       neural network,” in Proc. 33rd Chinese Control and Decision Conference
+       (CCDC), IEEE, May 2021, pp. 856–860.
+[14]A. Mollahosseini, B. Hasani, and M. H. Mahoor, “Affectnet: A database
+       for facial expression, valence, and arousal computing in the wild,” IEEE
+       Trans. Affective Computing, vol. 10, no. 1, pp. 18–31, 2017.
+[15]S. Minaee, M. Minaei, and A. Abdolrashidi, “Deep-emotion: Facial ex-
+       pression recognition using attentional convolutional network,” Sensors,
+       vol. 21, no. 9, p. 3046, 2021.
+[16]C.  Pramerdorfer  and  M.  Kampel,  “Facial  expression  recognition  us-
+       ing  convolutional  neural  networks:  state  of  the  art,”  arXiv  preprint
+       arXiv:1612.02903, 2016.
+[17]P.  Giannopoulos,  I.  Perikos,  and  I.  Hatzilygeroudis,  “Deep  learning
+       approaches for facial emotion recognition: A case study on FER-2013,”
+       in  Advances  in  Hybridization  of  Intelligent  Methods:  Models,  Systems
+       and  Applications,  Cham:  Springer  International  Publishing,  2017,  pp.
+       1–16.
+[18]Y.  Khaireddin  and  Z.  Chen,  “Facial  emotion  recognition:  State  of  the
+       art performance on FER2013,” arXiv preprint arXiv:2105.03588, 2021.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    Authorized licensed use limited to: Govt College of Engineering Karad. Downloaded on March 16,2026 at 11:27:19 UTC from IEEE Xplore.  Restrictions apply.

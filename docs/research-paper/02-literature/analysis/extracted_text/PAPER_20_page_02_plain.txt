@@ -1,0 +1,117 @@
+these contributing elements. By delving into the intricacies of
+stuttering, researchers aim to develop more effective treatments
+that can address the condition comprehensively, encompassing
+its genetic, neurological, and environmental aspects, ultimately
+leading to improved outcomes for those who stutter.
+TABLE I
+TYPES OF STUTTERING
+Stuttering Type Definition Examples
+Prolongations The prolonged stretching
+of sounds or syllables dur-
+ing speech.
+”I wwwwant to go to
+the paaaaark.”
+Repetitions The repetition of sounds,
+syllables, or words.
+”I-I-I want to go
+home.”
+Blocks Temporary pauses or com-
+plete stoppages of speech,
+often with a visible effort
+to produce sound.
+”I... (pause) ...can’t
+remember the word.”
+Interjections The insertion of addi-
+tional sounds or words
+into speech, often in an
+attempt to overcome a
+block.
+”The mmm...weather
+is nice today.”
+II. LITERATURE REVIEW
+Speech and Language Therapy plays a crucial role in
+assisting individuals facing challenges with language and
+communication. However, in many countries, the necessary
+resources for such healthcare services are often lacking [6].
+Notably, interventions have demonstrated their effectiveness
+in reducing stuttering, a prevalent speech disorder [7]. Speech
+therapists employ a range of strategies, such as creating a
+comfortable atmosphere and adjusting speech pace, to aid
+individuals in managing their stuttering condition [8].
+The impact of technology on the field of medicine is
+undeniable, and this influence extends to the domain of
+speech therapy. Researchers have explored the integration
+of cutting-edge technologies like Artificial Intelligence (AI)
+and Machine Learning (ML) to enhance speech fluency for
+individuals dealing with stuttering. These technologies offer
+personalized guidance and a repertoire of techniques aimed at
+refining speech patterns and effectiveness. This technological
+advancement holds promising potential for revolutionizing
+how speech disorders are treated and managed.
+Over the past few years, a significant amount of research
+has focused on studying speech therapy for stuttering. The
+use of technology combined with ML and AI, cognitive
+behavioral therapy, and speech therapy have been found to
+be effective treatments for stuttering.
+In 2021, the research ”FluentNet: End-to-End Detection of
+Stuttered Speech Disfluencies With Deep Learning” was done
+by Tedd Kourkounakis, Amirhossein Hajavi, and Ali Etemad
+for stuttering disfluencies identification. FluentNet stands out
+as a solution for stutter detection, breaking away from the
+traditional focus on speech recognition and language models
+[9]. Its ingenuity lies in combining diverse neural network
+components to tackle stutter detection’s complexities. This
+design captures unique sound patterns and timing nuances of
+speech disfluencies. Central to FluentNet is the integration
+of the Squeeze-and-Excitation Residual convolutional neural
+network (SE-ResNet), which captures sound patterns from
+input spectrograms, enhancing the ability to differentiate stut-
+ter types. Moreover, FluentNet employs bidirectional long
+short-term memory (LSTM) layers to uncover subtle timing
+relationships in speech, thus improving the precision of stutter
+pattern identification[9].
+Adding to FluentNet’s effectiveness is an attention
+mechanism, a crucial feature that fine-tunes the detection
+process by highlighting key input features. This integration
+aligns with recent advancements in attention-based neural
+networks, known for their success in various language tasks.
+FluentNet’s performance is rigorously evaluated through a
+comprehensive series of experiments and comparisons. The
+results establish FluentNet’s superiority on the UCLASS
+dataset and introduce LibriStutter, a customized dataset
+derived from LibriSpeech, designed to evaluate stutter
+detection models [9]. FluentNet’s consistent performance
+across different methods underscores its prowess in addressing
+the intricate challenges of stutter detection.
+In 2019, the research ”Neural Network-based Speech As-
+sistance Tool to enhance the fluency of adults who stutter”
+was done by Sharan Narasimhan and Rohini R. Rao to
+develop and assess a Speech Assistance tool that employs a
+fluency enhancing technique, artificial neural networks, and
+real-time feedback to aid adults with stuttering in achieving
+improved speech fluency. Stuttering, a communication disor-
+der affecting millions, has prompted researchers to explore
+novel techniques. The proposed Speech Assistance tool stands
+out as a pioneering solution that departs from conventional
+methods focused on speech recognition and language models
+[10]. Instead, it introduces a fluency-enhancing technique
+(FET) inspired by fluency shaping, incorporating rhythmic
+speech patterns and deliberate speech rate reduction [10].
+This technique’s innovation lies in its potential to significantly
+improve fluency for individuals with stuttering, presenting a
+new avenue for therapeutic intervention.
+Key to the tool’s effectiveness is its integration of artificial
+neural networks (ANNs) to discern between FET and non-
+FET words based on Mel-Frequency Cepstral Coefficients
+(MFCC) representations [12]. This approach aligns with the
+contemporary understanding of audio feature extraction and
+neural network utilization in speech and speaker recognition
+[10]. The tool’s training mode involves training the ANN
+with a robust dataset, promoting accurate detection of
+FET adherence [10]. The tool’s architecture leverages the
+strengths of ANNs in parallel processing, noise tolerance,
+and fault management [11], contributing to its overall efficacy.
+The research paper ”MiMi: Sinhala Language Speech As-
+sistive Learning Bot to Support Children with Stuttering”
+526
+Authorized licensed use limited to: Govt College of Engineering Karad. Downloaded on March 16,2026 at 11:31:15 UTC from IEEE Xplore.  Restrictions apply. 

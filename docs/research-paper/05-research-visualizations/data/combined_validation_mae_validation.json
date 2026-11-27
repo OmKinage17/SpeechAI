@@ -1,0 +1,18 @@
+{
+  "source": "checkpoints/training_history.json",
+  "panels": [
+    "wpm",
+    "filler_count",
+    "stammer_count",
+    "pause_count",
+    "clarity",
+    "wer"
+  ],
+  "layout": "2 rows x 3 columns",
+  "each_series_matches_original": true,
+  "each_series_matches_figures_02_to_07": true,
+  "epochs": 25,
+  "selected_epoch": 10,
+  "width_mm": 180,
+  "png_dpi": 300
+}

@@ -1,0 +1,92 @@
+by a ReLU activation and max-pooling operation. These
+layers extract spatial and frequency-related features from the
+MFCC input. The output feature maps are then flattened and
+passed into a Bi-LSTM layer with 128 hidden units in each
+direction to capture temporal dependencies in both forward
+and backward contexts.The final dense layer with a softmax
+activation outputs class probabilities corresponding to the stut-
+tering types like repetition, prolongation, and block. Dropout
+layers with a rate of 0.3 are used to prevent overfitting, and
+batch normalization is applied after each convolutional block
+to stabilize training.
+E. Training Strategy
+Once the model architecture was finalized, the training
+phase involved feeding the CNN-BiLSTM model with an-
+notated examples of fluent and stuttered speech. Data aug-
+mentation techniques such as modifying pitch and stretching
+time sequences were applied to improve model generaliza-
+tion. After training, the model’s accuracy and reliability were
+assessed using a separate test set. Performance metrics like
+Accuracy, Precision, Recall, and F1-Score were used for
+evaluation. ClearFlow achieved an overall detection accuracy
+of 89.2%.The model was trained for 50 epochs using the Adam
+optimizer with a learning rate of 0.001 and categorical cross-
+entropy as the loss function. The dataset was divided into
+70% training, 20% validation, and 10% testing splits. Early
+stopping was implemented to prevent overfitting by monitoring
+validation loss. Data augmentation techniques, including pitch
+shifting, time-stretching, and noise injection, were applied
+to improve model generalization,robustness against real-world
+variations.
+F . Evaluation and Deployment
+•Feedback Mechanisms (DAF & AAF) : Provide auditory
+corrections via Delayed and Altered Auditory Feedback.
+•Visual Feedback Interface : Display real-time visual
+prompts to assist users during speech.
+•Portable Deployment : Optimize system to run on mobile
+devices and embedded platforms like Raspberry Pi.
+When a stuttering event is detected, ClearFlow activates the
+real-time correction module that is DAF and AAF techniques.
+In the DAF mechanism, the user’s speech is played back to
+them with a short delay of 200 ms, which encourages slower
+, controlled speech production. The AAF module simultane-
+ously alters the pitch of the feedback by ± 10%, helping users
+monitor their speech rhythm and articulation more consciously.
+The corrections are delivered through headphones or speakers
+with minimal latency (under 100 ms), ensuring that feedback
+aligns closely with live speech.
+IV. R ESULTS AND D ISCUSSION
+A. Performance Comparison
+The combination of CNN (which captures subtle details in
+speech signals) and BiLSTM (which monitors the way speech
+evolves over time) worked well. The model attained a total
+accuracy of 89.2 percent that is, it was correct almost 9 out
+of 10 times when making decisions about whether a person
+stuttered or not. To offer a more comprehensive assessment of
+the performance of our system, we computed precision, recall,
+and F1-score values for the CNN-BiLSTM model in Table II.
+These values allow us to determine the accuracy with which
+the model identifies stuttering events and how well it does
+not commit false alarms. In all three values, the ClearFlow
+model indicated robust and stable performance, affirming its
+capability to differentiate between fluent and disfluent speech
+patterns effectively.
+TABLE II
+COMPARISON OF C LASSIFICATION M ETRICS B ETWEEN CNN, B ILSTM
+ANDO THER M ODELS FOR S TUTTERING D ETECTION
+Model Accuracy Precision Recall F1-Score
+CNN-BiLSTM 89.2% 88.5% 87.9% 88.2%
+CNN 84.3% 83.2% 82.7% 82.9%
+LSTM 80.5% 78.9% 77.4% 78.1%
+SVM 95.4% 95.2% 94.1% 94.6%
+B. Model Behavior Analysis
+Confusion Matrix Analysis: The confusion matrices in
+Fig.3 and Fig.4 show the classification results of the CNN-
+BiLSTM and CNN-only models, respectively, in identifying
+the three major types of stuttering: Repetition, Prolongation,
+and Block. The CNN-BiLSTM model (Fig.3) shows a better
+balanced and correct classification across all classes, with
+significantly fewer misclassifications. Its capacity to identify
+both local acoustic patterns and temporal dependency enables
+it to distinguish disfluency types that tend to appear similarly
+in speech. The CNN-only model (Fig.4) however, reveals more
+confusion between Prolongation and Block, possibly because
+they share similar overlapping acoustic features like prolonged
+phoneme durations or short pauses. This contrast is indicative
+of the better ability of the hybrid CNN-BiLSTM model to deal
+with the subtle and sequential nature of Disfluent speech.
+Fig. 3. Confusion matrix for CNN BiLSTM model on test data.
+Training Dynamics:Fig.5 shows the training and validation
+accuracy and loss curves for the CNN-BiLSTM and CNN-only
+266
+Authorized licensed use limited to: Govt College of Engineering Karad. Downloaded on March 16,2026 at 11:24:35 UTC from IEEE Xplore.  Restrictions apply. 

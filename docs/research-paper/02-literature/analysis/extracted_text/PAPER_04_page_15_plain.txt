@@ -1,0 +1,112 @@
+M. S. Remya et al.: AI for Speech Classification and Enhancement of Speech and Language Disorders
+patterns as effectively. Among machine learning algorithms,
+the support vector machine (SVM) [90] model stands out
+for its robust performance. SVMs achieve high accuracy,
+on the order of ∼85–95% in binary classification tasks, given
+quality features and balanced data. A linear SVM [119] can
+offer moderate interpretability by highlighting which features
+contribute most to the decision boundary. However, nonlinear
+SVMs act as Less Interpretable Models, making their deci-
+sions less transparent to clinicians. Overall, traditional ML
+models excel when feature engineering is strong and data
+are limited, offering faster deployment and some level of
+transparency at the expense of the highest possible accuracy.
+In the realm of deep learning, several architectures have
+shown high accuracy in classifying different speech and
+language disorders, as they automatically learn feature rep-
+resentations from raw data. Convolutional neural networks
+(CNNs) [120] are used for analyzing acoustic signals by
+converting them to time-frequency representations such as
+spectrograms. CNNs learn local patterns such as formant
+structures or turbulence noise that are indicative of dis-
+orders. CNN-based architecture has shown high accuracy,
+often reaching 90% accuracy in distinguishing disordered vs.
+healthy speech in controlled settings; however, CNNs remain
+Less Interpretable Models for clinicians.
+RNNs are designed to capture temporal dependencies in
+sequential data. In speech disorder tasks, RNN models [121]
+are used to analyze time series of acoustic features or
+sequences of words/phonemes. An RNN can learn the pro-
+gression of a speaker’s articulation through a sentence or the
+pattern of sound repetitions in stuttering. These models are
+deep when stacked in multiple layers, can also be combined
+with CNNs, and yield improved accuracy by capturing both
+spectral and temporal cues. However, RNNs suffer from low
+interpretability. The learned memory states and gating values
+do not map cleanly onto human-understandable features.
+Transformer-based architectures use self-attention mecha-
+nisms to capture long-range dependencies in data. In speech
+disorder classification, transformers are being explored in
+two main ways: (1) Audio transformers, such as spectrogram-
+based transformers, and (2) Language transformers applied
+to speech transcripts or linguistic features. The model can be
+combined with a CNN, which performs well in classification.
+As the models are very deep, they require large datasets or
+pretraining. The attention mechanism in transformers does
+offer a crumb of interpretability; one can inspect attention
+weight distributions to determine which parts of the input the
+model focuses on.
+As shown in Table 2, the shallow models such as SVM and
+RF depend on carefully chosen acoustic/linguistic features
+and tend to be easier to interpret, whereas deep models such as
+CNNs, RNNs, and transformers automatically learn complex
+patterns from data and often reach higher accuracy in terms of
+interpretability. There is a clear trade-off between model com-
+plexity and transparency. The choice of model also correlates
+with the disorder type and data modality. A static classifica-
+tion such as ‘‘PD vs healthy’’ from a sustained vowel might
+be effectively handled by an SVM on a small feature set,
+whereas a nuanced task such as ‘‘assess dysarthria severity
+from a continuous speech passage’’ may benefit from a deep
+CNN-LSTM that captures subtle spectro-temporal cues.
+Notably, models incorporating the short-time Fourier
+transform (STFT) with layered convolutional neural networks
+(CNNs), standalone CNNs, hybrid models combining arti-
+ficial neural networks (ANNs), multilayer long short-term
+memory (LSTM) networks, and bidirectional long short-term
+memory (BiLSTM) models have proven effective. Transfer
+learning approaches that use LSTM and GRU models, along
+with customized CNN architectures, achieve high accuracy
+across various speech and language disorder classification
+tasks.
+Table 3 illustrates the key insights from our findings that
+can be used in future research and clinical applications in
+AI-driven speech disorder classification. This table captures
+novel perspectives that emerged across model families.
+Foundational metrics such as accuracy, F1 score, and
+AUC-ROC were widely reported across the reviewed stud-
+ies, reflecting their utility in general classification tasks.
+For specific challenges, such as imbalanced datasets in
+neurodegenerative disorders, metrics such as the Matthews
+correlation coefficient (MCC) [122] allow balanced evalua-
+tion across classes. Additionally, tasks involving transcription
+accuracy, such as fluency and intelligibility assessments, use
+metrics such as the word error rate (WER).
+As stated in RQ4, AI-driven speech assistive technol-
+ogy can enhance communication capabilities for individuals
+with speech and language disorders through adaptive auto-
+matic speech recognition systems. AI-based classification
+approaches for speech and language disorders have been
+deployed across a range of application domains, including
+telediagnosis [123], telemonitoring [69], early detection, and
+therapeutic intervention. These systems facilitate noninva-
+sive, real-time assessment, improve accessibility to care, and
+alleviate the demands on clinical infrastructure, particularly
+in underserved or resource-limited settings. Assistive tech-
+nologies have demonstrated substantial utility in enhancing
+communicative abilities among individuals with disorders
+such as dysarthria, stuttering, and aphasia while also con-
+tributing to rehabilitation and the delivery of personalized
+therapeutic strategies. Nevertheless, key challenges persist
+in the areas of model generalizability, effective multimodal
+integration, and rigorous clinical validation.
+While multimodal approaches offer promise, their effec-
+tiveness is constrained by the need for standardized and
+annotated multimodal datasets. Future efforts must address
+these limitations to enable robust modeling and general-
+izability across disorders. The review identified a notable
+gap in the use of spontaneous speech data for diagnosing
+speech disorders. Most of the reviewed papers highlighted
+the need to develop and share standardized, high-quality
+pathological voice databases to encourage reproducibility
+177150 VOLUME 13, 2025

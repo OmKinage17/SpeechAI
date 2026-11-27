@@ -1,0 +1,1689 @@
+{
+  "parser": "pypdf",
+  "parser_version": "7.0.1",
+  "records": [
+    {
+      "id": "PAPER_01",
+      "filename": "AI-Based_Communication_Interface_for_Special_Needs_Children.pdf",
+      "relative_path": "AI-Based_Communication_Interface_for_Special_Needs_Children.pdf",
+      "sha256": "f6ed39fb652108958ae593593ce23ffa060c72e3b79619c211f36f44ece453d4",
+      "pages": [
+        {
+          "page": 1,
+          "characters": 7504,
+          "images": 0,
+          "flags": []
+        },
+        {
+          "page": 2,
+          "characters": 7040,
+          "images": 1,
+          "flags": []
+        },
+        {
+          "page": 3,
+          "characters": 6441,
+          "images": 1,
+          "flags": []
+        },
+        {
+          "page": 4,
+          "characters": 8357,
+          "images": 1,
+          "flags": []
+        },
+        {
+          "page": 5,
+          "characters": 6812,
+          "images": 2,
+          "flags": []
+        },
+        {
+          "page": 6,
+          "characters": 4381,
+          "images": 4,
+          "flags": []
+        },
+        {
+          "page": 7,
+          "characters": 7449,
+          "images": 0,
+          "flags": []
+        }
+      ],
+      "metadata": {
+        "/Meeting Starting Date": "4 July 2025",
+        "/Creator": "Microsoft® Word 2021",
+        "/ModDate": "D:20251029232437-04'00'",
+        "/IEEE Article ID": "11210575",
+        "/CreationDate": "D:20250910125950+05'30'",
+        "/IEEE Issue ID": "11208853",
+        "/Producer": "Acrobat Distiller 22.0 (Windows); modified using iTextSharp 5.4.1 ©2000-2012 1T3XT BVBA (AGPL-version); modified using iText® Core 7.2.4 (AGPL version) ©2000-2022 iText Group NV",
+        "/Subject": "2025 International Conference on Information, Implementation, and Innovation in Technology (I2ITCON);2025; ; ;10.1109/I2ITCON65200.2025.11210575",
+        "/IEEE Publication ID": "11210439",
+        "/Title": "AI-Based Communication Interface for Special Needs Children",
+        "/Meeting Ending Date": "5 July 2025"
+      },
+      "page_count": 7,
+      "status": "EXTRACTED"
+    },
+    {
+      "id": "PAPER_02",
+      "filename": "AI-Based_English_Vowel_Formant_Recognition_and_Pronunciation_Correction_Platform.pdf",
+      "relative_path": "AI-Based_English_Vowel_Formant_Recognition_and_Pronunciation_Correction_Platform.pdf",
+      "sha256": "57a0baba005d8f132b9703c9949ed5c368f7e9a13855244a1133a512c5ece57b",
+      "pages": [
+        {
+          "page": 1,
+          "characters": 5706,
+          "images": 1,
+          "flags": [
+            "TABLE_VISUAL_CHECK"
+          ]
+        },
+        {
+          "page": 2,
+          "characters": 8153,
+          "images": 1,
+          "flags": [
+            "TABLE_VISUAL_CHECK"
+          ]
+        },
+        {
+          "page": 3,
+          "characters": 6561,
+          "images": 1,
+          "flags": []
+        },
+        {
+          "page": 4,
+          "characters": 6001,
+          "images": 2,
+          "flags": []
+        },
+        {
+          "page": 5,
+          "characters": 6867,
+          "images": 3,
+          "flags": []
+        },
+        {
+          "page": 6,
+          "characters": 1823,
+          "images": 0,
+          "flags": []
+        }
+      ],
+      "metadata": {
+        "/CreationDate": "D:20250213140136+08'00'",
+        "/Producer": "PDF-XChange 5.0 for ABBYY FineReader 15 (5.5 build 322.7) [Windows 10 Professional x64 (Build 22631)]",
+        "/ModDate": "D:20250610091031-04'00'"
+      },
+      "page_count": 6,
+      "status": "EXTRACTED"
+    },
+    {
+      "id": "PAPER_03",
+      "filename": "AI-Driven_Cross-Cultural_Communication_Enhancer_for_English_Learners_Bridging_Language_and_Cultural_Understanding.pdf",
+      "relative_path": "AI-Driven_Cross-Cultural_Communication_Enhancer_for_English_Learners_Bridging_Language_and_Cultural_Understanding.pdf",
+      "sha256": "b953a60867adaef6faa3f1fdea9f8e9f385756c73c0e79b9310d608c1078bd4b",
+      "pages": [
+        {
+          "page": 1,
+          "characters": 8718,
+          "images": 0,
+          "flags": []
+        },
+        {
+          "page": 2,
+          "characters": 9406,
+          "images": 0,
+          "flags": []
+        },
+        {
+          "page": 3,
+          "characters": 9587,
+          "images": 8,
+          "flags": []
+        },
+        {
+          "page": 4,
+          "characters": 5722,
+          "images": 4,
+          "flags": [
+            "TABLE_VISUAL_CHECK"
+          ]
+        },
+        {
+          "page": 5,
+          "characters": 8832,
+          "images": 0,
+          "flags": []
+        }
+      ],
+      "metadata": {
+        "/Meeting Starting Date": "27 Dec. 2024",
+        "/Creator": "Microsoft Word",
+        "/ModDate": "D:20250824132557-04'00'",
+        "/IEEE Article ID": "11134221",
+        "/CreationDate": "D:20250327224354-07'00'",
+        "/IEEE Issue ID": "11134152",
+        "/Producer": "iTextSharp 5.4.1 ©2000-2012 1T3XT BVBA (AGPL-version); modified using iText® Core 7.2.4 (AGPL version) ©2000-2022 iText Group NV",
+        "/Subject": "2024 4th International Conference on Innovative Sustainable Computational Technologies (CISCT);2024; ; ;10.1109/CISCT62494.2024.11134221",
+        "/IEEE Publication ID": "11134172",
+        "/Title": "AI-Driven Cross-Cultural Communication Enhancer for English Learners: Bridging Language and Cultural Understanding",
+        "/Meeting Ending Date": "28 Dec. 2024"
+      },
+      "page_count": 5,
+      "status": "EXTRACTED"
+    },
+    {
+      "id": "PAPER_04",
+      "filename": "Artificial_Intelligence_for_Speech_Classification_and_Enhancement_of_Speech_and_Language_Disorders_Techniques_Applications_and_Future_Directions.pdf",
+      "relative_path": "Artificial_Intelligence_for_Speech_Classification_and_Enhancement_of_Speech_and_Language_Disorders_Techniques_Applications_and_Future_Directions.pdf",
+      "sha256": "cb87c3fa11d67c635b0cf7ac9a0ed26caf3f850db8c76177c667bbeea7b71d84",
+      "pages": [
+        {
+          "page": 1,
+          "characters": 4517,
+          "images": 1,
+          "flags": []
+        },
+        {
+          "page": 2,
+          "characters": 8326,
+          "images": 1,
+          "flags": []
+        },
+        {
+          "page": 3,
+          "characters": 8367,
+          "images": 1,
+          "flags": []
+        },
+        {
+          "page": 4,
+          "characters": 8203,
+          "images": 1,
+          "flags": [
+            "TABLE_VISUAL_CHECK"
+          ]
+        },
+        {
+          "page": 5,
+          "characters": 3062,
+          "images": 2,
+          "flags": [
+            "TABLE_VISUAL_CHECK"
+          ]
+        },
+        {
+          "page": 6,
+          "characters": 3423,
+          "images": 2,
+          "flags": []
+        },
+        {
+          "page": 7,
+          "characters": 8047,
+          "images": 1,
+          "flags": [
+            "TABLE_VISUAL_CHECK"
+          ]
+        },
+        {
+          "page": 8,
+          "characters": 2548,
+          "images": 2,
+          "flags": [
+            "TABLE_VISUAL_CHECK"
+          ]
+        },
+        {
+          "page": 9,
+          "characters": 2915,
+          "images": 1,
+          "flags": [
+            "TABLE_VISUAL_CHECK"
+          ]
+        },
+        {
+          "page": 10,
+          "characters": 4624,
+          "images": 2,
+          "flags": []
+        },
+        {
+          "page": 11,
+          "characters": 4224,
+          "images": 2,
+          "flags": []
+        },
+        {
+          "page": 12,
+          "characters": 7729,
+          "images": 1,
+          "flags": [
+            "TABLE_VISUAL_CHECK"
+          ]
+        },
+        {
+          "page": 13,
+          "characters": 8308,
+          "images": 1,
+          "flags": [
+            "TABLE_VISUAL_CHECK"
+          ]
+        },
+        {
+          "page": 14,
+          "characters": 8359,
+          "images": 1,
+          "flags": [
+            "TABLE_VISUAL_CHECK"
+          ]
+        },
+        {
+          "page": 15,
+          "characters": 8326,
+          "images": 1,
+          "flags": [
+            "TABLE_VISUAL_CHECK"
+          ]
+        },
+        {
+          "page": 16,
+          "characters": 3173,
+          "images": 1,
+          "flags": [
+            "TABLE_VISUAL_CHECK"
+          ]
+        },
+        {
+          "page": 17,
+          "characters": 4845,
+          "images": 1,
+          "flags": [
+            "TABLE_VISUAL_CHECK"
+          ]
+        },
+        {
+          "page": 18,
+          "characters": 7543,
+          "images": 1,
+          "flags": []
+        },
+        {
+          "page": 19,
+          "characters": 7455,
+          "images": 1,
+          "flags": []
+        },
+        {
+          "page": 20,
+          "characters": 8836,
+          "images": 1,
+          "flags": []
+        },
+        {
+          "page": 21,
+          "characters": 13461,
+          "images": 1,
+          "flags": []
+        },
+        {
+          "page": 22,
+          "characters": 13591,
+          "images": 1,
+          "flags": []
+        },
+        {
+          "page": 23,
+          "characters": 13782,
+          "images": 1,
+          "flags": []
+        },
+        {
+          "page": 24,
+          "characters": 10773,
+          "images": 6,
+          "flags": []
+        }
+      ],
+      "metadata": {
+        "/Creator": "LaTeX with hyperref",
+        "/ModDate": "D:20251015222414-04'00'",
+        "/IEEE Article ID": "11199322",
+        "/Trapped": "False",
+        "/CreationDate": "D:20251015143256+05'30'",
+        "/IEEE Issue ID": "10820123",
+        "/Producer": "pdfTeX-1.40.24; modified using iText® Core 7.2.4 (AGPL version) ©2000-2022 iText Group NV",
+        "/Subject": "IEEE Access;2025;13; ;10.1109/ACCESS.2025.3620114",
+        "/PTEX.Fullbanner": "This is pdfTeX, Version 3.141592653-2.6-1.40.24 (TeX Live 2022) kpathsea version 6.3.4",
+        "/IEEE Publication ID": "6287639",
+        "/Title": "Artificial Intelligence for Speech Classification and Enhancement of Speech and Language Disorders: Techniques, Applications, and Future Directions"
+      },
+      "page_count": 24,
+      "status": "EXTRACTED"
+    },
+    {
+      "id": "PAPER_05",
+      "filename": "Boli_A_dataset_for_understanding_stuttering_experience_and_analyzing_stuttered_speech.pdf",
+      "relative_path": "Boli_A_dataset_for_understanding_stuttering_experience_and_analyzing_stuttered_speech.pdf",
+      "sha256": "8eafef83c82faa4b707a7e0189da7e8d9af3e823128c568cf366af6c59d6e296",
+      "pages": [
+        {
+          "page": 1,
+          "characters": 7430,
+          "images": 0,
+          "flags": [
+            "TABLE_VISUAL_CHECK"
+          ]
+        },
+        {
+          "page": 2,
+          "characters": 6480,
+          "images": 6,
+          "flags": [
+            "TABLE_VISUAL_CHECK"
+          ]
+        },
+        {
+          "page": 3,
+          "characters": 8222,
+          "images": 0,
+          "flags": [
+            "TABLE_VISUAL_CHECK"
+          ]
+        },
+        {
+          "page": 4,
+          "characters": 10409,
+          "images": 1,
+          "flags": [
+            "TABLE_VISUAL_CHECK"
+          ]
+        }
+      ],
+      "metadata": {
+        "/Meeting Starting Date": "6 April 2025",
+        "/Creator": "Certified by IEEE PDFExpress at January 19, 2025 07:22:10",
+        "/ModDate": "D:20250224052359-05'00'",
+        "/IEEE Article ID": "10888349",
+        "/Trapped": "False",
+        "/CreationDate": "D:20250119071954Z",
+        "/IEEE Issue ID": "10887541",
+        "/Subject": "ICASSP 2025 - 2025 IEEE International Conference on Acoustics, Speech and Signal Processing (ICASSP);2025; ; ;10.1109/ICASSP49660.2025.10888349",
+        "/IEEE Publication ID": "10887540",
+        "/Title": "Boli: A dataset for understanding stuttering experience and analyzing stuttered speech",
+        "/Meeting Ending Date": "11 April 2025",
+        "/Producer": "pdfTeX-1.40.26; modified using iText® Core 7.2.4 (AGPL version) ©2000-2022 iText Group NV",
+        "/PTEX.Fullbanner": "This is pdfTeX, Version 3.141592653-2.6-1.40.26 (TeX Live 2024) kpathsea version 6.4.0"
+      },
+      "page_count": 4,
+      "status": "EXTRACTED"
+    },
+    {
+      "id": "PAPER_06",
+      "filename": "ClearFlow_Deep_Learning-Based_Fluency_Enhancer_for_Stuttered_Speech.pdf",
+      "relative_path": "ClearFlow_Deep_Learning-Based_Fluency_Enhancer_for_Stuttered_Speech.pdf",
+      "sha256": "3fa1a4962046ca4d202ec068efdece82e8e408d79bf148149af2736b63fadfe0",
+      "pages": [
+        {
+          "page": 1,
+          "characters": 6727,
+          "images": 0,
+          "flags": []
+        },
+        {
+          "page": 2,
+          "characters": 7791,
+          "images": 0,
+          "flags": []
+        },
+        {
+          "page": 3,
+          "characters": 7465,
+          "images": 2,
+          "flags": [
+            "TABLE_VISUAL_CHECK"
+          ]
+        },
+        {
+          "page": 4,
+          "characters": 6425,
+          "images": 1,
+          "flags": [
+            "TABLE_VISUAL_CHECK"
+          ]
+        },
+        {
+          "page": 5,
+          "characters": 7834,
+          "images": 2,
+          "flags": []
+        },
+        {
+          "page": 6,
+          "characters": 11962,
+          "images": 0,
+          "flags": []
+        }
+      ],
+      "metadata": {
+        "/Meeting Starting Date": "21 Nov. 2025",
+        "/Creator": "Certified by IEEE PDFExpress at November 20, 2025 16:15:01",
+        "/ModDate": "D:20260213112431-05'00'",
+        "/IEEE Article ID": "11380940",
+        "/Trapped": "False",
+        "/CreationDate": "D:20251120161041Z",
+        "/IEEE Issue ID": "11380824",
+        "/Subject": "2025 Second International Conference on Computing, Semiconductor, Mechatronics, Intelligent Systems and Communications (COSMIC);2025; ; ;10.1109/COSMIC67569.2025.11380940",
+        "/IEEE Publication ID": "11380187",
+        "/Title": "ClearFlow: Deep Learning-Based Fluency Enhancer for Stuttered Speech",
+        "/Meeting Ending Date": "22 Nov. 2025",
+        "/Producer": "pdfTeX-1.40.27; modified using iText® Core 7.2.4 (AGPL version) ©2000-2022 iText Group NV",
+        "/PTEX.Fullbanner": "This is pdfTeX, Version 3.141592653-2.6-1.40.27 (TeX Live 2025) kpathsea version 6.4.1"
+      },
+      "page_count": 6,
+      "status": "EXTRACTED"
+    },
+    {
+      "id": "PAPER_07",
+      "filename": "Deep_Analysis_of_MFCC_LPC_MEL_Spectrogram_and_Weighted_Features_to_Classify_Stuttered_and_Non-Stuttered_Speech.pdf",
+      "relative_path": "Deep_Analysis_of_MFCC_LPC_MEL_Spectrogram_and_Weighted_Features_to_Classify_Stuttered_and_Non-Stuttered_Speech.pdf",
+      "sha256": "3797b1a126a750cb9171c0275641ebf08718ef3c646f3a62fa4c356708b3b6a1",
+      "pages": [
+        {
+          "page": 1,
+          "characters": 8087,
+          "images": 0,
+          "flags": []
+        },
+        {
+          "page": 2,
+          "characters": 8713,
+          "images": 0,
+          "flags": []
+        },
+        {
+          "page": 3,
+          "characters": 6050,
+          "images": 4,
+          "flags": [
+            "TABLE_VISUAL_CHECK"
+          ]
+        },
+        {
+          "page": 4,
+          "characters": 8512,
+          "images": 2,
+          "flags": [
+            "TABLE_VISUAL_CHECK"
+          ]
+        },
+        {
+          "page": 5,
+          "characters": 6700,
+          "images": 0,
+          "flags": []
+        }
+      ],
+      "metadata": {
+        "/Meeting Starting Date": "12 Sept. 2025",
+        "/Creator": "Acrobat PDFMaker 22 for Word",
+        "/ModDate": "D:20260210202409-05'00'",
+        "/IEEE Article ID": "11376013",
+        "/GrammarlyDocumentId": "a25dd71b-cb66-4476-b049-40fd21130a52",
+        "/CreationDate": "D:20251225131121+05'30'",
+        "/IEEE Issue ID": "11375851",
+        "/Subject": "2025 5th International Conference on Emerging Research in Electronics, Computer Science and Technology (ICERECT);2025; ; ;10.1109/ICERECT65215.2025.11376013",
+        "/SourceModified": "D:20251129114625",
+        "/IEEE Publication ID": "11373918",
+        "/Title": "Deep Analysis of MFCC, LPC, MEL Spectrogram, and Weighted Features to Classify Stuttered and Non-Stuttered Speech",
+        "/Meeting Ending Date": "13 Sept. 2025",
+        "/Producer": "Acrobat Distiller 22.0 (Windows); modified using iText® Core 7.2.4 (AGPL version) ©2000-2022 iText Group NV",
+        "/Company": "IEEE"
+      },
+      "page_count": 5,
+      "status": "EXTRACTED"
+    },
+    {
+      "id": "PAPER_08",
+      "filename": "DEMO_EaseTalk_An_LLM-Driven_Speech_Practice_Tool_for_Real-Life_Scenarios.pdf",
+      "relative_path": "DEMO_EaseTalk_An_LLM-Driven_Speech_Practice_Tool_for_Real-Life_Scenarios.pdf",
+      "sha256": "c786f19301bc342fd37c867926070d489315b640ced6a8220e93fe3d38f64a43",
+      "pages": [
+        {
+          "page": 1,
+          "characters": 7802,
+          "images": 0,
+          "flags": []
+        },
+        {
+          "page": 2,
+          "characters": 7045,
+          "images": 2,
+          "flags": []
+        },
+        {
+          "page": 3,
+          "characters": 10481,
+          "images": 0,
+          "flags": []
+        }
+      ],
+      "metadata": {
+        "/Meeting Starting Date": "16 June 2025",
+        "/ModDate": "D:20250630222630-04'00'",
+        "/IEEE Article ID": "11058667",
+        "/CreationDate": "D:20250625171840Z",
+        "/IEEE Issue ID": "11058550",
+        "/Producer": "OpenPDF 1.0.0-SNAPSHOT; modified using iTextSharp 5.4.1 ©2000-2012 1T3XT BVBA (AGPL-version); modified using iText® Core 7.2.4 (AGPL version) ©2000-2022 iText Group NV",
+        "/Subject": "2025 IEEE International Conference on Smart Computing (SMARTCOMP);2025; ; ;10.1109/SMARTCOMP65954.2025.00045",
+        "/IEEE Publication ID": "11058462",
+        "/Title": "DEMO: EaseTalk: An LLM-Driven Speech Practice Tool for Real-Life Scenarios",
+        "/Meeting Ending Date": "19 June 2025"
+      },
+      "page_count": 3,
+      "status": "EXTRACTED"
+    },
+    {
+      "id": "PAPER_09",
+      "filename": "Dysfluency_Classification_in_Stuttered_Speech_Using_Deep_Learning_for_Real-Time_Applications.pdf",
+      "relative_path": "Dysfluency_Classification_in_Stuttered_Speech_Using_Deep_Learning_for_Real-Time_Applications.pdf",
+      "sha256": "4d54347ba4093f181c44a513f60546a33573a7d5a1f736dbe6306858df8e59e3",
+      "pages": [
+        {
+          "page": 1,
+          "characters": 4895,
+          "images": 0,
+          "flags": [
+            "LAYOUT_DROPPED_TEXT_PLAIN_RECOVERED"
+          ]
+        },
+        {
+          "page": 2,
+          "characters": 3981,
+          "images": 1,
+          "flags": [
+            "LAYOUT_DROPPED_TEXT_PLAIN_RECOVERED"
+          ]
+        },
+        {
+          "page": 3,
+          "characters": 4102,
+          "images": 2,
+          "flags": [
+            "LAYOUT_DROPPED_TEXT_PLAIN_RECOVERED",
+            "TABLE_VISUAL_CHECK"
+          ]
+        },
+        {
+          "page": 4,
+          "characters": 3675,
+          "images": 1,
+          "flags": [
+            "LAYOUT_DROPPED_TEXT_PLAIN_RECOVERED",
+            "TABLE_VISUAL_CHECK"
+          ]
+        },
+        {
+          "page": 5,
+          "characters": 4678,
+          "images": 0,
+          "flags": [
+            "LAYOUT_DROPPED_TEXT_PLAIN_RECOVERED"
+          ]
+        }
+      ],
+      "metadata": {
+        "/Meeting Starting Date": "23 May 2022",
+        "/ModDate": "D:20220405102552-04'00'",
+        "/IEEE Article ID": "9746638",
+        "/CreationDate": "D:20220401012532-04'00'",
+        "/IEEE Issue ID": "9746004",
+        "/Producer": "PDFlib+PDI 9.3.0 (Python 3.3.0/Linux-x86_64); modified using iText® 7.1.1 ©2000-2018 iText Group NV (AGPL-version)",
+        "/Subject": "ICASSP 2022 - 2022 IEEE International Conference on Acoustics, Speech and Signal Processing (ICASSP);2022; ; ;10.1109/ICASSP43922.2022.9746638",
+        "/IEEE Publication ID": "9745891",
+        "/Title": "Dysfluency Classification in Stuttered Speech Using Deep Learning for Real-Time Applications",
+        "/Meeting Ending Date": "27 May 2022"
+      },
+      "page_count": 5,
+      "status": "EXTRACTED"
+    },
+    {
+      "id": "PAPER_10",
+      "filename": "Enhancing_Communication_Skills_in_Higher_Education_Through_Artificial_Intelligence_and_Virtual_Reality.pdf",
+      "relative_path": "Enhancing_Communication_Skills_in_Higher_Education_Through_Artificial_Intelligence_and_Virtual_Reality.pdf",
+      "sha256": "3b54a567ad4560ec47ddbe39dca4ee382d1b1aa6d4fb08e1cacbde536539332a",
+      "pages": [
+        {
+          "page": 1,
+          "characters": 5872,
+          "images": 0,
+          "flags": []
+        },
+        {
+          "page": 2,
+          "characters": 8402,
+          "images": 0,
+          "flags": []
+        },
+        {
+          "page": 3,
+          "characters": 7949,
+          "images": 1,
+          "flags": [
+            "TABLE_VISUAL_CHECK"
+          ]
+        },
+        {
+          "page": 4,
+          "characters": 10121,
+          "images": 0,
+          "flags": [
+            "TABLE_VISUAL_CHECK"
+          ]
+        },
+        {
+          "page": 5,
+          "characters": 9151,
+          "images": 0,
+          "flags": [
+            "TABLE_VISUAL_CHECK"
+          ]
+        },
+        {
+          "page": 6,
+          "characters": 7574,
+          "images": 0,
+          "flags": [
+            "TABLE_VISUAL_CHECK"
+          ]
+        },
+        {
+          "page": 7,
+          "characters": 9928,
+          "images": 0,
+          "flags": []
+        },
+        {
+          "page": 8,
+          "characters": 3380,
+          "images": 0,
+          "flags": []
+        }
+      ],
+      "metadata": {
+        "/Meeting Starting Date": "28 Jan. 2025",
+        "/Creator": "Certified by IEEE PDFExpress at February 17, 2025 15:01:55",
+        "/ModDate": "D:20250611102720-04'00'",
+        "/IEEE Article ID": "11024614",
+        "/CreationDate": "D:20240611150300Z",
+        "/IEEE Issue ID": "11024277",
+        "/Producer": "Neevia Document Converter Pro v7.3.0.184 (http://neevia.com); modified using iTextSharp 5.4.1 ©2000-2012 1T3XT BVBA (AGPL-version); modified using iText® Core 7.2.4 (AGPL version) ©2000-2022 iText Group NV",
+        "/Subject": "2025 Institute for the Future of Education Conference (IFE);2025; ; ;10.1109/IFE63672.2025.11024614",
+        "/IEEE Publication ID": "11024275",
+        "/Title": "Enhancing Communication Skills in Higher Education Through Artificial Intelligence and Virtual Reality",
+        "/Meeting Ending Date": "30 Jan. 2025"
+      },
+      "page_count": 8,
+      "status": "EXTRACTED"
+    },
+    {
+      "id": "PAPER_11",
+      "filename": "Enhancing_Real-Time_Facial_Emotion_Detection_with_YOLOv12_Architecture.pdf",
+      "relative_path": "Enhancing_Real-Time_Facial_Emotion_Detection_with_YOLOv12_Architecture.pdf",
+      "sha256": "723dd8806f77dde3dcf9556d3d7d2fd0f145cc39efa5031387e3fa8b8f127997",
+      "pages": [
+        {
+          "page": 1,
+          "characters": 6869,
+          "images": 0,
+          "flags": []
+        },
+        {
+          "page": 2,
+          "characters": 7804,
+          "images": 0,
+          "flags": [
+            "TABLE_VISUAL_CHECK"
+          ]
+        },
+        {
+          "page": 3,
+          "characters": 3339,
+          "images": 3,
+          "flags": []
+        },
+        {
+          "page": 4,
+          "characters": 4485,
+          "images": 4,
+          "flags": [
+            "TABLE_VISUAL_CHECK"
+          ]
+        },
+        {
+          "page": 5,
+          "characters": 9707,
+          "images": 2,
+          "flags": [
+            "TABLE_VISUAL_CHECK"
+          ]
+        },
+        {
+          "page": 6,
+          "characters": 1726,
+          "images": 0,
+          "flags": []
+        }
+      ],
+      "metadata": {
+        "/Meeting Starting Date": "13 Nov. 2025",
+        "/Creator": "Certified by IEEE PDFExpress at December 15, 2025 14:41:23",
+        "/ModDate": "D:20260112102432-05'00'",
+        "/IEEE Article ID": "11330266",
+        "/Trapped": "False",
+        "/CreationDate": "D:20251215143620Z",
+        "/IEEE Issue ID": "11330202",
+        "/Subject": "2025 International Conference on Electrical Engineering and Informatics (ICEEI);2025; ; ;10.1109/ICEEI68459.2025.11330266",
+        "/IEEE Publication ID": "11330194",
+        "/Title": "Enhancing Real-Time Facial Emotion Detection with YOLOv12 Architecture",
+        "/Meeting Ending Date": "15 Nov. 2025",
+        "/Producer": "pdfTeX-1.40.26; modified using iTextSharp 5.4.1 ©2000-2012 1T3XT BVBA (AGPL-version); modified using iText® Core 7.2.4 (AGPL version) ©2000-2022 iText Group NV",
+        "/PTEX.Fullbanner": "This is pdfTeX, Version 3.141592653-2.6-1.40.26 (TeX Live 2024) kpathsea version 6.4.0"
+      },
+      "page_count": 6,
+      "status": "EXTRACTED"
+    },
+    {
+      "id": "PAPER_12",
+      "filename": "Enhancing_Stuttering_Detection_and_Classification_Using_Wav2Vec2.0.pdf",
+      "relative_path": "Enhancing_Stuttering_Detection_and_Classification_Using_Wav2Vec2.0.pdf",
+      "sha256": "2ae6666dc08e98e9e77e6a4e3add7a42c187e37e2267b6a6007108b8045261d3",
+      "pages": [
+        {
+          "page": 1,
+          "characters": 7019,
+          "images": 0,
+          "flags": []
+        },
+        {
+          "page": 2,
+          "characters": 6557,
+          "images": 2,
+          "flags": [
+            "TABLE_VISUAL_CHECK"
+          ]
+        },
+        {
+          "page": 3,
+          "characters": 8390,
+          "images": 0,
+          "flags": [
+            "TABLE_VISUAL_CHECK"
+          ]
+        },
+        {
+          "page": 4,
+          "characters": 7637,
+          "images": 3,
+          "flags": [
+            "TABLE_VISUAL_CHECK"
+          ]
+        },
+        {
+          "page": 5,
+          "characters": 11622,
+          "images": 0,
+          "flags": [
+            "TABLE_VISUAL_CHECK"
+          ]
+        }
+      ],
+      "metadata": {
+        "/Meeting Starting Date": "26 Oct. 2024",
+        "/Creator": "Certified by IEEE PDFExpress at August 26, 2024 13:45:59",
+        "/ModDate": "D:20250208132352-05'00'",
+        "/IEEE Article ID": "10870651",
+        "/Trapped": "False",
+        "/CreationDate": "D:20240826134556Z",
+        "/IEEE Issue ID": "10870454",
+        "/Subject": "2024 4th International Conference on Artificial Intelligence and Signal Processing (AISP);2024; ; ;10.1109/AISP61711.2024.10870651",
+        "/IEEE Publication ID": "10870579",
+        "/Title": "Enhancing Stuttering Detection and Classification Using Wav2Vec2.0",
+        "/Meeting Ending Date": "28 Oct. 2024",
+        "/Producer": "pdfTeX-1.40.20; modified using iTextSharp 5.4.1 ©2000-2012 1T3XT BVBA (AGPL-version); modified using iText® Core 7.2.4 (AGPL version) ©2000-2022 iText Group NV",
+        "/PTEX.Fullbanner": "This is pdfTeX, Version 3.14159265-2.6-1.40.20 (TeX Live 2019/W32TeX) kpathsea version 6.3.1"
+      },
+      "page_count": 5,
+      "status": "EXTRACTED"
+    },
+    {
+      "id": "PAPER_13",
+      "filename": "Gamified_Conversational_AI_Tool_for_Improving_Social_and_Emotional_Skills_in_Children_with_Autism_Spectrum_Disorder.pdf",
+      "relative_path": "Gamified_Conversational_AI_Tool_for_Improving_Social_and_Emotional_Skills_in_Children_with_Autism_Spectrum_Disorder.pdf",
+      "sha256": "b6a343a6ef234c61b91f27d4705d71c2f8cdd13a5aa63e6bd0d3eab33ca833a2",
+      "pages": [
+        {
+          "page": 1,
+          "characters": 7098,
+          "images": 0,
+          "flags": []
+        },
+        {
+          "page": 2,
+          "characters": 9447,
+          "images": 0,
+          "flags": []
+        },
+        {
+          "page": 3,
+          "characters": 8014,
+          "images": 1,
+          "flags": []
+        },
+        {
+          "page": 4,
+          "characters": 3111,
+          "images": 5,
+          "flags": []
+        },
+        {
+          "page": 5,
+          "characters": 4276,
+          "images": 5,
+          "flags": []
+        },
+        {
+          "page": 6,
+          "characters": 8826,
+          "images": 0,
+          "flags": []
+        }
+      ],
+      "metadata": {
+        "/Meeting Starting Date": "6 Oct. 2025",
+        "/ModDate": "D:20251211062329-05'00'",
+        "/IEEE Article ID": "11280424",
+        "/CreationDate": "D:20251204223110-05'00'",
+        "/IEEE Issue ID": "11280302",
+        "/Producer": "PyPDF2; modified using iText® Core 7.2.4 (AGPL version) ©2000-2022 iText Group NV",
+        "/Subject": "2025 7th International Conference on Innovative Data Communication Technologies and Application (ICIDCA);2025; ; ;10.1109/ICIDCA66325.2025.11280424",
+        "/IEEE Publication ID": "11279998",
+        "/Title": "Gamified Conversational AI Tool for Improving Social and Emotional Skills in Children with Autism Spectrum Disorder",
+        "/Meeting Ending Date": "8 Oct. 2025"
+      },
+      "page_count": 6,
+      "status": "EXTRACTED"
+    },
+    {
+      "id": "PAPER_14",
+      "filename": "Improve_Communication_Skills_using_AI.pdf",
+      "relative_path": "Improve_Communication_Skills_using_AI.pdf",
+      "sha256": "2d6f54a8e87bf910a5f87305ad4755f8c1c208b8de8a0a6c63b5b9a2d5fbd2bf",
+      "pages": [
+        {
+          "page": 1,
+          "characters": 7589,
+          "images": 0,
+          "flags": []
+        },
+        {
+          "page": 2,
+          "characters": 6007,
+          "images": 3,
+          "flags": []
+        },
+        {
+          "page": 3,
+          "characters": 6359,
+          "images": 2,
+          "flags": []
+        },
+        {
+          "page": 4,
+          "characters": 3980,
+          "images": 6,
+          "flags": [
+            "TABLE_VISUAL_CHECK"
+          ]
+        },
+        {
+          "page": 5,
+          "characters": 7788,
+          "images": 3,
+          "flags": []
+        }
+      ],
+      "metadata": {
+        "/Meeting Starting Date": "1 March 2023",
+        "/Creator": "Microsoft® Office Word 2007",
+        "/ModDate": "D:20230416183113-04'00'",
+        "/IEEE Article ID": "10099941",
+        "/CreationDate": "D:20230325210215+05'30'",
+        "/IEEE Issue ID": "10099482",
+        "/Producer": "Acrobat Distiller 22.0 (Windows); modified using iText® 7.1.1 ©2000-2018 iText Group NV (AGPL-version)",
+        "/Subject": "2023 International Conference on Emerging Smart Computing and Informatics (ESCI);2023; ; ;10.1109/ESCI56872.2023.10099941",
+        "/IEEE Publication ID": "10099470",
+        "/Title": "Improve Communication Skills using AI",
+        "/Meeting Ending Date": "3 March 2023"
+      },
+      "page_count": 5,
+      "status": "EXTRACTED"
+    },
+    {
+      "id": "PAPER_15",
+      "filename": "Phoneme_based_Kannada_Speech_Corpus_for_Automatic_Speech_Recognition_System.pdf",
+      "relative_path": "Phoneme_based_Kannada_Speech_Corpus_for_Automatic_Speech_Recognition_System.pdf",
+      "sha256": "9cbe79475f59c41917feef4d87369c8e8c37cf3a32fb03a8560b19644161eceb",
+      "pages": [
+        {
+          "page": 1,
+          "characters": 8690,
+          "images": 0,
+          "flags": []
+        },
+        {
+          "page": 2,
+          "characters": 4571,
+          "images": 1,
+          "flags": [
+            "TABLE_VISUAL_CHECK"
+          ]
+        },
+        {
+          "page": 3,
+          "characters": 7435,
+          "images": 1,
+          "flags": [
+            "TABLE_VISUAL_CHECK"
+          ]
+        },
+        {
+          "page": 4,
+          "characters": 5948,
+          "images": 4,
+          "flags": []
+        },
+        {
+          "page": 5,
+          "characters": 4814,
+          "images": 0,
+          "flags": []
+        }
+      ],
+      "metadata": {
+        "/Meeting Starting Date": "23 April 2022",
+        "/Creator": "Certified by IEEE PDFeXpress at May 21, 2022 11:41:07 ",
+        "/ModDate": "D:20220611062940-04'00'",
+        "/IEEE Article ID": "9793010",
+        "/CreationDate": "D:20220609051717-04'00'",
+        "/IEEE Issue ID": "9792636",
+        "/Producer": "Neevia Document Converter Pro v7.0.0.82 (http://neevia.com); modified using iText® 7.1.1 ©2000-2018 iText Group NV (AGPL-version)",
+        "/Subject": "2022 IEEE International Conference on Distributed Computing and Electrical Circuits and Electronics (ICDCECE);2022; ; ;10.1109/ICDCECE53908.2022.9793010",
+        "/IEEE Publication ID": "9792621",
+        "/Title": "Phoneme based Kannada Speech Corpus for Automatic Speech Recognition System",
+        "/Meeting Ending Date": "24 April 2022"
+      },
+      "page_count": 5,
+      "status": "EXTRACTED"
+    },
+    {
+      "id": "PAPER_16",
+      "filename": "Real_Time_Analysis_and_Recognition_of_Facial_Expressions.pdf",
+      "relative_path": "Real_Time_Analysis_and_Recognition_of_Facial_Expressions.pdf",
+      "sha256": "97f99ed67857ef7fee6102a0dcf03e04e3f2981d3a572c0f5cb8e43c43774a18",
+      "pages": [
+        {
+          "page": 1,
+          "characters": 7903,
+          "images": 0,
+          "flags": []
+        },
+        {
+          "page": 2,
+          "characters": 4312,
+          "images": 1,
+          "flags": []
+        },
+        {
+          "page": 3,
+          "characters": 6518,
+          "images": 1,
+          "flags": []
+        },
+        {
+          "page": 4,
+          "characters": 7642,
+          "images": 0,
+          "flags": []
+        },
+        {
+          "page": 5,
+          "characters": 4170,
+          "images": 5,
+          "flags": []
+        },
+        {
+          "page": 6,
+          "characters": 8919,
+          "images": 1,
+          "flags": []
+        },
+        {
+          "page": 7,
+          "characters": 4947,
+          "images": 0,
+          "flags": []
+        }
+      ],
+      "metadata": {
+        "/Meeting Starting Date": "2 Sept. 2025",
+        "/Creator": "Microsoft® Word 2021",
+        "/ModDate": "D:20251209182500-05'00'",
+        "/IEEE Article ID": "11277426",
+        "/CreationDate": "D:20251010123801+05'30'",
+        "/IEEE Issue ID": "11277414",
+        "/Producer": "Acrobat Distiller 22.0 (Windows); modified using iText® Core 7.2.4 (AGPL version) ©2000-2022 iText Group NV",
+        "/Subject": "2025 International Conference on Sustainable Technologies for Humanity and Smart World (HSWTech);2025; ; ;10.1109/HSWTech64936.2025.11277426",
+        "/IEEE Publication ID": "11278115",
+        "/Title": "Real Time Analysis and Recognition of Facial Expressions",
+        "/Meeting Ending Date": "4 Sept. 2025"
+      },
+      "page_count": 7,
+      "status": "EXTRACTED"
+    },
+    {
+      "id": "PAPER_17",
+      "filename": "Simplifying_Techniques_For_Speech_Therapy_With_Cutting-Edge_Application.pdf",
+      "relative_path": "Simplifying_Techniques_For_Speech_Therapy_With_Cutting-Edge_Application.pdf",
+      "sha256": "e44a412831be9026aa76be4b359968f4dfcee350b97b9fd2c9ea2ed2894b96b9",
+      "pages": [
+        {
+          "page": 1,
+          "characters": 5281,
+          "images": 1,
+          "flags": []
+        },
+        {
+          "page": 2,
+          "characters": 7143,
+          "images": 1,
+          "flags": []
+        },
+        {
+          "page": 3,
+          "characters": 5578,
+          "images": 1,
+          "flags": []
+        },
+        {
+          "page": 4,
+          "characters": 6907,
+          "images": 1,
+          "flags": []
+        },
+        {
+          "page": 5,
+          "characters": 3888,
+          "images": 3,
+          "flags": []
+        },
+        {
+          "page": 6,
+          "characters": 7413,
+          "images": 4,
+          "flags": []
+        },
+        {
+          "page": 7,
+          "characters": 8791,
+          "images": 0,
+          "flags": []
+        }
+      ],
+      "metadata": {
+        "/Meeting Starting Date": "4 April 2025",
+        "/Creator": "Microsoft® Word 2016",
+        "/ModDate": "D:20250527162709-04'00'",
+        "/IEEE Article ID": "11012593",
+        "/CreationDate": "D:20250327122159+05'30'",
+        "/IEEE Issue ID": "11011937",
+        "/Producer": "Microsoft® Word 2016; modified using iText® Core 7.2.4 (AGPL version) ©2000-2022 iText Group NV",
+        "/Subject": "2025 3rd International Conference on Advancements in Electrical, Electronics, Communication, Computing and Automation (ICAECA);2025; ; ;10.1109/ICAECA63854.2025.11012593",
+        "/IEEE Publication ID": "11012126",
+        "/Title": "Simplifying Techniques For Speech Therapy With Cutting-Edge Application",
+        "/Meeting Ending Date": "5 April 2025"
+      },
+      "page_count": 7,
+      "status": "EXTRACTED"
+    },
+    {
+      "id": "PAPER_18",
+      "filename": "Smart_Prep_AI_Based_Interactive_Interview_Preparation_System.pdf",
+      "relative_path": "Smart_Prep_AI_Based_Interactive_Interview_Preparation_System.pdf",
+      "sha256": "8af9d388987cb9324dedbc49a2f83ea3e628d49b64247d2da65370e8f1efa575",
+      "pages": [
+        {
+          "page": 1,
+          "characters": 8563,
+          "images": 0,
+          "flags": []
+        },
+        {
+          "page": 2,
+          "characters": 8120,
+          "images": 1,
+          "flags": [
+            "TABLE_VISUAL_CHECK"
+          ]
+        },
+        {
+          "page": 3,
+          "characters": 7165,
+          "images": 1,
+          "flags": []
+        },
+        {
+          "page": 4,
+          "characters": 6647,
+          "images": 2,
+          "flags": []
+        },
+        {
+          "page": 5,
+          "characters": 7613,
+          "images": 4,
+          "flags": [
+            "TABLE_VISUAL_CHECK"
+          ]
+        },
+        {
+          "page": 6,
+          "characters": 10840,
+          "images": 0,
+          "flags": []
+        }
+      ],
+      "metadata": {
+        "/Meeting Starting Date": "9 April 2025",
+        "/Creator": "Certified by IEEE PDFExpress at March 2, 2025 16:38:29",
+        "/ModDate": "D:20250710183331-04'00'",
+        "/IEEE Article ID": "11070972",
+        "/CreationDate": "D:20250302220658+05'30'",
+        "/IEEE Issue ID": "11069426",
+        "/Producer": "Microsoft® Word 2016; modified using iText® Core 7.2.4 (AGPL version) ©2000-2022 iText Group NV",
+        "/Subject": "2025 4th OPJU International Technology Conference (OTCON) on Smart Computing for Innovation and Advancement in Industry 5.0;2025; ; ;10.1109/OTCON65728.2025.11070972",
+        "/IEEE Publication ID": "11069375",
+        "/Title": "Smart Prep: AI Based Interactive Interview Preparation System",
+        "/Meeting Ending Date": "11 April 2025"
+      },
+      "page_count": 6,
+      "status": "EXTRACTED"
+    },
+    {
+      "id": "PAPER_19",
+      "filename": "SpeechMirror_A_Multimodal_Visual_Analytics_System_for_Personalized_Reflection_of_Online_Public_Speaking_Effectiveness.pdf",
+      "relative_path": "SpeechMirror_A_Multimodal_Visual_Analytics_System_for_Personalized_Reflection_of_Online_Public_Speaking_Effectiveness.pdf",
+      "sha256": "dc17e7cccf6e43057826b456a763a0d5edce14cea181bf7634005fae2bf47b00",
+      "pages": [
+        {
+          "page": 1,
+          "characters": 9110,
+          "images": 0,
+          "flags": []
+        },
+        {
+          "page": 2,
+          "characters": 5317,
+          "images": 1,
+          "flags": [
+            "LAYOUT_DROPPED_TEXT_PLAIN_RECOVERED"
+          ]
+        },
+        {
+          "page": 3,
+          "characters": 11107,
+          "images": 0,
+          "flags": []
+        },
+        {
+          "page": 4,
+          "characters": 11999,
+          "images": 10,
+          "flags": [
+            "TABLE_VISUAL_CHECK"
+          ]
+        },
+        {
+          "page": 5,
+          "characters": 10826,
+          "images": 0,
+          "flags": [
+            "TABLE_VISUAL_CHECK"
+          ]
+        },
+        {
+          "page": 6,
+          "characters": 7840,
+          "images": 2,
+          "flags": [
+            "LAYOUT_DROPPED_TEXT_PLAIN_RECOVERED"
+          ]
+        },
+        {
+          "page": 7,
+          "characters": 6929,
+          "images": 1,
+          "flags": [
+            "LAYOUT_DROPPED_TEXT_PLAIN_RECOVERED"
+          ]
+        },
+        {
+          "page": 8,
+          "characters": 10771,
+          "images": 1,
+          "flags": []
+        },
+        {
+          "page": 9,
+          "characters": 11121,
+          "images": 0,
+          "flags": []
+        },
+        {
+          "page": 10,
+          "characters": 12638,
+          "images": 0,
+          "flags": []
+        },
+        {
+          "page": 11,
+          "characters": 10573,
+          "images": 0,
+          "flags": []
+        }
+      ],
+      "metadata": {
+        "/Creator": "Adobe InDesign 18.3 (Windows)",
+        "/ModDate": "D:20231222142930-05'00'",
+        "/IEEE Article ID": "10292871",
+        "/Trapped": "False",
+        "/CreationDate": "D:20231220104506+05'30'",
+        "/IEEE Issue ID": "10373160",
+        "/Producer": "Adobe PDF Library 17.0; modified using iText® Core 7.2.4 (AGPL version) ©2000-2022 iText Group NV",
+        "/Subject": "IEEE Transactions on Visualization and Computer Graphics;2024;30;1;10.1109/TVCG.2023.3326932",
+        "/IEEE Publication ID": "2945",
+        "/Title": "SpeechMirror: A Multimodal Visual Analytics System for Personalized Reflection of Online Public Speaking Effectiveness"
+      },
+      "page_count": 11,
+      "status": "EXTRACTED"
+    },
+    {
+      "id": "PAPER_20",
+      "filename": "StutterAI_Virtual_Assistant_for_Stutter_Detection_and_Analysis_Through_Machine_Learning_and_Natural_Language_Processing_Approaches.pdf",
+      "relative_path": "StutterAI_Virtual_Assistant_for_Stutter_Detection_and_Analysis_Through_Machine_Learning_and_Natural_Language_Processing_Approaches.pdf",
+      "sha256": "a6457c6fd16da32227085d7facc24c8ce091c0d0d351ee78474edd71e9c997a8",
+      "pages": [
+        {
+          "page": 1,
+          "characters": 6446,
+          "images": 0,
+          "flags": []
+        },
+        {
+          "page": 2,
+          "characters": 8547,
+          "images": 0,
+          "flags": [
+            "TABLE_VISUAL_CHECK"
+          ]
+        },
+        {
+          "page": 3,
+          "characters": 8129,
+          "images": 0,
+          "flags": [
+            "TABLE_VISUAL_CHECK"
+          ]
+        },
+        {
+          "page": 4,
+          "characters": 7965,
+          "images": 1,
+          "flags": []
+        },
+        {
+          "page": 5,
+          "characters": 6408,
+          "images": 3,
+          "flags": [
+            "TABLE_VISUAL_CHECK"
+          ]
+        },
+        {
+          "page": 6,
+          "characters": 11175,
+          "images": 1,
+          "flags": [
+            "TABLE_VISUAL_CHECK"
+          ]
+        }
+      ],
+      "metadata": {
+        "/Meeting Starting Date": "7 Dec. 2023",
+        "/Creator": "Certified by IEEE PDFeXpress at October 30, 2023 10:59:20 ",
+        "/ModDate": "D:20240204132659-05'00'",
+        "/IEEE Article ID": "10417150",
+        "/Trapped": "False",
+        "/CreationDate": "D:20231030104631Z",
+        "/IEEE Issue ID": "10417083",
+        "/Producer": "pdfTeX-1.40.24; modified using iTextSharp 5.0.2 (c) 1T3XT BVBA; modified using iText® Core 7.2.4 (AGPL version) ©2000-2022 iText Group NV",
+        "/Subject": "2023 5th International Conference on Advancements in Computing (ICAC);2023; ; ;10.1109/ICAC60630.2023.10417150",
+        "/IEEE Publication ID": "10417129",
+        "/Title": "StutterAI: Virtual Assistant for Stutter Detection and Analysis Through Machine Learning and Natural Language Processing Approaches",
+        "/Meeting Ending Date": "8 Dec. 2023"
+      },
+      "page_count": 6,
+      "status": "EXTRACTED"
+    },
+    {
+      "id": "PAPER_21",
+      "filename": "StutterNet_Stuttering_Disfluencies_Detection_in_Synthetic_Speech_Signals_via_Mel_Frequency_Cepstral_Coefficients_Features_Using_Deep_Learning.pdf",
+      "relative_path": "StutterNet_Stuttering_Disfluencies_Detection_in_Synthetic_Speech_Signals_via_Mel_Frequency_Cepstral_Coefficients_Features_Using_Deep_Learning.pdf",
+      "sha256": "b745f9bfd063412816535e1de6e6bff8ff02ae1c01367a6392b9ed3b729a0b3f",
+      "pages": [
+        {
+          "page": 1,
+          "characters": 4810,
+          "images": 1,
+          "flags": []
+        },
+        {
+          "page": 2,
+          "characters": 8313,
+          "images": 1,
+          "flags": []
+        },
+        {
+          "page": 3,
+          "characters": 8612,
+          "images": 1,
+          "flags": []
+        },
+        {
+          "page": 4,
+          "characters": 8129,
+          "images": 1,
+          "flags": []
+        },
+        {
+          "page": 5,
+          "characters": 2860,
+          "images": 4,
+          "flags": [
+            "TABLE_VISUAL_CHECK"
+          ]
+        },
+        {
+          "page": 6,
+          "characters": 7270,
+          "images": 2,
+          "flags": []
+        },
+        {
+          "page": 7,
+          "characters": 5264,
+          "images": 2,
+          "flags": [
+            "TABLE_VISUAL_CHECK"
+          ]
+        },
+        {
+          "page": 8,
+          "characters": 7356,
+          "images": 1,
+          "flags": [
+            "TABLE_VISUAL_CHECK"
+          ]
+        },
+        {
+          "page": 9,
+          "characters": 4742,
+          "images": 2,
+          "flags": [
+            "TABLE_VISUAL_CHECK"
+          ]
+        },
+        {
+          "page": 10,
+          "characters": 8221,
+          "images": 2,
+          "flags": [
+            "TABLE_VISUAL_CHECK"
+          ]
+        },
+        {
+          "page": 11,
+          "characters": 3836,
+          "images": 4,
+          "flags": [
+            "TABLE_VISUAL_CHECK"
+          ]
+        },
+        {
+          "page": 12,
+          "characters": 9879,
+          "images": 3,
+          "flags": [
+            "TABLE_VISUAL_CHECK"
+          ]
+        },
+        {
+          "page": 13,
+          "characters": 11322,
+          "images": 4,
+          "flags": []
+        }
+      ],
+      "metadata": {
+        "/Creator": "LaTeX with hyperref",
+        "/ModDate": "D:20240724184732-04'00'",
+        "/Trapped": "/False",
+        "/PTEX.Fullbanner": "This is pdfTeX, Version 3.141592653-2.6-1.40.24 (TeX Live 2022) kpathsea version 6.3.4",
+        "/Keywords": "",
+        "/Producer": "pdfTeX-1.40.24",
+        "/CreationDate": "D:20240724194248+05'30'",
+        "/Title": "",
+        "/Subject": "",
+        "/Author": ""
+      },
+      "page_count": 13,
+      "status": "EXTRACTED"
+    },
+    {
+      "id": "PAPER_22",
+      "filename": "The_Detection_of_Dysarthria_Severity_Levels_Using_AI_Models_A_Review.pdf",
+      "relative_path": "The_Detection_of_Dysarthria_Severity_Levels_Using_AI_Models_A_Review.pdf",
+      "sha256": "5087d6bf40ef9fab4cca2059d880199aed9c4be34acc3fe35202d76a8d259f65",
+      "pages": [
+        {
+          "page": 1,
+          "characters": 5266,
+          "images": 1,
+          "flags": []
+        },
+        {
+          "page": 2,
+          "characters": 8261,
+          "images": 1,
+          "flags": []
+        },
+        {
+          "page": 3,
+          "characters": 7949,
+          "images": 2,
+          "flags": []
+        },
+        {
+          "page": 4,
+          "characters": 5399,
+          "images": 2,
+          "flags": []
+        },
+        {
+          "page": 5,
+          "characters": 7997,
+          "images": 1,
+          "flags": [
+            "TABLE_VISUAL_CHECK"
+          ]
+        },
+        {
+          "page": 6,
+          "characters": 8583,
+          "images": 1,
+          "flags": [
+            "TABLE_VISUAL_CHECK"
+          ]
+        },
+        {
+          "page": 7,
+          "characters": 1178,
+          "images": 1,
+          "flags": [
+            "TABLE_VISUAL_CHECK"
+          ]
+        },
+        {
+          "page": 8,
+          "characters": 8370,
+          "images": 2,
+          "flags": [
+            "TABLE_VISUAL_CHECK"
+          ]
+        },
+        {
+          "page": 9,
+          "characters": 8160,
+          "images": 2,
+          "flags": []
+        },
+        {
+          "page": 10,
+          "characters": 4868,
+          "images": 1,
+          "flags": [
+            "TABLE_VISUAL_CHECK"
+          ]
+        },
+        {
+          "page": 11,
+          "characters": 8219,
+          "images": 3,
+          "flags": []
+        },
+        {
+          "page": 12,
+          "characters": 9382,
+          "images": 1,
+          "flags": []
+        },
+        {
+          "page": 13,
+          "characters": 13363,
+          "images": 1,
+          "flags": []
+        },
+        {
+          "page": 14,
+          "characters": 13838,
+          "images": 1,
+          "flags": []
+        },
+        {
+          "page": 15,
+          "characters": 12290,
+          "images": 4,
+          "flags": []
+        },
+        {
+          "page": 16,
+          "characters": 5464,
+          "images": 3,
+          "flags": []
+        }
+      ],
+      "metadata": {
+        "/Creator": "LaTeX with hyperref",
+        "/ModDate": "D:20240404202750-04'00'",
+        "/IEEE Article ID": "10480411",
+        "/Trapped": "False",
+        "/CreationDate": "D:20240403163548+05'30'",
+        "/IEEE Issue ID": "10380310",
+        "/Producer": "pdfTeX-1.40.24; modified using iText® Core 7.2.4 (AGPL version) ©2000-2022 iText Group NV",
+        "/Subject": "IEEE Access;2024;12; ;10.1109/ACCESS.2024.3382574",
+        "/PTEX.Fullbanner": "This is pdfTeX, Version 3.141592653-2.6-1.40.24 (TeX Live 2022) kpathsea version 6.3.4",
+        "/IEEE Publication ID": "6287639",
+        "/Title": "The Detection of Dysarthria Severity Levels Using AI Models: A Review"
+      },
+      "page_count": 16,
+      "status": "EXTRACTED"
+    },
+    {
+      "id": "PAPER_23",
+      "filename": "Virtual_Communication_Partner_for_English_Learning_Based_on_Speech_Recognition.pdf",
+      "relative_path": "Virtual_Communication_Partner_for_English_Learning_Based_on_Speech_Recognition.pdf",
+      "sha256": "b98a4f0912bd230d538eda1c33743288230db7d158b03a25087f8d3dd5370aa2",
+      "pages": [
+        {
+          "page": 1,
+          "characters": 6551,
+          "images": 1,
+          "flags": []
+        },
+        {
+          "page": 2,
+          "characters": 8507,
+          "images": 1,
+          "flags": [
+            "TABLE_VISUAL_CHECK"
+          ]
+        },
+        {
+          "page": 3,
+          "characters": 5682,
+          "images": 3,
+          "flags": [
+            "TABLE_VISUAL_CHECK"
+          ]
+        },
+        {
+          "page": 4,
+          "characters": 3870,
+          "images": 0,
+          "flags": []
+        }
+      ],
+      "metadata": {
+        "/Meeting Starting Date": "26 Jan. 2024",
+        "/Creator": "Adobe InDesign 18.1 (Windows)",
+        "/ModDate": "D:20240503172723-04'00'",
+        "/IEEE Article ID": "10510812",
+        "/Trapped": "False",
+        "/CreationDate": "D:20240429142600-04'00'",
+        "/IEEE Issue ID": "10510780",
+        "/Producer": "Adobe PDF Library 17.0; modified using iText® Core 7.2.4 (AGPL version) ©2000-2022 iText Group NV",
+        "/Subject": "2024 IEEE 7th Eurasian Conference on Educational Innovation (ECEI);2024; ; ;10.1109/ECEI60433.2024.10510812",
+        "/IEEE Publication ID": "10510618",
+        "/Title": "Virtual Communication Partner for English Learning Based on Speech Recognition",
+        "/Meeting Ending Date": "28 Jan. 2024"
+      },
+      "page_count": 4,
+      "status": "EXTRACTED"
+    }
+  ]
+}

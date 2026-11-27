@@ -1,0 +1,149 @@
+A. Al-Ali et al.: Detection of Dysarthria Severity Levels Using AI Models: A Review
+[48] K. Lehner and W. Ziegler, ‘‘The impact of lexical and articulatory factors
+in the automatic selection of test materials for a Web-based assessment
+of intelligibility in dysarthria,’’ J. Speech, Lang., Hearing Res., vol. 64,
+no. 6S, pp. 2196–2212, Jun. 2021.
+[49] N. Japkowicz and M. Shah, Evaluating Learning Algorithms: A
+Classification Perspective. Cambridge, U.K.: Cambridge Univ. Press,
+2011.
+[50] D. M. W. Powers, ‘‘Evaluation: From precision, recall and
+F-measure to ROC, informedness, markedness and correlation,’’
+2020, arXiv:2010.16061.
+[51] A. P . Bradley, ‘‘The use of the area under the ROC curve in the evaluation
+of machine learning algorithms,’’ Pattern Recognit., vol. 30, no. 7,
+pp. 1145–1159, Jul. 1997.
+[52] D. Ruppert, ‘‘The elements of statistical learning: Data mining, inference,
+and prediction,’’ J. Amer . Stat. Assoc., vol. 99, no. 466, p. 567, Jun. 2004.
+[53] A. A. Joshy and R. Rajan, ‘‘Automated dysarthria severity classification:
+A study on acoustic features and deep learning techniques,’’ IEEE Trans.
+Neural Syst. Rehabil. Eng., vol. 30, pp. 1147–1157, 2022.
+[54] E. J. Y eo, K. Choi, S. Kim, and M. Chung, ‘‘Automatic severity
+classification of dysarthric speech by using self-supervised model with
+multi-task learning,’’ in Proc. IEEE Int. Conf. Acoust., Speech Signal
+Process. (ICASSP), Jun. 2023, pp. 1–5.
+[55] H. M. Chandrashekar, V . Karjigi, and N. Sreedevi, ‘‘Speech intelligibility
+assessment of dysarthria using Fisher vector encoding,’’ Comput. Speech
+Lang., vol. 77, Jan. 2023, Art. no. 101411.
+[56] E. J. Y eo, S. Kim, and M. Chung, ‘‘Automatic severity classification of
+Korean dysarthric speech using phoneme-level pronunciation features,’’
+in Proc. Interspeech, Aug. 2021, pp. 4838–4842.
+[57] K. L. Kadi, S. A. Selouani, B. Boudraa, and M. Boudraa, ‘‘Automated
+diagnosis and assessment of dysarthric speech using relevant prosodic
+features,’’ in Transactions on Engineering Technologies: Special V olume
+of the World Congress on Engineering. New Y ork, NY , USA: Springer,
+2013, pp. 529–542.
+[58] B. A. Al-Qatab and M. B. Mustafa, ‘‘Classification of dysarthric speech
+according to the severity of impairment: An analysis of acoustic features,’’
+IEEE Access, vol. 9, pp. 18183–18194, 2021.
+[59] C. Bhat, B. V achhani, and S. K. Kopparapu, ‘‘Automatic assessment of
+dysarthria severity level using audio descriptors,’’ inProc. IEEE Int. Conf.
+Acoust., Speech Signal Process. (ICASSP), Mar. 2017, pp. 5070–5074.
+[60] A. Hernandez, E. J. Y eo, S. Kim, and M. Chung, ‘‘Dysarthria
+detection and severity assessment using rhythm-based metrics,’’ in Proc.
+Interspeech, Oct. 2020, pp. 2897–2901.
+[61] A. Kachhi, A. Therattil, A. T. Patil, H. B. Sailor, and H. A. Patil,
+‘‘Teager energy cepstral coefficients for classification of
+dysarthric speech severity-level,’’ in Proc. Asia–Pacific Signal Inf.
+Process. Assoc. Annu. Summit Conf. (APSIPA ASC), Nov. 2022,
+pp. 1462–1468.
+[62] M. S. Paja and T. H. Falk, ‘‘Automated dysarthria severity classification
+for improved objective intelligibility assessment of spastic dysarthric
+speech,’’ in Proc. 13th Annu. Conf. Int. Speech Commun. Assoc.,
+Sep. 2012, pp. 62–65.
+[63] E. J. Y eo, K. Choi, S. Kim, and M. Chung, ‘‘Cross-lingual dysarthria
+severity classification for English, Korean, and Tamil,’’ in Proc. Asia–
+Pacific Signal Inf. Process. Assoc. Annu. Summit Conf. (APSIPA ASC),
+Nov. 2022, pp. 566–574.
+[64] K. Kadi, S. Selouani, B. Boudraa, and M. Boudraa, ‘‘Discriminative
+prosodic features to assess the dysarthria severity levels,’’ in Proc. World
+Congr . Eng., vol. 3, 2013, pp. 2201–2205.
+[65] G. Vyas, M. K. Dutta, J. Prinosil, and P . Harár, ‘‘An automatic diagnosis
+and assessment of dysarthric speech using speech disorder specific
+prosodic features,’’ in Proc. 39th Int. Conf. Telecommun. Signal Process.
+(TSP), Jun. 2016, pp. 515–518.
+[66] M. J. Kim, J. Y oo, and H. Kim, ‘‘Dysarthric speech recognition using
+dysarthria-severity-dependent and speaker-adaptive models,’’ in Proc.
+Interspeech, 2013, pp. 3622–3626.
+[67] M. Purohit, M. Parmar, M. Patel, H. Malaviya, and H. A. Patii, ‘‘Weak
+speech supervision: A case study of dysarthria severity classification,’’
+in Proc. 28th Eur . Signal Process. Conf. (EUSIPCO), Jan. 2021,
+pp. 101–105.
+[68] A. Kachhi, A. Therattil, A. T. Patil, H. B. Sailor, and H. A. Patil,
+‘‘Significance of energy features for severity classification of dysarthria,’’
+in Proc. 24th Int. Conf. Speech Comput. (SPECOM), Gurugram, India.
+New Y ork, NY , USA: Springer, 2022, pp. 325–337.
+[69] V . M. Ramos, A. Lowit, L. V an den Steen, H. A. K. Hernandez-Diaz,
+M. E. H.-D. Huici, M. De Bodt, and G. V an Nuffelen, ‘‘Acoustic identi-
+fication of sentence accent in speakers with dysarthria: Cross-population
+validation and severity related patterns,’’ Brain Sci. , vol. 11, no. 10,
+p. 1344, Oct. 2021.
+[70] K. Gurugubelli and A. K. Vuppala, ‘‘Analytic phase features for dysarthric
+speech detection and intelligibility assessment,’’ Speech Commun.,
+vol. 121, pp. 1–15, Aug. 2020.
+[71] A. A. Joshy and R. Rajan, ‘‘Automated dysarthria severity classification
+using deep learning frameworks,’’ inProc. 28th Eur . Signal Process. Conf.
+(EUSIPCO), Jan. 2021, pp. 116–120.
+[72] N. P . Narendra and P . Alku, ‘‘Automatic intelligibility assessment of
+dysarthric speech using glottal parameters,’’ Speech Commun., vol. 123,
+pp. 1–9, Oct. 2020.
+[73] S. Gillespie, Y .-Y . Logan, E. Moore, J. Laures-Gore, S. Russell, and
+R. Patel, ‘‘Cross-database models for the classification of dysarthria
+presence,’’ in Proc. Interspeech, Aug. 2017, pp. 3127–3131.
+[74] K. L. Kadi, S. A. Selouani, B. Boudraa, and M. Boudraa, ‘‘Fully auto-
+mated speaker identification and intelligibility assessment in dysarthria
+disease using auditory knowledge,’’Biocybernetics Biomed. Eng., vol. 36,
+no. 1, pp. 233–247, 2016.
+[75] H. Dahmani, S. A. Selouani, N. Doghmane, D. O’Shaughnessy,
+N. A. Shaughnessy, and M. Chetouani, ‘‘On the relevance of using rhyth-
+mic metrics and SVM to assess dysarthric severity,’’ Int. J. Biometrics,
+vol. 6, no. 3, pp. 248–271, 2014.
+[76] A. A. Joshy, P . N. Parameswaran, S. R. Nair, and R. Rajan, ‘‘Statistical
+analysis of speech disorder specific features to characterise dysarthria
+severity level,’’ in Proc. IEEE Int. Conf. Acoust., Speech Signal Process.
+(ICASSP), Jun. 2023, pp. 1–5.
+[77] F. Javanmardi, S. Tirronen, M. Kodali, S. R. Kadiri, and P . Alku,
+‘‘Wav2vec-based detection and severity level classification of dysarthria
+from speech,’’ in Proc. IEEE Int. Conf. Acoust., Speech Signal Process.
+(ICASSP), Jun. 2023, pp. 1–5.
+[78] A. DeMino, R. Kubichek, and K. Caves, ‘‘Assessing dysarthria severity
+using global statistics and boosting,’’ in Proc. Conf. Rec. 45th Asilomar
+Conf. Signals, Syst. Comput. (ASILOMAR), Nov. 2011, pp. 1103–1106.
+[79] F. Rudzicz, A. K. Namasivayam, and T. Wolff, ‘‘The TORGO database
+of acoustic and articulatory speech from speakers with dysarthria,’’ Lang.
+Resour . Eval., vol. 46, no. 4, pp. 523–541, Dec. 2012.
+[80] H. Kim, M. Hasegawa-Johnson, A. Perlman, J. Gunderson, T. S. Huang,
+K. Watkin, and S. Frame, ‘‘Dysarthric speech database for universal
+access research,’’ in Proc. 9th Annu. Conf. Int. Speech Commun. Assoc.,
+2008, pp. 1741–1744.
+[81] D.-L. Choi, B.-W. Kim, Y .-W. Kim, Y .-J. Lee, Y . Um, and M. Chung,
+‘‘Dysarthric speech database for development of QoLT software technol-
+ogy,’’ inProc. LREC, 2012, pp. 3378–3381.
+[82] X. Menendez-Pidal, J. B. Polikoff, S. M. Peters, J. E. Leonzio, and
+H. T. Bunnell, ‘‘The Nemours database of dysarthric speech,’’ in Proc.
+4th Int. Conf. Spoken Lang. (ICSLP), vol. 3, Oct. 1996, pp. 1962–1965.
+[83] R. Kent and K. Hustad, ‘‘Speech production: Development,’’ in
+Encyclopedia of Neuroscience. 2009, pp. 255–264.
+[84] K. López-de-Ipiña, J.-B. Alonso, C. Travieso, J. Solé-Casals, H. Egiraun,
+M. Faundez-Zanuy, A. Ezeiza, N. Barroso, M. Ecay-Torres, P . Martinez-
+Lage, and U. Lizardui, ‘‘On the selection of non-invasive methods based
+on speech analysis oriented to automatic Alzheimer disease diagnosis,’’
+Sensors, vol. 13, no. 5, pp. 6730–6745, May 2013.
+[85] S. Luz, ‘‘Longitudinal monitoring and detection of Alzheimer’s type
+dementia from spontaneous speech data,’’ in Proc. IEEE 30th Int. Symp.
+Comput.-Based Med. Syst. (CBMS), Jun. 2017, pp. 45–46.
+[86] G. S. Turner, K. Tjaden, and G. Weismer, ‘‘The influence of speaking
+rate on vowel space and speech intelligibility for individuals with
+amyotrophic lateral sclerosis,’’ J. Speech, Lang., Hearing Res., vol. 38,
+no. 5, pp. 1001–1013, Oct. 1995.
+[87] G. Weismer, J.-Y . Jeng, J. S. Laures, R. D. Kent, and J. F. Kent,
+‘‘Acoustic and intelligibility characteristics of sentence production in
+neurogenic speech disorders,’’ F olia Phoniatrica Logopaedica, vol. 53,
+no. 1, pp. 1–18, 2001.
+[88] S. Modale, G. Sable, and R. Deshmukh, ‘‘A review: Devnagri speech
+to text for Marathwada region,’’ in Proc. Int. Conf. Wireless Commun.
+(ICWiCOM). New Y ork, NY , USA: Springer, 2019, pp. 525–532.
+[89] A. Kachhi, A. Therattil, P . Gupta, and H. A. Patil, ‘‘Continuous
+wavelet transform for severity-level classification of dysarthria,’’ inProc.
+(SPECOM), Gurugram, India. New Y ork, NY , USA: Springer, 2022,
+pp. 312–324.
+48236 VOLUME 12, 2024

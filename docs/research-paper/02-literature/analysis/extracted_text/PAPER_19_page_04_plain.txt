@@ -1,0 +1,153 @@
+609huang ET aL.: SpEEchMirror: a MuLTiModaL  ViSuaL  anaLyTicS SySTEM  for pErSonaLizEd...
+T able 1: Presentation techniques, multimodal features and corresponding
+factors considered in SpeechMirror. The significance of factors with *
+indicates a significant correlation with speech effectiveness ( p < 0.05).
+Presentation Technique Feature Factor Significance
+Facial Expression
+Type Diversity p = 0.002∗
+V alence V olatility p = 0.571 Average p = 0.005∗
+Arousal V olatility p = 0.761 Average p = 0.000∗
+Eye Contact Gaze Direction V olatility p = 0.002∗ Dispersion p = 0.067
+Watching Camera Ratio p = 0.265
+Use of Stage
+Distance from Camera V olatility p = 0.908 Dispersion p = 0.185
+Position in Frame V olatility p = 0.026∗ Dispersion p = 0.141
+Body Gesture Gesture Energy V olatility p = 0.860 Average p = 0.426
+Gesture Diversity Diversity p = 0.266
+V oice
+V olume V olatility p = 0.000∗ Average p = 0.413
+Pitch V olatility p = 0.438 Average p = 0.988
+Pace
+Speaking Rate V olatility p = 0.617 Average p = 0.198
+Pauses V olatility p = 0.157 Average p = 0.533
+Content Script - -
+tion at hand, visualization methods that provide relevant summaries of
+the techniques are crucial. The data of the techniques are time series, so
+it is hard for users to grab key information within the data. Data aggre-
+gation and abstraction are thus necessary. Relevancy for the summaries
+both depends on the significance of the factor and the different use of
+the technique in terms of speeches in the collection. Less significant
+information is deemphasized or hidden from view. The summaries aim
+to enhance browsing of speeches, provide key information about the
+user’s speech, and assist comparison of different speeches.
+3.3 Scope of Presentation Techniques
+There are many techniques that go into successful public speaking.
+Schneider et al. [50] provide an extensive list collected from public
+speaking experts about non-verbal communication practices.
+For online speaking there are additional techniques to consider, due
+to the limited camera view, single viewing angle of the audience, etc.
+Several techniques critical to effective online speaking have yet to be
+intentionally visualized for further analysis. Through existing literature
+and domain interviews, we attempt to build a more comprehensive list
+of techniques (DC1). We balanced the technical feasibility and the
+domain significance in our list.
+Eye contact is a technique we found important enough to focus
+on. DE2 claimed that in online contests “ connection to the audience
+with a camera is critical. The key is to be a natural speaker in front
+of the camera.” DE1 and DA1 also found its importance, with DA1
+claiming they “don’t know where to look at.”. Literature on online
+public speaking also emphasized the importance of eye contact. In
+the book Presenting Virtually [48], Patti Sanchez claimed “eye contact
+is essential to make your message feel direct and personal”, however,
+“looking directly into the camera can be a challenge for presenters who
+are accustomed to speaking in person”. Data from online speeches
+provides the ability to assess the effective use of eye gaze, since there
+is a universal viewing angle of the speech by all online members.
+Body gesture and use of stage are important for online speeches.
+In open discussion, four of the six interviewees thought the impact
+of the screen in online interactions for body language was especially
+important. However, some of them also mentioned the difficulty of
+keeping various motions within the limited space of screen. This also
+reflects the importance of the proper use of “stage” in the camera. DE2
+questioned: “You are the director with a fixed camera. Do you need
+to show your full body above your waist?” Online speaking enables
+accurate calculation of stage and gesture occlusion by providing a
+consistent camera angle, unlike offline speech where the audience’s
+viewing angles vary.
+Texual
+Data Collection Module
+Feature Extraction Module
+Factor Analysis Module
+Recommendation Module
+Visual Interface
+Facial Expression
+Visual Vocal
+Eye Contact
+Use of Stage
+Body Gesture
+PaceVoice
+Script
+Video Metadata Contest Info
+Average Volatility
+Diversity
+Ratio
+Diversion
+Script
+Factor Sentence
+Speecty1 7
+Recommendation Mode Granularity Level
+Factoty170
+Panel
+A
+Mirroty170
+Panel
+DSpeaty1dMer Panel
+B
+Time Slice Panel
+C
+Factoty170
+Effectivenesty1RR
+Analysis
+Fig. 2: System architecture of SpeechMirror.
+Emotion plays an important role in public speaking. In our interview
+survey, emotion related factors ranked high in the list while emotional
+diversity was ranked the most important factor by interviewees. Emo-
+tion can be explicitly expressed by the speakers’ facial expression,
+voice and text content. In our review of several methods of extracting
+vocal and textual emotion, we found them less accurate than the facial
+expression results, even with the state-of-the-art models. Therefore,
+this work mainly focuses on facial expressions.
+V ocal characteristicsinclude voice volume, pitch, speaking rate,
+and pauses. Proper speaking rate and pauses are difficult because there
+is no feedback from the audience in the online contest. DA1 stated
+“Faces of the audience are not shown, and no audio reply is allowed. You
+don’t know if the audience gets your points or joke, and can’t change
+without feedback.” While volume and pitch were not mentioned by
+the interviewees, they are commonly considered important in public
+speaking literature. Online speakers are required to have good volume
+management skills to control their speaking volume.
+4S YSTEM AND DATA
+4.1 System Overview
+We design and implement a visual analytic system, SpeechMirror, to
+fulfill the analytical goal and the design considerations. Our system
+integrates raw video data, extracted multimodal feature data, speech
+factors and corresponding effectiveness data to provide a complete data
+processing and analyzing workflow. All data except the raw video is
+stored in MongoDB for fast access.
+As illustrated in Figure 2, our system consists of five major modules.
+The Data Collection Module contains the speech videos and informa-
+tion we collected for analysis. The newly input video will also be
+stored in the module. The Feature Extraction Module extracts features
+from the input video, including visual, vocal and textual modalities.
+The Factor Analysis Module determines speech factors based on the
+extracted features and further estimates the effectiveness of factors. The
+Recommendation Module searches for the most similar and different
+speeches from the video collection. The Visual Interface provides visu-
+alizations of data and interactions to support analysis. The interface is
+designed and implemented in a browser-server architecture, utilizing
+d3.js [8] for creating visualizations in the front-end interface , and Flask
+framework [41] for providing web services on the back-end.
+4.2 Data Collection Module
+We manually collected a collection of speech videos in the World
+Championship of Public Speaking (WCPS) contest from public online
+platforms like Y ouTube.The entire online speech video collection in
+our system contains 102 videos in total. Each speech is about 7 minutes
+long and of good visual-audio quality. We recorded the metadata
+(including the start and end of each speech in the video), and contest
+information (including region, year, level, and rank). Whether the video
+is delivered online or offline was also labeled.
+4.3 Feature Extraction Module
+To assist users with quantitative analysis of presentation techniques,
+the feature extraction module takes video as input and automatically
+extracts and processes features for further analysis. The module extracts
+Authorized licensed use limited to: COLLEGE OF ENGINEERING - Pune. Downloaded on March 15,2026 at 11:44:16 UTC from IEEE Xplore.  Restrictions apply. 

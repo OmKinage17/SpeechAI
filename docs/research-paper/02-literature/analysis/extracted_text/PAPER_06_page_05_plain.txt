@@ -1,0 +1,73 @@
+Fig. 4. Confusion matrix for CNN model on test data.
+Fig. 5. Training and validation accuracy/loss for CNN and CNN-BiLstm.
+models. The CNN-BiLSTM model converged steadily, with
+both training and validation accuracy improving over time.
+The validation accuracy closely followed the training curve,
+which indicates good generalization and little overfitting. The
+loss curves supported this, showing a consistent decline in
+both training and validation losses throughout the epochs. In
+contrast, the CNN-only model started to overfit around the
+30th epoch. This is evident from the increasing gap between
+training and validation loss. While training accuracy continued
+to rise, validation accuracy plateaued and even dipped slightly,
+suggesting that the model was memorizing the training data
+instead of learning useful features. This pattern highlights the
+advantage of using temporal sequence learning with BiLSTM
+layers. By capturing the dynamic nature of speech, the CNN-
+BiLSTM architecture is better suited for accurately detecting
+disfluencies across different speech patterns and conditions.
+C. Result Discussion and Feedback Validation
+The results clearly demonstrate that the proposed
+CNN–BiLSTM model performs significantly better than
+the baseline CNN, BiLSTM, and SVM models, achieving
+an overall accuracy of 89.2%. The CNN layers effectively
+capture short-term acoustic variations such as pitch peaks,
+pauses, and sudden energy changes, while BiLSTM layers
+model the temporal flow of speech, allowing the system to
+distinguish between similar-sounding but temporally different
+disfluencies such as repetitions and prolongations.The
+confusion matrices further confirm that ClearFlow maintains
+balanced accuracy, with fewer misclassifications compared
+to single-model approaches. The steady convergence of both
+training and validation curves indicates that the model doesn’t
+overfit, which validates the effectiveness of the applied data
+augmentation and training strategies.Therefore it provides
+a reliable and efficient foundation for real-time stuttering
+detection in assistive speech technologies.
+To evaluate the practical performance of ClearFlow’s real-
+time feedback system, preliminary DAF and AAF modules
+was conducted using pre-recorded disfluent speech samples
+from the UCLASS dataset. In this setup, a delay of 200 ms was
+applied for DAF, and a pitch alteration of ± 10% was used for
+AAF both parameters are widely recognized in clinical speech
+therapy for improving fluency. The feedback response latency
+averaged 85 ms, ensuring that corrective cues were delivered
+almost instantaneously after stuttering events were detected.
+Informal testing with a small group of participants suggested
+noticeable improvement in speech rhythm and reduced fre-
+quency of repetitions when the feedback mechanisms were
+active. Although this small study was limited in scope, the
+results indicate that the integrated feedback module operates
+effectively and is suitable for real-time use.
+D. Future Integration Plan
+To improve the robustness and predictive accuracy, future
+work will explore a hybrid ensemble strategy. This will
+combine the fast convergence and localized feature extraction
+of CNNs with the sequence modeling abilities of BiLSTMs
+and other advanced architectures, the system could better
+adapt to different speaking styles, disfluency patterns, and
+acoustic conditions. Techniques like weighted majority voting
+or stacked generalization may help the model make more re-
+liable predictions, especially in edge cases or noisy situations.
+Optimization-based speech enhancement methods, such as
+those by Mishra et al. [15], have demonstrated that parameter
+tuning can further improve the fluency correction performance
+of speech recognition systems.This ensemble approach also
+enables more reliable real-time deployment on mobile and
+embedded devices, making the technology easier to access in
+resource-limited or remote areas. These improvements would
+support ClearFlow’s long-term goal of providing effective,
+portable, and user-friendly speech fluency support for people
+who stutter.
+267
+Authorized licensed use limited to: Govt College of Engineering Karad. Downloaded on March 16,2026 at 11:24:35 UTC from IEEE Xplore.  Restrictions apply. 

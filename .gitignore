@@ -38,3 +38,8 @@ checkpoints/
 *.flac
 *.zip
 *.tar.gz
+
+# Local documentation build environments and downloaded research papers
+/docs/SpeechAI_Black_Book/.build/
+/docs/research-paper/02-literature/analysis/_tools/
+/docs/research-paper/02-literature/pdfs/

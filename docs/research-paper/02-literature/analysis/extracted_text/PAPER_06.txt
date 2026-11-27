@@ -1,0 +1,411 @@
+===== PDF PAGE 1 =====
+ClearFlow: Deep Learning-Based Fluency Enhancer
+                                                for Stuttered Speech
+
+                        Suketha                                           Vrinda U N                                          Thejaswini K
+       Sahyadri College of Engineering &                    Sahyadri College of Engineering &                    Sahyadri College of Engineering &
+          Management, Mangaluru, and                           Management, Mangaluru, and                           Management, Mangaluru, and
+             Affiliated to Visvesvaraya                           Affiliated to Visvesvaraya                           Affiliated to Visvesvaraya
+       Technological University, Belagavi,                  Technological University, Belagavi,                  Technological University, Belagavi,
+                   Karnataka, India                                     Karnataka, India                                     Karnataka, India
+            suketha.bcroad@gmail.com                                 vrindaun@gmail.com                          thejaswinikondankeeri@gmail.com
+
+                                       Brundha Hegde                                                  Khushi Rai
+                           Sahyadri College of Engineering &                           Sahyadri College of Engineering &
+                              Management, Mangaluru, and                                  Management, Mangaluru, and
+                                  Affiliated to Visvesvaraya                                 Affiliated to Visvesvaraya
+                           Technological University, Belagavi,                         Technological University, Belagavi,
+                                        Karnataka, India                                           Karnataka, India
+                                 hegdebrundha@gmail.com                                    khushisumi2004@gmail.com
+
+
+
+
+   Abstract—Stuttering,  a  common  speech  disorder,  disrupts  the             interruptions  can  make  communication  difficult  and  lead  to
+smooth flow of communication, often undermining an individual’s                  frustration,embarrassment, and social withdrawal [1].
+self-confidence and social engagement. While conventional speech                    Beyond  just  affecting  speech,  stuttering  often  has  a  sig-
+therapy  methods  provide  effective  intervention,  they  frequently            nificant  emotional  and  psychological  impact  on  individuals.
+fall  short  in  terms  of  accessibility,  affordability,  and  the  ability
+to offer immediate corrective feedback. In this work, we present                 Many   people   who   stutter   experience   low   self-confidence,
+ClearFlow,  a  deep  learning-driven  fluency  enhancement  system               anxiety,  and  avoid  situations  where  they  need  to  speak.  This
+capable  of  detecting  and  addressing  stuttering  patterns  such              can  affect  their  personal  lives,  academic  performance,  career
+as  repetitions,  prolongations,  and  speech  blocks  in  real-time             opportunities,and overall quality of life. Addressing stuttering
+scenarios.  The  system  employs  a  hybrid  architecture  combining             is  not  only  about  improving  how  a  person  speaks  but  also
+Convolutional  Neural  Networks  (CNN)  for  acoustic  feature  ex-
+traction and Bi-directional Long Short-Term Memory (BiLSTM)                      about helping them regain confidence and participate fully in
+networks for modeling temporal speech sequences. Furthermore,                    society [2].
+ClearFlow  incorporates  Delayed  Auditory  Feedback  (DAF)  and                    Speech  therapy  has  been  the  most  common  method  used
+Altered  Auditory  Feedback  (AAF)  mechanisms  to  deliver  real-               to  manage  stuttering.  Therapists  work  with  individuals  to
+time,  context-sensitive  corrections  through  auditory  and  visual
+prompts.  Experimental  validation  on  benchmark  datasets  like                practice  speaking  techniques,  improve  breathing  control,  and
+UCLASS  and  FluencyBank  demonstrates  an  overall  detection                   reduce disfluencies over time. While effective for some, these
+accuracy of 89.2, maintaining reliable performance even in noisy                 therapies have certain limitations. Regular sessions are costly
+environments. ClearFlow offers a portable and scalable solution,                 and require consistent attendance, which is not always possible
+making  fluency  enhancement  tools  more  inclusive  and  widely                for individuals in remote or underprivileged areas. Moreover,
+accessible.
+                                                                                 therapy  often  lacks  real-time  feedback,  meaning  individuals
+   Keywords—Stuttering,  Speech  Fluency,  Deep  Learning,  Real-                do  not  receive  corrective  cues  while  speaking  in  everyday
+Time Feedback, CNN-BiLSTM, Assistive Technology.                                 situations [3].
+                          I.  INTRODUCTION                                          With  advancements  in  technology,  there  is  now  a  grow-
+   Speech  is  a  primary  way  humans  communicate  thoughts,                   ing  possibility  to  assist  people  who  stutter  using  intelligent
+feelings,  and  ideas.  For  most  people,  speaking  fluently  is  a            systems.  [8]  [34],  [36],  [38]  Artificial  Intelligence  (AI)  and
+natural  process.  However,  for  individuals  who  stutter,  pro-               deep learning have shown great promise in analyzing speech
+ducing   smooth   and   uninterrupted   speech   can   be   a   daily            patterns, detecting irregularities, and offering instant feedback.
+struggle.Stuttering  is  a  speech  disorder  that  causes  disrup-              These technologies can support individuals in real-time, even
+tions  such  as  repeating  sounds  or  words,  stretching  sounds               outside clinical settings, making therapy more accessible and
+for  too  long,or  suddenly  blocking  speech  altogether.  These                practical [4],
+                                                                                    In this paper, we introduce ClearFlow, a deep learningbased
+  979-8-3315-7364-5/25/$31.00 ©2025 IEEE                                         fluency  enhancer  designed  to  detect  and  correct  stuttering
+
+
+
+
+
+
+   Authorized licensed use limited to: Govt College of Engineering Karad. Downloaded on March 16,2026 at 11:24:35 UTC from IEEE Xplore.  Restrictions apply.
+
+===== PDF PAGE 2 =====
+patterns  as  they  happen.  ClearFlow  uses  a  combination  of                   Parent–Child  Interaction(PCI)  approach,  involving  parents  in
+Convolutional  Neural  Networks  (CNN)  to  extract  important                     early treatment to create a more supportive environment. These
+features  from  speech  and  Bi-directional  Long  Short-Term                      studies  laid  the  groundwork  for  treating  stuttering  as  both  a
+Memory  (BiLSTM)  networks  to  understand  how  speech  pat-                      speech and psychological condition.
+terns  change  over  time.  [28],  [33]  This  combination  allows                 2. Deep Learning Models for Disfluency Detection
+the system to accurately identify disfluencies like repetitions,
+prolongations,and blocks during real conversations [5].                               Deep  learning  has  brought  a  new  level  of  efficiency  and
+   One  of  ClearFlow’s  key  features  is  its  real-time  feedback               accuracy to the detection of stuttering patterns. [10], [11], [13],
+system. Unlike traditional therapy that provides feedback after                    [18],  [24]  Abubakar  et  al.  [1]  introduced  StutterNet,  which
+a session, ClearFlow gives immediate auditory and visual cues                      uses  a  combination  of  convolutional  and  recurrent  networks
+when  a  stuttering  event  is  detected.  [35]  It  uses  Delayed                 to  identify  speech  disfluencies  from  audio  features.  While
+Auditory  Feedback  (DAF)  and  Altered  Auditory  Feedback                        the  approach  is  effective,  its  performance  depends  heavily
+(AAF)  techniques,  which  are  proven  methods  to  help  reduce                  on  the  quality  and  balance  of  the  dataset  used.  [30],  [37]
+stuttering. [9]These cues guide the user to adjust their speech                    Kourkounakis et al. [2] proposed FluentNet, which combines
+fluency on the spot, making the learning process more effective                    deep learning layers with attention mechanisms to better focus
+and interactive.                                                                   on  the  important  parts  of  speech.  This  helped  improve  the
+   ClearFlow is designed to be lightweight and portable. It can                    system’s ability to detect different types of stuttering in natural
+run  on  smartphones  and  making  it  accessible  to  individuals                 conversations.More recently, Liu et al. [17] used wav2vec2.0
+who  may  not  have  access  to  traditional  therapy.  Whether                    and transformers to capture deeper context from speech. Their
+at  home,  school,  or  work,  users  can  carry  ClearFlow  with                  model  can  handle  variations  in  language  and  speech  length,
+them  and  benefit  from  real-time  fluency  support  wherever                    making it more adaptable to real-world situations.
+they  are.  This  portability  ensures  that  fluency  enhancement                 3. Multimodal and Context-Aware Modeling
+is not limited to clinical settings but is available during daily
+conversations.                                                                        Contextual and multimodal modeling has become essential
+   In addition to helping correct speech in real time, ClearFlow                   in  differentiating  between  fluent  and  disfluent  speech.  Mo-
+also  keeps  track  of  a  user’s  progress.  It  records  information             hapatra  et  al.  [26]  introduced  DisfluencyNet,  which  utilized
+about how often stuttering events occur and provides detailed                      contextual embeddings and improved data labeling techniques
+reports that can be shared with speech therapists. As technol-                     for  better  detection.  Wagner  et  al.  [29]  combined  acoustic
+ogy  keeps  evolving,  ClearFlow  has  the  potential  to  become                  features with large language models (LLMs) trained on ASR
+even better. Future versions of the system could include user-                     hypotheses  for  multi-label  classification  of  disfluencies  in
+specific  customization,  learning  to  adapt  to  person’s  unique                English and German.Romana et al. [27] focused on acoustic-
+speaking  style.  Support  for  multiple  languages  and  more                     only models and demonstrated that such systems could outper-
+advanced  feedback  features  could  also  be  added.ClearFlow                     form text-dependent ones in noisy environments, making them
+represents  a  big  step  towards  making  speech  therapy  tools                  viable  for  real-world  applications  where  accurate  transcripts
+more  accessible,practical,  and  empowering  for  people  who                     are not always available. [23], [31]
+stutter, helping them gain confidence and communicate more                         4. Feedback Systems for Stuttering Correction
+freely [6].
+                      II.  LITERATURE REVIEW                                          Arjun K. N. et al. [14] proposed a signal processing–based
+                                                                                   system  that  not  only  detects  but  also  corrects  disfluencies
+   Recently, researchers have shown increasing interest in ap-                     The system uses MFCC and LPC features along with energy-
+plying artificial intelligence (AI) and deep learning to support                   based  thresholding  to  achieve  high  accuracy  with  minimal
+speech therapy. One of the key focus areas has been stuttering,                    delay,  making  it  suitable  for  time-sensitive  applications.  Sut-
+a disorder that causes unintentional disruptions in speech like                    tarwala  et  al.  [4]  developed  an  IoT-enabled  wearable  device
+repeating words, stretching out sounds, or sudden pauses. This                     that  integrates  sensors  and  machine  learning  models  (SVM
+section  reviews  important  studies  that  have  worked  on  using                and  CNN)  to  detect  stuttering  patterns  and  deliver  real-time
+deep learning models to analyze speech and provide corrective                      auditory feedback.
+feedback, with the aim of improving fluency in real time.                          5. Limitations in Existing Studies
+
+1.Early Clinical and Behavioral Research                                              Several  systems  have  been  developed  to  detect  stuttering,
+   Early  research  focused  on  how  stuttering  affects  not  just               but many still face real-world limitations. Models that perform
+speech   but   also   emotional   well-being.   Vanryckeghem   et                  well  in  controlled  environments  often  struggle  with  back-
+al.  [22]  observed  that  children  who  stutter  tend  to  develop               ground noise, varied accents, or spontaneous speech. A com-
+negative self-perceptions. Menzies et al. [21] highlighted that                    mon challenge is the lack of standardized, balanced datasets,
+many  adults  who  stutter  also  experience  social  anxiety,  rec-               which makes it harder to detect less frequent stuttering patterns
+ommending Cognitive behav ior therapy (CBT) as a support-                          like blocks or silent pauses. Most tools focus only on detection
+ive  therapy.  Kelman  and  Nicholas  [20]introduced  the  Palin                   and  don’t  provide  real-time  feedback.  [12],  [16],  [19],  [25],
+
+
+
+
+
+
+   Authorized licensed use limited to: Govt College of Engineering Karad. Downloaded on March 16,2026 at 11:24:35 UTC from IEEE Xplore.  Restrictions apply.
+
+===== PDF PAGE 3 =====
+[32]  Even  when  feedback  is  offered,  these  systems  typically                The system in Fig.2 starts with the user’s speech input, which
+rely  on  high-end  devices  or  strong  internet  connections,  lim-              is  first  cleaned  using  noise  removal  techniques.  Then,  key
+iting their use on mobile or low-resource platforms. [7]                           speech features like MFCCs, pitch, and energy are extracted.
+                                                                                   These  features  are  processed  and  analyzed  by  a  trained  ma-
+6. Summary and Research Gap                                                        chine  learning  model  to  identify  stuttering  events  such  as
+   Although   deep   learning-based   stuttering   detection   has                 repetitions  or  blocks.  Once  detected,  the  system  generates
+shown  promising  results,  most  existing  systems  fall  short                   corrective  feedback  both  auditory  and  visual  and  provides  it
+in  terms  of  real-time  performance,  contextual  accuracy,  and                 to the user in real time to support smoother speech.
+mobile readiness. This study addresses these gaps by:                              B.  Dataset
+   1)  Utilizing balanced and labeled datasets for robust model                        For   this   purpose,   well-known   public   datasets   such   as
+       training.                                                                   UCLASS  and  FluencyBank  were  used.  These  datasets  pro-
+   2)  Implementing  and  evaluating  both  CNN  and  BiLSTM                       vided a wide variety of speech recordings, including different
+       architectures for disfluency classification.                                types  of  stuttering  events  like  repetitions,  prolongations,  and
+   3)  Integrating real-time feedback mechanisms such as DAF                       blocks. The diversity of speakers in terms of age, gender, and
+       and AAF.                                                                    accents  ensured  that  the  system  would  be  able  to  generalize
+   4)  Optimizing  the  system  for  deployment  on  smartphones                   well  to  real-world  scenarios.  Having  annotated  data  where
+       to enhance accessibility.                                                   stuttering moments were clearly marked helped in training the
+                       III.  METHODOLOGY                                           model effectively is shown in Table I.
+
+A.  Architecture Diagram                                                                                               TABLE I
+                                                                                                          SUMMARY  OF SPEECH DATASET
+
+                                                                                            Dataset Name       Stuttering Type      Number of Samples
+                                                                                               UCLASS             Repetitions                120
+                                                                                               UCLASS            Prolongations                90
+                                                                                             FluencyBank          Repetitions                300
+                                                                                             FluencyBank         Prolongations               200
+                                                                                             FluencyBank            Blocks                   150
+                                                                                                 Total                 –                860 Samples
+
+
+                                                                                   C.  Audio Preprocessing and Feature Extraction
+          Fig. 1.   Data Flow Diagram for the ClearFlow System.                        •  Noise Reduction: Remove unwanted background sounds
+                                                                                          to ensure clarity of speech signals.
+The  proposed  system  in  Fig.1  begins  with  audio  input,  from                    •  Feature     Computation     (MFCCs):     Extract     Mel-
+which  MFCC  features  are  extracted  to  form  a  structured                            Frequency   Cepstral   Coefficients   to   capture   essential
+dataset.This dataset is then split into training and testing data.                        frequency characteristics.
+Various  deep  learning  models  like  SVM,RFC,  LSTM,  and                            •  Additional  Features  (Pitch  &  Energy):  Extract  pitch
+CNN are trained using the training data. The trained model is                             variation  and  energy  levels  to  provide  dynamic  speech
+tested  on  unseen  data  to  evaluate  its  performance.  The  cycle                     patterns.
+of  fine-tuning  and  model  refining  continues  until  optimized                     Noise is eliminated to ensure only relevant speech informa-
+models  are  achieved,  which  are  then  used  for  prediction  and               tion  is  retained.  The  cleaned  audio  is  then  transformed  into
+evaluation of stuttering events.                                                   numerical features, primarily through Mel-Frequency Cepstral
+                                                                                   Coefficients (MFCCs), which effectively  capture the key fre-
+                                                                                   quency components of speech.
+
+                                                                                   D.  Model Architecture Design (CNN-BiLSTM)
+
+                                                                                       •  CNN Layers for Feature Extraction: Capture localized
+                                                                                          patterns  in  spectrograms,  such  as  frequency  peaks  indi-
+                                                                                          cating disfluencies.
+                                                                                       •  BiLSTM Layers for Sequence Learning: Analyze tem-
+                                                                                          poral dependencies and context in speech sequences.
+                                                                                       •  End-to-End Hybrid Architecture: Enable the system to
+                                                                                          learn  spatial  and  sequential  speech  features  for  accurate
+                                                                                          detection.
+Fig.  2.    Architecture  Diagram  of  Speech  Stutter  Detection  and  handling       The  CNN–BiLSTM  model  consists  of  three  convolutional
+fluency                                                                            layers  with  filter  sizes  of  64,  128,  and  256,  each  followed
+
+
+
+
+
+
+
+   Authorized licensed use limited to: Govt College of Engineering Karad. Downloaded on March 16,2026 at 11:24:35 UTC from IEEE Xplore.  Restrictions apply.
+
+===== PDF PAGE 4 =====
+by   a   ReLU   activation   and   max-pooling   operation.   These               of  10  times  when  making  decisions  about  whether  a  person
+layers  extract  spatial  and  frequency-related  features  from  the             stuttered or not. To offer a more comprehensive assessment of
+MFCC input. The output feature maps are then flattened and                        the performance of our system, we computed precision, recall,
+passed  into  a  Bi-LSTM  layer  with  128  hidden  units  in  each               and F1-score values for the CNN-BiLSTM model in Table II.
+direction  to  capture  temporal  dependencies  in  both  forward                 These  values  allow  us  to  determine  the  accuracy  with  which
+and  backward  contexts.The  final  dense  layer  with  a  softmax                the  model  identifies  stuttering  events  and  how  well  it  does
+activation outputs class probabilities corresponding to the stut-                 not  commit  false  alarms.  In  all  three  values,  the  ClearFlow
+tering types like repetition, prolongation, and block. Dropout                    model  indicated  robust  and  stable  performance,  affirming  its
+layers  with  a  rate  of  0.3  are  used  to  prevent  overfitting,  and         capability to differentiate between fluent and disfluent speech
+batch normalization is applied after each convolutional block                     patterns effectively.
+to stabilize training.
+E.  Training Strategy                                                                                               TABLE II
+   Once  the  model  architecture  was  finalized,  the  training                   COMPARISON  OF CLASSIFICATION METRICS BETWEEN CNN, BILSTM
+phase  involved  feeding  the  CNN-BiLSTM  model  with  an-                                   AND OTHER MODELS FOR STUTTERING DETECTION
+notated  examples  of  fluent  and  stuttered  speech.  Data  aug-                      Model              Accuracy      Precision     Recall    F1-Score
+mentation  techniques  such  as  modifying  pitch  and  stretching                      CNN-BiLSTM           89.2%         88.5%       87.9%       88.2%
+time  sequences  were  applied  to  improve  model  generaliza-                         CNN                  84.3%         83.2%       82.7%       82.9%
+                                                                                        LSTM                 80.5%         78.9%       77.4%       78.1%
+tion. After training, the model’s accuracy and reliability were                         SVM                  95.4%         95.2%       94.1%       94.6%
+assessed  using  a  separate  test  set.  Performance  metrics  like
+Accuracy,  Precision,  Recall,  and  F1-Score  were  used  for                    B.  Model Behavior Analysis
+evaluation. ClearFlow achieved an overall detection accuracy                         Confusion  Matrix  Analysis:  The  confusion  matrices  in
+of 89.2%.The model was trained for 50 epochs using the Adam                       Fig.3  and  Fig.4  show  the  classification  results  of  the  CNN-
+optimizer with a learning rate of 0.001 and categorical cross-                    BiLSTM  and  CNN-only  models,  respectively,  in  identifying
+entropy  as  the  loss  function.  The  dataset  was  divided  into               the  three  major  types  of  stuttering:  Repetition,  Prolongation,
+70%  training,  20%  validation,  and  10%  testing  splits.  Early               and  Block.  The  CNN-BiLSTM  model  (Fig.3)  shows  a  better
+stopping was implemented to prevent overfitting by monitoring                     balanced  and  correct  classification  across  all  classes,  with
+validation loss. Data augmentation techniques, including pitch                    significantly  fewer  misclassifications.  Its  capacity  to  identify
+shifting,  time-stretching,  and  noise  injection,  were  applied                both local acoustic patterns and temporal dependency enables
+to improve model generalization,robustness against real-world                     it to distinguish disfluency types that tend to appear similarly
+variations.                                                                       in speech. The CNN-only model (Fig.4) however, reveals more
+F.  Evaluation and Deployment                                                     confusion between Prolongation and Block, possibly because
+   •  Feedback Mechanisms (DAF & AAF): Provide auditory                           they share similar overlapping acoustic features like prolonged
+      corrections via Delayed and Altered Auditory Feedback.                      phoneme durations or short pauses. This contrast is indicative
+   •  Visual   Feedback   Interface:  Display  real-time  visual                  of the better ability of the hybrid CNN-BiLSTM model to deal
+      prompts to assist users during speech.                                      with the subtle and sequential nature of Disfluent speech.
+
+   •  Portable Deployment: Optimize system to run on mobile
+      devices and embedded platforms like Raspberry Pi.
+   When a stuttering event is detected, ClearFlow activates the
+real-time correction module that is DAF and AAF techniques.
+In  the  DAF  mechanism,  the  user’s  speech  is  played  back  to
+them with a short delay of 200 ms, which encourages slower
+,  controlled  speech  production.  The  AAF  module  simultane-
+ously alters the pitch of the feedback by ±10%, helping users
+monitor their speech rhythm and articulation more consciously.
+The corrections are delivered through headphones or speakers
+with minimal latency (under 100 ms), ensuring that feedback
+aligns closely with live speech.
+                  IV.  RESULTS AND DISCUSSION
+A.  Performance Comparison
+   The combination of CNN (which captures subtle details in                             Fig. 3.   Confusion matrix for CNN BiLSTM model on test data.
+speech signals) and BiLSTM (which monitors the way speech
+evolves  over  time)  worked  well.  The  model  attained  a  total                  Training Dynamics: Fig.5 shows the training and validation
+accuracy  of  89.2  percent  that  is,  it  was  correct  almost  9  out          accuracy and loss curves for the CNN-BiLSTM and CNN-only
+
+
+
+
+
+
+   Authorized licensed use limited to: Govt College of Engineering Karad. Downloaded on March 16,2026 at 11:24:35 UTC from IEEE Xplore.  Restrictions apply.
+
+===== PDF PAGE 5 =====
+                                                                                   C.  Result Discussion and Feedback Validation
+
+                                                                                      The    results    clearly    demonstrate    that    the    proposed
+                                                                                   CNN–BiLSTM   model   performs   significantly   better   than
+                                                                                   the  baseline  CNN,  BiLSTM,  and  SVM  models,  achieving
+                                                                                   an  overall  accuracy  of  89.2%.  The  CNN  layers  effectively
+                                                                                   capture  short-term  acoustic  variations  such  as  pitch  peaks,
+                                                                                   pauses,  and  sudden  energy  changes,  while  BiLSTM  layers
+                                                                                   model  the  temporal  flow  of  speech,  allowing  the  system  to
+                                                                                   distinguish between similar-sounding but temporally different
+                                                                                   disfluencies    such    as    repetitions    and    prolongations.The
+                                                                                   confusion  matrices  further  confirm  that  ClearFlow  maintains
+                                                                                   balanced  accuracy,  with  fewer  misclassifications  compared
+                                                                                   to  single-model  approaches.  The  steady  convergence  of  both
+                                                                                   training and validation curves indicates that the model doesn’t
+           Fig. 4.   Confusion matrix for CNN model on test data.                  overfit,  which  validates  the  effectiveness  of  the  applied  data
+                                                                                   augmentation   and   training   strategies.Therefore   it   provides
+                                                                                   a  reliable  and  efficient  foundation  for  real-time  stuttering
+                                                                                   detection in assistive speech technologies.
+                                                                                      To  evaluate  the  practical  performance  of  ClearFlow’s  real-
+                                                                                   time  feedback  system,  preliminary  DAF  and  AAF  modules
+                                                                                   was  conducted  using  pre-recorded  disfluent  speech  samples
+                                                                                   from the UCLASS dataset. In this setup, a delay of 200 ms was
+                                                                                   applied for DAF, and a pitch alteration of ±10% was used for
+                                                                                   AAF both parameters are widely recognized in clinical speech
+                                                                                   therapy for improving fluency. The feedback response latency
+                                                                                   averaged 85 ms, ensuring that corrective cues were delivered
+                                                                                   almost  instantaneously  after  stuttering  events  were  detected.
+                                                                                   Informal testing with a small group of participants suggested
+                                                                                   noticeable  improvement  in  speech  rhythm  and  reduced  fre-
+                                                                                   quency  of  repetitions  when  the  feedback  mechanisms  were
+                                                                                   active.  Although  this  small  study  was  limited  in  scope,  the
+                                                                                   results  indicate  that  the  integrated  feedback  module  operates
+                                                                                   effectively and is suitable for real-time use.
+
+
+ Fig. 5.   Training and validation accuracy/loss for CNN and CNN-BiLstm.           D.  Future Integration Plan
+
+                                                                                      To  improve  the  robustness  and  predictive  accuracy,  future
+                                                                                   work   will   explore   a   hybrid   ensemble   strategy.   This   will
+                                                                                   combine the fast convergence and localized feature extraction
+models.  The  CNN-BiLSTM  model  converged  steadily,  with                        of  CNNs  with  the  sequence  modeling  abilities  of  BiLSTMs
+both  training  and  validation  accuracy  improving  over  time.                  and  other  advanced  architectures,  the  system  could  better
+The  validation  accuracy  closely  followed  the  training  curve,                adapt  to  different  speaking  styles,  disfluency  patterns,  and
+which indicates good generalization and little overfitting. The                    acoustic conditions. Techniques like weighted majority voting
+loss  curves  supported  this,  showing  a  consistent  decline  in                or stacked generalization may help the model make more re-
+both  training  and  validation  losses  throughout  the  epochs.  In              liable predictions, especially in edge cases or noisy situations.
+contrast,  the  CNN-only  model  started  to  overfit  around  the                 Optimization-based  speech  enhancement  methods,  such  as
+30th epoch. This is evident from the increasing gap between                        those by Mishra et al. [15], have demonstrated that parameter
+training and validation loss. While training accuracy continued                    tuning can further improve the fluency correction performance
+to rise, validation accuracy plateaued and even dipped slightly,                   of  speech  recognition  systems.This  ensemble  approach  also
+suggesting  that  the  model  was  memorizing  the  training  data                 enables  more  reliable  real-time  deployment  on  mobile  and
+instead of learning useful features. This pattern highlights the                   embedded devices, making the technology easier to access in
+advantage of using temporal sequence learning with BiLSTM                          resource-limited or remote areas. These improvements would
+layers. By capturing the dynamic nature of speech, the CNN-                        support  ClearFlow’s  long-term  goal  of  providing  effective,
+BiLSTM architecture is better suited for accurately detecting                      portable, and user-friendly speech fluency support for people
+disfluencies across different speech patterns and conditions.                      who stutter.
+
+
+
+
+
+
+   Authorized licensed use limited to: Govt College of Engineering Karad. Downloaded on March 16,2026 at 11:24:35 UTC from IEEE Xplore.  Restrictions apply.
+
+===== PDF PAGE 6 =====
+             V.  APPLICATION OF THE PROPOSED IDEA                                               [9]  M.  Suresh  and  L.  Gupta,  “Speech  Signal  Processing  for  Fluency  Im-
+   The proposed ClearFlow system enables users to communi-                                            provement Using Delayed Auditory Feedback,” in Proc. IEEE ICASSP,
+                                                                                                      2022, pp. 1234–1238.
+cate their thoughts clearly to others, reducing speech interrup-                               [10]  S. A. Sheikh et al., “Advancing Stuttering Detection via Data Augmenta-
+tions, and improving overall fluency. The model can be applied                                        tion, Class-Balanced Loss and Multi-Contextual Deep Learning,” IEEE
+to  real-world  scenarios,  such  as  classrooms,  workplaces,  and                                   J.  Biomedical  and  Health  Informatics,  vol.  27,  no.  5,  pp.  2553–2564,
+                                                                                                      May 2023, doi: 10.1109/JBHI.2023.3248281.
+therapy  sessions,  to  improve  communication  confidence.  It                                [11]  P.  Filipowicz  and  B.  Kostek,  “Rediscovering  Automatic  Detection  of
+can  also  be  deployed  on  mobile  and  IoT-based  platforms,                                       Stuttering  and  Its  Subclasses  Through  Machine  Learning,”  Applied
+supporting both home and clinical applications. Its portability,                                      Sciences, vol. 13, no. 10, p. 6192, 2023.
+                                                                                               [12]  D.  KB  et  al.,  “Recognition  and  Correction  of  Stuttered  Speech,”  IR-
+low latency, and real-time feedback promote a continuous and                                          JMETS, vol. 6, no. 4, Apr. 2024.
+accessible fluency enhancement.                                                                [13]  K. Murugan et al., “Efficient Recognition and Classification of Stuttered
+                                                                                                      Word  from  Speech  Signal  using  Deep  Learning  Technique,”  in  IEEE
+                               VI.  CONCLUSION                                                        AIC, 2022, pp. 774–781.
+                                                                                               [14]  K. N. Arjun et al., “Automatic Correction of Stutter in Disfluent Speech,”
+   This  study  presents  a  practical  and  innovative  approach  to                                 Procedia Computer Science, vol. 171, pp. 1363–1370, 2020.
+detecting  stuttering  patterns  in  speech  using  deep  learning                             [15]  N. Mishra, A. Gupta, and D. Vathana, “Optimization of Stammering in
+                                                                                                      Speech  Recognition  Applications,”  Int.  J.  Speech  Technology,  vol.  24,
+techniques. By evaluating both a baseline CNN and a hybrid                                            no. 3, pp. 679–685, 2021.
+CNN-BiLSTM architecture, we showed that adding temporal                                        [16]  R. Alnashwan et al., “Computational Intelligence-Based Stuttering De-
+context significantly improves model performance. The CNN-                                            tection:  A  Systematic  Review,”  Diagnostics,  vol.  13,  no.  23,  p.  3537,
+                                                                                                      2023.
+BiLSTM  model  achieved  an  accuracy  of  89.2  percent,  out-                                [17]  J.    Liu    et    al.,    “Automatic    Speech    Disfluency    Detection    using
+performing the CNN’s 84.3 percent. This result highlights its                                         Wav2Vec2.0,” Applied Sciences, vol. 13, no. 13, p. 7579, 2023.
+ability  to  capture  the  dynamic  and  sequential  nature  of  dis-                          [18]  L. Barrett, J. Hu, and P. Howell, “Systematic Review of Machine Learn-
+                                                                                                      ing  Approaches  for  Detecting  Developmental  Stuttering,”  IEEE/ACM
+fluent speech. Our method is non-invasive, cost-effective, and                                        TASLP, vol. 30, pp. 1160–1172, 2022.
+designed  for  realtime  deployment.  This  makes  it  suitable  for                           [19]  I.  Esmaili  et  al.,  “Automatic  Classification  of  Speech  Dysfluencies  in
+mobile platforms,home-based therapy tools, and low-resource                                           Continuous  Speech,”  Biomedical  Signal  Processing  and  Control,  vol.
+                                                                                                      23, pp. 104–114, 2016.
+clinical  settings.Despite  these  promising  results,  challenges                             [20]  E. Kelman and A. Nicholas, “Practical Intervention for Early Childhood
+such  as  differences  between  speakers  and  background  noise                                      Stammering: Palin PCI Approach,” London: Routledge, 2008.
+still  exist.  Future  work  will  focus  on  increasing  the  diversity                       [21]  R.  G.  Menzies  et  al.,  “Cognitive  Behavior  Therapy  for  Adults  Who
+                                                                                                      Stutter:  A  Tutorial,”  Journal  of  Fluency  Disorders,  vol.  34,  no.  3,  pp.
+of the dataset, exploring ensemble learning to boost generaliza-                                      187–200, 2009.
+tion, and optimizing the system for low-power, edge devices.                                   [22]  M.  Vanryckeghem  et  al.,  “A  Comparative  Investigation  of  Speech-
+Despite these promising results, limitations such as the small                                        Associated Attitude in Children Who Do and Do Not Stutter,” Journal
+                                                                                                      of Fluency Disorders, vol. 30, no. 4, pp. 307–318, 2005.
+dataset size, need for comprehensive statistical validation, and                               [23]  A.-K.  Al-Banna  et  al.,  “Stuttering  Detection  Using  Atrous  CNNs,”  in
+refinement of the real-time feedback mechanisms remain areas                                          Proc. ICICS, 2022, pp. 252–256.
+of  ongoing  work,  which  will  further  enhance  ClearFlow’s                                 [24]  S. Alharbi et al., “Sequence Labeling to Detect Stuttering Events in Read
+                                                                                                      Speech,” Computer Speech & Language, vol. 62, p. 101052, 2020.
+contribution  to  assistive  AI  systems  for  speech  fluency  im-                            [25]  J. B. Harvill et al., “Frame-Level Stutter Detection,” in INTERSPEECH,
+provement.                                                                                            2022, pp. 2843–2847.
+                                                                                               [26]  P.  Mohapatra  et  al.,  “Speech  Disfluency  Detection  with  Contextual
+                                   REFERENCES                                                         Representation,” in ACM Int. Workshop on Intelligent Acoustic Systems,
+                                                                                                      2022, pp. 19–24.
+ [1]  M. Abubakar, M. Mujahid, K. Kanwal, S. Iqbal, M. N. Asghar, and A.                       [27]  A. Romana et al., “Automatic Disfluency Detection From Untranscribed
+      Alaulamie,  “StutterNet:  Stuttering  Disfluencies  Detection  in  Synthetic                    Speech,” IEEE/ACM TASLP, vol. 32, pp. 4727–4740, 2024.
+      Speech Signals via Mel Frequency Cepstral Coefficients Features Using                    [28]  V. Zayats et al., “Disfluency Detection using Bidirectional LSTM,” arXiv
+      Deep  Learning,”  IEEE  Access,  vol.  12,  pp.  99308–99320,  2024,  doi:                      preprint arXiv:1604.03209, 2016.
+      https://doi.org/10.1109/ACCESS.2024.3429343.                                             [29]  D. Wagner et al., “Large Language Models for Dysfluency Detection in
+ [2]  T.   Kourkounakis,   A.   Hajavi,   and   A.   Etemad,   “FluentNet:   End-to-                  Stuttered Speech,” arXiv preprint arXiv:2406.11025, 2024.
+      End  Detection  of  Stuttered  Speech  Disfluencies  With  Deep  Learning,”              [30]  J.  Yuan  et  al.,  “Disfluencies  and  Fine-Tuning  Pre-Trained  Models  for
+      IEEE/ACM  Transactions  on  Audio,  Speech,  and  Language  Processing,                         Alzheimer’s Detection,” in INTERSPEECH, 2020, pp. 2162–2166.
+      vol. 29, pp. 2986–2999, 2021, doi: https://doi.org/10.1109/TASLP.2021.                   [31]  B.  Priya  et  al.,  “Advancing  Stuttering  Detection  with  TDNN  and
+      3110146.                                                                                        Attention Mechanism,” in ICDCC, 2024, pp. 218–223.
+ [3]  V.   Ramitha,   R.   Chainani,   S.   Mehrotra,   S.   Sah,   and   S.   Mahajan,        [32]  S.  A.  Sheikh  et  al.,  “Stuttering  Detection  using  Speaker  Representa-
+      “Evaluative  Comparison  of  Machine  Learning  Algorithms  for  Stutter                        tions,” Int. J. of Speech Technology, vol. 26, pp. 521–530, 2023.
+      Detection and Classification,” MethodsX, vol. 13, pp. 103050, 2024, doi:                 [33]  S. H. Fazil et al., “CNN-LSTM Based Continuous Speech Recognition
+      https://doi.org/10.1016/j.mex.2024.103050.                                                      System,” in ICIIP, 2023, pp. 658–662.
+ [4]  H.  Suttarwala  et  al.,  “A  Machine  Learning-Enhanced  IoT  Wearable                  [34]  S.  H.  Grandhi  and  M.  M.  Kamruzzaman,  “Automatic  Stutter  Speech
+      Device for Monitoring and Providing Feedback on Stuttering,” in Proc.                           Recognition using Hyper-Heuristic Search,” IJAST, vol. 14, no. 1, 2024.
+      3rd  Int.  Conf.  Computational  Modelling,  Simulation  and  Optimization               [35]  Y.  He  et  al.,  “Streaming  End-to-End  Speech  Recognition  for  Mobile
+      (ICCMSO),  Phuket,  Thailand,  2024,  pp.  134–141,  doi:  https://doi.org/                     Devices,” in ICASSP, 2019, pp. 6381–6385.
+      10.1109/ICCMSO61761.2024.00038.                                                          [36]  R.  Prenger  et  al.,  “WaveGlow:  A  Flow-based  Generative  Network  for
+ [5]  S. Chuchinprakarn et al., “Applications of AI in Speech Therapy,” 2021.                         Speech Synthesis,” in ICASSP, 2019, pp. 3617–3621.
+ [6]  H.  M.  Raza  et  al.,  “Automatic  Detection  of  Stuttering  in  Continuous            [37]  N.  Zeghidour  et  al.,  “Fully  Convolutional  Speech  Recognition,”  arXiv
+      Speech Using Machine Learning Algorithms,” 2020.                                                preprint arXiv:1812.06864, 2018.
+ [7]  R. Thomas and D. Bose, “Evaluating Edge-Based Stuttering Detection                       [38]  A. Aftab et al., “LIGHT-SERNET: Lightweight CNN for Speech Emo-
+      Systems with Resource Constrained Devices,” 2021.                                               tion Recognition,” in ICASSP, 2022, pp. 6912–6916.
+ [8]  A. van den Oord et al., “WaveNet: A Generative Model for Raw Audio,”
+      in Proc. 9th ISCA Speech Synthesis Workshop (SSW9), 2016, pp. 125.
+
+
+
+
+
+
+    Authorized licensed use limited to: Govt College of Engineering Karad. Downloaded on March 16,2026 at 11:24:35 UTC from IEEE Xplore.  Restrictions apply.

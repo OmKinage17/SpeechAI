@@ -1,0 +1,103 @@
+For facial emotion detection, researchers have applied earlier
+versions of YOLO, such as YOLOv3 and YOLov5, often
+achieving strong real-time performance but modest accuracy
+compared to CNN based methods [12]. However, improved
+variants like YOLOv9 have shown promising results in FER
+by integration attention modules and optimizing for facial
+landmarks [10]. Earlier all YOLO version have been used for
+FER, YOLOv12 introduces new innovations, and our work
+is the first to explore it in the context of FER. The use of
+YOLOv12 in this work builds upon this trajectory, aiming
+to combine the strengths of both CNN based accuracy and
+YOLO’s real time detection efficiency [13]. Moreover, datasets
+such as AffectNet and FER have played crucial role in training
+robust FER models, with affectNet offering rich annotations
+across eight basic emotions, thereby providing an ideal testbed
+for real time FER application [11].
+III. M ETHODOLOGY
+This study proposes a real – time facial emotion detection
+framework using the YOLOv12 object detection model trained
+on a labeled facial expression dataset.
+A. Dataset
+In this study, we have used Facial Expression Image Data
+AFFECTNET YOLO format and taken from Kaggle. Af-
+fectNet is a large facial expression dataset with around 0.4
+million images manually labeled for the presence of eight
+anger, contempt, disgust, fear, happy, neutral, sad, surprise
+facial expressions along with the intensity of valance and
+arousal. It classifies the facial expression due to their affect
+on counterpart. In order to accommodate common memory
+constraints, the resolution was reduced down to 96 x 96.
+Meaning that all images are exactly 96 x 96 pixels. Further-
+more, this dataset “AFFECTNET YOLO Format” is aimed
+to be used in facial expression detection for YOLO project.
+Therefore, whole dataset is divided into train-test-validation
+folders with edited image names and corresponding txt files
+with annotations. In AFFECTNET, there are 8 emotion classes,
+I mapped them such as: anger, contempt, disgust, fear, happy,
+neutral, sad, surprise.
+B. Data Acquisition Preprocessing
+The dataset utilized in this research was sourced from
+Kaggle, comprising facial images annotated with a range of
+emotions including anger, contempt, disgust, fear, happiness,
+neutrality, sadness, and surprise. It is organized into training,
+validation, and testing subsets. The dataset adheres to the
+YOLO format, featuring bounding box annotations that are
+stored in .txt files corresponding to each image. To meet
+the input requirements of YOLOv12, raw 96 x 96 facial
+images were upsampled to 640 x 640 pixels using bilinear
+interpolation. The annotations consist of the class label along
+with normalized bounding box coordinates. The annotations
+consist of the class label along with normalized bounding box
+coordinates.
+C. Model Selection
+YOLOv12, the most recent iteration of the YOLO object
+detection framework, has been chosen for this task because
+of its real-time capabilities and exceptional accuracy [6].
+This model incorporates significant innovations, including the
+Area Attention (A2) module, the Residual Efficient layer
+Aggregation Network, and 7 * 7 depth-wise separable con-
+volutions. These components improve the model’s capacity
+to concentrate on emotion areas, enhance feature aggregation,
+and ensure computational efficiency.
+D. Progress of YOLOv12 frameworks
+The development of YOLO models has seen significant ad-
+vancements, each contributing essential innovations that have
+enhanced detection accuracy, speed, and versatility across a
+range of computer vision applications. Beginning with the fun-
+damental single-stage architecture, the series has evolved by
+incorporating sophisticated techniques such as self-attention
+and transformer modules. YOLOv10 and YOLOv11 have
+improved performance in intricate scenarios through enhanced
+data augmentation and attention mechanisms. YOLOv12 fur-
+ther advances this with new elements like FlashAttention,
+R-ELAN, and 7 * 7 separable convolutions, which enhance
+feature extraction and computational efficiency [6]. These
+improvements position YOLOv12 as a formidable tool for
+tasks such as object detection.
+E. Training Procedure
+The model was developed using the pretrained weights of
+YOLOv12n, which is a lightweight and effective architecture
+for object detection. The training process lasted for a total
+of 20 epochs. The optimization strategy utilized SGD as the
+optimizer, combined with a cosine annealing learning rate
+schedule, starting with an initial learning rate of 0.001 to
+facilitate smooth convergence and to prevent local minima.
+The training configuration was established through the
+data.yaml file, which outlined the directories for the training,
+validation, and test datasets. This arrangement guaranteed
+proper segregation of the datasets and optimized the training
+pipeline. All training activities were carried out on a Tesla
+T4 GPU with 15095MiB of memory, ensuring enhanced com-
+putational speed and reduced training duration. The training
+process took approximately 2.174 hours, demonstrating the
+model’s capability to manage high-dimensional image data
+with relatively low computational demands.
+TABLE I: Training Hyperparameters
+Epochs 20
+Learning Rate 0.001
+Layers 272
+Parameters 2569608
+Graphical Processing Unit (GPU) Tesla T4, 15095MiB
+Training Time 2.174 hours
+Authorized licensed use limited to: Govt College of Engineering Karad. Downloaded on March 16,2026 at 11:27:19 UTC from IEEE Xplore.  Restrictions apply. 

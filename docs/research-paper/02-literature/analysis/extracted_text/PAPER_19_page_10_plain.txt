@@ -1,0 +1,145 @@
+615huang ET aL.: SpEEchMirror: a MuLTiModaL  ViSuaL  anaLyTicS SySTEM  for pErSonaLizEd...
+ACKNOWLEDGMENTS
+We wish to thank our domain collaborators and the anonymous review-
+ers for their constructive comments. This work was supported by the
+National Key R&D Program of China (2022ZD0117900) and Beijing
+Natural Science Foundation (4212029).
+REFERENCES
+[1] O. Alemi, P . Pasquier, and C. Shaw. Mova: Interactive movement analytics
+platform. In Proceedings of the 2014 International Workshop on Move-
+ment and Computing, MOCO ’14, p. 37–42. Association for Computing
+Machinery, New Y ork, NY , USA, 2014.doi: 10.1145/2617995.2618002 3
+[2] O. Arriaga, M. V aldenegro-Toro, and P . Plöger. Real-time convolutional
+neural networks for emotion and gender classification. arXiv preprint
+arXiv:1710.07557, 2017. 5
+[3] T. Baltrusaitis, A. Zadeh, Y . C. Lim, and L.-P . Morency. Openface 2.0:
+Facial behavior analysis toolkit. In 2018 13th IEEE International Confer-
+ence on Automatic Face Gesture Recognition (FG 2018), pp. 59–66, 2018.
+doi: 10.1109/FG.2018.00019 5
+[4] G. E. Batista, E. J. Keogh, O. M. Tataw, and V . de Souza. Cid: an efficient
+complexity-invariant distance for time series. Data Mining and Knowledge
+Discovery, 28(3):634–669, 2014. 5
+[5] S. Bird, E. Klein, and E. Loper. Natural language processing with Python:
+analyzing text with the natural language toolkit. “O’Reilly Media, Inc.",
+2009. 5
+[6] A. Blair-Early and M. Zender. User interface design principles for interac-
+tion design. Design Issues, 24(3):85–107, 2008. 5
+[7] P . Boersma and D. Weenink. Praat: doing phonetics by computer
+[Computer program]. V ersion 6.1.38, retrieved 2 January 2021 http:
+//www.praat.org/, 2021. 5
+[8] M. Bostock, V . Ogievetsky, and J. Heer. D³ data-driven documents. IEEE
+Transactions on Visualization and Computer Graphics, 17(12):2301–2309,
+2011. doi: 10.1109/TVCG.2011.185 4
+[9] M. Böttinger, H.-N. Kostis, M. V elez-Rojas, P . Rheingans, and A. Ynner-
+man. Reflections on visualization for broad audiences. F oundations of
+data visualization, pp. 297–305, 2020. 5
+[10] D. Cer, Y . Y ang, S.-y. Kong, N. Hua, N. Limtiaco, R. S. John, N. Constant,
+M. Guajardo-Cespedes, S. Y uan, C. Tar, et al. Universal sentence encoder.
+arXiv preprint arXiv:1803.11175, 2018. 5
+[11] H. Chernoff. The use of faces to represent points in k-dimensional space
+graphically. Journal of the American statistical Association, 68(342):361–
+368, 1973. 6
+[12] M. Contributors. Openmmlab pose estimation toolbox and benchmark.
+https://github.com/open-mmlab/mmpose, 2022. 5
+[13] S. D’Angelo and D. Gergle. An eye for design: gaze visualizations for
+remote collaborative work. In Proceedings of the 2018 CHI Conference
+on Human Factors in Computing Systems, pp. 1–12, 2018. 3
+[14] X. Deng, D. Zuo, Y . Zhang, Z. Cui, J. Cheng, P . Tan, L. Chang, M. Polle-
+feys, S. Fanello, and H. Wang. Recurrent 3d hand pose estimation using
+cascaded pose-guided 3d alignments. IEEE Transactions on Pattern Anal-
+ysis and Machine Intelligence, 45(1):932–945, 2023. doi: 10.1109/TPAMI
+.2022.3159725 9
+[15] J. Donovan and R. Avery. Speaker , Leader , Champion: Succeed at
+Work Through the Power of Public Speaking, featuring the prize-winning
+speeches of Toastmasters World Champions. McGraw Hill Professional,
+2014. 3
+[16] V . Echeverría, A. Avendaño, K. Chiluiza, A. Vásquez, and X. Ochoa.
+Presentation skills estimation based on video and kinect data analysis. In
+Proceedings of the 2014 ACM Workshop on Multimodal Learning Analyt-
+ics Workshop and Grand Challenge, MLA ’14, p. 53–60. Association for
+Computing Machinery, New Y ork, NY , USA, 2014.doi: 10.1145/2666633
+.2666641 1, 2
+[17] M. Ester, H.-P . Kriegel, J. Sander, and X. Xu. A density-based algorithm
+for discovering clusters in large spatial databases with noise. In Proceed-
+ings of the Second International Conference on Knowledge Discovery and
+Data Mining, KDD’96, p. 226–231. AAAI Press, 1996. 5
+[18] D. C. Frederic Z. Zhang and S. Gould. Spatially conditioned graphs for
+detecting human–object interactions. In Proceedings of the IEEE/CVF
+International Conference on Computer Vision (ICCV), pp. 13319–13327,
+October 2021. 9
+[19] A. Geitgey. face_recognition. https://github.com/ageitgey/face_
+recognition, 2018. 5
+[20] I. J. Goodfellow, D. Erhan, P . L. Carrier, A. Courville, M. Mirza, B. Ham-
+ner, W. Cukierski, Y . Tang, D. Thaler, D.-H. Lee, et al. Challenges in
+representation learning: A report on three machine learning contests. In
+International conference on neural information processing, pp. 117–124.
+Springer, 2013. 5
+[21] E. P . Green. Presenting virtually. In Healthy Presentations, pp. 87–100.
+Springer, 2021. 1
+[22] P . A. Gutiérrez, M. Perez-Ortiz, J. Sanchez-Monedero, F. Fernandez-
+Navarro, and C. Hervas-Martinez. Ordinal regression methods: survey
+and experimental study. IEEE Transactions on Knowledge and Data
+Engineering, 28(1):127–146, 2015. 5
+[23] K. Higuchi, S. Matsuda, R. Kamikubo, T. Enomoto, Y . Sugano, J. Y a-
+mamoto, and Y . Sato. Visualizing gaze direction to support video coding
+of social attention for children with autism spectrum disorder. In 23rd In-
+ternational Conference on Intelligent User Interfaces, pp. 571–582, 2018.
+3
+[24] C. Ionescu, D. Papava, V . Olaru, and C. Sminchisescu. Human3.6m:
+Large scale datasets and predictive methods for 3d human sensing in
+natural environments. IEEE Transactions on Pattern Analysis and Machine
+Intelligence, 36(7):1325–1339, jul 2014. 5
+[25] Y . Jadoul, B. Thompson, and B. de Boer. Introducing Parselmouth: A
+Python interface to Praat. Journal of Phonetics, 71:1–15, 2018. doi: 10.
+1016/j.wocn.2018.07.001 5
+[26] W. Jiang, S. Jin, W. Liu, C. Qian, P . Luo, and S. Liu. Posetrans: A simple
+yet effective pose transformation augmentation for human pose estimation.
+arXiv preprint arXiv:2208.07755, 2022. 6
+[27] K. Kirchhoff and S. Chen. Cmu pronouncing dictionary (cmudict). https:
+//github.com/cmusphinx/cmudict, 2018. Accessed on: January 11,
+2021. 5
+[28] D. Kravvaris and K. L. Kermanidis. Speakers’ language characteristics
+analysis of online educational videos. In IFIP International Conference on
+Artificial Intelligence Applications and Innovations, pp. 60–69. Springer,
+2014. 1, 2
+[29] K. Kucher and A. Kerren. Text visualization techniques: Taxonomy,
+visual survey, and community insights. In 2015 IEEE Pacific Visualization
+Symposium (PacificVis), pp. 117–121, 2015. doi: 10.1109/PACIFICVIS.
+2015.7156366 9
+[30] H. Lam, E. Bertini, P . Isenberg, C. Plaisant, and S. Carpendale. Empirical
+studies in information visualization: Seven scenarios. IEEE transactions
+on visualization and computer graphics, 18(9):1520–1536, 2011. 7
+[31] T.-Y . Lin, M. Maire, S. Belongie, J. Hays, P . Perona, D. Ramanan, P . Dollár,
+and C. L. Zitnick. Microsoft coco: Common objects in context. In
+European conference on computer vision, pp. 740–755. Springer, 2014. 5
+[32] G. Luzardo, B. Guamán, K. Chiluiza, J. Castells, and X. Ochoa. Estimation
+of presentations skills based on slides and audio features. In Proceedings
+of the 2014 ACM Workshop on Multimodal Learning Analytics Workshop
+and Grand Challenge, MLA ’14, p. 37–44. Association for Computing
+Machinery, New Y ork, NY , USA, 2014.doi: 10.1145/2666633.2666639
+1, 2
+[33] K. Maher, Z. Huang, J. Song, X. Deng, Y .-K. Lai, C. Ma, H. Wang, Y .-J.
+Liu, and H. Wang. E-ffective: A visual analytic system for exploring the
+emotion and effectiveness of inspirational speeches. IEEE Transactions
+on Visualization and Computer Graphics, 28(1):508–517, Jan 2022. doi:
+10.1109/TVCG.2021.3114789 1, 2, 3
+[34] S. McLean. Business Communication for Success. Business Communica-
+tion for Success. Flat World Knowledge, 2015. 3
+[35] Microsoft. Azure cognitive speech to text service. https://
+azure.microsoft.com/en-us/services/cognitive-services/
+speech-to-text/. Accessed March 4, 2022. 5
+[36] A. Mollahosseini, B. Hasani, and M. H. Mahoor. Affectnet: A database
+for facial expression, valence, and arousal computing in the wild. IEEE
+Trans. Affect. Comput., 10(1):18–31, Jan. 2019. doi: 10.1109/TAFFC.
+2017.2740923 5
+[37] R. Niewiadomski, M. Mancini, and S. Piana. Human and virtual agent
+expressive gesture quality analysis and synthesis. Coverbal Synchrony in
+Human-Machine Interaction, pp. 269–292, 2013. 5
+[38] B. Nojavanasghari, D. Gopinath, J. Koushik, T. Baltrušaitis, and L.-P .
+Morency. Deep multimodal fusion for persuasiveness prediction. In
+Proceedings of the 18th ACM International Conference on Multimodal
+Interaction, ICMI ’16, p. 284–288. Association for Computing Machinery,
+New Y ork, NY , USA, 2016.doi: 10.1145/2993148.2993176 1, 2
+[39] X. Ochoa, F. Domínguez, B. Guamán, R. Maya, G. Falcones, and
+J. Castells. The rap system: Automatic feedback of oral presentation
+Authorized licensed use limited to: COLLEGE OF ENGINEERING - Pune. Downloaded on March 15,2026 at 11:44:16 UTC from IEEE Xplore.  Restrictions apply. 

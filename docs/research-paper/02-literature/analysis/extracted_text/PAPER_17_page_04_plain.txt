@@ -1,0 +1,87 @@
+Hybrid deep neural modeling integrates feature 
+learning with convolutional neural networks (CNNs) 
+and bidirectional long short -term memory networks 
+(BiLSTMs) in order to learn the temporal  
+dependency of speech patterns. Following training, 
+the system boasts real -time inference, and in  this 
+case, inputted speech samples are tracked in real time 
+so as to identify disorders. The progress and outcome 
+of the therapy are provided with a simple user 
+interface on web and mobile platforms so that users 
+can interact with the system at ease. 
+B. Ease Of Use 
+The usability and accessibility are at the core of the 
+AI-powered speech therapy system. The user interface 
+is simple and intuitive so that both patients and 
+therapists find it easy to interact with the system. 
+Automated speech analysis reduces  the amount of 
+manual input, thus becoming available to patients with 
+minimal technical knowledge.  
+Gamified therapy sessions increase patients' 
+involvement, thus making the rehabilitation process 
+more interactive and enjoyable.  The system offers 
+real-time feedback, enabling users to get immediate 
+analysis and personalized recommendations for 
+speech enhancement. Additionally, cloud storage is 
+accessible across different devices, and the users can 
+monitor progress in therapy without fear of data loss. 
+These aspects all make the system effective by 
+lightening the load for the users both cognitively and 
+functionally and ensuring optimum effectiveness 
+overall. 
+ 
+Fig 4: Workflow Design for AI-Based Speech 
+Language therapy 
+C. Mathematical Model 
+The classification procedure involves model training 
+and feature extraction: 
+ 
+Feature Extraction: 
+𝑴𝑭𝑪𝑪𝑲 = ∑ 𝒔(𝒏)𝒄𝒐𝒔
+𝑵
+𝒏
+(𝝅𝒌(𝟐𝒏 − 𝟏) 𝟐𝑵 ) 
+Where, 
+  𝑴𝑭𝑪𝑪𝑲-th Mel-frequency cepstral        coefficient 
+ s(n) is the speech signal  
+ N   is the number of samples. 
+ 
+Speech Disorder Classification: 
+The CNN-BiLSTM model receives the extracted 
+MFCC features through: 
+𝑷(𝑪𝒊|𝑭) = 𝒆𝑾𝒊𝑭+𝒃𝒊
+∑ 𝒆𝑾𝒋𝑭+𝒃𝒋𝒋  
+Where, 
+𝑷(𝑪𝒊|𝑭) is the probability of speech disorder class . 
+𝑪𝒊, 𝑾 𝒂𝒏𝒅 𝒃 are learned parameters 
+F is the input feature vector. 
+D. Algorithm 
+The algorithm of speech disorder classification 
+employs a particular pipeline in delivering real -time 
+and accurate diagnosis. The algorithm starts from 
+speech input, where an end -user records or uploads a 
+recording. Noise reduction is followed by feature 
+extraction via MFCC -based approach. Features are 
+used in a CNN -BiLSTM model for spatial and 
+temporal patterns learning of speech for speech 
+disorder classification. According to classification 
+output, the system gives real -time hints an d 
+recommends therapy. Algorithm can be described as 
+follows: 
+Algorithm: Speech Disorder Classification  
+1. Input: Speech signal S 
+2. Preprocess Speech: Denoise and normalize S 
+3. Feature Extraction: Calculate MFCC feature 
+set F 
+4. CNN Feature Processing: Extract spatial 
+features from F 
+5. BiLSTM Processing: Learn sequential speech 
+patterns. 
+6. Classification Probability Calculation: 
+7. 𝑷(𝑪𝒊|𝑭) = 𝒆𝑾𝒊𝑭+𝒃𝒊 ∑ 𝒆𝑾𝒋𝑭+𝒃𝒋𝒋  
+8. Label Disorder: Most likely class label 
+9. Provide Real-Time Feedback: Offer therapy 
+suggestions 
+10. Save Se ssion Data: Preserve long -term 
+improvement 
+Authorized licensed use limited to: COLLEGE OF ENGINEERING - Pune. Downloaded on March 15,2026 at 11:12:39 UTC from IEEE Xplore.  Restrictions apply. 

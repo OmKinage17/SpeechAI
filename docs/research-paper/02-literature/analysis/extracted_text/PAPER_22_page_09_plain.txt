@@ -1,0 +1,96 @@
+A. Al-Ali et al.: Detection of Dysarthria Severity Levels Using AI Models: A Review
+FIGURE 4. Audio signals vs their 40-MFCC features for pronouncing the
+sentence: ‘Well, he is nearly ninety-three years old’ extracted from control
+and three levels of dysarthria severity from TORGO dataset.
+The dysarthric cases show variability in amplitude, with
+the ‘‘Low level’’ having the most variability. As the severity
+level increases from ‘‘V ery Low’’ to ‘‘Medium,’’ the overall
+amplitude of the waveform seems to increase, suggesting
+louder vocal efforts or disruptions in speech. Concerning the
+MFCCs, the ‘‘V ery Low’’ and ‘‘Low’’ levels have MFCCs
+that appear more diffuse, with fewer distinct patterns. The
+‘‘Medium level’’ appears slightly more structured than the
+other dysarthric cases but is still less defined than the normal
+case. This indicates that relying solely on MFCCs might not
+capture all the nuances associated with the different severity
+levels of dysarthria, such that it can easily explore the medium
+level but is difficult to differentiate the very low and low
+levels. As the severity level progresses, the distinctiveness in
+the MFCC patterns seems to decrease, which may indicate a
+loss in speech clarity or more speech abnormalities. This fact
+is applied to each feature extraction type where we cannot
+guarantee catching all the distinct patterns among different
+levels of severity.
+As a proposed solution to differentiate these highly
+diffused types of severity levels, using some specific features,
+[53] like pitch features, temporal features, and specific
+spectral features. Also, Complex, multidimensional feature
+sets (a combination of features) tend to perform better and are
+associated with high accuracy rates that could solve the issue
+of variability among several levels of dysarthria severity. For
+example, the study [55] used a mix of spectral, cepstral, and
+frame-level features and achieved 99.9% with the UA Speech
+dataset. While combining multiple features and techniques
+can result in high accuracies, it can also introduce limitations
+such as increased computational time [53] and difficulties in
+interpreting feature importance [56].
+Prosodic features, including articulation, often demon-
+strate high performance in dysarthria classification. These
+features capture essential aspects of speech production,
+such as rhythm, intonation, and speech clarity, which are
+crucial for assessing dysarthria severity. In [58] reported that
+prosodic features are the best for classifying the mild cases
+(which are better classified compared to severe and moderate
+levels due to having more common features among speakers),
+and the moderate cases over the spectral features, which
+achieved remarkable results for classifying severe cases.
+Cepstral features are less effective for classifying severity
+levels. This is also approved by [57] and [76].
+Some other techniques explored individual features for the
+classification purposes of ineligibility levels or dysarthria
+severity levels and discovered some significant features that
+can achieve a high accuracy rate, such as in [5], which
+relied on several types of breathiness features represented by
+Jitter, Shimmer, Harmonic-to-Noise Ratio, Harmonic Energy,
+Harmonic Energy of Residue, Harmonic-to-Signal Ratio,
+and Glottal-to-Noise Excitation Ratio and reached 96%.
+In their work, they discovered that Harmonic-related features
+could distinguish intelligibility levels and achieve the highest
+accuracy compared to other features but struggled with mild
+dysarthria. Also, in [67], where the authors rely only on the
+MFCC features set and achieved up to 99% accuracy rate after
+experiencing several trails with different utterances lengths,
+50, 200, and 300 and found that increasing the length of
+utterances will lead to better performance. A similar attempt
+relying on MFCC is in [91].
+Concerning image-based features, the Mel spectrograms
+and their log or derivatives are the primary types of features
+and are primarily evaluated on TORGO and UA Speech
+datasets, as shown in Figure 6. This is a benefit of using only
+one type to save the preparation and extraction of too many
+features, as the network is responsible for achieving this task.
+The mean accuracies for classifying dysarthria based on
+severity levels varied across different datasets. Among the
+selected datasets, the TORGO dataset exhibited moderate
+mean accuracies ranging from 73.99% (KNN) to 92.47%
+(DL), with a notable performance from CNN (88.15%). The
+UA Speech dataset showed higher mean accuracies, with
+MLP achieving 98.17% accuracy, followed closely by LSTM
+(96.94%) and CNN (96.23%). The Qolt dataset had lower
+mean accuracies, with SVM and RF achieving approximately
+70% accuracy. Notably, the Numours dataset demonstrated
+high mean accuracies of 94.45% (SVM) and 95.8% (RF). The
+Others dataset had an outstanding performance, with SVM
+and CNN achieving mean accuracies of 96% and 91.8%,
+respectively.
+These mean accuracies provide insights into the effective-
+ness of classifiers for different datasets in the context of
+severity-based dysarthria classification. It is important to note
+that the performance of classifiers can vary depending on the
+dataset characteristics, such as the number of samples, data
+quality, and diversity of dysarthria types.
+B. DISCUSSION OF RESEARCH QUESTION 2
+Regarding the classification techniques, advanced algorithms
+such as Support V ector Machines (SVM), Discriminant
+analysis, and deep learning models (DNN, CNN, LSTM)
+VOLUME 12, 2024 48231

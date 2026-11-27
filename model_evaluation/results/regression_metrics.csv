@@ -1,0 +1,49 @@
+dataset,parameter,prediction_variant,units,n,excluded_pairs,mae,mse,rmse,r2,r2_reason,evaluation_scope
+LibriStutter,wpm,predicted,words/min (estimated for UCLASS/SEP),973,0,10.48379059308357,198.0249022616392,14.072132114986669,0.809656635208093,,full_reconstructed_validation_diagnostic
+LibriStutter,wpm,raw_predicted,words/min (estimated for UCLASS/SEP),973,0,10.483789825298976,198.0248828587832,14.072131425579538,0.8096566538582973,,full_reconstructed_validation_diagnostic
+LibriStutter,filler_count,predicted,annotation/proxy units,973,0,0.007593467571262466,0.002031558931773707,0.045072818103305975,N/A,Fewer than two finite pairs or constant actual target,full_reconstructed_validation_diagnostic
+LibriStutter,filler_count,raw_predicted,annotation/proxy units,973,0,0.015965540160994565,0.0022052935700024143,0.04696055334003651,N/A,Fewer than two finite pairs or constant actual target,full_reconstructed_validation_diagnostic
+LibriStutter,stammer_count,predicted,annotation/proxy units,973,0,0.28566385023027874,0.21629833883725702,0.465078852279113,0.8392085822864768,,full_reconstructed_validation_diagnostic
+LibriStutter,stammer_count,raw_predicted,annotation/proxy units,973,0,0.2915011590070547,0.21676788232077465,0.4655833784842138,0.8388595340099213,,full_reconstructed_validation_diagnostic
+LibriStutter,pause_count,predicted,annotation/proxy units,973,0,0.14887411284422214,0.09744059092805907,0.31215475477406884,0.7019834428203549,,full_reconstructed_validation_diagnostic
+LibriStutter,pause_count,raw_predicted,annotation/proxy units,973,0,0.15011251877407472,0.09746977469274422,0.3122014969418696,0.7018941859203898,,full_reconstructed_validation_diagnostic
+LibriStutter,clarity,predicted,score (0–10),973,0,0.4364005800386373,0.48240498322881087,0.694553801536505,0.8406181191272938,,full_reconstructed_validation_diagnostic
+LibriStutter,clarity,raw_predicted,score (0–10),973,0,0.43640058620911604,0.4824049819669957,0.6945538006281412,0.8406181195441851,,full_reconstructed_validation_diagnostic
+LibriStutter,wer,predicted,disfluency ratio (0–1),973,0,0.010284096568792232,0.0002387357877938368,0.015451077237326749,0.7651588716207427,,full_reconstructed_validation_diagnostic
+LibriStutter,wer,raw_predicted,disfluency ratio (0–1),973,0,0.0114281574839411,0.0002491934724099181,0.015785863055592434,0.7548717903323866,,full_reconstructed_validation_diagnostic
+SEP-28k,wpm,predicted,words/min (estimated for UCLASS/SEP),5539,0,14.656934927206732,452.97609525454106,21.283235074925546,0.44505521177529095,,full_reconstructed_validation_diagnostic
+SEP-28k,wpm,raw_predicted,words/min (estimated for UCLASS/SEP),5539,0,14.656934805816512,452.9761182014871,21.28323561401055,0.44505518366279617,,full_reconstructed_validation_diagnostic
+SEP-28k,filler_count,predicted,annotation/proxy units,5539,0,0.3778630667783913,0.3737570762440573,0.6113567503872491,0.6802450617799795,,full_reconstructed_validation_diagnostic
+SEP-28k,filler_count,raw_predicted,annotation/proxy units,5539,0,0.3780871280838456,0.37382235011398546,0.6114101324920822,0.6801892189784036,,full_reconstructed_validation_diagnostic
+SEP-28k,stammer_count,predicted,annotation/proxy units,5539,0,0.4566494929357908,0.5066119508231778,0.7117667812023667,0.37702057559599145,,full_reconstructed_validation_diagnostic
+SEP-28k,stammer_count,raw_predicted,annotation/proxy units,5539,0,0.45906336876371207,0.5072358302642724,0.7122049074980265,0.3762533926377546,,full_reconstructed_validation_diagnostic
+SEP-28k,pause_count,predicted,annotation/proxy units,5539,0,0.46898109498254703,0.390737719458041,0.6250901690620649,0.16258484095136616,,full_reconstructed_validation_diagnostic
+SEP-28k,pause_count,raw_predicted,annotation/proxy units,5539,0,0.4695417317450561,0.39078773604225536,0.6251301752773221,0.1624776471900803,,full_reconstructed_validation_diagnostic
+SEP-28k,clarity,predicted,score (0–10),5539,0,1.135106649620909,2.9620388933512314,1.7210574927500915,0.24646339362658043,,full_reconstructed_validation_diagnostic
+SEP-28k,clarity,raw_predicted,score (0–10),5539,0,1.1351066331668633,2.9620390115731077,1.7210575270957993,0.24646336355117815,,full_reconstructed_validation_diagnostic
+SEP-28k,wer,predicted,disfluency ratio (0–1),5539,0,0.13937591677066932,0.04425507323434095,0.2103688979729203,0.43632653219709183,,full_reconstructed_validation_diagnostic
+SEP-28k,wer,raw_predicted,disfluency ratio (0–1),5539,0,0.13944581264499437,0.04425701501235759,0.21037351309601118,0.43630179991967477,,full_reconstructed_validation_diagnostic
+UCLASS,wpm,predicted,words/min (estimated for UCLASS/SEP),962,0,9.356436675898498,226.1950540938667,15.039782381865328,0.7410248514658773,,full_reconstructed_validation_diagnostic
+UCLASS,wpm,raw_predicted,words/min (estimated for UCLASS/SEP),962,0,9.356437206371625,226.19506608190966,15.039782780409752,0.7410248377405321,,full_reconstructed_validation_diagnostic
+UCLASS,filler_count,predicted,annotation/proxy units,962,0,0.16245920029846397,0.08993204376877796,0.2998867182266963,0.4137287241930616,,full_reconstructed_validation_diagnostic
+UCLASS,filler_count,raw_predicted,annotation/proxy units,962,0,0.16312469347439265,0.08995350910796641,0.2999225051708631,0.4135887906247332,,full_reconstructed_validation_diagnostic
+UCLASS,stammer_count,predicted,annotation/proxy units,962,0,0.2932166292674824,0.23974497729856062,0.48963759792172884,0.73376417810398,,full_reconstructed_validation_diagnostic
+UCLASS,stammer_count,raw_predicted,annotation/proxy units,962,0,0.30418214714903613,0.24043782318857884,0.4903445963693073,0.7329947755619339,,full_reconstructed_validation_diagnostic
+UCLASS,pause_count,predicted,annotation/proxy units,962,0,0.19055560393851412,0.1069108188081763,0.32697219883069,0.4716466546632031,,full_reconstructed_validation_diagnostic
+UCLASS,pause_count,raw_predicted,annotation/proxy units,962,0,0.19127072611558116,0.10694158369802453,0.327019240562424,0.47149461455490127,,full_reconstructed_validation_diagnostic
+UCLASS,clarity,predicted,score (0–10),962,0,0.5547840507015616,0.8124375185355731,0.9013531597190821,0.7526055245336267,,full_reconstructed_validation_diagnostic
+UCLASS,clarity,raw_predicted,score (0–10),962,0,0.5547840736031651,0.8124375417294426,0.9013531725852206,0.7526055174708864,,full_reconstructed_validation_diagnostic
+UCLASS,wer,predicted,disfluency ratio (0–1),962,0,0.0917798818424189,0.023808484918426093,0.15429998353346022,0.7070600491751204,,full_reconstructed_validation_diagnostic
+UCLASS,wer,raw_predicted,disfluency ratio (0–1),962,0,0.0931269353347536,0.023826508892960317,0.15435837811068215,0.7068382819256791,,full_reconstructed_validation_diagnostic
+Combined,wpm,predicted,words/min (estimated for UCLASS/SEP),7474,0,13.431413284865235,390.59572699408324,19.763494807196505,0.6350768423777666,,full_reconstructed_validation_diagnostic
+Combined,wpm,raw_predicted,words/min (estimated for UCLASS/SEP),7474,0,13.431413163227598,390.59574301718357,19.76349521256763,0.6350768274078118,,full_reconstructed_validation_diagnostic
+Combined,filler_count,predicted,annotation/proxy units,7474,0,0.30193440212997996,0.28883218868905725,0.5374311013414252,0.6989688353573226,,full_reconstructed_validation_diagnostic
+Combined,filler_count,raw_predicted,annotation/proxy units,7474,0,0.30327602731541803,0.2889059437632917,0.537499715128568,0.6988919651996166,,full_reconstructed_validation_diagnostic
+Combined,stammer_count,predicted,annotation/proxy units,7474,0,0.41335387543493773,0.43446836332077177,0.6591421419699789,0.5574493945950181,,full_reconstructed_validation_diagnostic
+Combined,stammer_count,raw_predicted,annotation/proxy units,7474,0,0.41731413605210566,0.4350810274604404,0.6596067218126574,0.5568253333081433,,full_reconstructed_validation_diagnostic
+Combined,pause_count,predicted,annotation/proxy units,7474,0,0.39147113833216574,0.3160227630110457,0.5621590193273125,0.24803677096468013,,full_reconstructed_validation_diagnostic
+Combined,pause_count,raw_predicted,annotation/proxy units,7474,0,0.39213989449106623,0.3160675895412887,0.5621988878869192,0.2479301080708215,,full_reconstructed_validation_diagnostic
+Combined,clarity,predicted,score (0–10),7474,0,0.9694508634469778,2.3625472801425373,1.5370579950485075,0.38379161979251886,,full_reconstructed_validation_diagnostic
+Combined,clarity,raw_predicted,score (0–10),7474,0,0.9694508550038762,2.362547370578145,1.537058024466918,0.383791596204767,,full_reconstructed_validation_diagnostic
+Combined,wer,predicted,disfluency ratio (0–1),7474,0,0.11644392230219149,0.035893083095807306,0.18945469932363068,0.5145876097396647,,full_reconstructed_validation_diagnostic
+Combined,wer,raw_predicted,disfluency ratio (0–1),7474,0,0.116818044589849,0.035898203499749974,0.1894682123728146,0.5145183622049718,,full_reconstructed_validation_diagnostic

@@ -1,0 +1,482 @@
+===== PDF PAGE 1 =====
+            Proceedings of the 7th International Conference on Innovative Data Communication Technologies and Application (ICIDCA-2025)
+            IEEE Xplore Part Number: CFP25CR5-ART; ISBN: 979-8-3315-1414-3
+          Gamified Conversational AI Tool for Improving
+   Social and Emotional Skills in Children with Autism
+                                                      Spectrum Disorder
+
+
+
+                            Kanagamalliga S                                                                        Vinayagam P
+       Dept. of Electronics and Communication Engineering                                        Dept. of Computer Science and Engineering
+                     Saveetha Engineering College                                                        Saveetha Engineering College
+                               Chennai, India.                                                                     Chennai, India.
+                          malliga87@gmail.com                                                               vinayagamap@gmail.com
+
+
+                               Sowmithra R                                                                           Reshma S
+       Dept. of Electronics and Communication Engineering                                  Dept. of Electronics and Communication Engineering
+                     Saveetha Engineering College                                                        Saveetha Engineering College
+                               Chennai, India.                                                                     Chennai, India.
+                  sowmithraramesh6259@gmail.com                                                           reshmasundar58@gmail.com
+
+
+     Abstract—     An  AI-powered  conversational  support  tool  has                reported  among  affected  individuals.  These  challenges  have
+ been proposed to enhance communication skills among children                        often  led  to  social  isolation,  reduced  confidence,  and  limited
+ with Autism Spectrum Disorder (ASD). The tool has been designed                     participation  in  everyday  interactions.  Traditional  therapeutic
+ to address limitations found in traditional interventions, such as                  approaches such as speech therapy and behavioral interventions
+ reduced      accessibility,     limited     personalization,     and     low        have  been  utilized  to  address  these  difficulties.  However,
+ engagement.  By  employing  chatbot  technology  integrated  with                   accessibility  to  these  interventions  has  been  restricted  due  to
+ lightweight  machine  learning  and  natural  language  processing                  financial, geographical, and resource-related limitations. As a
+ models,  scenario-based  conversations  have  been  simulated  to                   result, continuous support outside structured therapy sessions
+ provide   children   with   safe     opportunities   to   practice   social         has been found lacking for many children.
+ interaction. Visual and emotional cues, including emojis and icons,
+ have   been   incorporated   to   support   emotion   recognition   and                  The growing prevalence of ASD has highlighted the urgent
+ strengthen  connections  between  feelings  and  responses.  Guided                 need   for   effective   strategies   that   can   support   social   and
+ conversational flows with hints, prompts, and feedback have been                    communication  skill  development.  Reports  have  shown  that
+ provided  to  explain  appropriate  and  inappropriate  responses                   many children struggle to generalize learned skills from therapy
+ while suggesting improvements. Gamification elements have been                      sessions   to   real-world   scenarios.   Transfer   of   skills   from
+ included  to  maintain  engagement,  and  real-time  feedback  with                 structured settings to natural environments has been identified
+ progress tracking has been offered for parents and educators. The                   as  one  of  the  most  persistent  barriers.  Parents  and  educators
+ system  has  been  designed  with  accessibility  in  mind,  providing              have often expressed concern over the limited opportunities for
+ features such as text-to-speech, clear fonts, simple user interfaces,               children  to  practice  communication  in  diverse  contexts.  In
+ and multilingual options. By offering personalized, adaptive, and                   many regions, availability of qualified therapists has been found
+ inclusive social coaching, the tool has been intended to empower                    insufficient to meet the increasing demand. This imbalance has
+ children,  parents,  and  educators with  a  scalable  digital  solution            contributed to delayed progress and limited independence for
+ that  fosters  confidence,  consistency,  and  motivation  in  social               children with ASD.
+ communication    while    reducing    dependency    on    therapist
+ availability.                                                                            Technological    interventions    have    been    explored    as
+     Keywords— Autism Spectrum Disorder; Artificial Intelligence;                    supplementary tools for children with developmental disorders.
+ Natural   Language   Processing;        Emotional   Regulation;      Chatbot        Digital  platforms,  mobile  applications,  and  interactive  games
+ Technology                                                                          have  been  introduced  to  provide  learning  opportunities  in
+                                                                                     accessible  formats.  Despite  their  availability,  many  of  these
+                                I.INTRODUCTION                                       tools  have  lacked  personalization  and  adaptability  to  suit
+     ASD has been recognized as a developmental condition that                       individual learning needs. A lack of emotional and contextual
+ significantly  affects  communication,  social  interaction,  and                   awareness    has    reduced    their    effectiveness    in    social
+ behavioral       adaptability     in     children.     Difficulties     in          communication  training.  Additionally,  excessive  reliance  on
+ understanding    emotions,    maintaining    conversations,    and                  generic learning modules has often failed to sustain long-term
+ responding  appropriately  to  social  cues  have  been  widely                     engagement.  Therefore,  the  challenge  of  creating  inclusive,
+
+
+
+
+
+
+
+
+
+
+
+
+                                                            979-8-3315-1414-3/25/$31.00 ©2025 IEEE                                                 1443
+Authorized licensed use limited to: GOVERNMENT COLLEGE OF ENGINEERING. Downloaded on March 14,2026 at 07:21:43 UTC from IEEE Xplore.  Restrictions apply.
+
+===== PDF PAGE 2 =====
+            Proceedings of the 7th International Conference on Innovative Data Communication Technologies and Application (ICIDCA-2025)
+            IEEE Xplore Part Number: CFP25CR5-ART; ISBN: 979-8-3315-1414-3
+
+ adaptive, and engaging interventions has remained a significant                            The  connection  between  motor  competency  and  social
+ concern.                                                                              communication skills has been explored extensively in children
+      Social  communication  in  children  with  ASD  has  been                        with ASD. Research has demonstrated that motor impairments
+ affected by both cognitive and emotional barriers. Difficulty in                      may influence interaction quality and hinder the development
+ recognizing   emotions,   interpreting   facial   expressions,   and                  of  effective  communication  [6].  To  address  such  challenges,
+ adjusting responses appropriately has been frequently reported.                       classification systems have been designed to better understand
+ Many    children    have    found    it    challenging    to    initiate              varying  levels  of  social  communication  functioning  among
+ conversations or sustain them beyond short exchanges. These                           preschoolers [7]. Augmented reality has been introduced as a
+ struggles   have   often   resulted   in   missed   opportunities   for               supportive  technology  to  encourage  improvements  in  social
+ building friendships and collaborative learning. Social anxiety                       skills, offering children immersive opportunities for interaction
+ and   stress   during   peer   interactions   have   further   limited                [8]. Similarly, serious games have been utilized to strengthen
+ participation   in   group   settings.   Consequently,   improving                    both communication and emotional regulation while providing
+ emotional understanding and confidence has been considered                            engaging learning environments [9]. Each of these approaches
+ essential for addressing communication barriers.                                      has  indicated  the  importance  of            multi-modal  strategies  in
+                                                                                       addressing    communication    barriers.   Therefore,    the    link
+      Engagement has been identified as another major challenge                        between   motor   skills,   interactive   technologies,   and   social
+ in   supporting   children   with   ASD.   Conventional   training                    learning has been increasingly acknowledged in ASD research.
+ methods have often failed to maintain sustained interest due to                            Music-based    interventions    have    been    recognized    as
+ repetitive  structures  and  limited  interactivity.  Children  with                  powerful  tools  for  promoting  social  engagement  in  autistic
+ ASD  have  been  found  to  respond  better  to  multi-sensory,                       children. Studies have reported that  structured  music therapy
+ interactive,  and  rewarding  experiences.  However,  designing                       can enhance participation, emotional understanding, and peer
+ interventions  that  balance  learning  with  entertainment  has                      interaction [3]. Reviews of available instruments have revealed
+ posed  significant  difficulties.  Gamification  has  been  used  in                  varying levels of effectiveness in measuring improvements in
+ some contexts, yet consistent alignment with educational goals                        social skills through musical engagement [13]. Beyond music,
+ has not always been achieved. This gap has created the need for                       interactive   robotic   systems   have   been   applied   to   create
+ solutions that can sustain motivation while reinforcing learning                      responsive   environments   that   foster   communication   and
+ outcomes.                                                                             sensory  development  [11].  These  robots             have  been  found  to
+      The  role  of  parents  and  educators  in  supporting  social                   provide    consistent    feedback    and    structured    interaction
+ communication  has  been  recognized  as  highly  significant.                        opportunities  that  are  often  difficult  to  replicate  in  natural
+ However,  their  efforts  have  often  been  restricted  by  lack  of                 environments. Such innovative interventions have highlighted
+ continuous guidance and real-time progress tracking. Without                          the  value  of  non-traditional  therapeutic  tools  in  promoting
+ structured    insights,    it    has    been    difficult    to    measure            social   and   emotional   growth.   Consequently,   the   role   of
+ improvements  or  identify  areas  requiring  additional  support.                    creativity and interactivity in therapy has been highlighted in
+ Furthermore,  cultural  and  linguistic  diversity  has  introduced                   ASD treatment research.
+ additional   complexity   in   designing   universally   effective                         Structured  play  activities  have  also  been  studied  as  a
+ interventions. Accessibility issues, including affordability and                      medium  for  developing  social skills  in  children  with  autism.
+ digital literacy, have further limited the reach of existing tools.                   Teachers   have   used   guided   play   assessments   to   evaluate
+ Thus,    challenges    in    providing    scalable,    inclusive,    and              conversational  abilities  and  collaborative  behaviors  among
+ personalized  communication  support  for  children  with  ASD                        learners [12]. Findings have revealed that play-based methods
+ have remained unresolved.                                                             can  effectively  complement  formal  therapeutic  strategies  by
+                          II.   RELATED WORKS                                          encouraging  natural  interaction.  Efforts  to  introduce  novel
+      Several studies have emphasized the measurement of social                        digital tools  for communication improvement have also been
+ communication behaviors as essential indicators for evaluating                        presented,  with applications  designed to offer interactive  and
+ interventions  in      ASD.  It   has  been   shown  that  consistent                 accessible solutions [10]. These approaches have been aimed at
+ assessment  of  communication  patterns  can  act  as  a  reliable                    bridging  the  gap  between          traditional  therapy  and  everyday
+ treatment  endpoint  in  clinical  and  educational  settings  [1].                   practice   for   children   with   ASD.   Furthermore,   culturally
+ Screening and detection systems have also been introduced to                          adaptable   systems   have   been   emphasized   to   ensure   that
+ enhance    early    identification    of    ASD    using    advanced                  interventions  remain  inclusive  and  effective  across  diverse
+ computational  models  [2].  Methods  for  automatic  detection                       populations.  Such  findings  suggest  that  structured  play  and
+ have been proposed to support practitioners in diagnosing and                         digital  applications  can  collectively  reinforce  social  learning
+ monitoring developmental challenges [4]. Meta-analyses have                           outcomes.
+ indicated   that   standardized   questionnaires,   such   as   social                     Early  screening  has  been  identified  as  one  of  the  most
+ communication    scales,    remain    effective    in    large-scale                  effective  strategies  for  supporting  children  with  autism  at
+ screenings [5]. These findings have highlighted the importance                        critical stages of development. Tools specifically designed for
+ of   integrating   validated   tools   with   modern   computational                  children  between  12  and  36  months  of  age  have  been  field-
+ approaches. As a result, both traditional and technology-driven                       tested, showing promise in identifying communication delays
+ methods have been applied to strengthen diagnostic accuracy                           early   [14].   Virtual   reality   has   also   been   explored   as   an
+ and social behavior assessment.                                                       intervention  strategy,  offering  immersive  environments  that
+                                                                                       replicate real-world social scenarios for skill development [15].
+
+
+
+
+
+
+
+
+
+
+
+                                                              979-8-3315-1414-3/25/$31.00 ©2025 IEEE                                                    1444
+Authorized licensed use limited to: GOVERNMENT COLLEGE OF ENGINEERING. Downloaded on March 14,2026 at 07:21:43 UTC from IEEE Xplore.  Restrictions apply.
+
+===== PDF PAGE 3 =====
+             Proceedings of the 7th International Conference on Innovative Data Communication Technologies and Application (ICIDCA-2025)
+             IEEE Xplore Part Number: CFP25CR5-ART; ISBN: 979-8-3315-1414-3
+
+ These  virtual  platforms  have  been  found  to  engage  children
+ more    effectively    by    providing    safe    and    customizable
+ environments  for  practicing  interactions.  Comparisons  with
+ conventional approaches have indicated that technology-based
+ methods   may   provide   greater   flexibility   and   adaptability.
+ However,  challenges  such  as  accessibility,  affordability,  and
+ user-friendliness  have  also  been  noted  in  technology-driven
+ solutions.   Thus,   a   combination   of   screening   tools   and
+ immersive  technologies  has  been  recognized  as  a  promising
+ direction for future interventions.
+      The reviewed studies collectively demonstrate that a wide
+ range of interventions has been applied to address the social and
+ communication   challenges   faced   by   children   with   ASD.
+ Screening   tools   have   provided   early   identification   and
+ classification   of   behaviors,   while   play-based   and   music-                     Fig.1. System design of AI-Powered Conversational Support Tool for Children
+ centered methods have promoted natural social engagement [3],                            with ASD
+ [5], [12]. Technological approaches such as augmented reality,
+ serious  games,  and  virtual  reality  have  offered  immersive                              After  selecting  a  scenario,  user  input  is  introduced  as  the
+ opportunities   for   practicing   social   skills   [8],   [9],   [15].                 next step. The child is encouraged to type or speak responses
+ Interactive   robots   and   digital   applications   have   further                     according  to  the  chosen  scenario.  Various  input  modes  are
+ contributed to the development of communication by creating                              supported,  including  text,  speech,  or  assisted  prompts.  The
+ structured yet flexible environments [10], [11]. Despite these                           system is    designed to capture the input in real          -time for accurate
+ advancements, issues related to personalization, accessibility,                          processing.  Mistakes  in  spelling  or  grammar  are  tolerated,
+ and  scalability  have  continued  to  limit  the  effectiveness  of                     allowing  children  to  express  themselves  freely.  Inputs  are
+ existing solutions. Researchers have agreed that multi-faceted                           analyzed for intent rather than linguistic perfection. This stage
+ strategies combining traditional and digital interventions may                           ensures that au    thentic communication attempts are captured and
+ provide  the  most  sustainable  outcomes  [1],  [6],  [7].  Overall,                    processed effectively.
+ prior works have established a strong foundation for advancing                                Based on the input provided, a bot response is generated. An
+ inclusive, adaptive, and technology-supported interventions for                          AI-powered  conversational  model  is  used  to  simulate  natural
+ children with ASD.                                                                       dialogue.  Responses  are  adjusted  to  suit  the  developmental
+                           III.   METHODOLOGY                                             level of the child, ensuring clarity and understanding. Visual or
+      Figure    1  is  presented  as  the  system  design  of  the  AI-                   auditory   cues   are   integrated   to   enhance   engagement   and
+ powered conversational support tool, where the process from                              comprehension.  Multiple  response  options  are  designed  to
+ user  login  to  progress  tracking  for  children  with  ASD  is                        guide    the    child    toward    appropriate    choices.    The    bot
+ depicted. In  the  first  stage,  the  process  is  initiated  through  a                continuously  adapts  based  on  pa            st  interactions  to  improve
+ secure  user  login. Authentication  is  performed  to  ensure  that                     personalization.   This   stage   ensures   that   supportive   and
+ only authorized children and caregivers are allowed access. A                            meaningful communication is facilitated with the child.
+ protected login system is implemented to safeguard sensitive                                  After  receiving  a  response,  the  child  is  presented  with
+ user data. Personalized profiles are generated after successful                          multiple  choices.  The  child  is  encouraged  to  select  the  most
+ login to tailor the experience for each child. Different user roles,                     appropriate option,  which strengthens decision                -making  skills.
+ such as parents, teachers, or therapists, are also supported for                         Feedback is then provided to evaluate the accuracy or relevance
+ comprehensive monitoring. The login credentials are encrypted                            of the choice. Positive reinforcement is emphasized to motivate
+ to maintain confidentiality and security. This step ensures that                         children   in   future   interactions.   Constructive   feedback   is
+ privacy  and  safety  are  prioritized  before  moving  into  further                    delivered   in   a   supportive   and   non           -judgmental    manner.
+ stages.                                                                                  Caregivers or teachers are given access to review the feedback
+      Once  the  login  is  completed,  the  child  is  guided  toward                    reports for further guidance. This step ensures that learning is
+ scenario   selection.   Predefined   social   and   communication                        reinforced through structured support.
+ scenarios  are  provided  to  match  real-life  challenges.  Each                             The final stage focuses on progress tracking               for each child.
+ scenario  is  carefully  designed  to  simulate  practical  situations                   Detailed records of user interactions are stored securely in the
+ faced by children with ASD. These scenarios are categorized                              system.    Reports    are    generated    to    highlight    strengths,
+ into  themes  such  as  social  greetings,  classroom  behavior,  or                     weaknesses,   and   overall   growth.   Visual   dashboards   are
+ emotional regulation. The child is allowed to select a preferred                         provided  for  parents  and  teachers  to  monitor  progress  easily.
+ scenario  to  practice  interaction.  Adaptability  is  ensured,  so                     Improvements  over  time  are  analyzed  to  recommend  new
+ scenarios  can  be  modified  according  to  progress  levels.  This                     scenarios or skill areas. Consistent tracking ensures that therapy
+ phase   ensures   that   the   training   remains   personalized   and                   and  interventions  remain  adaptive  to  the  child’s  needs.  This
+ contextually relevant to each child.                                                     phase  ensures  that  continuous  monitoring  leads  to  long               -term
+                                                                                          development and positive outcomes.
+
+
+
+
+
+
+
+
+
+
+
+
+
+                                                                979-8-3315-1414-3/25/$31.00 ©2025 IEEE                                                      1445
+Authorized licensed use limited to: GOVERNMENT COLLEGE OF ENGINEERING. Downloaded on March 14,2026 at 07:21:43 UTC from IEEE Xplore.  Restrictions apply.
+
+===== PDF PAGE 4 =====
+             Proceedings of the 7th International Conference on Innovative Data Communication Technologies and Application (ICIDCA-2025)
+             IEEE Xplore Part Number: CFP25CR5-ART; ISBN: 979-8-3315-1414-3
+
+                     IV.       RESULTS AND DISCUSSION                                    friendly icons and visual supports. This result confirmed that
+      During  the  initial  phase  of  the  experiment,  user  profile                   scenario-based learning could be delivered in a structured and
+ creation was tested using the interface shown in Figure 2. The                          engaging way.
+ child was asked to provide a name, age, and learning level to
+ customize  the  experience.  It  was          observed  that  the  interface
+ successfully  adapted  to  different  age  groups  and  learning
+ stages. Three learning levels, namely "Just Starting," "Getting
+ Better,"  and  "Almost  Expert,"  were  included  to  capture  skill
+ progression.  Personalization  was  achieved  by                 tailoring  the
+ content  and  scenarios  based  on  these  levels.  The  system
+ recorded user preferences effectively, enabling a child-friendly
+ entry    point.    This    phase    demonstrated    that    adaptive
+ customization could be achieved for each user before training.
+
+
+
+
+
+
+
+
+                                                                                         Fig.4. Scenario Interaction and Responses
+
+
+
+
+
+
+
+
+
+
+
+
+ Fig.2. User Profile Initialization
+
+
+
+
+
+
+
+                                                                                         Fig.5. Scenario based on behaving in classroom
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+ Fig.3. Scenario Selection Interface
+
+      The scenario selection process was evaluated, as shown in
+ Figure 3. Multiple real-life situations, such as “Meeting a New
+ Friend,” “Handling Classroom Disagreement,” “Sharing There                              Fig.6. Scenario based on interaction with the new friend
+ Feelings,” and “Asking for Help,” were made available. Each
+ scenario was designed with clear themes and difficulty levels to                            The   interaction   process   was   tested   across   different
+ match the user’s developmental stage. A search and filter option                        scenarios, as represented in Figures 4–8. In the “Sharing There
+ was provided to simplify navigation and selection. It was found                         Feelings” scenario, the user was guided through multiple steps
+ that users were able to independently choose scenarios relevant                         that encouraged emotional expression. Positive reinforcement
+ to  their  needs.  Accessibility  was  ensured  through  beginner-                      was provided by the system when appropriate responses were
+
+
+
+
+
+
+
+
+
+
+
+
+                                                               979-8-3315-1414-3/25/$31.00 ©2025 IEEE                                                     1446
+Authorized licensed use limited to: GOVERNMENT COLLEGE OF ENGINEERING. Downloaded on March 14,2026 at 07:21:43 UTC from IEEE Xplore.  Restrictions apply.
+
+===== PDF PAGE 5 =====
+             Proceedings of the 7th International Conference on Innovative Data Communication Technologies and Application (ICIDCA-2025)
+             IEEE Xplore Part Number: CFP25CR5-ART; ISBN: 979-8-3315-1414-3
+
+ selected. In the “Handling Classroom Disagreement” scenario,
+ problem-solving   strategies   were   explored   in   a   structured
+ format.  Similarly,  in  “Meeting  a  New  Friend,”  the  user  was
+ guided to practice social greetings in a stepwise manner. The
+ “Asking  for  Help”  and  “Helping  at  Home”  tasks  allowed
+ children  to  role-play  supportive  communication  in  academic
+ and   family   settings.   It   was   observed   that   scenario-based
+ progression effectively encouraged active learning and repeated
+ practice.
+
+
+
+
+
+
+
+
+                                                                                          Fig.9. Bot supporting to ask for help scenario
+
+                                                                                               The   classification   performance           of   the   AI   system   was
+                                                                                          evaluated  through  the  confusion  matrix  shown  in  Figure  10.
+                                                                                          Three categories, namely emotion, greeting, and request, were
+                                                                                          analyzed  for  prediction  accuracy.  The  matrix  showed  correct
+                                                                                          predictions  for  all  three  categories,  with  a  minor  ove                rlap
+                                                                                          between   greeting   and   request.   For   emotion            -related   tasks,
+                                                                                          perfect classification was achieved with no misclassifications.
+                                                                                          In greeting tasks, three correct predictions were made, although
+                                                                                          one instance was incorrectly classified as request. For requests,
+ Fig.7. Bot supporting to ask for help scenario                                           four correct predictions were identified without any confusion.
+                                                                                          These results confirmed that the model achieved high accuracy
+                                                                                          in   understanding   user   intent   across   multiple   interaction
+                                                                                          categories.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+                                                                                          Fig.10. Confusion Matrix Analysis
+
+ Fig.8. Bot supporting to ask for help scenario
+
+      The child’s performance was monitored using the progress
+ tracking  system  displayed  in  Figure  9.  Metrics  such  as  stars
+ earned,  current  level,  scenarios  completed,  and  success  rate
+ were recorded. A badge system was incorporated to motivate
+ children through gamified rewards. Progression through levels
+ was   dependent   on   consistent   scenario   completion   and
+ performance. It was observed that children were motivated by
+ the visual feedback and performance indicators. The dashboard
+ also  provided  a  summary          of  the  learning  journey,  including
+ themes covered and daily streaks. These results confirmed that
+ long-term  engagement  could  be  sustained  by  using  reward-
+ based reinforcement.                                                                     Fig.11. Model Performance Metrics
+
+
+
+
+
+
+
+
+
+
+
+
+
+                                                                979-8-3315-1414-3/25/$31.00 ©2025 IEEE                                                      1447
+Authorized licensed use limited to: GOVERNMENT COLLEGE OF ENGINEERING. Downloaded on March 14,2026 at 07:21:43 UTC from IEEE Xplore.  Restrictions apply.
+
+===== PDF PAGE 6 =====
+              Proceedings of the 7th International Conference on Innovative Data Communication Technologies and Application (ICIDCA-2025)
+              IEEE Xplore Part Number: CFP25CR5-ART; ISBN: 979-8-3315-1414-3
+
+      The  overall        performance  was  evaluated                as  illustrated  in          [6]    F. Craig, A. Lorenzo, E. Lucarelli, L. Russo, I. Fanizza, and A. Trabacca,
+ Figure 11. Accuracy values approached 90%, indicating strong                                            “Motor competency and social communication skills in preschool children
+ reliability   in   classification.   Precision   scores   were   slightly                               with autism spectrum disorder,” Autism Research, vol. 11, no. 6, pp. 893             –
+ higher  than  recall,  showing  that  most  predictions  made  were                                     902, 2018.
+ correct. Recall values confirmed that most true instances were                                   [7]    S.    Kanagamalliga    and    S.    Rajappriadharshine,    “Cutting       -Edge    AI
+ successfully identified. The F1-score, which balances precision                                         technologies    in    neurological    diagnosis    current    trends    and    future
+                                                                                                         perspectives,” in Proc. 4th Int. Conf. Soft Comput. Secur. Ap         pl. (ICSCSA),
+ and  recall,  was  also  reported  at  a  high  level.  These  results                                  pp. 362–367, 2024.
+ highlighted  that  the  model  performed  consistently  across  all                              [8]    V.  Palani,  K.  Subramaniyan,  and  N.  Subram         ani,  “An  instant  medical
+ metrics.    Therefore,    the    AI-powered    conversational    tool                                   assistance  structure  (IMAS)  based  on  artificial  intelligence,”  AIP  Conf.
+ demonstrated strong potential for effective interaction support                                         Proc., vol. 3159, no. 1, p. 020038,      2025.
+ for children with ASD.                                                                           [9]    P. Mihova, M. Stankova, F. Andonov, and S. Stoyanov, “The use of serious
+                                                                                                         games  for  developing  social  and  communicati        on  skills  in  children  with
+                                  V.        CONCLUSION                                                   autism   spectrum   disorders,”   in   Artificial   Intelligence   and   Machine
+                                                                                                         Learning for Healthcare: Vol. 2: Emerging Methodologies and Trends, pp.
+      In this research, an AI-powered conversational support tool                                        181–196, 2022.
+ for children with ASD was presented and evaluated. The system                                    [10]   V. R. Murthy, “Novel Application to Improve Communication for Children
+ was  designed  to  provide  personalized  learning  experiences                                         Affected by Autism Spectrum Disorder,” in 2021 IEEE Integrated STE                  M
+ through   scenario-based   interactions.   Experimental   results                                       Education Conference      , pp. 201–201, 2021.
+ demonstrated that children were able to engage with real-life                                    [11]   F.  Sartorato,  L.  Przybylowski,  and  D.  K.  Sarko,  “Improving  therapeutic
+ situations,    practice    social    communication,    and    receive                                   outcomes in autism spectrum disorders: Enhancing social communication
+ constructive feedback. Performance metrics indicated that the                                           and sensory processing through the use of interactive robots,” Journal of
+ model achieved high accuracy, precision, recall, and F1-scores,                                         Psychiatric Research, vol. 90, pp. 1     –11, 2017.
+ ensuring reliable interaction. The progress tracking dashboard                                   [12]   S.  Y.  Shire,  W.  Shih,  Y.  C.  Chang,  and  C.  Kasari,  “Short  Play  and
+ showed    that    gamified    rewards    encouraged    continuous                                       Communication    Evaluation:    Teachers’    assessment    of    core    social
+                                                                                                         communication and play skills with young children with autism,” Autism,
+ participation.   Therefore,   it   was   concluded   that   the   tool                                  vol. 22, no. 3, pp. 299   –310, 2018.
+ successfully enhanced social learning opportunities for children                                 [13]   R. West and M. J. Silverman, “Social skills instruments for children with
+ with  ASD.         Future  improvements  are  expected  to  focus  on                                   autism  spectrum  disorder:  A  critical  interpretive  synthesis,”  Journal  of
+ expanding  the  diversity  and  complexity  of  social  scenarios                                       Music Therapy, vol. 58, no. 2, pp. 121       –154, 2021.
+ provided. Adaptive difficulty levels will be introduced to ensure                                [14]   S.  Kanagamalliga,  S.  Rajalingam,  E.  Ramyha,  and  P.  Yogalakshmi,  “A
+ that  challenges  evolve  as  the  child  progresses.  Multimodal                                       motion-based   message   conveyor    system   for   enhanced   emergency
+ inputs such as speech, gestures, and facial expressions will be                                         communication in disabilities,” in Proc. 10th Int. Conf. Commun. Signal
+ integrated for a more natural interaction experience. Long-term                                         Process. (ICCSP), pp. 13     –17, 2024.
+ studies  will be conducted to assess the impact of the tool on                                   [15]   M.  Zhang,  H.  Ding,  M.  Naumceska,  and  Y.  Zhang,  “Virtual  reality
+                                                                                                         technology as an educational and intervention tool for children with autism
+ behavioral and social outcomes. Collaboration with educators,                                           spectrum disorder: current perspectives and future directions,” Behavioral
+ therapists, and parents will be prioritized to refine the system                                        Sciences, vol. 12, no. 5, p. 138    , 2022.
+ further.  Finally,  large-scale  deployment  will  be  pursued  to
+ validate effectiveness across diverse user populations.
+                                ACKNOWLEDGMENT
+      Authors       thank  Saveetha   Engineering  College   for                       their
+ technical assistance during the research.
+
+                                        REFERENCES
+[1]   R. Latha, R. Vamsinath, T. Thirupathi, S. Kanagamalliga, and S. Shyam,
+      “Brain computer interface for physically disabled people,” in Proc. 10th
+      Int. Conf. Commun. Signal Process. (ICCSP),            pp. 171–176, 2024.
+[2]   K. Ananthajothi, E. Mohanapriya, and S. S. Mukhilan, “Autism Spectrum
+      Disorder  Analysis  and  Detection  System,”  in  2025             3rd  International
+      Conference on Intelligent Data Communication Technologies                and Internet
+      of Things, pp. 1319–1324, 2025.
+[3]   G.  Bharathi,  A.  Venugopal,  and  B.  Vellingiri,  “Music  therapy  as  a
+      therapeutic  tool  in  improving  the  social  skills  of  autistic  children   ,”  The
+      Egyptian Journal of Neurology, Psychiatry and Neurosurgery, vol. 55, no.
+      1, p. 44, 2019.
+[4]   J.  Bino,   S.   Pratheeksha,   and   S.   I.   Shameera,   “Detecting  Childhood
+      Austistic  Spectrum  Disorder  And  Enhancing  Their  Reading  Skills,”  in
+      2025  Eleventh  Internationa      l  Conference  on  Bio  Signals,  Imag      es,  and
+      Instrumentation, pp. 1    –8, 2025.
+[5]   S. R. Chesnut, T. Wei, L. Barnard         -Brak, and D. M. Richman, “A meta           -
+      analysis of the social communication questionnaire: Screening for autism
+      spectrum disorder,” Autism, vol. 21, no. 8,        pp. 920–928, 2017.
+
+
+
+
+
+
+
+
+
+
+
+
+
+                                                                       979-8-3315-1414-3/25/$31.00 ©2025 IEEE                                                                1448
+Authorized licensed use limited to: GOVERNMENT COLLEGE OF ENGINEERING. Downloaded on March 14,2026 at 07:21:43 UTC from IEEE Xplore.  Restrictions apply.

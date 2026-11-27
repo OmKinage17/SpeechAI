@@ -1,0 +1,105 @@
+M. S. Remya et al.: AI for Speech Classification and Enhancement of Speech and Language Disorders
+should be explored to enhance heterogeneous data type inte-
+gration.
+4) EXPLAINABLE AND ETHICAL AI
+Explainability is critical for integrating AI into clinical work-
+flows. Future studies should focus on developing transparent
+models that clinicians can interpret and trust. Several explain-
+able AI techniques have been developed to address these
+concerns, including:
+SHAP (SHapley Additive exPlanations) which provides
+feature-level explanations based on cooperative game theory,
+indicating the contribution of each input feature to a model’s
+output. It is particularly useful for understanding acoustic or
+articulatory features that influence classification decisions.
+LIME (Local Interpretable Model-Agnostic Explanations)
+perturbs the input space locally to approximate the behav-
+ior of Less Interpretable Models, making it suitable for
+model-agnostic interpretability in speech-based classification
+tasks.
+Grad-CAM (Gradient-weighted Class Activation Map-
+ping) helps visualize the spatial importance of spectrogram
+features in classification tasks related to voice disorders.
+In addition, ethical considerations such as privacy,
+informed consent, and equitable dataset usage should be the
+guiding principles in advancing AI to ensure responsible
+deployment.
+5) EXPANDING RESEARCH ON UNDERREPRESENTED
+CONDITIONS
+high incidence but underrepresented disorders such as multi-
+ple sclerosis, Lewy body dementia, and myasthenia gravis,
+and therefore, research must be focused. The development
+of condition-specific datasets and AI models will help to fill
+the gap in the current literature and provide tools for diag-
+nosing and managing those conditions. Using unsupervised
+pretraining methods under data-scarce conditions improves
+model performance with a decrease in dependence on large,
+annotated datasets.
+6) VALIDATION ACROSS LANGUAGES AND CULTURES
+V alidation across languages and cultures: AI systems need
+to be rigorously cross linguistically and culturally validated
+to ensure their effectiveness in diverse populations. This
+approach will enhance the global applicability of speech and
+language diagnostic tools, addressing disparities in health-
+care access. Transfer learning and federated learning can be
+particularly effective for adapting models to low-resource
+languages without requiring extensive local datasets.
+7) ADVANCING CLINICAL APPLICATIONS
+the integration of AI systems into clinical practice should
+focus on telemonitoring, assistive technologies, and reha-
+bilitation tools. This will ensure that practical and scal-
+able solutions for managing speech and language disorders
+are developed through collaborative partnerships between
+researchers, clinicians, and industry stakeholders. Real-time
+speech monitoring tools using edge computing can reduce
+latency and make AI systems function effectively in resource-
+constrained environments.
+8) AI TECHNIQUES
+Transformer architectures and large pretrained models incor-
+porate knowledge learned from massive datasets, which can
+be fine-tuned to detect subtle anomalies in disordered speech.
+Specifically, large language models (LLMs) such as Chat-
+GPT and Whisper are increasingly being applied to extract
+higher-level semantic and syntactic patterns from speech. For
+instance, LLMs can be leveraged to generate dynamic speech
+transcripts for clinical documentation or interact with patients
+as real-time dialogue agents for preliminary screening. These
+systems can also support symptom progression monitoring by
+correlating temporal linguistic features with disease trajecto-
+ries.
+9) DEVELOPMENT OF PATHOLOGY-SPECIFIC
+ENHANCEMENT MODELS
+Current enhancement techniques are predominantly trained
+on general-purpose or synthetic noise datasets. Future
+research should prioritize training and validating enhance-
+ment models on pathological speech corpora to ensure
+performance generalization across diverse disorder types
+such as dysarthria, stuttering, or aphasia. These models must
+be sensitive not only to background noise but also to the
+unique spectral distortions introduced by vocal pathologies.
+10) FUSION OF ENHANCEMENT WITH CLASSIFICATION
+FRAMEWORKS
+Instead of treating enhancement and classification as inde-
+pendent modules, future systems should adopt end-to-end
+architectures that jointly optimize enhancement and classi-
+fication. This co-training can ensure that the enhancement
+process preserves clinically relevant features while improving
+clarity and intelligibility, particularly for ASR-based diagnos-
+tic systems.
+11) LOW-RESOURCE AND REAL-TIME ENHANCEMENT
+SYSTEMS
+There is a critical need for lightweight and energy-efficient
+enhancement models suitable for deployment on mobile or
+embedded devices. Architectures such as Spiking Neural
+Networks, efficient transformers, and quantized RNNs show
+potential for use in low latency telemonitoring and wearable
+platforms, enabling real-time feedback in remote care scenar-
+ios.
+12) MULTIMODAL ENHANCEMENT STRATEGIES
+Future work should explore multimodal enhancement, where
+visual cues (e.g., lip movement, facial expressions) comple-
+ment degraded audio signals to improve restoration accuracy.
+This is particularly valuable for disorders with articulatory
+disruptions, such as apraxia or severe dysarthria. Multimodal
+architectures like SpeechT5 and CLIP illustrate the ability to
+177154 VOLUME 13, 2025

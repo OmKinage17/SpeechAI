@@ -1,0 +1,59 @@
+M. Abubakar et al.: StutterNet: Stuttering Disfluencies Detection in Synthetic Speech Signals
+FIGURE 4. StutterNet model architecture.
+D. CLASSIFICATION ALGORITHMS
+This study made use of five different classification. These
+models were chosen due to the positive results that
+were provided regarding their results. The research makes
+use of RF, ETC, SVM, and MLP classifiers for the
+experiments. These models are customized to achieve the
+highest accuracy by utilizing a variety of hyperparameter
+values for the categorization algorithms, as shown in
+Table 2.
+TABLE 2. Best parameters choices for training machine learning models.
+The classification of data is accomplished with the help of
+this tree-based ensemble model. The amount of decision trees
+used in RF is combined using majority voting as the criterion.
+Each tree makes a prediction based on the sample data, and
+the final prediction is made based on these predictions after
+they have been voted on [22]. We utilized a hundred different
+decision trees under RF in this particular study. Each decision
+tree will generate forecasts for both the liquidate and the non-
+bankrupt classes. In this study, a maximum depth of 100 was
+set for the hyper-parameter of the tree, limiting the depth of
+each tree to a maximum of 100 levels. Figure 5 shows the RF
+model.
+Extra Tree Classifier is an ensemble ML model that is
+composed of many decision trees. It creates many decision
+trees from the training data and then uses majority voting
+to make predictions. The decision tree is known for having
+low bias and high variance, and by averaging the results
+of many trees, the variance is reduced while the low
+bias is maintained. Extra Tree Classifier differs from other
+tree-based ensemble methods in two ways: firstly, it breaks
+nodes by arbitrarily choosing cut-points and secondly, it uses
+the entire learning sample to grow the trees instead of a
+bootstrap replica. This allows the Extra Tree Classifier to
+have increased flexibility and adaptability compared to other
+tree-based ensemble methods. The Extra Tree Classifier is
+well-suited for working with numerical and categorical data.
+Additionally, it randomizes the feature selection at the split
+point of each decision tree, which can help reduce overfitting
+and improve the model’s overall performance.
+SVM are popular ML model that employ the kernel trick
+to classify input data into their respective outputs. The SVM
+algorithm then finds an optimal boundary that separates the
+outputs for prediction purposes. The ability to use various
+kernel functions enables the SVM model to be adaptable to a
+variety of data types and improve prediction accuracy [23].
+The ADB algorithm is a boosting-based ensemble method
+that sequentially integrates multiple decision trees, where
+the output of one tree is used as input for the next in the
+sequence. In this manner, errors made by one DT will be
+taken into consideration by the subsequent tree, which will
+result in those errors being decreased. The ADB groups
+together the weaker learners in sequential order on various
+facts. If the first weak learner makes an incorrect prediction,
+more consideration is given to the observation, and the
+responsibility for making an accurate forecast is passed on
+to the next weak learner [24].
+99314 VOLUME 12, 2024

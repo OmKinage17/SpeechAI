@@ -1,0 +1,104 @@
+These virtual platforms have been found to engage children 
+more effectively by providing safe and customizable 
+environments for practicing interactions. Comparisons with 
+conventional approaches have indicated  that technology-based 
+methods may provide greater flexibility and adaptability. 
+However, challenges such as accessibility, affordability, and 
+user-friendliness have also been noted in technology -driven 
+solutions. Thus, a combination of screening tools and  
+immersive technologies has been recognized as a promising 
+direction for future interventions. 
+The reviewed studies collectively demonstrate that a wide 
+range of interventions has been applied to address the social and 
+communication challenges faced by chi ldren with ASD. 
+Screening tools have provided early identification and 
+classification of behaviors, while play -based and music -
+centered methods have promoted natural social engagement [3], 
+[5], [12]. Technological approaches such as augmented reality, 
+serious games, and virtual reality have offered immersive 
+opportunities for practicing social skills [8], [9], [15]. 
+Interactive robots and digital applications have further 
+contributed to the development of communication by creating 
+structured yet flexible en vironments [10], [11]. Despite these 
+advancements, issues related to personalization, accessibility, 
+and scalability have continued to limit the effectiveness of 
+existing solutions. Researchers have agreed that multi -faceted 
+strategies combining traditiona l and digital interventions may 
+provide the most sustainable outcomes [1], [6], [7]. Overall, 
+prior works have established a strong foundation for advancing 
+inclusive, adaptive, and technology-supported interventions for 
+children with ASD. 
+III. METHODOLOGY 
+Figure 1 is presented as the system design of the AI -
+powered conversational support tool, where the process from 
+user login to progress tracking for children with ASD is 
+depicted. In the first stage, the process is initiated through a 
+secure user login. Authentication is performed to ensure that 
+only authorized children and caregivers are allowed access. A 
+protected login system is implemented to safeguard sensitive 
+user data. Personalized profiles are generated after successful 
+login to tailor the experience for each child. Different user roles, 
+such as parents, teachers, or therapists, are also supported for 
+comprehensive monitoring. The login credentials are encrypted 
+to maintain confidentiality and security. This step ensures that 
+privacy and safety ar e prioritized before moving into further 
+stages. 
+Once the login is completed, the child is guided toward 
+scenario selection. Predefined social and communication 
+scenarios are provided to match real -life challenges. Each 
+scenario is carefully designed to si mulate practical situations 
+faced by children with ASD. These scenarios are categorized 
+into themes such as social greetings, classroom behavior, or 
+emotional regulation. The child is allowed to select a preferred 
+scenario to practice interaction. Adaptabi lity is ensured, so 
+scenarios can be modified according to progress levels. This 
+phase ensures that the training remains personalized and 
+contextually relevant to each child. 
+ 
+ 
+Fig.1. System design of AI-Powered Conversational Support Tool for Children 
+with ASD 
+After selecting a scenario, user input is introduced as the 
+next step. The child is encouraged to type or speak responses 
+according to the chosen scenario. Various input modes are 
+supported, including text, speech, or assisted prompts. The 
+system is designed to capture the input in real-time for accurate 
+processing. Mistakes in spelling or grammar are tolerated, 
+allowing children to express themselves freely. Inputs are 
+analyzed for intent rather than linguistic perfection. This stage 
+ensures that authentic communication attempts are captured and 
+processed effectively. 
+Based on the input provided, a bot response is generated. An 
+AI-powered conversational model is used to simulate natural 
+dialogue. Responses are adjusted to suit the developmental 
+level of the child, ensuring clarity and understanding. Visual or 
+auditory cues are integrated to enhance engagement and 
+comprehension. Multiple response options are designed to 
+guide the child toward appropriate choices. The bot 
+continuously adapts based on pa st interactions to improve 
+personalization. This stage ensures that supportive and 
+meaningful communication is facilitated with the child. 
+After receiving a response, the child is presented with 
+multiple choices. The child is encouraged to select the most 
+appropriate option, which strengthens decision -making skills. 
+Feedback is then provided to evaluate the accuracy or relevance 
+of the choice. Positive reinforcement is emphasized to motivate 
+children in future interactions. Constructive feedback is 
+delivered in a supportive and non -judgmental manner. 
+Caregivers or teachers are given access to review the feedback 
+reports for further guidance. This step ensures that learning is 
+reinforced through structured support. 
+The final stage focuses on progress tracking  for each child. 
+Detailed records of user interactions are stored securely in the 
+system. Reports are generated to highlight strengths, 
+weaknesses, and overall growth. Visual dashboards are 
+provided for parents and teachers to monitor progress easily. 
+Improvements over time are analyzed to recommend new 
+scenarios or skill areas. Consistent tracking ensures that therapy 
+and interventions remain adaptive to the child’s needs. This 
+phase ensures that continuous monitoring leads to long -term 
+development and positive outcomes. 
+Proceedings of the 7th International Conference on Innovative Data Communication Technologies and Application (ICIDCA-2025)
+IEEE Xplore Part Number: CFP25CR5-ART; ISBN: 979-8-3315-1414-3
+979-8-3315-1414-3/25/$31.00 ©2025 IEEE 1445
+Authorized licensed use limited to: GOVERNMENT COLLEGE OF ENGINEERING. Downloaded on March 14,2026 at 07:21:43 UTC from IEEE Xplore.  Restrictions apply. 

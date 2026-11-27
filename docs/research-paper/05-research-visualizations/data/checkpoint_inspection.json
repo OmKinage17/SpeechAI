@@ -1,0 +1,68 @@
+{
+  "method": "torch.load weights_only=True, CPU, explicit inert config stand-in; no application imports or model inference",
+  "unsafe_globals": [
+    "speech_scoring_model.config.ScorerConfig"
+  ],
+  "top_level_keys": [
+    "epoch",
+    "model_state_dict",
+    "config",
+    "val_loss",
+    "val_maes",
+    "val_rmses"
+  ],
+  "epoch": 10,
+  "val_loss": 0.25959766175660554,
+  "val_maes": {
+    "wpm": 13.431,
+    "filler_count": 0.302,
+    "stammer_count": 0.413,
+    "pause_count": 0.391,
+    "clarity": 0.969,
+    "wer": 0.116
+  },
+  "val_rmses": {
+    "wpm": 19.763,
+    "filler_count": 0.537,
+    "stammer_count": 0.659,
+    "pause_count": 0.562,
+    "clarity": 1.537,
+    "wer": 0.189
+  },
+  "config": {
+    "backbone_name": "facebook/wav2vec2-base",
+    "sample_rate": 16000,
+    "max_audio_length_seconds": 15.0,
+    "parameter_names": [
+      "wpm",
+      "filler_count",
+      "stammer_count",
+      "pause_count",
+      "clarity",
+      "wer"
+    ],
+    "num_parameters": 6,
+    "hidden_dim": 256,
+    "dropout": 0.2,
+    "batch_size": 2,
+    "learning_rate": 0.0001,
+    "backbone_lr": 2e-05,
+    "weight_decay": 0.01,
+    "epochs": 25,
+    "freeze_backbone_epochs": 5,
+    "loss_type": "huber",
+    "parameter_weights": {
+      "wpm": 1.0,
+      "filler_count": 1.2,
+      "stammer_count": 1.2,
+      "pause_count": 1.0,
+      "clarity": 1.5,
+      "wer": 1.5
+    },
+    "ideal_wpm_min": 120.0,
+    "ideal_wpm_max": 150.0
+  },
+  "state_tensor_entries": 225,
+  "state_tensor_elements_including_buffers": 94898695,
+  "state_logical_tensor_bytes": 379594780
+}

@@ -1,0 +1,89 @@
+varying lighting conditions for emotion detection—is another 
+priority. Future iterations could incorporate personalized 
+learning modules and gamified therapy sessions to maintain 
+engagement and support individual learning goals. More 
+extensive clinical testing and user trials with therapists and 
+educators can provide valuable feedback to refine the system’s 
+usability and effectiveness. Hardware-independent deployment 
+options, such as mobile apps or low-cost embedded systems, 
+could also increase accessibility for rural or resource-
+constrained settings. Furthermore, integrating symbolic AI or 
+rule-based systems  alongside deep learning may enhance 
+interpretability and reliability, especially for articulation error 
+correction and emotional response generation 
+This work presents a comprehensive AI-based 
+communication interface designed specifically to support 
+special needs children with speech and language difficulties. By 
+integrating fine- tuned deep learning models for Malayalam 
+speech recognition, facial emotion detection, and an emotion-
+aware chatbot, the system offers a multimodal, adaptive, and 
+culturally relevant solution. It empowers children with limited 
+verbal ability to express themselves, receive appropriate 
+feedback, and engage in meaningful dialogue through a child-
+friendly interface. The inclusion of articulation practice, 
+transliteration support, and personalized voice feedback further 
+enhances its utility in therapeutic and educational settings. 
+Through real-time emotional ad aptation and accessibility-first 
+design, the system not only bridges communication gaps but 
+also fosters inclusion, emotional well-being, and learning 
+opportunities. With further refinement and expansion, this 
+system has the potential to become a vital assistive tool that 
+improves the quality of life for special needs children and their 
+families.  
+REFERENCES 
+[1] J. C. Torrado, C. Bakke, and E. Gabarron, “Chatbots and children with 
+special educational needs,” in *Universal Access in Human-Computer 
+Interaction*, vol. 13798, pp. 443–452, Springer, 2023. 
+[2] Y . Lyu, P . An, H. Zhang, K. Katsuragawa, and J. Zhao, “Designing AI-
+enabled games to support social-emotional learning for children with 
+autism spectrum disorders,” *arXiv preprint* arXiv:2404.15576, 2024. 
+[3] A. Tapus, C. Tapus, and M. J. Mataric, “Social engagement of children 
+with autism during interaction with a robot,” *arXiv preprint* 
+arXiv:2002.12360, 2020. 
+[4] S. Federici et al., “Inside Pandora’s box: A systematic review of the 
+assessment of the perceived quality of chatbots for people with disabilities 
+or special needs,” *Disability and Rehabilitation: Assistive Technology*, 
+vol. 15, no. 7, pp. 832–837, Oct. 2020. 
+[5] S. Wellala, S. A. Thathsarani, D. Senaratne, P . Samaranayake, and A. 
+Jayakody, “Assistive learning platform for children with Down 
+Syndrome,” in *Proc. 20th Int. Conf. on Advances in ICT for Emerging 
+Regions (ICTer)*, pp. 294–295, IEEE, 2020. 
+[6] S. Silva et al., “Effectiveness of deep learning technologies to assist 
+educational inclusion for children with Down Syndrome,” in *Proc. 2023 
+5th Int. Conf. on Advancements in Computing (ICAC)*, IEEE, 2023, doi: 
+10.1109/ICAC60630.2023.10417312. 
+[7] A. S. T. Sampath and M. W. Vidanapathirana, “E-learning education 
+system for children with Down Syndrome,” in *2022 IEEE 10th Region 
+10 Humanitarian Technology Conference (R10-HTC)*, pp. 450–455, 
+IEEE, 2022. 
+[8] M. Afrin, K. E. Hoque, and R. D. Chaiti, “Emotion recognition of autistic 
+children from facial images using hybrid model,” in *Proc. 15th Int. Conf. 
+on Computing, Communication and Networking Technologies 
+(ICCCNT)*, IIT Mandi, India, June 2024. 
+[9] F. M. Talaat, “Real-time facial emotion recognition system among 
+children with autism based on deep learning and IoT,” *Neural 
+Computing and Applications*, vol. 35, no. 17, pp. 12717–12728, 2023. 
+[10] A. Jaiswal, A. K. Raju, and S. Deb, “Facial emotion detection using deep 
+learning,” in *Proc. 2020 Int. Conf. for Emerging Technology (INCET)*, 
+IEEE, pp. 1–5, 2020. 
+[11] H. K. Kondaveeti and M. V . Goud, “Emotion detection using deep facial 
+features,” in *Proc. 2020 IEEE Int. Conf. on Advent Trends in 
+Multidisciplinary Research and Innovation (ICATMRI)*, pp. 1–8, IEEE, 
+2020. 
+[12] K. Tripathi, R. Gothi, and P. Wasnik, “Enhancing Whisper’s accuracy and 
+speed for Indian languages through prompt-tuning and tokenization,” 
+*arXiv preprint* arXiv:2412.19785, 2024. 
+[13] S. D. Urzo and F. Sciarrone, “AI4LA: An intelligent chatbot for 
+supporting students with dyslexia, based on generative AI,” in *Proc. 20th 
+Int. Conf. on Intelligent Tutoring Systems (ITS 2024)*, Thessaloniki, 
+Greece, June 2024. 
+[14] S. Panagiotou, P. Lameras, and H. Al-Samarraie, “AI chatbots and 
+cognitive control: Enhancing executive functions through chatbot 
+interactions—A systematic review,” *Brain Sciences*, vol. 15, no. 1, p. 
+47, 2025. 
+[15] D. Hadjistassou and T. Hadjistassou, “Multimodal AI in enhancing 
+intelligent tutoring systems,” *E-SPIN Group*, 2024. 
+ 
+ 
+7
+Authorized licensed use limited to: GOVERNMENT COLLEGE OF ENGINEERING. Downloaded on March 14,2026 at 07:16:52 UTC from IEEE Xplore.  Restrictions apply. 

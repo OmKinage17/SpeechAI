@@ -1,0 +1,125 @@
+Real Time Analysis and Recognition of Facial 
+Expressions 
+Rajkumar Komati 
+Dept. of Electrical and Electronics 
+Engineering 
+MIT WPU PUNE  
+Pune, India 
+rajkumar.komati@mitwpu.edu.in 
+ 
+ 
+Shivani Shamkuwar 
+Dept. of Electrical and Electronics 
+Engineering 
+MIT WPU PUNE  
+Pune, India 
+1032211216@mitwpu.edu.in 
+ 
+ 
+Vaidehi satfale 
+Dept. of Electrical and Electronics 
+Engineering 
+MIT WPU PUNE  
+Pune, India 
+1032201727@mitwpu.edu.in 
+ 
+Abstract: It is found that many people find it difficult to 
+maintain correct facial expression s in important situations like 
+presentation, interviews, and during social interactions. To 
+overcome this some people, practice in front of mirror but it may 
+not be effective as our brains may not catch subtle expression. 
+This paper aims to address this problem by using AI system to 
+analyze the facial expressions in real time and provide feedback 
+in different situations for correctness of the facial expression. It 
+uses TensorFlow to track and evaluate key emotions shown by 
+the user and it gives the feedback about suitability based on the 
+situations. By using facial expression analysis, the AI system 
+provides practical insights to enhance non-verbal 
+communication skills. This innovative and real time approach 
+enables users to make a lasting positive impression in both social 
+and professional life. By paying attention to facial expressions, 
+one can enhance his or her awareness of non-verbal cues which 
+facilitate easier interactions and deeper connections. 
+Keywords: Machine learning, Deep Learning, CNN, ResNet, 
+Confusion matrix, fer2013, Object detection, Facial recognition  
+I. INTRODUCTION 
+Public speaking anxiety presents a pervasive challenge 
+affecting individuals across all age groups, particularly among 
+youth, where apprehension and discomfort in speaking 
+scenarios can impede both personal and professional 
+development. Despite widespread acknowledgment of this 
+issue, current methods for tackling public speaking anxiety 
+often rely on subjective evaluations from peers or experts, 
+lacking personalized and easily accessible self-assessment 
+tools.  
+In response to this deficiency, our project introduces a 
+groundbreaking approach harnessing facial expression 
+recognition technology to empower individuals in conquering 
+their fear of public speaking. This AI system provides real-
+time feedback on facial expressions while doing the practice 
+sessions or speaking sessions thereby the users to understand 
+their emotional state and confidence level, helping them in 
+devising effective strategies to cope up with anxiety and 
+improve their interaction and communication. 
+In this paper innovative self-analysis tool is suggested with 
+design, implementation and impact on wide spectrum of users 
+like students, employees, and persons struggling with low 
+self-esteem and confidence levels.  
+Using this novel technique individuals can overcome 
+public speaking anxiety, thereby acquire newfound 
+confidence and proficiency in communication. 
+The complex interaction between model training and 
+layered architectures in deep learning frameworks is used in 
+facial recognition. Facial recognition process involves the 
+extraction of complicated facial features and classifying into 
+different categories corresponding to identities or emotional 
+states of individuals. 
+The first step in training AI system involves obtaining 
+annotated dataset including facial photos which are labeled 
+with identities or emotion classifications. These datasets serve 
+as basis for training CNN.  CNNs has inherent ability to 
+extract hierarchical features from raw data of the image so 
+they are fundamental in facial recognition.  
+While training, a CNN goes through repeated optimization 
+steps to reduce a set loss function, which measures how far the 
+model's predictions are from the true labels. This process 
+happens through backpropagation, where the network’s 
+parameters—its weights and biases—are updated. These 
+updates use gradients of the loss with respect to each 
+parameter to adjust them layer by layer for better accuracy. 
+Modern facial recognition architectures frequently 
+integrate sophisticated components such as residual 
+connections, attention modules, and depth-wise separable 
+convolutions alongside standard convolutional and fully 
+connected layers to enhance feature extraction, representation 
+capacity, and computational efficiency. 
+Residual connections enable deeper network training by 
+providing shortcut paths that alleviate the vanishing gradient 
+problem, allowing effective gradient flow and learning of 
+complex feature hierarchies. Attention mechanisms emulate 
+human visual focus by adaptively weighting input features 
+according to their importance, improving the model’s 
+sensitivity to key facial regions. Depth-wise separable 
+convolutions optimize computation by decomposing standard 
+convolutions into depth-wise and point-wise steps, 
+significantly reducing parameter count and enhancing 
+efficiency. 
+Through the intricate interplay of model training and 
+layered architectures, facial recognition systems achieve 
+remarkable performance in extracting discriminative facial 
+features and accurately classifying facial attributes.     
+II. LITERATURE REVIEW 
+In recent years, significant strides have been made in facial 
+expression recognition, driven by innovative approaches 
+proposed in research literature. One such advancement is the 
+"Deep-emotion" framework, introduced by Minaee, Minaei, 
+and Abdolrashidi in 2021 [1]. This framework, built upon an 
+attentional convolutional network (ACN), integrates attention 
+mechanisms within convolution al layers to enhance model 
+performance and interpretability. By focusing on salient facial 
+features during emotion recognition, Deep-emotion achieves  
+2025 International Conference on Sustainable Technologies for Humanity and Smart World (HSWTech) 
+Pune, India. Sep 02 - 04, 2025
+979-8-3315-9651-4/25/$31.00 ©2025 IEEE 1
+2025 International Conference on Sustainable Technologies for Humanity and Smart World (HSWTech) | 979-8-3315-9651-4/25/$31.00 ©2025 IEEE | DOI: 10.1109/HSWTech64936.2025.11277426
+Authorized licensed use limited to: Govt College of Engineering Karad. Downloaded on March 16,2026 at 11:26:01 UTC from IEEE Xplore.  Restrictions apply. 

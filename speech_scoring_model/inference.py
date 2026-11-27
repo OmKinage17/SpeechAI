@@ -151,12 +151,20 @@ class SpeechScorerInference:
             0.15 * s_clarity,
             1
         )
+        sub_scores = {
+            "filler_score": round(s_filler, 1),
+            "stammer_score": round(s_stammer, 1),
+            "pause_score": round(s_pause, 1),
+            "rate_score": round(s_rate, 1),
+            "clarity_score": round(s_clarity, 1),
+        }
 
         feedback = self.generate_feedback(metrics)
 
         return {
             "parameters": metrics,
             "composite_fluency_score": composite_score,
+            "sub_scores": sub_scores,
             "feedback": feedback,
             "model_source": "In-house Wav2Vec2 Speech Scorer (Local)"
         }
@@ -192,4 +200,3 @@ if __name__ == "__main__":
     for tip in results["feedback"]:
         print(f" * {tip}")
     print("="*50)
-

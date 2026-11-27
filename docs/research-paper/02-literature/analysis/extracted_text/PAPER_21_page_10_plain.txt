@@ -1,0 +1,91 @@
+M. Abubakar et al.: StutterNet: Stuttering Disfluencies Detection in Synthetic Speech Signals
+TABLE 5. Confusion matrix results.
+FIGURE 6. CP and WP predicted by the models using confusion matrix.
+in the held-out set. Allocate a separate set as the holdout
+set for each of the k iterations of this procedure. Then we
+determined the total mean squared error of the test. Table 6
+show the cross validation results. Through cross-validation
+using 10 folds of the dataset, we achieved better performance,
+and our proposed model achieved 92.85% accuracy. Cross-
+validation results showed that deep learning also performed
+well.
+Figure 8 shows the training and validation accuracy
+of the proposed model. The deep learning model is
+evaluated using a total of 50 epochs. During the initial
+epochs, there is a noticeable difference between the accu-
+racy of the training and validation sets. However, after
+20 epochs, this difference gradually decreases. At epoch
+48, the validation accuracy reaches its highest point,
+achieving an accuracy of 93.99%. After 50 epochs of
+training, the accuracy is 96.02% and the validation accuracy
+is 93.84%.
+Figure 9 presents a visual representation of the training and
+validation losses for the proposed model.The training loss is
+measured at 0.31 whereas the validation loss is measured at
+0.42 in the first few epochs. Nevertheless, after fifteen epochs,
+there is a discernible shrinking of the gap. At epoch 15, the
+validation loss reached to 0.23. During the validation process,
+a loss of 0.03 is incurred, but during training, a loss of 0.01 is
+experienced at epoch 49.
+We also validated our proposed lightweight hybrid model
+using the UCLASS and LIBRISTUTTER datasets using dif-
+ferent performance metrics. The proposed average score was
+93.36% for UCLASS data and 87.18% for LIBRISTUTTER
+data, which shows outclass performance as illustrated in
+Table 7.
+A. VOICE ACTIVITY DETECTION (VAD)
+Figure 10 presents the original and updated voice. Figure 10a
+shows that the original stutter frequency of the speech signal
+was measured at 229 Hz. This means that the person was
+repeating or prolonging sounds, syllables, or words at a
+rate of 229 times per second during speech. This can be
+a significant source of disruption in speech fluency and
+can impact communication effectiveness. After applying the
+stutter removal technique, the stutter frequency was measured
+at 395 Hz as shown in Figure 10b. This indicates that the
+stutter has been effectively removed or reduced from the
+speech signal. The processed speech signal has a stutter
+frequency that is significantly higher than the original stutter
+frequency. This is a positive result, as it suggests that the
+stutter has been reduced or eliminated from the speech signal.
+B. DISCUSSION AND ANAL YSIS
+The work focuses on a significant field in the identification
+of speech disorders, and the proposed StutterNet model
+shows potential. We present an innovative hybrid model
+that outperforms standalone machine-learning approaches.
+The SutterNet model, which is lightweight, utilizes a hybrid
+approach to extract the most salient characteristics from the
+data and then provide predictions. Efficiently discerning and
+diagnosing stuttering is vital for clinicians and researchers to
+fully grasp the nature of the illness, pinpoint probable causes,
+and devise effective interventions and therapies. Clinicians
+often diagnose stuttering by quantifying its occurrences to
+assess its severity. For experiments, we use the stuttering
+dataset. The stuttering dataset exhibits class distribution
+imbalances. To address the issue of class imbalance, we have
+implemented a synthetic minority oversampling strategy to
+achieve class balance.
+The study chose five machine learning classifiers based on
+their effectiveness. The study used RF, ETC, SVM, MLP , and
+ADB ML classifiers to perform the validation. This research
+also chooses three deep learning models because we chose
+these classifiers based on their capacity to provide good
+outcomes and their well-acknowledged accuracy, scalability,
+and resilience. For these tests, the authors present a StutterNet
+model that outperformed ML.The accuracy achieved by RF
+was 85.15%. The Random Forest’s F1 score achieved a value
+of 79%, representing the harmonic mean of accuracy and
+recall. ETC attained a precision rate of 84.43%. The SVM
+model attained a classification accuracy of 83.56%. The
+precision score achieved was 0.79. Overall, the classifiers
+ETC and RF demonstrated the best level of accuracy in the
+investigation, while SVM had the lowest level of precision
+and ADB had the highest level of precision.The BiLSTM
+model achieved an accuracy rate of 92.67%. The accuracy
+score of 92.67% signifies the correct identification of 92.6%
+of the expected positive cases as positive. The RNN achieved
+an accuracy of 89.32%. The model achieved a recall score of
+86%, indicating that it correctly identified 86% of the actual
+positive events. The LSTM model achieved an accuracy rate
+of 84%.
+VOLUME 12, 2024 99317

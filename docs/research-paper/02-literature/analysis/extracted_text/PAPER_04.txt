@@ -1,0 +1,1775 @@
+===== PDF PAGE 1 =====
+Received 10 September 2025, accepted 27 September 2025, date of publication 10 October 2025,
+date of current version 17 October 2025.
+
+Digital Object Identifier 10.1109/ACCESS.2025.3620114
+
+
+Artificial Intelligence for Speech Classification
+and Enhancement of Speech and Language
+Disorders: Techniques, Applications, and Future
+Directions
+
+M. S. REMYA         1, RAGHU RAMAN               2, (Senior Member, IEEE), RAVI SANKARAN                         3,
+VINOD NAMBOODIRI4, AND PREMA NEDUNGADI                                   1
+1Amrita School of Computing, Amrita Vishwa Vidyapeetham, Amritapuri 690525, India
+2Amrita School of Business, Amrita Vishwa Vidyapeetham, Amritapuri 690525, India
+3Amrita School of Medicine, Amrita Vishwa Vidyapeetham, Kochi 682024, India
+4Department of Computer Science and Engineering, Lehigh University, Bethlehem, PA 18015, USA
+Corresponding authors: M. S. Remya (remyams@am.amrita.edu) and Prema Nedungadi (mailto:prema@am.amrita.edu)
+
+  ABSTRACT   Artificial intelligence (AI) has advanced the classification and management of speech and
+  language disorders, by learning diagnostic patterns from acoustic, prosodic, and linguistic signals. Speech
+  production relies on coordinated respiratory, phonatory, articulatory, and cognitive mechanisms. Disruptions
+  in these systems, particularly due to neurodegenerative diseases such as Parkinson’s disease, Alzheimer’s
+  disease, and dysarthria, can lead to speech impairments affecting clarity, fluency, and timing. This systematic
+  literature review synthesizes insights from 231 studies (2007–2024) on machine learning (ML) and deep
+  learning (DL) techniques for classifying and analyzing 16 distinct speech and language disorders, with
+  emphasis  on  neurodegenerative  conditions.  This  review  highlights  the  progression  from  traditional  ML
+  approaches, such as support vector machines, to advanced DL architectures, including convolutional and
+  recurrent neural networks, and explores the potential of hybrid and multimodal models. Feature extraction
+  methods—acoustic, prosodic, and linguistic—are analyzed for their ability to capture speech complexi-
+  ties, whereas multimodal frameworks that integrate acoustic, linguistic, and physiological signals show
+  promise for increased diagnostic accuracy. In addition to classification, emerging work has focused on
+  deep  learning-based  speech  enhancement  methods  aimed  at  improving  intelligibility  and  signal  quality
+  for pathological speech. Techniques such as multi-scale feature fusion and attentive recalibration network
+  (MFFR-net), noise-aware variational autoencoders, LLM (Large language models)-integrated communica-
+  tion aids, and ultrasound-guided reconstruction for impaired articulation are enhancing the clarity of speech
+  inputs for downstream diagnostic tasks. These approaches are especially beneficial for noisy environments
+  and low-resource users, providing improved preprocessing pipelines for classification systems. The key
+  challenges identified include the lack of longitudinal and cross-cultural datasets and the limited explainability
+  of  artificial  intelligence  (AI)  models  in  clinical  contexts.  LLMs  and  adaptive  techniques  are  identified
+  as  opportunities  to  enable  disorder-agnostic  frameworks  and  personalized  care.  Future  research  should
+  prioritize multimodal feature integration, disorder-specific modeling, joint modeling of enhancement and
+  classification and the creation of more comprehensive datasets to increase the accuracy, generalizability, and
+  clinical adoption of AI-based speech and language disorder classification systems.
+
+
+  INDEX TERMS   Classification, speech enhancement, feature extraction, speech and language disorders,
+  systematic review.
+
+
+   The  associate  editor  coordinating  the  review  of  this  manuscript  and   I.  INTRODUCTION
+                                                                                  Speech and language disorders refer to difficulties in com-
+approving it for publication was Md. Abdur Razzaque     .                         munication, but they differ in nature. Speech and language
+
+
+                                       
+ 2025 The Authors. This work is licensed under a Creative Commons Attribution 4.0 License.
+177136                                          For more information, see https://creativecommons.org/licenses/by/4.0/                                                                  VOLUME 13, 2025
+
+===== PDF PAGE 2 =====
+M. S. Remya et al.: AI for Speech Classification and Enhancement of Speech and Language Disorders
+
+
+
+disorders  comprise  developmental,  acquired,  and  neurode-                       and developing assistive tools. Traditional methods of speech
+generative conditions; some progress over time (e.g., Parkin-                       assessment have typically relied on clinical evaluations con-
+son’s Disease), while others are non-progressive (e.g., devel-                      ducted by speech-language pathologists [9]. However, these
+opmental  stuttering.  Language  disorders  involve  problems                       processes can be subjective, time-consuming, and imprecise.
+in understanding (receptive) or producing (expressive) lan-                         To address these challenges, automated speech assessment
+guage,  affecting  grammar,  meaning,  and  other  linguistic                       tools based on machine learning (ML) [10],        [11] and deep
+aspects.  Speech  disorders,  on  the  other  hand,  involve  dif-                  learning  (DL)  models  [12]  have  evolved,  providing  more
+ficulties  in  producing  speech  sounds  correctly,  including                     objective, scalable, and efficient solutions. These tools often
+issues with voice, articulation, and fluency. While language                        rely on biomedical signal processing techniques to extract
+disorders  affect  both  spoken  and  written  communication,                       meaningful  acoustic  and  physiological  information  from
+speech  disorders  mainly  impact  the  vocal  expression  of                       speech data. Machine learning could enable data to be used
+language[1], [2].  Frequently  observed  disorders  include                         more efficiently to provide insights into disease mechanisms
+stuttering,  apraxia  of  speech,  dysarthria,  phonological  dis-                  and to help with earlier diagnosis, prognosis, patient stratifi-
+orders,  aphasia,  and  various  voice  disorders.  The  etiology                   cation and development of new therapies [13].
+of these disorders may involve genetic predispositions, neu-                           In  addition  to  classification,  speech  enhancement  tech-
+rological  dysfunctions,  physical  trauma,  or  developmental                      niques have emerged as a complementary avenue to address
+anomalies[3], [4], [5]. Neurodegenerative conditions such                           signal distortion and improve intelligibility before diagnosis.
+as Parkinson’s disease, Alzheimer’s disease, and amyotrophic                        Recent  research  has  introduced  noise-aware  deep  learning
+lateral sclerosis markedly hinder communicative ability and                         models [14], multi-scale fusion architecture (e.g., MFFR-net)
+diminish quality of life by disrupting both motor and cog-                          [15], and neuromorphic or low-power transformer-based sys-
+nitive systems, thereby resulting in articulation impairments,                      tems [16] that aim to refine degraded or pathological speech.
+dysarthria and speech-related challenges[6]. Individuals with                       For  instance,  models  like  Noise-Aware  VAE,  LangChain-
+these  conditions  may  encounter  substantial  challenges  in                      enhanced  AAC  devices  [17],  and  ultrasound-tongue-based
+articulating words, sustaining fluent speech, or modulating                         reconstruction  networks  [18]  enhance  disordered  speech
+vocal qualities, which adversely affects their social interac-                      signals,  enabling  more  reliable  input  for  subsequent  clas-
+tions, educational development, and overall quality of life.                        sification or therapeutic interpretation. These enhancement
+   In parallel with the growing clinical challenges, there has                      techniques  contribute  not  only  to  assistive  communication
+been a marked global increase in the demand for assistive                           but  also  to  more  robust  downstream  applications  in  AI
+technology (AT). Assistive technology (AT) is an umbrella                           pipelines, particularly in real-world noisy conditions or with
+term encompassing assistive products, their related systems,                        low-quality input from impaired speakers.
+and  services.  Assistive  products  help  maintain  or  improve                       However, the efficacy of automated tools [8],     [19] is deter-
+an individual’s functioning related to cognition, communica-                        mined by the model’s ability to handle a range of disorders
+tion, hearing, mobility, self-care, and vision, thus enabling                       and adapt to different speech features [20],       [21] and linguis-
+their  health,  well-being,  inclusion,  and  participation  [7].                   tic contexts. These tools employ sophisticated algorithms to
+The World Health Organization estimates that approximately                          analyze  vocal  characteristics,  including  acoustic,  prosodic,
+2.5 billion individuals globally require assistive technology                       and  linguistic  components,  thus  enabling  the  precise  cate-
+(AT).  Projections  suggest  that  this  figure  may  increase  to                  gorization of different speech and language disorders. The
+approximately 3.5 billion by 2050 [7]. However, access to                           classification  of  speech  and  language  disorders  is  critical
+appropriate and specialized speech-related AT remains lim-                          not  only  for  identifying  a  particular  disorder  but  also  for
+ited in many settings. Proficient assessment and classification                     developing customized therapeutic strategies. Recent devel-
+of speech and language disorders are pivotal for prompt diag-                       opments in multimodal AI frameworks that integrate features
+nosis and intervention, thereby assisting individuals in the                        from different modalities, including acoustic signals, linguis-
+restoration of communicative capabilities and enhancement                           tic  cues,  and  physiological  data,  offer  a  unique  approach
+of their daily functional activities [8]. A study conducted in                      path for addressing the complexities related to neurodegen-
+China analyzed the service delivery and satisfaction levels                         erative speech and language disorders. Loss of speech after
+of assistive devices among 872 individuals with disabilities                        paralysis  is  devastating,  but  circumventing  motor  pathway
+via the World Health Organization’s Rapid Assistive Tech-                           injury by directly decoding speech from intact cortical activ-
+nology Assessment (rATA) questionnaire and revealed that                            ity has the potential to restore natural communication and
+AI-enhanced assistive solutions have demonstrated promis-                           self-expression [22].
+ing outcomes in improving the accuracy, accessibility, and                             Despite the considerable global prevalence of conditions
+personalization of diagnostic and intervention tools, enhanc-                       such as multiple sclerosis (MS) (∼35–100 per 100,000)     [23],
+ing  the  communicative  abilities  and  autonomy  of  affected                     Lewy body dementia (LBD) (∼1% of individuals over 65)
+individuals [9].                                                                    [24],  and  myasthenia  gravis  (∼14–20  per  100,000)            [25],
+   Artificial intelligence (AI) has introduced transformative                       research focusing on speech manifestations is disproportion-
+possibilities  for  addressing  speech  and  language  disorders                    ately  scarce  in  comparison  with  that  of  individuals  with
+
+
+
+
+VOLUME 13, 2025                                                                                                                                                                                                                                        177137
+
+===== PDF PAGE 3 =====
+                                                             M. S. Remya et al.: AI for Speech Classification and Enhancement of Speech and Language Disorders
+
+
+
+disorders such as Parkinson’s disease. Moreover, gaps remain                       literature review (SLR) process, including inclusion criteria
+in dataset diversity, generalizability, and real-world applica-                    and thematic analysis. The Results section examines different
+bility of AI-driven assistive solutions.                                           speech  and  language  disorders  based  on  their  prevalence
+   To bridge these gaps, this study offers a comprehensive                         within the realm of AI research, analyzes the datasets and
+overview  of  research  on  speech  and  language  disorders,                      methodologies applied, and explains emerging themes and
+employing  diverse  AI  techniques  for  diagnosis  and  mon-                      shortcomings. The Discussion section correlates the findings
+itoring  through  voice  samples.  Additionally,  this  review                     with both theoretical and practical implications, suggesting
+incorporates recent advances in speech enhancement, exam-                          strategies that could mitigate the identified gaps. The Conclu-
+ining  how  signal  processing  and  deep  neural  methods  are                    sion summarizes the contributions of the study and delineates
+being  used  to  improve  disordered  speech  quality  prior  to                   potential research directions, emphasizing the importance of
+classification. By offering a comprehensive synthesis of the                       better AI frameworks for clinical applications in the manage-
+current  state  of  research  on  various  speech  and  language                   ment of speech and language disorders.
+disorders and classification methods, this review contributes
+to a better understanding of the advancements and challenges                        II.  BACKGROUND
+associated  with  the  automated  classification  and  enhance-                    In  recent  years,  the  application  of  artificial  intelligence
+ment of speech and language disorders. We aim to address                           (AI) and machine learning (ML) techniques for identifying
+the following research questions:                                                  speech  and  language  disorders  has  increased,  particularly
+   RQ1:  What  speech  and  language  disorders  have  been                        through  advances  in  automatic  speech  recognition  (ASR)
+addressed by AI models, including neurodegenerative con-                           systems. ASR has evolved with the adoption of deep learn-
+ditions?                                                                           ing  architectures,  enabling  improved  robustness  in  noisy,
+   RQ2:  What  corpora  are  used,  and  how  do  they  support                    real-world, and low-resource environments. Kheddar et al.
+diverse, longitudinal, and multimodal analyses?                                    [26]provided  a  survey  on  the  role  of  deep  transfer  learn-
+   RQ3: What methods, feature selection methods, and met-                          ing in ASR, demonstrating how pre-trained models can be
+rics are used for classifying different speech and language                        fine-tuned  to  improve  performance  in  low-resource,  mis-
+disorders?                                                                         matched,  and  speaker-variable  conditions,  thus  enhancing
+   RQ4:  What  are  the  real-world  applications,  limitations                    generalization across domains. Complementing this, Hamza
+and future opportunities for improving AI-based speech and                         et al.[27]    provided a comprehensive survey of advanced deep
+language disorder classification?                                                  learning approaches in ASR, emphasizing the use of trans-
+   RQ5:   What   are   the   recent   advancements   in   speech                   formers, deep reinforcement learning, and federated learning
+enhancement methods supporting downstream classification                           to enhance speech recognition accuracy under varying condi-
+tasks?                                                                             tions. The study [28] provides a comparative analysis of three
+   This  paper  makes  several  key  contributions  to  the  liter-                prominent  speech  recognition  frameworks—SpeechBrain,
+ature on artificial intelligence (AI) applications for speech                      OpenAI’s Whisper, and Facebook’s Wav2Vec2—evaluating
+and language disorder diagnosis, classification and enhance-                       their performance across various datasets and languages. This
+ment. First, it synthesizes findings from a broad corpus of                        work is particularly relevant for speech disorder research as it
+studies, providing a comparative analysis of AI applications                       highlights the models’ generalization capabilities, robustness
+across neurodegenerative and other speech-affecting condi-                         to  noise,  and  potential  suitability  for  clinical  and  assistive
+tions. This includes both classification-focused models and                        applications involving impaired speech. This section high-
+enhancement techniques that improve speech intelligibility                         lights the importance of this literature review relative to prior
+prior to analysis. Second, it identifies critical research gaps,                   studies, emphasizing its broader scope and the unique contri-
+emphasizing  the  limited  focus  on  certain  high-prevalence                     butions it makes beyond existing reviews.
+conditions  despite  their  clinical  importance  as  well  as                         The matrix in Fig.1       compares speech and language dis-
+the underutilization of enhancement frameworks in clinical                         orders addressed by this work with those reported in prior
+pipelines. Third, the study highlights challenges in dataset                       review  articles.  Brahmi  et  al.  [29]  reviewed  different  ML
+availability, diversity, and longitudinal scope, suggesting the                    assistive  technologies  for  speech  and  language  disorders.
+need  for  more  comprehensive  resources  to  address  these                      Hamza  et  al.  [27]  focused  on  machine  learning  frame-
+limitations. Finally, it explores advancements in AI method-                       works for dysarthria severity classification, analyzing feature
+ologies, emphasizing the need for personalized, explainable,                       extraction, model performance, and benchmark comparisons
+and clinically integrated models to address the unique com-                        on clinical datasets such as TORGO and UA-Speech. Thirty-
+plexities of speech and language disorders.                                        three studies on speech-based deep learning approaches for
+   The  remaining  sections  of  this  paper  are  organized  as                   Parkinson’s disease classification published between January
+follows. The Background section highlights the need for this                       2020 and March 2024 reviewed and discussed the limitations
+literature review by comparing it with the previous studies.                       of publicly accessible speech-based PD datasets due to pri-
+The  speech  and  language  disorder  classification  architec-                    vacy concerns [30]. A review by Lounis et al.       [31] highlights
+ture outlines a foundational framework for classifying such                        the growing interest in using advanced techniques such as
+disorders.  The  methodology  section  details  the  systematic                    deep neural networks (DNNs) for mispronunciation detection
+
+
+177138                                                                                                                                                                                                                                                                               VOLUME 13, 2025
+
+===== PDF PAGE 4 =====
+M. S. Remya et al.: AI for Speech Classification and Enhancement of Speech and Language Disorders
+
+
+
+and diagnosis (MDD) in language learning and highlights the                        al. [37] reported that despite many datasets suffering from
+need for diverse and comprehensive datasets, especially for                        imbalance and a lack of global representation due to language
+tonal languages such as Mandarin. Across these fields, one                         restrictions, machine learning algorithms, especially support
+of the most pervasive challenges is the lack of comprehen-                         vector machines (SVMs), were common. The importance of
+sive and standardized datasets, particularly for uncommon or                       CNN and RNN architecture is discussed in [38].
+specialized voice disorders. The study performed by Sindhu                            In addition to classification, this review also encompasses
+et al.[20]emphasized the absence of universally accepted                           recent  advancements  in  speech  enhancement—a  crucial
+assessment tools, and the scarcity of studies applying unsu-                       aspect of assistive communication tools. Deep learning-based
+pervised  methods  hinders  progress  in  speech  and  disorder                    speech enhancement models have shown significant poten-
+detection research. Moreover, studies on speech assessment                         tial in recovering intelligible speech from noisy or distorted
+in children, particularly infants under 24 months, highlight                       signals,  making  them  valuable  in  both  clinical  and  real-
+the difficulty of early diagnosis [8], with future work neces-                     world environments. As reported by [39], the evolution of
+sitating the development of automated tools for quantifying                        deep  learning  architectures—from  traditional  Deep  Neural
+speech patterns to improve diagnostic efficiency.                                  Networks (DNN) to convolutional neural networks (CNN)
+   Parkinson’s  disease  (PD)  has  been  a  significant  focus                    and Generative Adversarial Networks (GANs)—has outper-
+in [32], with research highlighting the development of intel-                      formed  classical  methods  like  Wiener  filtering  or  spectral
+ligent  systems  to  detect  and  monitor  the  disease  through                   subtraction in handling non-stationary noise. Similarly, [40]
+different algorithms. In a systematic review, Sonawane and                         emphasizes that modern speech enhancement methods must
+Sharma [33] reinforced the role of these systems, especially                       balance  intelligibility  and  naturalness,  with  neural  models
+in detecting voice disorders related to PD, such as dysphonia                      offering promising directions but still lacking phonetic speci-
+and dysarthria, pointing toward the need for automated tools                       ficity,  such  as  formant  preservation.  The  review  by  [41]
+owing to the limitations associated with manual and subjec-                        underscores  the  value  of  multimodal  and  attention-based
+tive evaluation. However, the current literature on predicting                     architectures, particularly those leveraging transformer mod-
+PD  severity  through  speech  analysis  remains  limited  and                     els, in refining speech signals across diverse acoustic condi-
+requires more advanced machine learning techniques to fill                         tions. Nevertheless, these studies tend to remain theoretical
+this gap [33].                                                                     or noise-focused, often overlooking the specific challenges
+   Recent advancements in stuttering detection with AI were                        posed by disordered speech.
+reviewed  by  Alnashwan  et  al.  [34],  but  many  challenges                        More recent contributions have attempted to address these
+still need to be solved due to the unavailability of diverse                       limitations  by  contextualizing  speech  enhancement  within
+datasets  and  class  imbalance,  which  significantly  affects                    clinical  and  assistive  domains.  The  review  article  [42]
+model  generalizability.  According  to  researchers,  in  exist-                  explores the use of Convolutional Recurrent Neural Network
+ing methods, essential speech features are often altered, and                      (CRNNs)  and  attention-based  recalibration  techniques  for
+more sophisticated augmentation techniques must be used to                         low-latency, low-power applications, including preliminary
+increase  accuracy  in  real-world  applications  [34].  Another                   work on speech-impaired populations. While promising, the
+growing  area  of  research  is  the  detection  of  Alzheimer’s                   lack  of  clinical  benchmarking  limits  its  practical  impact.
+disease (AD) from spontaneous speech. The gap identified                           A comparative evaluation of various DL architectures, with
+across  multiple  studies  reviewed  by  Qi  et  al.  [35]  is  that               specific attention to speaker-independence and medical appli-
+longitudinal  datasets  are  needed  to  track  the  progression                   cability  was  identified  in  [43].  Despite  its  strengths,  the
+of  the  disease.  Current  systems  have  focused  mainly  on                     study  remains  reliant  on  synthetic  datasets.  Collectively,
+short recordings, which limit their effectiveness in real-time                     these  reviews  underscore  the  rapid  progress  in  DL-based
+AD  detection.  Moreover,  [35]  emphasized  the  integration                      speech  enhancement  while  also  illuminating  the  need  for
+of  multimodal  data  with  interpretable  neural  networks  to                    clinically validated models, ethically sound deployment, and
+improve the dependability of the model. Moreover, the review                       inclusive dataset development—particularly when targeting
+by  Idrisoglu  et  al.  [36]  focused  mainly  on  individual  dis-                individuals with speech and language disorders. Therefore,
+orders,  with  limited  research  on  unified  frameworks  that                    by including both classification and enhancement approaches
+handle overlapping symptoms across multiple disorders. The                         in our analysis, this survey offers a more holistic perspective
+relevance  of  using  voice  data  for  broader  disorder  detec-                  on  the  use  of  AI  in  the  domain  of  speech  and  language
+tion has also been underlined, emphasizing the inclusion of                        disorders, supporting both accurate diagnosis and improved
+voice-affecting disorders such as dementia, multiple sclero-                       communication efficacy.
+sis, and amyotrophic lateral sclerosis [36]. Within the field                         Table 1 in supplementary material A compares the existing
+of  voice  disorders  unrelated  to  neurological  diseases,  the                  review articles with this survey based on their methodolo-
+primary limitation is the overreliance on supervised learning                      gies. While previous studies provide valuable insights, this
+techniques, with the underutilization of available databases                       survey distinguishes itself from previous reviews by offer-
+such as the Arabic Voice Pathology (AVPD) database. After                          ing  a  comprehensive  analysis  of  16  distinct  speech  and
+a  meta-analysis  of  45  studies  on  voice  disorders,  Syed  et                 language disorders. Unlike earlier studies that focused pri-
+
+
+
+
+VOLUME 13, 2025                                                                                                                                                                                                                                        177139
+
+===== PDF PAGE 5 =====
+                                                                 M. S. Remya et al.: AI for Speech Classification and Enhancement of Speech and Language Disorders
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+FIGURE 1.  Speech and language disorders from review articles.
+
+marily on individual disorders such as Parkinson’s disease or                            development  of  standardized  datasets  that  enhance  model
+Alzheimer’s disease, this review provides a broader perspec-                             generalizability.
+tive on AI-driven speech disorder classification. This review                                Unlike  previous  reviews  that  have  summarized  existing
+traces the evolution of AI methodologies, highlighting the                               methodologies,  the  survey  identifies  critical  research  gaps
+transition from traditional machine learning techniques such                             and proposes concrete future directions, such as enhancing
+as support vector machines (SVMs) and random forests (RFs)                               multimodal  feature  integration,  developing  inclusive  and
+to  more  advanced  deep  learning  architectures,  including                            representative datasets, and leveraging large language models
+CNNs, recurrent neural networks (RNNs), and transformer-                                 (LLMs) to improve disorder classification. By providing a
+based  models.  Additionally,  the  survey  emphasizes  the                              forward-looking  perspective,  this  review  not  only  consoli-
+significance of multimodal frameworks by integrating acous-                              dates current research but also lays the groundwork for the
+tic, linguistic, and physiological signals, setting it apart from                        development of more effective, personalized, and ethically
+prior  studies  that  often  rely  on  a  single  feature  set  for                      responsible AI-driven solutions for speech disorder classifi-
+classification.  Table2in  supplementary  material  B  gives                             cation.
+a summary of widely used datasets and associated evalua-                                     Previous  studies  have  highlighted  the  role  of  artificial
+tion  metrics  in  the  previous  studies.  This  review  critically                     intelligence  as  an  emerging  form  of  assistive  technology
+examines data set limitations, identifying gaps in longitudinal                          for  individuals  with  speech  and  language  disorders.  The
+and  cross-cultural  data  availability  and  advocating  for  the                       potential of AI to enable personalized assessment and treat-
+
+
+
+177140                                                                                                                                                                                                                                                                               VOLUME 13, 2025
+
+===== PDF PAGE 6 =====
+M. S. Remya et al.: AI for Speech Classification and Enhancement of Speech and Language Disorders
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+  FIGURE 2.  Architecture of speech and language disorder classification.
+
+
+ment for people who stutter has been identified[31]. In the                           technologies capable of supporting a broader range of clinical
+pediatric  context,  automated  speech  tools  can  outperform                        and functional impairments.
+traditional  evaluations,  supporting  early  assistive  interven-
+tions[8]. Speech-based methods are cost-effective, noninva-                            III.  SPEECH AND LANGUAGE DISORDER CLASSIFICATION
+sive assistive technologies for managing Parkinson’s disease                          ARCHITECTURE
+and Alzheimer’s disease, respectively[29]and            [38]. In par-                 A typical comprehensive speech and language disorder clas-
+allel, recent literature on speech enhancement has advanced                           sification  model  [35]  has  a  three-stage  architecture:  data
+the development of intelligent pre-processing modules that                            collection,  feature  extraction,  and  classification,  as  shown
+improve speech intelligibility and quality in noisy, resource-                        in Fig. 2. In the data collection stage, diverse speech sam-
+constrained,  or  pathological  speech  settings.  Reviews  by                        ples from individuals with and without speech and language
+[39] and [41], and others have underscored the importance                             disorders  are  gathered.  The  datasets  gathered  must  cover
+of  deep  learning  architectures—such  as  CRNNs,  GANs,                             various disorders, such as stuttering, dysarthria, and apraxia,
+and  Stacked  Encoder-Decoder  Architecture  (SEGAN)—in                               to capture the unique characteristics of each condition.
+enabling real-time and low-power enhancement pipelines that                               Speech  recordings  are  commonly  complemented  with
+can be embedded in assistive systems. These enhancement                               multimodal data [44], such as video for facial movements
+models not only facilitate clearer speech perception for lis-                         or  physiological  data,  to  capture  the  full  range  of  disor-
+teners and AI systems but also improve the accuracy of down-                          dered speech behaviors. Multimodal data further allow deep
+stream classification tasks. While prior reviews largely focus                        insight into complex patterns of speech, thus justifying robust
+on classification or detection, this work uniquely integrates                         models  for  real  applications.  After  the  data  are  collected,
+the  growing  body  of  enhancement  literature,  emphasizing                         preprocessing  techniques  such  as  noise  reduction,  volume
+its  role  in  building  robust,  end-to-end  AI-driven  assistive                    normalization, and segmentation are applied to enhance the
+
+
+
+VOLUME 13, 2025                                                                                                                                                                                                                                        177141
+
+===== PDF PAGE 7 =====
+                                                             M. S. Remya et al.: AI for Speech Classification and Enhancement of Speech and Language Disorders
+
+
+
+input  for  later  stages[45].  Speech  recordings,  along  with                    string  was  employed  in  databases  such  as  Web  of  Sci-
+multimodal data such as video for facial movements or physi-                        ence  (WoS),  PubMed,  and  Scopus  to  locate  all  pertinent
+ological signals, can improve model robustness for real-world                       peer-reviewed  primary  journal  articles  published  between
+applications[44].                                                                   2007 and 2024. Exclusion criteria prioritized clinical speci-
+   The  feature  extraction  stage  transforms  the  raw  speech                    ficity, eliminating studies without detailed pathological focus
+data  into  a  numerical  format  that  can  be  interpreted  via                   to ensure relevance to speech and language disorder classifi-
+machine   learning   algorithms.   Commonly   used   features                       cation.
+include Mel-frequency cepstral coefficients (MFCCs) [20],                              The search string for AI-driven speech and language dis-
+pitch, formants, and prosodic elements such as rhythm and                           order classification encompasses diverse studies across var-
+intonation  [20].  These  features  capture  the  acoustic        [46]              ious domains and methodologies. It comprises terminology
+and  temporal  [47]  properties  of  speech  that  are  disrupted                   related to speech and voice features, speech and language dis-
+in  various  disorders.  Once  the  features  are  extracted,  they                 orders, AI and computational methods, as well as speech pro-
+are fed into the classification stage, where machine learning                       cessing and applications. RQ1 addresses a spectrum of speech
+(ML) or artificial intelligence (AI) models such as support                         and language disorders, integrating AI-specific terminology.
+vector machines (SVMs) [48], random forests       [49], or more                     RQ2  includes  multimodal  features  and  implicitly  refers  to
+advanced deep neural networks (DNNs) [50] are employed.                             longitudinal  corpora  through  phrases  such  as  ‘‘automatic
+Deep learning techniques, particularly convolutional neural                         assessment.’’ RQ3 reflects a range of computational methods
+networks (CNNs) for spectrogram analysis [51] and recurrent                         and  feature  selection  tactics  using  AI-related  terminology.
+neural networks (RNNs) for temporal speech patterns [52],                           RQ4 emphasizes terms that showcase practical applications
+have proven effective in classifying different types of speech                      and prospective enhancements. RQ5 expands the scope by
+and  language  disorders.  The  classification  stage  assigns                      incorporating  terminology  related  to  speech  enhancement,
+labels to the speech data, identifying both whether a speech                        signal restoration, intelligibility improvement, and denoising,
+and language disorder is present and, if so, specifying the type                    thereby ensuring that enhancement-focused studies are cap-
+of disorder.                                                                        tured alongside classification-oriented research. The search
+                                                                                    string is comprehensive and inclusive, harmonizing precision
+IV.  METHODOLOGY                                                                    with breadth and targeting both foundational and advanced
+A  systematic  literature  review  (SLR)  is  an  independent                       research  in  AI-driven  speech  and  language  disorder  clas-
+academic method that aims to identify and evaluate all rel-                         sification.  The  integration  of  both  general  and  specialized
+evant  literature  on  a  topic  to  derive  conclusions  about  the                terms guarantee thorough coverage of AI-based speech and
+question under consideration [53]. ‘‘Systematic reviews are                         language disorder classification and enhancement.
+undertaken to clarify the state of existing research and the                        B.  STUDY SELECTION PROCESS
+implications  that  should  be  drawn  from  this’’  [54].  The                     The  PRISMA  (Preferred  Reporting  Items  for  Systematic
+summarization process encompasses the identification, com-
+pilation, evaluation, and synthesis of high-quality research                        Reviews and Meta-Analyses) flowchart [58] pertinent to the
+evidence within the purview of the research inquiry by adher-                       present investigation is illustrated in Fig. 3. The automated
+ing to a predetermined protocol [55]. The objective of an SLR                       search yielded a cumulative total of 2360 scholarly articles
+is to provide insight into contemporary research so that poli-                      from the databases, specifically Scopus (2180), Web of Sci-
+cymakers may capitalize on current knowledge and rectify the                        ence  (158),  and  PubMed  (22).  After  eliminating  duplicate
+deficiencies that can serve as a foundation for novel research.                     entries, 2324 articles were evaluated through title and abstract
+The predetermined protocol delineates the methodology to be                         screening.  Ultimately,  295  manuscripts  were  incorporated
+adhered to, articulates the research inquiry, and encompasses                       into the full-text reading cohort. A total of fourteen articles
+information regarding inclusion/exclusion criteria and quality                      could not be accessed. During the comprehensive reading of
+evaluation [53]. All the information pertaining to the method-                      281  papers,  50  articles  were  deemed  outside  the  scope  of
+ological approach that steered the implementation of this SLR                       this research for various reasons: relevance to classification
+is predicated on the prespecified SLR protocol [36].                                as review papers (n=10), and nonalignment with the classifi-
+                                                                                    cation category (n=40). Consequently, the final compilation
+A.  SEARCH STRATEGY                                                                 consisted of 231 articles that were utilized for data classifica-
+A search string was formulated through the application of the                       tion.
+most frequently utilized terminologies to identify pertinent                           Inclusion criteria
+scholarly articles; the retrieved articles, along with their ref-                       •  Peer-reviewed Journal articles
+erences within the domain, were subsequently employed to                                •  Studies written in English
+unearth additional suitable keywords [56],       [57]. By incorpo-                      •  Studies published from 2007 onward
+rating the newly identified keywords into the search string,                            •  Research aims to diagnose speech and language disor-
+a thorough search string was established, as shown in Table 3                               der and speech enhancement.
+in supplementary material C. A tailored variant of the search                          Exclusion criteria
+
+
+177142                                                                                                                                                                                                                                                                               VOLUME 13, 2025
+
+===== PDF PAGE 8 =====
+M. S. Remya et al.: AI for Speech Classification and Enhancement of Speech and Language Disorders
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+          FIGURE 3.  PRISMA flowchart.
+
+
+    •  A non-peer-reviewed Journal                                                      were  addressed  in  this  paper,  which  were  classified  with
+    •  Studies written in languages other than English                                  machine  learning  or  deep  learning  models.  Most  of  these
+    •  Studies published before 2007                                                    studies focused on Parkinson’s disease, dysarthria, and dif-
+                                                                                        ferent voice disorders. Distribution of speech and language
+V.  RESULTS                                                                             disorders classified with machine learning or deep learning
+A.  RQ1: SPEECH AND LANGUAGE DISORDERS                                                  models, with Parkinson’s disease, dysarthria, and different
+ADDRESSED                                                                               voice disorders accounting for 77.5 % of the total.
+Understanding the range of speech and language disorders                                   Interestingly, several high-prevalence conditions, includ-
+addressed by AI classification methods is crucial for identi-                           ing multiple sclerosis (MS) and Lewy body dementia (LBD),
+fying the scope and impact of technological advancements                                are  notably  absent  in  AI  research  despite  their  significant
+in  speech  and  language  disorder  diagnosis  and  treatment.                         impact  on  speech.  MS,  with  a  prevalence  of  ∼35–100
+RQ1 seeks to categorize the disorders and explore how AI                                per  100,000  people  [23],  often  causes  mixed  dysarthria
+technologies  have  been  utilized  to  identify,  analyze,  and                        but  is  overshadowed  by  more  common  disorders,  such  as
+classify  them.  A  total  of  16  disorders,  shown  in  Table  1,                     Parkinson’s disease. Similarly, LBD, which affects ∼1% of
+
+
+
+VOLUME 13, 2025                                                                                                                                                                                                                                        177143
+
+===== PDF PAGE 9 =====
+                                                                 M. S. Remya et al.: AI for Speech Classification and Enhancement of Speech and Language Disorders
+
+
+
+
+TABLE 1.  Distribution of speech and language disorders in the articles.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+individuals  over  65  years  of  age  [24],  presents  dysarthria                        AI  research,  emphasizing  their  design,  diversity,  and  suit-
+and word-finding difficulties but remains underexplored in                                ability for longitudinal and multimodal analyses. Table 4 in
+AI-based speech studies. This disparity underscores the need                              supplementary material D presents the compilation of the dif-
+for more balanced research efforts to address less represented                            ferent datasets with their language, modality, and participant
+yet clinically significant conditions.                                                    description.
+                                                                                             Fig. 4 illustrates the relationship between speech and lan-
+B.  RQ2: CORPORA/DATASET                                                                  guage disorders and the datasets showing the most applied
+Datasets play a crucial role in the classification of speech and                          datasets for specific disorders, such as dysarthria, Parkinson’s
+language disorders by providing the foundation for training                               disease, and stuttering.
+models, ensuring diversity and variability, enabling accurate                                Most  datasets  demonstrate  limited  linguistic  diversity,
+labeling, and facilitating research and clinical applications.                            posing challenges for models aimed at generalizing across
+Furthermore, continuous cooperation between investigators                                 languages and dialects. The TORGO database [59] and UA
+and  healthcare  professionals  is  crucial  to  converting  these                        speech  database  [60]  are  commonly  used  for  research  on
+discoveries into practice, ultimately enhancing patient results                           dysarthria. These databases include speech recordings from
+and  progressing  through  the  domain  of  speech-language.                              individuals with cerebral palsy (CP) or amyotrophic lateral
+RQ2 focuses on identifying the types of corpora utilized in                               sclerosis (ALS). The Parkinson’s UC Irvine Repository and
+
+
+
+177144                                                                                                                                                                                                                                                                               VOLUME 13, 2025
+
+===== PDF PAGE 10 =====
+M. S. Remya et al.: AI for Speech Classification and Enhancement of Speech and Language Disorders
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+FIGURE 4.  Heatmap of speech conditions and datasets.
+
+
+PC-GITA[61]   datasets are used to study speech in individuals                       selection  isolates  the  most  relevant  features  for  classifica-
+with Parkinson’s disease, often those with dysarthria-related                        tion.  Features  are  typically  categorized  into  three  primary
+symptoms.  In  fluency  disorders,  the  SVD  (Saarbruecken                          types: acoustic features derived from audio signals, linguistic
+Voice Database) [62] has diverse speech samples from indi-                           features from transcripts, and auxiliary features that further
+viduals with voice pathology corpus.                                                 enrich the analysis. Fig. 5 highlights the three primary feature
+   The LAANA database [63] supports research into language                           categories  and  associated  methods  for  effective  classifica-
+development challenges in children with specific language                            tion and analysis. SelectKBest [68] is a univariate filter that
+impairments  (SLIs).  The  Fluency  Bank  [64],  a  subset  of                       ranks features that can be used with acoustic, linguistic, and
+the  TalkBank  database,  includes  annotated  recordings  for                       auxiliary features, and combined with cross-validated model
+studying  fluency  patterns,  whereas  SEP-28k  [65]  and  the                       selection  in  clinical  speech  pipelines.  It  selects  the  top  k
+German  stuttered  speech  dataset  KSoF  [66]  offer  speech                        features based on statistical tests that assess the relationship
+samples to train models to recognize and classify stuttering.                        between  each  feature  and  the  target  variable.  The  stacked
+The  MEEI  (Massachusetts  Eye  and  Ear  Infirmary)  Voice                          based ensemble [10] is one of the machine learning models
+Database [67] contains recordings of individuals with various                        used to rank and select the most important features.
+vocal pathologies, including conditions such as hoarseness                               Acoustic features are vital for audio-heavy tasks, whereas
+and vocal nodules.                                                                   linguistic features excel in language structure analysis. Aux-
+                                                                                     iliary  methods  enhance  the  overall  model  precision  and
+C.  RQ3: AI TECHNIQUES AND METHODS                                                   computational efficiency.
+AI-driven   speech   and   language   disorder   classification                          i) Acoustic features: Acoustic attributes reflect physiolog-
+requires advanced computational methods, feature selection                           ical and cognitive changes caused by speech and language
+techniques, and evaluation metrics. RQ3 identifies algorithms                        disorders, affecting articulation, pitch, fluency, and intelligi-
+and techniques used for the detection and classification of                          bility.
+speech and language disorders based on acoustic, linguistic,                              •  Cepstral features: Mel-frequency cepstral coefficients
+and multimodal features. It also analyzes the criteria used for                              (MFCCs) [69] and their variants, such as gamma cep-
+feature selection as well as model performance.                                              stral coefficients (GTCCs) [70] and power-normalized
+                                                                                             cepstral coefficients (PNCCs) [67], increase sensitivity
+1)  FEATURE EXTRACTION AND SELECTION METHODS                                                 and noise robustness.
+Feature extraction converts raw speech into key features for                              •  Wavelet  transforms:  Methods  such  as  the  discrete
+detecting  speech  and  language  disorders,  whereas  feature                               wavelet transform (DWT) [71] and wavelet scattering
+
+
+VOLUME 13, 2025                                                                                                                                                                                                                                        177145
+
+===== PDF PAGE 11 =====
+                                                                M. S. Remya et al.: AI for Speech Classification and Enhancement of Speech and Language Disorders
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    FIGURE 5.  Feature extraction and selection in speech and language disorder detection.
+
+
+        transform (WST)[70]analyze signals across multiple                                     transformers)  [48]  and  BETO  (a  Spanish  variant  of
+        resolutions.                                                                           BERT)  offer  embeddings  for  syntax,  semantics,  and
+    •  Time-frequency representations: Tools such as short-                                    discourse analysis.
+        time   Fourier   transform   (STFT)[59]              and   mel-                     •  Feature  fusion:  Combining  acoustic  and  linguistic
+        spectrograms [72], derived from mel-filter banks, focus                                data (e.g., MFCCs with BERT embeddings) enhances
+        on speech-relevant frequencies.                                                        classification accuracy by creating comprehensive rep-
+    •  Acoustic feature extraction tools such as OpenSMILE                                     resentations.
+        (Speech  and  Music  Interpretation  by  Large-Space                               iii) Auxiliary features: Auxiliary features streamline data,
+        Extraction)  [48],  Praat        [73],  and  Surfboard  extract                improving accuracy and efficiency through feature selection
+        low-level descriptors (LLDs) [74], such as pitch, jitter,                      and dimensionality reduction techniques.
+        shimmer,  and  the  Harmonics-to-Noise  Ratio  (HNR),                               •  Filter  methods:  Statistical  techniques,  such  as  chi-
+        for clinical analysis.                                                                 square  tests,  analysis  of  variance  (ANOVA)  [49],
+    •  Deep acoustic features: Advanced neural models such                                     and  F-ratios  [77],  are  used  to  identify  relevant  fea-
+        as Wav2Vec 2. 0 [21],        [75] and VGGish [76] extract                              tures. Methods such as correlation-based feature selec-
+        high-level  embeddings  that  integrate  phonetic  and                                 tion  (CFS)  [77]  and  maximum-relevance  minimum-
+        prosodic data for sophisticated analysis.                                              redundancy  (mRMR)  [78]  maximize  relevance  and
+   ii) Linguistic features: Linguistic features analyze lexical,                               minimize redundancy.
+syntactic,  and  semantic  aspects,  revealing  impairments  in                             •  Wrapper/embedded   methods:   Algorithms   such   as
+vocabulary, syntax, and coherence.                                                             recursive  feature  elimination  (RFE)  [65],        [79]  and
+    •  Lexical/syntactic features: Unigrams, bigrams, and tri-                                 genetic  algorithms  (GA)  [80]  refine  features  itera-
+        grams  capture  structural  elements,  whereas  natural                                tively. Regularization techniques, such as least absolute
+        language processing (NLP) models evaluate grammar                                      shrinkage [71], the selection operator (Lasso)       [71], and
+        and sentence patterns.                                                                 ElasticNet [81] optimize feature sets.
+    •  Deep linguistic features: Pretrained transformers such                               •  Dimensionality reduction: Techniques such as princi-
+        as BERT (bidirectional encoder representations from                                    pal  component  analysis  (PCA)  [82],  linear  discrimi-
+
+
+
+177146                                                                                                                                                                                                                                                                               VOLUME 13, 2025
+
+===== PDF PAGE 12 =====
+M. S. Remya et al.: AI for Speech Classification and Enhancement of Speech and Language Disorders
+
+
+
+       nant analysis (LDA)[45], and T-distributed stochastic                     with  multihead  attention  transformers  (MHATs)  [98]  and
+       neighbor embedding (t-SNE)[83]             simplify data while            graph-based learning are promising for multimodal datasets.
+       preserving variance or class separability.                                    Results and trends from Table 5 of Supplementary Material
+    •  Optimization  algorithms:  Advanced  techniques  such                     E: Analysis of methodologies across disorders and datasets
+       as Particle Swarm Optimization (PSO) [73],       [84], the                reveals key trends:
+       Adaptive  Controlling  Parameter-based  African  Vul-                         i)  Dysarthria:  Neural  network  models  such  as  CNNs,
+       tures Optimization Algorithm (ACP-AVOA) [85], and                         DNNs, and LSTMs are widely used, leveraging the temporal
+       the Multi-Agent Salp Swarm Algorithm (MASS) [46]                          nature of symptoms with datasets such as TORGO and UA-
+       optimize high-dimensional feature spaces to improve                       Speech.
+       model performance.                                                            ii)  Parkinson’s  Disease:  Methods  range  from  traditional
+                                                                                 ML models such as SVM to transformer-based sequence-to-
+                                                                                 sequence models, supported by datasets such as PC-GITA and
+                                                                                 EEG.
+2)  ALGORITHMS FOR CLASSIFICATION AND SCREENING                                      iii)  Stuttering:  CNN-BiLSTM  combinations  and  hybrid
+Table 5 in Supplementary Material E categorizes speech and                       models effectively capture spatial and temporal variations via
+language disorders, the datasets used, and the correspond-                       datasets such as FluencyBank and SEP-28k.
+ing algorithms, highlighting advancements in leveraging AI                           iv) Alzheimer’s Disease: SVM and DNN models dominate,
+for  identifying  and  classifying  diverse  impairments.  Sup-                  particularly with datasets such as NCMMSC2021, efficiently
+port  vector  machines  (SVMs)  [86],  random  forests  (RFs)                    identifying acoustic features linked to cognitive decline.
+[87],       [88] and k nearest neighbors (KNNs) [89] are effective                   v) Pronunciation and Articulation Disorders: Articulation
+for  smaller  datasets  and  less  complex  tasks.  For  example,                datasets such as TCC-300 rely on simpler methods such as
+SVMs [86] perform well with datasets such as NEMOURS                             Apriori, whereas pronunciation error detection benefits from
+for dysarthria, whereas RF and KNN [90] are commonly used                        GRU-RNN architectures.
+for articulation [91] and pronunciation disorders. Deep learn-                       vi)  Voice  Disorders:  CNNs,  SL-RANs,  and  light  CNNs
+ing  architecture,  including  deep  neural  networks  (DNNs)                    analyze datasets such as MEEI and Saarbruecken, reflecting
+[92], convolutional neural networks (CNNs)       [93],       [94], and           the complexity of these conditions.
+recurrent neural networks (RNNs), dominate speech and lan-                           vii)  Fluency  and  Speech  Intelligibility:  Fluency  disor-
+guage disorder classification. For example, DNNs and CNNs                        ders benefit from time-delay neural networks (TDNNs) and
+effectively extract high-dimensional features for dysarthria                     hybrid classifiers, whereas intelligibility classification lever-
+classification via datasets such as TORGO and UA-Speech.                         ages DNNs and SVMs with datasets such as UA-Speech.
+Advanced techniques such as bidirectional long short-term                            viii) Emerging conditions: Although the primary focus of
+memory (BiLSTM) networks and transformer-based models                            this review is on AI techniques across general speech and
+have been applied to neurodegenerative conditions such as                        language disorders, we recognize the growing relevance of
+Parkinson’s disease and Alzheimer’s disease.                                     pediatric conditions such as Specific Language Impairment
+   Hybrid  models  and  ensemble  methods  increase  robust-                     (SLI). Several recent studies have explored age-aware and
+ness and generalizability. Combining stacked ensembles with                      hybrid deep learning models—like SLINet and CNN-LSTM
+ML  [10]  and  DL  [95]  algorithms  is  used  for  Parkinson’s                  architectures—which achieved high diagnostic accuracies on
+and  vocal  cord  disorders,  which  perform  better  for  clas-                 child speech datasets such as LAANA. These efforts highlight
+sification.  Hybrid  ANN-HMM  and  hybrid  deep  ensemble                        the applicability of AI methods in addressing developmental
+models have been employed for stuttering and fluency dis-                        variability and early screening challenges in pediatric popu-
+orders.  These  methods  exploit  the  advantages  of  different                 lations.
+algorithms by integrating them into the same system. This
+technique improves accuracy by combining the temporal fea-                       3)  EVALUATION METRICS
+tures captured by the RNNs and the spatial features extracted                    To  evaluate  model  performance  in  speech  processing  and
+by  CNNs.  Other  methods,  such  as  the  mixture-of-experts                    classification tasks, a wide range of metrics are employed,
+(MoE) [96], transfer learning and goodness-of-pronunciation                      each  offering  insights  based  on  specific  goals,  data  char-
+(GoP)  [97]  methods  with  neural  networks,  have  demon-                      acteristics, and application contexts. These metrics include
+strated  potential  in  conditions  such  as  Parkinson’s  disease               accuracy measures, error rates, and correlation-based metrics.
+and dysarthria. The trend toward deep learning approaches                        Accuracy-based metrics evaluate the proportion of correctly
+reflects their adaptability in handling high-dimensional data,                   predicted instances and are widely used for binary and mul-
+which is beneficial for complex disorders. Emerging multi-                       ticlass classification tasks. Accuracy measures the ratio of
+modal techniques leverage diverse inputs, such as spectro-                       true  positives  and  true  negatives  to  the  total  number  of
+graphic data, linguistic annotations, and articulatory signals,                  predictions,  making  it  a  standard  metric,  although  metrics
+to  better  capture  the  multidimensional  aspects  of  speech                  such  as  unweighted  accuracy  are  needed  for  imbalanced
+impairments. Spatial convolutional neural networks (SCNNs)                       datasets [67]. Classification accuracy is commonly used in
+
+
+
+
+VOLUME 13, 2025                                                                                                                                                                                                                                        177147
+
+===== PDF PAGE 13 =====
+                                                              M. S. Remya et al.: AI for Speech Classification and Enhancement of Speech and Language Disorders
+
+
+
+tasks such as speech recognition, providing an overall mea-                          better choice for applications in which large errors are unde-
+sure of model performance [99]. The recognition rate further                         sirable [78],       [106]. The average mean absolute error (AMAE)
+refines  this  evaluation  by  focusing  on  the  percentage  of                     is an improvement that considers different contexts of pre-
+accurately  identified  speech  units,  highlighting  a  model’s                     diction  [78].  Other  metrics  and  ratios  provide  specialized
+precision in specific recognition tasks [51].                                        insights  for  speech  processing.  Unweighted  average  recall
+   Error rates are critical for assessing transcription accuracy                     (UAR)  calculates  recall  across  all  classes  without  weights
+and  intelligibility.  The  word  error  rate  (WER)  calculates                     for  class  frequency,  making  it  valuable  for  multiclass  and
+insertion, deletion, and substitution errors at the word level,                      imbalanced datasets [61]. The penalized expected deviance
+making  it  a  key  metric  for  transcription  tasks  [50].  Simi-                  (PED)  and  detection  cost  function  (DCF)  are  commonly
+lar  metrics  include  the  phoneme  error  rate  (PER)  and  the                    applied in security and authentication tasks to penalize errors
+character error rate (CER), which focus on phonemes and                              on the basis of application risk [107],         [108] Confusion matrix
+characters, respectively, and are particularly useful for lan-                       derivatives, such as the true positive rate (TPR), false positive
+guages  with  complex  structures  [100],          [101].  The  syllable             rate (FPR), and equal error rate (EER), are used to evaluate
+error rate (SER) measures errors per syllable and can be used                        biometric and security applications where a balance between
+to evaluate intelligibility and clarity, especially in rehabilita-                   false positives and negatives is critical.
+tion applications [102]. The precision, recall, and F1 score
+are critical evaluation metrics for classification models. The                       D.   RQ4: APPLICATIONS AND ASSISTIVE TECHNOLOGIES
+precision is the number of true positives compared with all                          RQ4 explores current applications of AI-based speech and
+the predicted positive cases. This is significant in applications                    language  disorder  classification  in  various  domains  with
+where the occurrence of false positives must be minimized,                           their  limitations.  This  review  identifies  different  applica-
+such  as  in  diagnostics  [62].  Recall,  known  as  sensitivity,                   tions,  such  as  telediagnosis  and  telemonitoring  systems,
+is defined as the fraction of true positives out of all actual                       early  detection  and  noninvasive  screening  [46],  assistive
+positive  cases  to  avoid  missing  cases  [62].  The  F1  score,                   technology  for  speech  impairments  [49],  multimodal  and
+which is the harmonic mean of precision and recall, provides                         advanced diagnostic tools [48], telehealth and real-time mon-
+a balanced measure that is especially useful in imbalanced                           itoring [50], automated pathology detection and classifica-
+datasets [48],       [82].                                                           tion [38], language learning and pronunciation training       [85],
+   Specificity and balanced metrics provide improved eval-                           [109], therapeutic tools and speech rehabilitation         [110], smart
+uations  of  model  performance.  Specificity  measures  the                         healthcare  and  edge  computing  applications  [111],  clini-
+proportion of correctly identified negatives, complementing                          cal decision support systems [70], mobile health        [112] and
+sensitivity  to  assess  discriminatory  power  [71].  Balanced                      low-cost diagnostic solutions [87]. For Parkinson’s disease,
+accuracy  (BAC)  averages  sensitivity  and  specificity,  mit-                      telediagnosis [69] and telemonitoring [96] reduce outpatient
+igating  the  effects  of  class  imbalance  and  providing  a                       visits  while  supporting  real-time  monitoring  and  therapy
+more  equitable  measure  of  performance  [74].  Similarly,                         adjustments.  Dysarthria-focused  tools  improve  communi-
+G-Mean balances sensitivity and specificity through a geo-                           cation  through  assistive  systems  and  early  diagnosis  [59],
+metric mean, making it valuable for evaluating imbalanced                            [60]. Voice disorders benefit from diagnostic tools in mobile
+datasets  [103].  The  area  under  the  curve  (AUC)  metrics                       and real-time settings [99],        [112]. Tools for stuttering, SLI
+assesses  a  model’s  ability  to  distinguish  between  classes                     (Speech Language Impairment), and aphasia provide targeted
+across  thresholds.  AUC-ROC  evaluates  this  distinction  by                       assessments, aiding therapy [63].
+plotting true positive rates against false positive rates, with
+higher  values  indicating  robust  performance  [104].  AUC-                        E.  RQ5: SPEECH ENHANCEMENT METHODS
+PRC  focuses  on  precision  and  recall,  providing  additional                     Table  6  in  supplementary  material  F  summarizes  recent
+insights  into  scenarios  where  these  measures  are  priori-                      speech  enhancement  studies  focused  on  improving  intelli-
+tized [80]. Correlation-based metrics assess the relationship                        gibility,  quality,  and  downstream  processing  of  speech  in
+between  the  predicted  and  actual  values.  In  continuous  or                    noisy or impaired conditions. These studies deploy diverse
+ordinal predictions, Pearson and Spearman correlation coef-                          AI models across multiple datasets and real-world scenar-
+ficients are widely used, as they show linear and monotonic                          ios.  One  of  the  prominent  contributions  is  the  MFFR-Net
+relationships  [75].  For  binary  classification  problems,  the                    model [15], which combines multi-scale feature fusion with
+Matthews correlation coefficient (MCC) is used. It considers                         attention  recalibration.  Evaluated  on  the  TIMIT  and  Lib-
+all true and false predictions and is a well-known measure in                        riSpeech datasets, this model yielded a 17.3% improvement
+an imbalanced dataset [105].                                                         in STOI, illustrating the benefits of integrating spectral and
+   Mean error metrics are applied in regression tasks to quan-                       temporal features for intelligibility enhancement.
+tify the average magnitude of errors. The mean absolute error                           The SRU-based lightweight recurrent model [113] lever-
+computes  the  average  of  the  absolute  differences  between                      ages simplified recurrent units to support real-time deploy-
+the predictions and the actual values, whereas the root mean                         ment, achieving an improvement of+0.69 in Perceptual Eval-
+square error (RMSE) penalizes large deviations, making it a                          uation of Speech Quality (PESQ) and +0.19 in Short-Time
+
+
+
+177148                                                                                                                                                                                                                                                                               VOLUME 13, 2025
+
+===== PDF PAGE 14 =====
+M. S. Remya et al.: AI for Speech Classification and Enhancement of Speech and Language Disorders
+
+
+
+Objective  Intelligibility  (STOI).  This  model  demonstrates                     This multifaceted nature complicates speech modeling. Dis-
+that  low-latency  solutions  can  maintain  high  enhancement                     ease progression varies significantly between individuals and
+accuracy, particularly for embedded or mobile speech appli-                        is  influenced  by  factors  such  as  age,  comorbidities,  and
+cations. In parallel, the Spiking-FullSubNet [16] introduces                       treatment interventions. The progressive nature of neurode-
+neuromorphic computing into speech enhancement by inte-                            generative  disorders  requires  AI  systems  that  go  beyond
+grating  self-organizing  maps  and  spiking  neural  networks                     static  classification  to  support  continuous  monitoring  and
+(SOM-SNN).   Evaluated   using   Scale-invariant   signal-to-                      adaptation. The variability in individual disease trajectories,
+distortion ratio (SI-SDR) and Deep Noise Suppression Mean                          influenced by age, comorbidities, and treatment responses,
+Opinion  Score  (DNSMOS),  it  targets  ultra-low-power  use                       can be assisted by personalization.
+cases  such  as  hearing  aids  and  assistive  communication                         In response to RQ2, the predominant obstacle encountered
+devices.                                                                           in the classification process is the insufficiency of accessi-
+   Other  models  adopt  self-supervised  learning  or  spatial                    ble speech corpora, as the majority are proprietary, thereby
+awareness techniques. For example, the Noise-Aware Self-                           impeding researchers from effectively training and evaluating
+Supervised  Variational  Autoencoder  (VAE)  [14]  enhances                        their frameworks. Among the 231 scholarly articles selected,
+intelligibility using NISQA and STOI-NET metrics, while the                        32 pertained to English corpora, and 20 addressed corpora
+SINA-MOnaural model [114] exploits spatial information to                          in  other  languages.  Table  7  in  supplementary  material  G
+boost quality in monaural speech enhancement contexts. The                         shows that neurodegenerative research is limited by a lack of
+Nested U-Net with channel attention [115] employs convo-                           diverse, longitudinal datasets, which are critical for tracking
+lutional architectures to optimize performance under unseen                        disease progression, whereas studies of other disorders face
+noise conditions, showing robustness in practical deployment                       issues  such  as  data  imbalance  and  overlapping  symptoms.
+scenarios.                                                                         This comparison highlights RQ3, the need for adaptive and
+   Importantly,   one   study   applied   GAN-based   architec-                    explainable AI for neurodegenerative disorders and broader
+tures  [116]  to  convert  whispered  to  voiced  speech  for                      dataset development for other disorders.
+laryngeal  patients,  extending  enhancement  beyond  noise                           Visual  cues  such  as  facial  expressions,  lip  movements,
+removal to functional speech restoration. Similarly, a hybrid                      and  gestures  are  crucial,  especially  in  conditions  such  as
+dysarthric  speech  enhancement  model  [117]  focused  on                         dysarthria,  Parkinson’s  disease,  or  aphasia,  where  motor
+correcting articulation distortions, directly targeting commu-                     and  articulatory  symptoms  are  evident  in  both  audio  and
+nication impairments in speech disorders.                                          visual modalities. Therefore, integrating video features with
+   Across these studies, common evaluation metrics included                        speech  [118]  could  improve  performance  in  classification
+PESQ, STOI, SI-SDR, and DNSMOS. However, a critical                                tasks and enhance interpretability by revealing how visible
+observation is the limited validation of these enhancement                         speech cues are related to detected disorders.
+methods  on  disordered  or  pathological  speech  corpora—                           While answering RQ3, Table 7 in supplementary material
+most being trained on generic or synthetically noisy datasets.                     G shows that for neurodegenerative disorders such as Parkin-
+Despite  this,  the  performance  improvements  and  versatil-                     son’s disease, Alzheimer’s disease, and dysarthria, advanced
+ity across applications (e.g., hearing aids, voice assistants,                     methods such as CNNs, LSTMs, and DNNs are more fre-
+speech therapy tools) affirm the relevance of enhancement                          quently employed. These techniques effectively address the
+techniques in AI-based assistive systems.                                          temporal and multimodal complexities of progressive speech
+                                                                                   impairments. In contrast, some disorders, such as stuttering,
+VI.  DISCUSSION                                                                    articulation disorders, and fluency disorders, have a broader
+In RQ1, speech and language disorders encompass a wide                             distribution of approaches, and some of them rely on simpler
+spectrum  of  conditions,  each  with  distinct  challenges  for                   methods,  such  as  KNN,  SVM,  and  decision  trees.  These
+AI-driven classification and diagnosis. Among the 16 disor-                        methods align with the static nature of these conditions and
+ders reviewed, Parkinson’s disease and dysarthria emerged                          the availability of focused datasets.
+as  the  most  studied,  accounting  for  67  and  37  papers,                        Feature  extraction/selection  algorithms  enhance  model
+respectively.  This  focus  likely  reflects  the  availability  of                accuracy by reducing overfitting, training time and dimen-
+well-structured datasets, the prevalence of these conditions,                      sional space. Section IV lists the different feature extraction
+and  the  clear  clinical  need  for  advanced  diagnostic  and                    and selection algorithms for extracting acoustic, linguistic,
+monitoring  tools.  Similarly,  voice  disorders,  addressed  in                   and  auxiliary  features.  The  reviewed  studies  demonstrate
+75  papers,  demonstrate  the  field’s  emphasis  on  improv-                      that both machine learning and deep learning algorithms are
+ing voice pathology assessments and noninvasive diagnostic                         widely used for classification tasks. Machine learning tech-
+solutions. Neurodegenerative disorders differ fundamentally                        niques are widely applied when datasets are limited. These
+from other speech and language disorders because of their                          models  are  generally  shallow  (limited  layers  or  complex-
+progressive nature, leading to significant temporal variability                    ity) and rely on human-engineered features such as acoustic
+in speech patterns. This deterioration significantly impacts                       measurements  or  linguistic  scores.  They  often  offer  faster
+the design and application of AI models, datasets, and prac-                       training  and  more  transparent  decision-making  than  deep
+tical implementations for speech and language processing.                          learning models do, although they may not capture complex
+
+
+VOLUME 13, 2025                                                                                                                                                                                                                                        177149
+
+===== PDF PAGE 15 =====
+                                                             M. S. Remya et al.: AI for Speech Classification and Enhancement of Speech and Language Disorders
+
+
+
+patterns as effectively. Among machine learning algorithms,                        tion such as ‘‘PD vs healthy’’ from a sustained vowel might
+the  support  vector  machine  (SVM)[90]model  stands  out                         be  effectively  handled  by  an  SVM  on  a  small  feature  set,
+for  its  robust  performance.  SVMs  achieve  high  accuracy,                     whereas a nuanced task such as ‘‘assess dysarthria severity
+on the order of ∼85–95% in binary classification tasks, given                      from a continuous speech passage’’ may benefit from a deep
+quality features and balanced data. A linear SVM [119] can                         CNN-LSTM that captures subtle spectro-temporal cues.
+offer moderate interpretability by highlighting which features                         Notably,  models  incorporating  the  short-time  Fourier
+contribute most to the decision boundary. However, nonlinear                       transform (STFT) with layered convolutional neural networks
+SVMs act as Less Interpretable Models, making their deci-                          (CNNs), standalone CNNs, hybrid models combining arti-
+sions less transparent to clinicians. Overall, traditional ML                      ficial  neural  networks  (ANNs),  multilayer  long  short-term
+models  excel  when  feature  engineering  is  strong  and  data                   memory (LSTM) networks, and bidirectional long short-term
+are  limited,  offering  faster  deployment  and  some  level  of                  memory (BiLSTM) models have proven effective. Transfer
+transparency at the expense of the highest possible accuracy.                      learning approaches that use LSTM and GRU models, along
+   In the realm of deep learning, several architectures have                       with customized CNN architectures, achieve high accuracy
+shown  high  accuracy  in  classifying  different  speech  and                     across  various  speech  and  language  disorder  classification
+language disorders, as they automatically learn feature rep-                       tasks.
+resentations from raw data. Convolutional neural networks                              Table 3 illustrates the key insights from our findings that
+(CNNs)  [120]  are  used  for  analyzing  acoustic  signals  by                    can be used in future research and clinical applications in
+converting them to time-frequency representations such as                          AI-driven speech disorder classification. This table captures
+spectrograms.  CNNs  learn  local  patterns  such  as  formant                     novel perspectives that emerged across model families.
+structures  or  turbulence  noise  that  are  indicative  of  dis-                     Foundational  metrics  such  as  accuracy,  F1  score,  and
+orders.  CNN-based  architecture  has  shown  high  accuracy,                      AUC-ROC were widely reported across the reviewed stud-
+often reaching 90% accuracy in distinguishing disordered vs.                       ies,  reflecting  their  utility  in  general  classification  tasks.
+healthy speech in controlled settings; however, CNNs remain                        For  specific  challenges,  such  as  imbalanced  datasets  in
+Less Interpretable Models for clinicians.                                          neurodegenerative disorders, metrics such as the Matthews
+   RNNs are designed to capture temporal dependencies in                           correlation coefficient (MCC) [122] allow balanced evalua-
+sequential data. In speech disorder tasks, RNN models [121]                        tion across classes. Additionally, tasks involving transcription
+are  used  to  analyze  time  series  of  acoustic  features  or                   accuracy, such as fluency and intelligibility assessments, use
+sequences of words/phonemes. An RNN can learn the pro-                             metrics such as the word error rate (WER).
+gression of a speaker’s articulation through a sentence or the                         As  stated  in  RQ4,  AI-driven  speech  assistive  technol-
+pattern of sound repetitions in stuttering. These models are                       ogy can enhance communication capabilities for individuals
+deep when stacked in multiple layers, can also be combined                         with speech and language disorders through adaptive auto-
+with CNNs, and yield improved accuracy by capturing both                           matic  speech  recognition  systems.  AI-based  classification
+spectral and temporal cues. However, RNNs suffer from low                          approaches  for  speech  and  language  disorders  have  been
+interpretability. The learned memory states and gating values                      deployed across a range of application domains, including
+do not map cleanly onto human-understandable features.                             telediagnosis [123], telemonitoring         [69], early detection, and
+   Transformer-based architectures use self-attention mecha-                       therapeutic  intervention.  These  systems  facilitate  noninva-
+nisms to capture long-range dependencies in data. In speech                        sive, real-time assessment, improve accessibility to care, and
+disorder  classification,  transformers  are  being  explored  in                  alleviate the demands on clinical infrastructure, particularly
+two main ways: (1) Audio transformers, such as spectrogram-                        in underserved or resource-limited settings. Assistive tech-
+based transformers, and (2) Language transformers applied                          nologies have demonstrated substantial utility in enhancing
+to speech transcripts or linguistic features. The model can be                     communicative  abilities  among  individuals  with  disorders
+combined with a CNN, which performs well in classification.                        such  as  dysarthria,  stuttering,  and  aphasia  while also  con-
+As the models are very deep, they require large datasets or                        tributing  to  rehabilitation  and  the  delivery  of  personalized
+pretraining. The attention mechanism in transformers does                          therapeutic  strategies.  Nevertheless,  key  challenges  persist
+offer a crumb of interpretability; one can inspect attention                       in the areas of model generalizability, effective multimodal
+weight distributions to determine which parts of the input the                     integration, and rigorous clinical validation.
+model focuses on.                                                                      While multimodal approaches offer promise, their effec-
+   As shown in Table 2, the shallow models such as SVM and                         tiveness  is  constrained  by  the  need  for  standardized  and
+RF depend on carefully chosen acoustic/linguistic features                         annotated multimodal datasets. Future efforts must address
+and tend to be easier to interpret, whereas deep models such as                    these  limitations  to  enable  robust  modeling  and  general-
+CNNs, RNNs, and transformers automatically learn complex                           izability  across  disorders.  The  review  identified  a  notable
+patterns from data and often reach higher accuracy in terms of                     gap  in  the  use  of  spontaneous  speech  data  for  diagnosing
+interpretability. There is a clear trade-off between model com-                    speech disorders. Most of the reviewed papers highlighted
+plexity and transparency. The choice of model also correlates                      the  need  to  develop  and  share  standardized,  high-quality
+with the disorder type and data modality. A static classifica-                     pathological  voice  databases  to  encourage  reproducibility
+
+
+
+177150                                                                                                                                                                                                                                                                               VOLUME 13, 2025
+
+===== PDF PAGE 16 =====
+M. S. Remya et al.: AI for Speech Classification and Enhancement of Speech and Language Disorders
+
+
+
+
+TABLE 2.  Structured comparison of representative model.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+and collaborative progress across research teams. Moreover,                               In addition to performance accuracy, computational effi-
+several  studies  highlight  the  need  to  generalize  models  to                    ciency and real-time feasibility are essential for integration
+real-life settings by validating their performance on unseen                          into assistive technologies, especially for mobile health appli-
+data and addressing language-dependent acoustic variations.                           cations  and  edge  devices.  While  some  models,  such  as
+The incorporation of personalized assistive systems for var-                          STFT-layered CNNs, achieve high accuracy (up to 99.89%)
+ious  conditions  can  also  enhance  practical  usability.  The                      and BiLSTM (94.1%), their computational complexity and
+review  discussed  the  need  to  incorporate  a  broader  range                      memory requirements may restrict deployment on low-power
+of  acoustic  features,  such  as  prosody,  pitch,  and  timbre,                     devices.  In  contrast,  approaches  utilizing  GMM-HMM,
+alongside  advanced  spectro-temporal  features,  to  improve                         SVM, or hand-crafted features such as MFCCs offer faster
+detection accuracy. The integration of wearable sensors and                           inference  with  lower  energy  consumption,  although  often
+cloud-based  platforms  was  also  emphasized  as  a  promis-                         with slightly reduced accuracy.
+ing  direction  for  continuous  voice  monitoring,  especially                           Few studies reported metrics like inference latency, model
+in  telemedicine  and  remote  assessments.  Addressing  lin-                         size, or energy usage, indicating a gap in evaluating deploy-
+guistic  and  cultural  diversity  remains  critical,  with  a  gap                   ability trade-offs. Deep spectro-temporal models and Trans-
+in models that are cross linguistically validated. Addition-                          formers offer excellent recognition performance but typically
+ally, leveraging large language models (LLMs) could enable                            require  cloud  support  or  GPU  acceleration.  Optimizing
+disorder-agnostic frameworks, providing a unified approach                            models  through  compression,  quantization,  or  lightweight
+to  manage  diverse  speech  pathologies  while  addressing                           architectures  remains  critical  for  achieving  real-time,  on-
+crosslinguistic variability.                                                          device applications.
+
+
+
+VOLUME 13, 2025                                                                                                                                                                                                                                        177151
+
+===== PDF PAGE 17 =====
+                                                               M. S. Remya et al.: AI for Speech Classification and Enhancement of Speech and Language Disorders
+
+
+
+
+TABLE 3.  Key insights and implications from comparative analysis of classification models.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+   This  review  identified  that  AI  models  have  shown  sig-                      resented in current literature when compared to classification.
+nificant promise in advancing classification, diagnosis, and                          As AI-enabled speech interfaces increasingly enter clinical
+therapeutic support for individuals with speech and language                          and  home-based  settings,  enhancement  will  be  critical  for
+disorders. Across the reviewed papers, it is evident that while                       generalizability,  usability,  and  accessibility,  especially  for
+classification remains a primary focus, speech enhancement                            individuals with severe impairments or speech affected by
+is emerging as a critical complementary area, particularly in                         environmental factors.
+the context of real-world and clinical deployment.                                       Furthermore,  embedding  enhancement  architectures  in
+   RQ5  underscores  the  growing  role  of  AI-driven  speech                        real-time,   low-latency   systems,   such   as   mobile   health
+enhancement  techniques  in  improving  the  intelligibility                          platforms  or  wearable  devices,  aligns  well  with  trends
+and   perceptual   quality   of   disordered   or   noisy   speech.                   toward    continuous    monitoring    and    edge    computing.
+Enhancement methods such as multi-scale feature fusion net-                           Lightweight models such as Simple Recurrent Unit (SRU)
+works (e.g., MFFR-Net), spiking neural networks (Spiking-                             or   transformer-based   speech   enhancement   architectures,
+FullSubNet), lightweight recurrent units (SRU), and GAN-                              when  optimized  for  energy  efficiency  and  response  time,
+based whispered-to-voiced conversion models not only con-                             can  support  a  broader  ecosystem  of  AI-enabled  assistive
+tribute  to  improved  user  experience  but  also  enable  more                      technologies.  In  the  future,  combining  enhancement  and
+accurate downstream classification in systems designed for                            classification in a unified multimodal framework will provide
+disorder detection and monitoring. However, one key obser-                            an end-to-end, robust solution for diagnosing and managing
+vation is that many enhancement models are trained predom-                            speech and language disorders.
+inantly on clean or artificially corrupted corpora, with limited                         In summary, the discussion of RQ5 highlights that while
+validation on pathological or clinically diverse datasets. This                       classification remains the cornerstone of current AI research,
+discrepancy highlights the need for enhancement models to                             speech  enhancement  plays  a  critical  role  in  improving
+be adapted or retrained for real-world pathological speech                            diagnostic  performance,  communication  quality,  and  user
+conditions to ensure robust clinical application.                                     engagement—thus  serving  as  both  a  complementary  and
+   From   a   clinical   translation   perspective,   integrating                     enabling technology in the broader AI-driven speech disorder
+enhancement  models  as  a  preprocessing  step  in  speech                           landscape.
+disorder  diagnostic  pipelines  offers  tangible  benefits,  such                       To support deployable pipelines, enhancement should be
+as  reduced  background  noise,  improved  clarity  for  ASR                          co-optimized  with  classification  (shared  loss  or  curricu-
+engines,  and  enhanced  patient–clinician  interaction,  par-                        lum  training)  so  that  clinically  salient  cues  (e.g.,  formant
+ticularly  in  telemedicine  and  assistive  contexts.  Despite                       structure, jitter/shimmer) are preserved while intelligibility
+promising advances, speech enhancement remains underrep-                              improves.
+
+
+177152                                                                                                                                                                                                                                                                               VOLUME 13, 2025
+
+===== PDF PAGE 18 =====
+M. S. Remya et al.: AI for Speech Classification and Enhancement of Speech and Language Disorders
+
+
+
+A.  IMPLICATIONS FOR PRACTICE AND POLICY                                          and  security  concerns.  Ensuring  privacy  and  minimizing
+The following can be used to help build AI systems that are                       bias in speech data remain significant challenges owing to
+more adaptive, inclusive, and ethical, addressing the needs of                    the scarcity of publicly accessible, well-annotated datasets.
+patients, clinicians, and researchers:                                            Anonymization  techniques  such  as  differential  privacy  or
+                                                                                  synthetic data, tiered access models, and dynamic consent
+1)   DYNAMIC AI MODELS FOR EVOLVING NEEDS                                         systems can safeguard patient identities and empower them
+AI systems designed for neurodegenerative disorders must                          to control their data, ensuring ethical and effective research.
+be  capable  of  adapting  to  the  progressive  nature  of  these                6)   EXPLAINABLE AND ETHICAL AI IN PRACTICE
+conditions. Techniques such as lifelong learning and adaptive                     Models used for integrating AI into clinical workflows need
+modeling help models remain effective as patients’ symptoms                       to be both explainable and ethical. Transparent systems build
+evolve, while incorporating explainability ensures that clini-                    trust with clinicians and facilitate sensible decisions. Enforc-
+cians can trust and understand AI decisions, particularly in                      ing ethics committees can ensure that datasets and models are
+monitoring disease progression.                                                   developed based on high standards of privacy and inclusivity.
+
+2)   LIMITED DATASETS                                                                 We  recommend  integrating  post-hoc  explanations  (e.g.,
+A  significant  obstacle  in  tackling  illnesses  such  as  MS                   SHAP/LIME/Grad-CAM)  into  model-selection  criteria  to
+and  LBD  is  the  scarcity  of  publicly  accessible  and  longi-                support clinical auditability and stakeholder trust.
+tudinal  datasets.  In  contrast  to  PD,  which  has  advantages                  B.  FUTURE WORK
+over well-organized datasets such as PC-GITA and the UCI                          To address the challenges and gaps identified in this review,
+repository,  MS  and  LBD  encounter  difficulties  in  dataset                   the following areas represent future directions for advancing
+development  due  to  episodic  symptoms  and  overlapping                        AI in speech and language disorder classification.
+speech impairments, emphasizing the necessity for teamwork
+to create multimodal datasets that accurately reflect compli-                     1)   CREATING COMPREHENSIVE DATASETS
+cated illness development.                                                        Future research needs longitudinal, multimodal datasets cap-
+   Moreover,  AI  models  for  illnesses  such  as  myasthe-                      turing the temporal progression of speech impairment across
+nia  gravis  must  consider  symptom  variability  affected  by                   diverse demographics and languages. The lack of multimodal
+treatment responses, introducing an additional layer of com-                      datasets represents a significant research gap and an opportu-
+plexity.                                                                          nity for interdisciplinary collaboration. Future work should
+
+3)   LONGITUDINAL DATASETS                                                        prioritize collecting and curating such datasets while ensur-
+Documenting temporal alterations in speech resulting from                         ing ethical data handling, anonymization, and accessibility.
+neurodegeneration   necessitates   varied   and   longitudinal                    Cross-cultural datasets enhance AI generalizability, ensuring
+datasets. These datasets must include consistent recordings                       inclusive diagnostics, whereas variations in speaking styles
+of natural speech and task-specific prompts from the same                         and noise conditions improve adaptability to real-world sce-
+participants  for  longitudinal  progress  analysis.  Moreover,                   narios.
+
+to enhance generalizability, datasets should encompass varied                     2)   DEVELOPMENT OF ADAPTIVE AI SYSTEMS
+linguistic and cultural contexts to facilitate cross-cultural and                 speech and language disorders, particularly neurodegenera-
+multilingual applications.                                                        tive  disorders,  show  variability  and  progression;  therefore,
+                                                                                  adaptive AI models are needed. Techniques such as lifelong
+4)   PERSONALIZATION FOR PATIENT-SPECIFIC CARE                                    learning and transfer learning can be pursued to allow AI sys-
+The   advancement   of   neurodegenerative   diseases   differs                   tems to adapt dynamically to individual patient trajectories,
+markedly among individuals, requiring customized AI sys-                          enhancing clinical relevance and personalization. Moreover,
+tems. Multimodal methodologies that integrate acoustic and                        reinforcement  learning  can  be  used  to  train  interactive  AI
+linguistic characteristics are inadequately employed in cer-                      models that refine their predictions based on clinician feed-
+tain  illnesses,  such  as  specific  language  impairment  (SLI)                 back, thus creating a dynamic loop between the AI system
+and stuttering, which could benefit from tailored instruments                     and medical experts.
+for improved results. These systems must incorporate carer
+and physician feedback to customize interventions, whereas                        3)   INTEGRATION OF MULTIMODAL DATA
+mobile and telehealth platforms are employed for real-time                        Future  research  should  use  wearable  sensors  that  encom-
+progress monitoring and adaptive treatment modification.                          pass  acoustic,  linguistic,  and  physiological  data  alongside
+                                                                                  real-time  speech  processing.  The  multimodal  framework
+5)   MANAGING ETHICAL CHALLENGES WITH PUBLIC                                      facilitates  a  comprehensive  understanding  of  speech  and
+DATASETS                                                                          language  impairments,  enhancing  diagnosis  and  therapeu-
+Publicly available datasets are vital for advancing AI research                   tic strategies. Advanced multimodal fusion techniques, such
+in neurodegenerative disorders but raise significant privacy                      as attention-based transformers or joint embedding spaces,
+
+
+VOLUME 13, 2025                                                                                                                                                                                                                                        177153
+
+===== PDF PAGE 19 =====
+                                                            M. S. Remya et al.: AI for Speech Classification and Enhancement of Speech and Language Disorders
+
+
+
+should be explored to enhance heterogeneous data type inte-                        speech monitoring tools using edge computing can reduce
+gration.                                                                           latency and make AI systems function effectively in resource-
+                                                                                   constrained environments.
+4)   EXPLAINABLE AND ETHICAL AI
+Explainability is critical for integrating AI into clinical work-                  8)   AI TECHNIQUES
+flows. Future studies should focus on developing transparent                       Transformer architectures and large pretrained models incor-
+models that clinicians can interpret and trust. Several explain-                   porate knowledge learned from massive datasets, which can
+able  AI  techniques  have  been  developed  to  address  these                    be fine-tuned to detect subtle anomalies in disordered speech.
+concerns, including:                                                               Specifically, large language models (LLMs) such as Chat-
+   SHAP  (SHapley  Additive  exPlanations)  which  provides                        GPT and Whisper are increasingly being applied to extract
+feature-level explanations based on cooperative game theory,                       higher-level semantic and syntactic patterns from speech. For
+indicating the contribution of each input feature to a model’s                     instance, LLMs can be leveraged to generate dynamic speech
+output. It is particularly useful for understanding acoustic or                    transcripts for clinical documentation or interact with patients
+articulatory features that influence classification decisions.                     as real-time dialogue agents for preliminary screening. These
+   LIME (Local Interpretable Model-Agnostic Explanations)                          systems can also support symptom progression monitoring by
+perturbs the input space locally to approximate the behav-                         correlating temporal linguistic features with disease trajecto-
+ior  of  Less  Interpretable  Models,  making  it  suitable  for                   ries.
+model-agnostic interpretability in speech-based classification
+tasks.                                                                             9)   DEVELOPMENT OF PATHOLOGY-SPECIFIC
+   Grad-CAM  (Gradient-weighted  Class  Activation  Map-                           ENHANCEMENT MODELS
+ping) helps visualize the spatial importance of spectrogram                        Current enhancement techniques are predominantly trained
+features in classification tasks related to voice disorders.                       on   general-purpose   or   synthetic   noise   datasets.   Future
+   In   addition,   ethical   considerations   such   as   privacy,                research should  prioritize training  and validating enhance-
+informed consent, and equitable dataset usage should be the                        ment  models  on  pathological  speech  corpora  to  ensure
+guiding  principles  in  advancing  AI  to  ensure  responsible                    performance  generalization  across  diverse  disorder  types
+deployment.                                                                        such as dysarthria, stuttering, or aphasia. These models must
+                                                                                   be  sensitive  not  only  to  background  noise  but  also  to  the
+5)   EXPANDING RESEARCH ON UNDERREPRESENTED                                        unique spectral distortions introduced by vocal pathologies.
+CONDITIONS
+high incidence but underrepresented disorders such as multi-                       10)   FUSION OF ENHANCEMENT WITH CLASSIFICATION
+ple sclerosis, Lewy body dementia, and myasthenia gravis,                          FRAMEWORKS
+and therefore, research must be focused. The development                           Instead of treating enhancement and classification as inde-
+of condition-specific datasets and AI models will help to fill                     pendent  modules,  future  systems  should  adopt  end-to-end
+the gap in the current literature and provide tools for diag-                      architectures that jointly optimize enhancement and classi-
+nosing and managing those conditions. Using unsupervised                           fication. This co-training can ensure that the enhancement
+pretraining methods under data-scarce conditions improves                          process preserves clinically relevant features while improving
+model performance with a decrease in dependence on large,                          clarity and intelligibility, particularly for ASR-based diagnos-
+annotated datasets.                                                                tic systems.
+
+6)   VALIDATION ACROSS LANGUAGES AND CULTURES                                      11)   LOW-RESOURCE AND REAL-TIME ENHANCEMENT
+Validation across languages and cultures: AI systems need                          SYSTEMS
+to be rigorously cross linguistically and culturally validated                     There is a critical need for lightweight and energy-efficient
+to  ensure  their  effectiveness  in  diverse  populations.  This                  enhancement models suitable for deployment on mobile or
+approach will enhance the global applicability of speech and                       embedded  devices.  Architectures  such  as  Spiking  Neural
+language diagnostic tools, addressing disparities in health-                       Networks, efficient transformers, and quantized RNNs show
+care access. Transfer learning and federated learning can be                       potential for use in low latency telemonitoring and wearable
+particularly  effective  for  adapting  models  to  low-resource                   platforms, enabling real-time feedback in remote care scenar-
+languages without requiring extensive local datasets.                              ios.
+
+7)   ADVANCING CLINICAL APPLICATIONS                                               12)   MULTIMODAL ENHANCEMENT STRATEGIES
+the  integration  of  AI  systems  into  clinical  practice  should                Future work should explore multimodal enhancement, where
+focus  on  telemonitoring,  assistive  technologies,  and  reha-                   visual cues (e.g., lip movement, facial expressions) comple-
+bilitation  tools.  This  will  ensure  that  practical  and  scal-                ment degraded audio signals to improve restoration accuracy.
+able solutions for managing speech and language disorders                          This is particularly valuable for disorders with articulatory
+are  developed  through  collaborative  partnerships  between                      disruptions, such as apraxia or severe dysarthria. Multimodal
+researchers, clinicians, and industry stakeholders. Real-time                      architectures like SpeechT5 and CLIP illustrate the ability to
+
+
+177154                                                                                                                                                                                                                                                                               VOLUME 13, 2025
+
+===== PDF PAGE 20 =====
+M. S. Remya et al.: AI for Speech Classification and Enhancement of Speech and Language Disorders
+
+
+
+align audio, visual, and textual inputs, which is particularly                        employing deep learning architecture such as CNNs, BiL-
+useful  for  disorders  involving  articulatory  impairments  or                      STM, and transformer-based models, have shown potential
+facial motor dysfunctions.                                                            in improving speech clarity and intelligibility in pathological
+   Innovative approaches such as graph neural networks and                            speech.  These  methods  are  especially  valuable  when  used
+federated  learning  provide  effective  solutions  for  handling                     as  preprocessing  modules  to  improve  classification  accu-
+intricate, distributed information while maintaining privacy                          racy or are integrated into real-time assistive technologies.
+and  security.  Moreover,  self-supervised  learning  and  gen-                       However, few studies address the pathology-specific nuances
+erative  models,  including  diffusion  models,  can  improve                         required  for effective  enhancement, signaling  the  need for
+performance by utilizing unlabeled speech data and gener-                             disorder-adapted enhancement models and better evaluation
+ating synthetic data to address the insufficiency of databases                        metrics tailored to impaired speech. Future systems should
+for uncommon illnesses.                                                               prioritize the co-optimization of enhancement and classifi-
+                                                                                      cation tasks in a unified pipeline to better reflect real-world
+VII.  CONCLUSION                                                                      deployment scenarios.
+The  synthesized  research  on  AI  applications  for  speech                            AI  has  transformative  potential  in  diagnosing,  monitor-
+and language disorder classification addressed key research                           ing, and managing neurodegenerative speech and language
+questions, highlighting gaps and advancements in the field.                           disorders. Leveraging advanced AI techniques and multidis-
+For  RQ1,  a  disproportionate  focus  on  specific  conditions,                      ciplinary collaboration can yield highly accurate, personal-
+such as Parkinson’s disease, is driven largely by the avail-                          ized, accessible diagnostic and assistive technologies, thereby
+ability  of  datasets  tailored  to  these  disorders.  In  contrast,                 substantially improving quality of life. Addressing the key
+high  incidence  yet  underrepresented  conditions,  includ-                          challenges of data availability, model interpretability, and pri-
+ing  multiple  sclerosis  and  Lewy  body  dementia,  remain                          vacy concerns is crucial for fully realizing the benefits of AI
+insufficiently studied, highlighting a misalignment between                           in clinical practice. The findings highlight the need for a shift
+research focus and clinical need. Addressing this imbalance                           in AI research for speech and language disorders, prioritiz-
+is essential for advancing equitable AI applications in speech                        ing the creation of comprehensive datasets, the development
+pathology.                                                                            of adaptive and multimodal models, and the application of
+   For RQ2, dataset limitations emerged as a critical barrier.                        novel AI techniques to underrepresented conditions and the
+Current  datasets  often  lack  longitudinal,  multimodal,  and                       integration of speech enhancement as a foundational step in
+crosslinguistic diversity, constraining the generalizability of                       building reliable speech technology for impaired populations.
+AI models. The review emphasized that future advancements                                Credit Authorship Contribution Statement
+in dataset creation must focus on capturing the temporal pro-                            M. S. Remya: Conceptualization, methodology, writing—
+gression of speech impairments across diverse populations                             original  draft,  and  writing—review  and  editing.  Raghu
+and environments. Inclusive datasets from diverse languages,                          Raman, Ravi Sankaran, and Vinod Namboodiri: Writing—
+such as speech and language disorders, will help generalize                           review  and  editing.  and  Prema  Nedungadi:  Supervision,
+applications to various populations.                                                  methodology,  writing—original draft,  and writing—review
+   For  RQ3,  the  identification  and  classification  of  speech                    and editing
+and language disorders constitute a highly dynamic domain                                Declaration of Competing Interest The authors declare
+of research. However, there is notable reliance on CNN and                            that  they  have  no  known  competing  financial  interests  or
+DNN models, along with traditional features such as MFCCs.                            personal relationships that could have appeared to influence
+Few studies have used multimodal and advanced deep learn-                             the work reported in this article.
+ing  approaches.  Neurodegenerative  disorders  pose  unique                             Funding
+challenges due to their progressive nature. Future research                              This work was not supported by any funding.
+requires dynamic AI models such as self-supervised learning
+capable of tracking temporal changes in speech patterns and                           REFERENCES
+adapting to individual progression.                                                     [1]  L. A. M. Banu, T. Saad, M. K. Hossain, and M. A. Hossain, ‘‘Speech
+   For RQ4, the applications of AI in speech and language                                    language disorder in children: An overview,’’ J. Comilla Med. College
+disorders are promising, particularly in diagnostics, telemon-                               Teachers’ Assoc., vol. 27, no. 2, pp. 75–82, Feb. 2024, doi:          10.3329/jcom-
+itoring,  and  rehabilitation.  However,  challenges  in  clinical                           cta.v27i2.71568.
+adoption  remain,  including  the  limited  interpretability  of                        [2]  A. T. Morgan, B. Coleman, A. P. Vogel, A. McNeill, and P. N. Robinson,
+                                                                                             ‘‘Speech and language classification in the human phenotype ontology,’’
+models  and  the  need  for  real-world  validation.  Address-                               Eur. J. Human Genet., vol. 32, no. 12, pp. 1518–1521, Dec. 2024, doi:
+ing  these  issues  requires  the  integration  of  explainable  AI                          10.1038/s41431-024-01635-6.
+techniques, such as SHAP values and counterfactual expla-                               [3]  R.  Behroozmand,  Z.  Khoshhal  Mollasaraei,  V.  Nejati,  A.  Daliri,  and
+nations,  alongside  ethical  frameworks  to  ensure  privacy,                               J. Fridriksson,  ‘‘Vocal  and  articulatory  speech  control  deficits  in  indi-
+                                                                                             viduals with post-stroke aphasia,’’ Sci. Rep., vol. 15, no. 1, Apr. 2025,
+transparency, and equitable deployment.                                                      Art. no. 13350, doi: 10.1038/s41598-025-96040-4.
+   For RQ5, speech enhancement has emerged as a crucial yet                             [4]  J.-S. Chen, W.-H. Yu, M.-C. Tsai, P.-L. Hung, and Y.-F. Tu, ‘‘Comor-
+underrepresented area in the domain of AI-based speech dis-                                  bidities associated with genetic abnormalities in children with intellectual
+                                                                                             disability,’’  Sci.  Rep.,  vol.  11,  no.  1,  Mar.  2021,  Art.  no.  6563,  doi:
+order systems. Enhancement techniques, particularly those                                    10.1038/s41598-021-86131-3.
+
+
+VOLUME 13, 2025                                                                                                                                                                                                                                        177155
+
+===== PDF PAGE 21 =====
+                                                                               M. S. Remya et al.: AI for Speech Classification and Enhancement of Speech and Language Disorders
+
+
+
+
+   [5]  M. Vissani, A. Bush, W. J. Lipski, L. Bullock, P. Fischer, C. Neudorfer,                             [22]  A. B. Silva, K. T. Littlejohn, J. R. Liu, D. A. Moses, and E. F. Chang,
+        L. L. Holt, J. A. Fiez, R. S. Turner, and R. M. Richardson, ‘‘Spike-phase                                    ‘‘The  speech  neuroprosthesis,’’  Nature  Rev.  Neurosci.,  vol.  25,  no.  7,
+        coupling of subthalamic neurons to posterior perisylvian cortex predicts                                     pp. 473–492, Jul. 2024, doi: 10.1038/s41583-024-00819-9.
+        speech  sound  accuracy,’’  Nature  Commun.,  vol.  16,  no.  1,  pp. 1–20,                          [23]  C.  Walton,  R.  King,  L.  Rechtman,  W.  Kaye,  E.  Leray,  R.  A.  Marrie,
+        Apr. 2025, doi: 10.1038/s41467-025-58781-8.                                                                  N. Robertson, N. La Rocca, B. Uitdehaag, I. van der Mei, M. Wallin,
+   [6]  W. Zhang, D. Xiao, Q. Mao, and H. Xia, ‘‘Role of neuroinflammation                                           A. Helme, C. A. Napier, N. Rijke, and P. Baneke, ‘‘Rising prevalence
+        in neurodegeneration development,’’ Signal Transduction Targeted Ther-                                       of  multiple  sclerosis  worldwide:  Insights  from  the  atlas  of  MS,  third
+        apy, vol. 8, no. 1, pp. 1–32, Jul. 2023, doi:      10.1038/s41392-023-01486-5.                               edition,’’ Multiple Sclerosis J., vol. 26, no. 14, pp. 1816–1821, Dec. 2020,
+   [7]  S.   S.   Senjam,   S.   Manna,   J.   Kishore,   A.   Kumar,   R.   Kumar,   P.                             doi: 10.1177/1352458520970841.
+        Vashist,  J. S. Titiyal,  P.  K.  Jena,  D.  S.  Christian,  U.  S.  Singh,  and                     [24]  S.-K.  Yang,  W.  Chen,  C.-H.  Su,  and  C.-H.  Liu,  ‘‘Incidence  and
+        R.  Kamath,  ‘‘Assistive  technology  usage,  unmet  needs  and  barriers                                    comorbidity of dementia with lewy bodies: A population-based cohort
+        to  access:  A  sub-population-based  study  in  India,’’  Lancet  Regional                                  study,’’   Behavioural   Neurol.,  vol.  2018,  pp. 1–6,  May  2018,  doi:
+        Health-Southeast   Asia,   vol.   15,   Aug.   2023,   Art. no. 100213,   doi:                               10.1155/2018/7631951.
+        10.1016/j.lansea.2023.100213.                                                                        [25]  A. Jayam Trouth, A. Dabi, N. Solieman, M. Kurukumbi, and J. Kalyanam,
+   [8]  G. P. Usha and J. S. R. Alex, ‘‘Speech assessment tool methods for speech                                    ‘‘Myasthenia  gravis:  A  review,’’  Autoimmune  Diseases,  vol.  2012,
+        impaired children: A systematic literature review on the state-of-the-art                                    pp. 1–10, Oct. 2012, doi: 10.1155/2012/874680.
+        in speech impairment analysis,’’ Multimedia Tools Appl., vol. 82, no. 22,                            [26]  H. Kheddar, Y. Himeur, S. Al-Maadeed, A. Amira, and F. Bensaali, ‘‘Deep
+        pp. 35021–35058, Sep. 2023, doi: 10.1007/s11042-023-14913-0.                                                 transfer learning for automatic speech recognition: Towards better gener-
+   [9]  H.  Umeno,  M.  Hyodo,  T.  Haji,  H.  Hara,  M.  Imaizumi,  M.  Ishige,                                     alization,’’ Knowl.-Based Syst., vol. 277, Oct. 2023, Art. no. 110851, doi:
+        M. Kumada, K. Makiyama, N. Nishizawa, K. Saito, O. Shiromoto, A.                                             10.1016/j.knosys.2023.110851.
+        Suehiro, G. Takahashi, I. Tateya, K. Tsunoda, A. Shiotani, and K. Omori,                             [27]  A. Hamza, D. Addou, and H. Kheddar, ‘‘Machine learning approaches
+        ‘‘A  summary  of  the  clinical  practice  guideline  for  the  diagnosis  and                               for automated detection and classification of dysarthria severity,’’ in Proc.
+        management of voice disorders, 2018 in Japan,’’  Auris  Nasus  Larynx,                                       2nd Int. Conf. Electron., Energy Meas. (IC2EM), Nov. 2023, pp. 1–6, doi:
+        vol. 47, no. 1, pp. 7–17, Feb. 2020, doi: 10.1016/j.anl.2019.09.004.                                         10.1109/ic2em59347.2023.10419588.
+ [10]  K. Bhatt, N. Jayanthi, and M. Kumar, ‘‘A two-stage ensemble approach                                  [28]  D.  R.  Yerramreddy,  J.  Marasani,  P.  S.  V.  Gowtham,  G.  Harshit,
+        for  the  analysis  of  Parkinson’s  disease  using  speech  signals,’’  Multi-                              and  Anjali,  ‘‘Speech  recognition  paradigms:  A  comparative  evalua-
+        media  Tools  Appl.,  vol.  84,  no.  28,  pp. 33453–33473,  Jan.  2025,  doi:                               tion of speechbrain, whisper and Wav2 Vec2 models,’’ in  Proc.  IEEE
+        10.1007/s11042-025-20599-3.                                                                                  9th  Int.  Conf.  Converg.  Technol.  (I2CT),  Apr.  2024,  pp. 1–6,  doi:
+ [11]  J. H. Van Stan, D. D. Mehta, and R. E. Hillman, ‘‘Recent innovations                                          10.1109/I2CT61223.2024.10544133.
+        in  voice  assessment  expected  to  impact  the  clinical  management  of                           [29]  Z.  Brahmi,  M.  Mahyoob,  M.  Al-Sarem,  J.  Algaraady,  K.  Bousselmi,
+        voice disorders,’’ Perspect. ASHA Special Interest Groups, vol. 2, no. 3,                                    and A. Alblwi, ‘‘Exploring the role of machine learning in diagnosing
+        pp. 4–13, Jan. 2017, doi: 10.1044/persp2.sig3.4.                                                             and treating speech disorders: A systematic literature review,’’ Psychol.
+ [12]  S. A. Mahmood, ‘‘Multi-dimensional features extraction for voice pathol-                                      Res. Behav. Manage., vol. Volume 17, pp. 2205–2232, May 2024, doi:
+        ogy detection based on deep learning methods,’’ J. Voice, Feb. 2025, doi:                                    10.2147/prbm.s460283.
+        10.1016/j.jvoice.2024.12.048.                                                                        [30]  L. van Gelderen and C. Tejedor-García, ‘‘Innovative speech-based deep
+ [13]  M. A. Myszczynska, P. N. Ojamies, A. M. B. Lacoste, D. Neil, A. Saffari,                                      learning  approaches  for  Parkinson’s  disease  classification:  A  system-
+        R. Mead, G. M. Hautbergue, J. D. Holbrook, and L. Ferraiuolo, ‘‘Applica-                                     atic  review,’’  Appl.  Sci.,  vol.  14,  no.  17,  p. 7873,  Sep.  2024,  doi:
+        tions of machine learning to diagnosis and treatment of neurodegenerative                                    10.3390/app14177873.
+        diseases,’’ Nature Rev. Neurol., vol. 16, no. 8, pp. 440–456, Aug. 2020,                             [31]  M. Lounis, B. Dendani, and H. Bahi, ‘‘Mispronunciation detection and
+        doi: 10.1038/s41582-020-0377-8.                                                                              diagnosis  using  deep  neural  networks:  A  systematic  review,’’  Multi-
+ [14]  A.  Dixit,  K.  S.  Nataraj,  and  N.  Tiwari,  ‘‘Noise-aware  self-supervised                                media  Tools  Appl.,  vol.  83,  no.  23,  pp. 62793–62827,  Jan.  2024,  doi:
+        variational autoencoder for speech enhancement,’’ Circuits, Syst., Signal                                    10.1007/s11042-023-17899-x.
+        Process., vol. 44, no. 3, pp. 1–11, Mar. 2025, doi:          10.1007/s00034-025-                     [32]  S. Dhanalakshmi, R. S. Maanasaa, R. S. Maalikaa, and R. Senthil, ‘‘A
+        03036-6.                                                                                                     review of emergent intelligent systems for the detection of Parkinson’s
+ [15]  N.  Saleem  and  S.  Bourouis,  ‘‘MFFR-Net:  Multi-scale  feature  fusion                                     disease,’’ Biomed. Eng. Lett., vol. 13, no. 4, pp. 591–612, Nov. 2023, doi:
+        and  attentive  recalibration  network  for  deep  neural  speech  enhance-                                  10.1007/s13534-023-00319-2.
+        ment,’’ Digit. Signal Process., vol. 156, Jan. 2025, Art. no. 104870, doi:                           [33]  B.   Sonawane   and   P.   Sharma,   ‘‘Speech-based   solution   to   Parkin-
+        10.1016/j.dsp.2024.104870.                                                                                   son’s  disease  management,’’  Multimedia  Tools  Appl.,  vol.  80,  no.  19,
+ [16]  X.  Hao,  C.  Ma,  Q.  Yang,  J.  Wu,  and  K.  C.  Tan,  ‘‘Toward  ultralow-                                 pp. 29437–29451, Aug. 2021, doi: 10.1007/s11042-021-11061-1.
+        power  neuromorphic  speech  enhancement  with  spiking-FullSubNet,’’                                [34]  R.  Alnashwan,  N.  Alhakbani,  A.  Al-Nafjan,  A.  Almudhi,  and  W. Al-
+        IEEE Trans. Neural Netw. Learn. Syst., vol. 36, no. 9, pp. 17350–17364,                                      Nuwaiser,  ‘‘Computational  intelligence-based  stuttering  detection:  A
+        Sep. 2025.                                                                                                   systematic review,’’ Diagnostics, vol. 13, no. 23, p. 3537, Nov. 2023, doi:
+ [17]  S. K. Chelliah, N. Arivazhagan, O. Alfarraj, and A. Tolba, ‘‘Integrating                                      10.3390/diagnostics13233537.
+        LangChain and large language models for enhanced dysarthria speech                                   [35]  X. Qi, Q. Zhou, J. Dong, and W. Bao, ‘‘Noninvasive automatic detection
+        recognition  and  communication,’’  J.  Circuits,  Syst.  Comput.,  vol.  34,                                of  Alzheimer’s  disease  from  spontaneous  speech:  A  review,’’  Fron-
+        no. 11, Jul. 2025, Art. no. 2550234, doi: 10.1142/s0218126625502342.                                         tiers  Aging  Neurosci.,  vol.  15,  Aug.  2023,  Art.  no.  1224723,  doi:
+ [18]  F. Li, F. Shen, D. Ma, J. Zhou, S. Zhang, L. Wang, F. Fan, T. Liu, X.                                         10.3389/fnagi.2023.1224723.
+        Chen, T. Toda, and H. Niu, ‘‘End-to-end Mandarin speech reconstruc-                                  [36]  A. Idrisoglu, A. L. Dallora, P. Anderberg, and J. S. Berglund, ‘‘Applied
+        tion  based  on  ultrasound  tongue  images  using  deep  learning,’’  IEEE                                  machine learning techniques to diagnose voice-affecting conditions and
+        Trans.  Neural  Syst.  Rehabil.  Eng.,  vol.  33,  pp. 140–149,  2024,  doi:                                 disorders: Systematic literature review,’’ J. Med. Internet Res., vol. 25,
+        10.1109/TNSRE.2024.3520498.                                                                                  Jul. 2023, Art. no. e46105, doi: 10.2196/46105.
+ [19]  M. Kinnula, N. Iivari, S. Sharma, G. Eden, M. Turunen, K. Achuthan,                                   [37]  S.   Abid   Syed,   M.   Rashid,   and   S.   Hussain,   ‘‘Meta-analysis   of
+        P. Nedungadi, T. Avellan, B. Thankachan, and R. Tulaskar, ‘‘Researchers’                                     voice  disorders  databases  and  applied  machine  learning  techniques,’’
+        toolbox  future:  Understanding  designing  accessible  inclusive  artificial                                Math.  Biosciences  Eng.,  vol.  17,  no.  6,  pp. 7958–7979,  2020,  doi:
+        intelligence (AIAI),’’ in Proc. MINDTREK, 2021, pp. 1–4.                                                     10.3934/mbe.2020404.
+ [20]  M. S. Sidhu, N. A. A. Latib, and K. K. Sidhu, ‘‘MFCC in audio signal                                  [38]  S. A. Syed, M. Rashid, S. Hussain, and H. Zahid, ‘‘Comparative analysis
+        processing for voice disorder: A review,’’ Multimedia Tools Appl., vol. 84,                                  of  CNN  and  RNN  for  voice  pathology  detection,’’  BioMed  Res.  Int.,
+        no. 10, pp. 8015–8035, Apr. 2024, doi: 10.1007/s11042-024-19253-1.                                           vol. 2021, no. 1, pp. 1–8, Jan. 2021, doi: 10.1155/2021/6635964.
+ [21]  X.  Yang,  K.  Hong,  D.  Zhang,  and  K.  Wang,  ‘‘Early  diagnosis  of                              [39]  A. R. Yuliani, M. F. Amri, E. Suryawati, A. Ramdan, and H. F. Pardede,
+        Alzheimer’s disease based on multi-attention mechanism,’’ PLoS ONE,                                          ‘‘Speech enhancement using deep learning methods: A review,’’ Jurnal
+        vol.  19,  no.  9,  Sep.  2024,  Art.  no.  e0310966,  doi:  10.1371/jour-                                   Elektronika dan Telekomunikasi, vol. 21, no. 1, p. 19, Aug. 2021, doi:
+        nal.pone.0310966.                                                                                            10.14203/jet.v21.19-26.
+
+
+177156                                                                                                                                                                                                                                                                               VOLUME 13, 2025
+
+===== PDF PAGE 22 =====
+M. S. Remya et al.: AI for Speech Classification and Enhancement of Speech and Language Disorders
+
+
+
+
+ [40]  D. O’Shaughnessy, ‘‘Speech enhancement—A review of modern meth-                                       [59]  K.  Radha,  M.  Bansal,  and  V.  R.  Dhulipalla,  ‘‘Variable  STFT  layered
+        ods,’’  IEEE  Trans.  Hum.-Mach.  Syst.,  vol.  54,  no.  1,  pp. 110–120,                                  CNN  model  for  automated  dysarthria  detection  and  severity  assess-
+        Feb. 2024, doi: 10.1109/THMS.2023.3339663.                                                                  ment using raw speech,’’ Circuits, Syst., Signal Process., vol. 43, no. 5,
+ [41]  C. Jannu and S. D. Vanambathina, ‘‘An overview of speech enhancement                                         pp. 3261–3278, May 2024, doi: 10.1007/s00034-024-02611-7.
+        based on deep learning techniques,’’ Int. J. Image Graph., vol. 25, no. 1,                           [60]  S. Chandrakala and N. Rajeswari, ‘‘Representation learning based speech
+        Jul. 2023, Art. no. 2550001, doi: 10.1142/s0219467825500019.                                                assistive  system  for  persons  with  dysarthria,’’  IEEE  Trans.  Neural
+ [42]  S.  Natarajan,  S.  A.  Rahman  Al-Haddad,  F.  A.  Ahmad,  R.  Kamil,                                       Syst.  Rehabil.  Eng.,  vol.  25,  no.  9,  pp. 1510–1517,  Sep.  2017,  doi:
+        M. K. Hassan,   S.   Azrad,   J.   F.   Macleans,   S.   H.   Abdulhussain,                                 10.1109/TNSRE.2016.2638830.
+        B. M. Mahmmod,   N.   Saparkhojayev,   and   A.   Dauitbayeva,   ‘‘Deep                              [61]  J.   C.   Vasquez-Correa,   T.   Arias-Vergara,   J.   R.   Orozco-Arroyave,
+        neural  networks  for  speech  enhancement  and  speech  recognition:                                       B. Eskofier,  J.  Klucken,  and  E.  Noth,  ‘‘Multimodal  assessment  of
+        A  systematic  review,’’  Ain  Shams  Eng.  J.,  vol.  16,  no.  7,  Jul.  2025,                            Parkinson’s  disease:  A  deep  learning  approach,’’  IEEE  J.  Biomed.
+        Art. no. 103405, doi: 10.1016/j.asej.2025.103405.                                                           Health   Informat.,   vol.   23,   no.   4,   pp. 1618–1630,   Jul.   2019,   doi:
+ [43]  S. T. Yousif and B. M. Mahmmod, ‘‘Speech enhancement algorithms:                                             10.1109/JBHI.2018.2866873.
+        A  systematic  literature  review,’’  Algorithms,  vol.  18,  no.  5,  p. 272,                       [62]  G. Dişken, ‘‘Multi-label voice disorder classification using raw wave-
+        May 2025, doi: 10.3390/a18050272.                                                                           forms,’’ Turkish J. Electr. Eng. Comput. Sci., vol. 32, no. 4, pp. 590–604,
+ [44]  M. Yildirim, S. Kiziloluk, S. Aslan, and E. Sert, ‘‘A new hybrid approach                                    Jul. 2024, doi: 10.55730/1300-0632.4089.
+        based  on  AOA,  CNN  and  feature  fusion  that  can  automatically  diag-                          [63]  N. Kasture and P. Jain, ‘‘Automatic recognition of disordered children’s
+        nose Parkinson’s disease from sound signals: PDD-AOA-CNN,’’ Signal,                                         speech signal in dyadic interaction using deep learning models,’’ Mul-
+        Image Video Process., pp. 1227–1240, Nov. 2023, doi:          10.1007/s11760-                               timedia Tools Appl., vol. 83, no. 16, pp. 49493–49513, Nov. 2023, doi:
+        023-02826-2.                                                                                                10.1007/s11042-023-17461-9.
+ [45]  M. B. Pedersen, S. H. Jensen, Z.-H. Tan, and J. Jensen, ‘‘Data-driven                                 [64]  A.-K.  Al-Banna,  E.  Edirisinghe,  H.  Fang,  and  W.  Hadi,  ‘‘Stuttering
+        non-intrusive  speech  intelligibility  prediction  using  speech  presence                                 disfluency detection using machine learning approaches,’’ J. Inf. Knowl.
+        probability,’’  IEEE/ACM  Trans.  Audio,  Speech,  Language.  Process.,                                     Manage.,  vol.  21,  no.  2,  Jun.  2022,  Art.  no.  2250020,  doi:   10.1142/
+        vol. 32, pp. 55–67, 2024, doi: 10.1109/TASLP.2023.3321964.                                                  s0219649222500204.
+ [46]  B. Akila and J. J. V. Nayahi, ‘‘Parkinson classification neural network                               [65]  A.  Hernandez,  S.  Kim,  and  M.  Chung,  ‘‘Prosody-based  measures  for
+        with  mass  algorithm  for  processing  speech  signals,’’  Neural  Comput.                                 automatic severity assessment of dysarthric speech,’’ Appl. Sci., vol. 10,
+        Appl., vol. 36, no. 17, pp. 10165–10181, Jun. 2024, doi:         10.1007/s00521-                            no. 19, p. 6999, Oct. 2020, doi: 10.3390/app10196999.
+        024-09596-z.                                                                                         [66]  J. Shen and X. Zhang, ‘‘Individual-independent and cross-language detec-
+ [47]  M. Geng, X. Xie, Z. Ye, T. Wang, G. Li, S. Hu, X. Liu, and H. Meng,                                          tion of speech disfluencies in stuttering based on multi-adversarial tasks
+        ‘‘Speaker adaptation using spectro-temporal deep features for dysarthric                                    and self-training,’’ Biomed. Signal Process. Control, vol. 100, Feb. 2025,
+        and elderly speech recognition,’’ IEEE/ACM Trans. Audio, Speech, Lan-                                       Art. no. 107051, doi: 10.1016/j.bspc.2024.107051.
+        guage Process., vol. 30, pp. 2597–2611, Mar. 2022.                                                   [67]  S.  Belabbas,  D.  Addou,  and  S.  A.  Selouani,  ‘‘Pathological  voice
+ [48]  Y.  Ying,  T.  Yang,  and  H.  Zhou,  ‘‘Multimodal  fusion  for  Alzheimer’s                                 classification  system  based  on  CNN-BiLSTM  network  using  speech
+        disease   recognition,’’   Int.   J.   Speech   Technol.,   vol.   53,   no.   12,                          enhancement  and  multi-stream  approach,’’  Int.  J.  Speech  Technol.,
+        pp. 16029–16040, Jun. 2023, doi: 10.1007/s10489-022-04255-z.                                                vol.  27,  no.  2,  pp. 483–502,  Jun.  2024,  doi:  10.1007/s10772-024-
+ [49]  C.  Laganas,  D.  Iakovakis,  S.  Hadjidimitriou,  V.  Charisis,  S.  B.  Dias,                              10120-w.
+        S. Bostantzopoulou, Z. Katsarou, L. Klingelhoefer, H. Reichmann, D.                                  [68]  S.   Srinivasan,   P.   Ramadass,   S.   K.   Mathivanan,   K.   P.   Selvam,
+        Trivedi, K. R. Chaudhuri, and L. J. Hadjileontiadis, ‘‘Parkinson’s dis-                                     B. D. Shivahare, and M. A. Shah, ‘‘Detection of Parkinson disease using
+        ease detection based on running speech data from phone calls,’’ IEEE                                        multiclass machine learning approach,’’ Sci. Rep., vol. 14, no. 1, p. 13813,
+        Trans.  Biomed.  Eng.,  vol.  69,  no.  5,  pp. 1573–1584,  May  2022,  doi:                                Jun. 2024, doi: 10.1038/s41598-024-64004-9.
+        10.1109/TBME.2021.3116935.                                                                           [69]  H. C. Tunc, C. O. Sakar, H. Apaydin, G. Serbes, A. Gunduz, M. Tutuncu,
+ [50]  S.  Liu,  M.  Geng,  S.  Hu,  X.  Xie,  M.  Cui,  J.  Yu,  X.  Liu,  and  H.                                 and F. Gurgen, ‘‘Estimation of Parkinson’s disease severity using speech
+        Meng,  ‘‘Recent  progress  in  the  CUHK  dysarthric  speech  recognition                                   features  and  extreme  gradient  boosting,’’  Med.  Biol.  Eng.  Comput.,
+        system,’’ IEEE/ACM Trans. Audio, Speech, Language Process., vol. 29,                                        vol. 58, no. 11, pp. 2757–2773, Nov. 2020, doi: 10.1007/s11517-020-
+        pp. 2267–2281, 2021, doi: 10.1109/TASLP.2021.3091805.                                                       02250-5.
+ [51]  K.  Basak,  N.  Mishra,  and  H.-T.  Chang,  ‘‘TranStutter:  A  convolution-                          [70]  A.   Lauraitis,   R.   Maskeliunas,   R.   Damasevicius,   and   T.   Krilavi-
+        free transformer-based deep learning method to classify stuttered speech                                    cius,  ‘‘Detection  of  speech  impairments  using  cepstrum,  auditory
+        using  2D  mel-spectrogram  visualization  and  attention-based  feature                                    spectrogram   and   wavelet   time   scattering   domain   features,’’   IEEE
+        representation,’’  Sensors,  vol.  23,  no.  19,  p. 8033,  Sep.  2023,  doi:                               Access,  vol.  8,  pp. 96162–96172,  2020,  doi:            10.1109/ACCESS.2020.
+        10.3390/s23198033.                                                                                          2995737.
+ [52]  L.  Zhang,  Z.  Zhao,  C.  Ma,  L.  Shan,  H.  Sun,  L.  Jiang,  S.  Deng,  and                       [71]  M.  A.  Motin,  N.  D.  Pah,  S.  Raghav,  and  D.  K.  Kumar,  ‘‘Parkin-
+        C. Gao, ‘‘End-to-end automatic pronunciation error detection based on                                       son’s  disease  detection  using  smartphone  recorded  phonemes  in  real
+        improved  hybrid  CTC/attention  architecture,’’  Sensors,  vol.  20,  no.  7,                              world conditions,’’ IEEE Access, vol. 10, pp. 97600–97609, 2022, doi:
+        p. 1809, Mar. 2020, doi: 10.3390/s20071809.                                                                 10.1109/ACCESS.2022.3203973.
+ [53]  J. Bettany-Saltikov, How to Do a Systematic Literature Review in Nurs-                                [72]  A. Gallardo-Antolín and J. M. Montero, ‘‘An auditory saliency pooling-
+        ing: A Step-by-Step Guide, 1st ed., Maidenhead, U.K.: Open University                                       based LSTM model for speech intelligibility classification,’’ Symmetry,
+        Press, 2012. [Online]. Available: https://www.openup.co.uk/books/how-                                       vol. 13, no. 9, p. 1728, Sep. 2021, doi: 10.3390/sym13091728.
+        to-do-a-systematic-literature-review-in-nursing                                                      [73]  J.-C.  Xie,  Y.  Gan,  P.  Liang,  R.  Lan,  and  H.  Gao,  ‘‘Exploring  robust
+ [54]  D.   M.   Waigandt   and   R.   M.   T.   Lothringer.   (2011).   Telling   a                                computer-aided diagnosis of Parkinson’s disease based on various voice
+        Research   Story:   Writing   a   Literature   Review.  [Online].  Available:                               signals,’’  Frontiers  Phys.,  vol.  10,  Nov.  2022,  Art.  no.  1048833,  doi:
+        https://www.researchgate.net/publication/277666477                                                          10.3389/fphy.2022.1048833.
+ [55]  A. Booth, Systematic Approaches to a Successful Literature Review, 2nd
+        ed., London, U.K.: SAGE Publications Ltd, 2016.                                                      [74]  A. Ditthapron, A. C. Lammert, and E. O. Agu, ‘‘Continuous TBI mon-
+ [56]  A.  Butler,  H.  Hall,  and  B.  Copnell,  ‘‘A  guide  to  writing  a  qualitative                           itoring from spontaneous speech using parametrized sinc filters and a
+        systematic review protocol to enhance evidence-based practice in nursing                                    cascading  GRU,’’  IEEE  J.  Biomed.  Health  Informat.,  vol.  26,  no.  7,
+        and health care,’’ Worldviews Evidence-Based Nursing, vol. 13, no. 3,                                       pp. 3517–3528, Jul. 2022, doi: 10.1109/JBHI.2022.3158840.
+        pp. 241–249, Jun. 2016, doi: 10.1111/wvn.12134.                                                      [75]  P.  Janbakhshi,  I.  Kodrasi,  and  H.  Bourlard,  ‘‘Automatic  pathologi-
+ [57]  J.  Considine,  R.  Z.  Shaban,  M.  Fry,  and  K.  Curtis,  ‘‘Evidence  based                               cal  speech  intelligibility  assessment  exploiting  subspace-based  analy-
+        emergency  nursing:  Designing  a  research  question  and  searching  the                                  ses,’’  IEEE/ACM  Trans.  Audio,  Speech,  Language  Process.,  vol.  28,
+        literature,’’ Int. Emergency Nursing, vol. 32, pp. 78–82, May 2017, doi:                                    pp. 1717–1728, 2020, doi: 10.1109/TASLP.2020.2997197.
+        10.1016/j.ienj.2017.02.001.                                                                          [76]  K. Yadav, ‘‘Automatic detection of vocal cord disorders using machine
+ [58]  M. J. Page et al., ‘‘The PRISMA 2020 statement: An updated guideline                                         learning  method  for  healthcare  system,’’  Int.  J.  Syst.  Assurance  Eng.
+        for reporting systematic reviews,’’ BMJ, vol. 372, p. 71, Mar. 2021, doi:                                   Manage., vol. 15, no. 1, pp. 429–438, Jan. 2024, doi:  10.1007/s13198-
+        10.1136/bmj.n71.                                                                                            022-01761-8.
+
+
+VOLUME 13, 2025                                                                                                                                                                                                                                        177157
+
+===== PDF PAGE 23 =====
+                                                                                M. S. Remya et al.: AI for Speech Classification and Enhancement of Speech and Language Disorders
+
+
+
+
+ [77]  G.  Prema  Arokia  Mary  and  N.  Suganthi,  ‘‘Detection  of  Parkinson’s                               [95]  K.  J.  Hegde,  K.  M.  Shenoy,  and  K.  Devaraja,  ‘‘A  novel  stacked
+        disease with multiple feature extraction models and darknet CNN clas-                                         model   for   classification   of   vocal   cord   paralysis   over   imbalanced
+        sification,’’ Comput. Syst. Sci. Eng., vol. 43, no. 1, pp. 333–345, 2022,                                     vocal   data,’’   IEEE   Access,   vol.   13,   pp. 10559–10581,   2025,   doi:
+        doi: 10.32604/csse.2022.021164.                                                                               10.1109/ACCESS.2025.3525721.
+ [78]  J.   A.   Gómez-García,   L.   Moro-Velázquez,   J.   Mendes-Laureano,                                  [96]  K.    Sechidis,    R.    Fusaroli,    J.    R.    Orozco-Arroyave,    D.    Wolf,
+        G. Castellanos-Dominguez,   and   J.   I.   Godino-Llorente,   ‘‘Emulating                                    and    Y.-P.    Zhang,    ‘‘A    machine    learning    perspective    on    the
+        the perceptual capabilities of a human evaluator to map the GRB scale                                         emotional   content   of   Parkinsonian   speech,’’   Artif.   Intell.   Med.,
+        for the assessment of voice disorders,’’ Eng. Appl. Artif. Intell., vol. 82,                                  vol.   115,   May   2021,   Art. no. 102061,   doi:   10.1016/j.artmed.2021.
+        pp. 236–251, Jun. 2019, doi: 10.1016/j.engappai.2019.03.027.                                                  102061.
+ [79]  K.  Velu  and  N.  Jaisankar,  ‘‘Design  of  an  early  prediction  model  for                          [97]  E.  J.  Yeo,  K.  Choi,  S.  Kim,  and  M.  Chung,  ‘‘Speech  intelligibility
+        Parkinson’s  disease  using  machine  learning,’’  IEEE  Access,  vol.  13,                                   assessment of dysarthric speech by using goodness of pronunciation with
+        pp. 12345–12356, 2025, doi: 10.1109/ACCESS.2025.3533703.                                                      uncertainty quantification,’’ 2023, arXiv:2305.18392.
+ [80]  V.  Cesarini,  G.  Saggio,  A.  Suppa,  F.  Asci,  A.  Pisani,  A.  Calculli,                           [98]  A.  Almadhor,  R.  Irfan,  J.  Gao,  N.  Saleem,  H.  Tayyab  Rauf,  and  S.
+        R. Fayad,  M.  Hajj-Hassan,  and  G.  Costantini,  ‘‘Voice  disorder  multi-                                  Kadry,  ‘‘E2E-DASR:  End-to-end  deep  learning-based  dysarthric  auto-
+        class classification for the distinction of Parkinson’s disease and adductor                                  matic  speech  recognition,’’  Expert  Syst.  Appl.,  vol.  222,  Jul.  2023,
+        spasmodic dysphonia,’’ Appl. Sci., vol. 13, no. 15, p. 8562, Jul. 2023, doi:                                  Art. no. 119797, doi: 10.1016/j.eswa.2023.119797.
+        10.3390/app13158562.                                                                                   [99]  T.   Tuncer,   S.   Dogan,   F.   Özyurt,   S.   B.   Belhaouari,   and   H.
+ [81]  I. Tougui, A. Jilbab, and J. E. Mhamdi, ‘‘Machine learning smart system                                        Bensmail,    ‘‘Novel    multi    center    and    threshold    ternary    pattern
+        for  Parkinson  disease  classification  using  the  voice  as  a  biomarker,’’                               based   method   for   disease   detection   method   using   voice,’’   IEEE
+        Healthcare Informat. Res., vol. 28, no. 3, pp. 210–221, Jul. 2022, doi:                                       Access,  vol.  8,  pp. 84532–84540,  2020,  doi:            10.1109/ACCESS.2020.
+        10.4258/hir.2022.28.3.210.                                                                                    2992641.
+ [82]  S.  Saleh,  B.  Cherradi,  O.  El  Gannour,  S.  Hamida,  and  O.  Bouattane,                         [100]  Q.  Yu,  Y.  Ma,  and  Y.  Li,  ‘‘Enhancing  speech  recognition  for  Parkin-
+        ‘‘Predicting patients with Parkinson’s disease using machine learning and                                     son’s  disease  patient  using  transfer  learning  technique,’’  J.  Shanghai
+        ensemble  voting  technique,’’  Multimedia  Tools  Appl.,  vol.  83,  no.  11,                                Jiaotong  Univ.  (Science),  vol.  27,  no.  1,  pp. 90–98,  Feb.  2022,  doi:
+        pp. 33207–33234, Sep. 2023, doi: 10.1007/s11042-023-16881-x.                                                  10.1007/s12204-021-2376-3.
+ [83]  K. M. Alalayah, E. M. Senan, H. F. Atlam, I. A. Ahmed, and H. S. A. Shat-                             [101]  L. Yang, K. Fu, J. Zhang, and T. Shinozaki, ‘‘Non-native acoustic mod-
+        nawi, ‘‘Automatic and early detection of Parkinson’s disease by analyzing                                     eling  for  mispronunciation  verification  based  on  language  adversarial
+        acoustic signals using classification algorithms based on recursive feature                                   representation learning,’’ Neural Netw., vol. 142, pp. 597–607, Oct. 2021,
+        elimination method,’’ Diagnostics, vol. 13, no. 11, p. 1924, May 2023,                                        doi: 10.1016/j.neunet.2021.07.017.
+        doi: 10.3390/diagnostics13111924.                                                                    [102]  Y. Qin, T. Lee, and A. P. H. Kong, ‘‘Automatic assessment of speech
+ [84]  E.  Hadjaidji,  M.  C.  Amara  Korba,  and  K.  Khelil,  ‘‘Improving  detec-                                   impairment  in  cantonese-speaking  people  with  aphasia,’’  IEEE  J.  Sel.
+        tion  of  Parkinson’s  disease  with  acoustic  feature  optimization  using                                  Topics  Signal  Process.,  vol.  14,  no.  2,  pp. 331–345,  Feb.  2020,  doi:
+        particle swarm optimization and machine learning,’’ Mach. Learn., Sci.                                        10.1109/JSTSP.2019.2956371.
+        Technol., vol. 6, no. 1, Mar. 2025, Art. no. 015026, doi:         10.1088/2632-                      [103]  J.  Goyal,  P.  Khandnor,  and  T.  C.  Aseri,  ‘‘A  hybrid  approach  for
+        2153/adadc3.                                                                                                  Parkinson’s disease diagnosis with resonance and time-frequency based
+ [85]  A. Ahmed, M. Bader, I. Shahin, A. B. Nassif, N. Werghi, and M. Basel,                                          features from speech signals,’’ Expert Syst. Appl., vol. 182, Nov. 2021,
+        ‘‘Arabic  mispronunciation  recognition  system  using  LSTM  network,’’                                      Art. no. 115283, doi: 10.1016/j.eswa.2021.115283.
+        Information, vol. 14, no. 7, p. 413, Jul. 2023, doi:                   10.3390/info14070413.         [104]  H. S. Lau, M. Huntly, N. Morgan, A. Iyenoma, B. Zeng, and T. Bashford,
+ [86]  B.  A.  Al-Qatab  and  M.  B.  Mustafa,  ‘‘Classification  of  dysarthric                                      ‘‘Interpreting  pretrained  speech  models  for  automatic  speech  assess-
+        speech   according   to   the   severity   of   impairment:   An   analysis   of                              ment of voice disorders,’’ in Proc. Int. Conf. AI Healthcare, Aug. 2024,
+        acoustic  features,’’  IEEE  Access,  vol.  9,  pp. 18183–18194,  2021,  doi:                                 pp. 59–72.
+        10.1109/ACCESS.2021.3053335.                                                                         [105]  T. Fujita, Z. Luo, C. Quan, K. Mori, and S. Cao, ‘‘Performance evaluation
+ [87]  B. F. Zaidi, S. A. Selouani, M. Boudraa, and M. Sidi Yakoub, ‘‘Deep neu-                                       of  RNN  with  hyperbolic  secant  in  gate  structure  through  application
+        ral network architectures for dysarthric speech analysis and recognition,’’                                   of Parkinson’s disease detection,’’ Appl.  Sci., vol. 11, no. 10, p. 4361,
+        Neural Comput. Appl., vol. 33, no. 15, pp. 9089–9108, Aug. 2021, doi:                                         May 2021, doi: 10.3390/app11104361.
+        10.1007/s00521-020-05672-2.                                                                          [106]  S. A. Mostafa, A. Mustapha, M. A. Mohammed, R. I. Hamed, N. Arunk-
+ [88]  S. Dhanya, M. R. Kaimal, and P. Nedungadi, ‘‘Automatic spelling error                                          umar, M. K. Abd Ghani, M. M. Jaber, and S. H. Khaleefah, ‘‘Examining
+        classification  in  Malayalam,’’  in  Proc.  ICTCS,  vol.  916,  May  2024,                                   multiple feature evaluation and classification methods for improving the
+        pp. 301–313, doi: 10.1007/978-981-97-0744-7_25.                                                               diagnosis of Parkinson’s disease,’’ Cognit. Syst. Res., vol. 54, pp. 90–99,
+ [89]  H.   Albaqshi,   A.   Sagheer,   and   A.   University,   ‘‘Dysarthric   speech                                May 2019, doi: 10.1016/j.cogsys.2018.12.004.
+        recognition  using  convolutional  recurrent  neural  networks,’’  Int.  J.                          [107]  R.  Amami  and  A.  Smiti,  ‘‘An  incremental  method  combining  density
+        Intell.   Eng.   Syst.,   vol.   13,   no.   6,   pp. 384–392,   Dec.   2020,   doi:                          clustering  and  support  vector  machines  for  voice  pathology  detec-
+        10.22266/ijies2020.1231.34.                                                                                   tion,’’  Comput.  Electr.  Eng.,  vol.  57,  pp. 257–265,  Jan.  2017,  doi:
+ [90]  V.  Despotovic,  O.  Walter,  and  R.  Haeb-Umbach,  ‘‘Machine  learning                                       10.1016/j.compeleceng.2016.08.021.
+        techniques for semantic analysis of dysarthric speech: An experimen-                                 [108]  B. Kashyap, P. N. Pathirana, M. Horne, L. Power, and D. J. Szmulewicz,
+        tal  study,’’  Speech  Commun.,  vol.  99,  pp. 242–251,  May  2018,  doi:                                    ‘‘Modeling  the  progression  of  speech  deficits  in  cerebellar  ataxia
+        10.1016/j.specom.2018.04.005.                                                                                 using  a  mixture  mixed-effect  machine  learning  framework,’’  IEEE
+ [91]  M.  S.  Remya,  Jyothiratnam,  M.  S.  R.  Reddy,  S.  Madamanchi,  and                                        Access, vol. 9, pp. 135343–135353, 2021, doi:           10.1109/ACCESS.2021.
+        P.  Nedungadi,  ‘‘Automated  speech  correction  assistive  technology  for                                   3114328.
+        Malayalam articulation errors,’’ in Proc. 2nd Int. Conf. Informat. (ICI),                            [109]  K.   A.   Reddy,   P.   A.   Reddy,   C.   S.   Srinivas,   S.   Anand,   and   S.
+        Nov. 2023, pp. 1–6, doi: 10.1109/ici60088.2023.10420953.                                                      N.  Rao,  ‘‘A  voicebot  with  pronunciation  feedback  mechanism  for
+ [92]  A. M. C. Martinez, C. Spille, J. Roßbach, B. Kollmeier, and B. T. Meyer,                                       rural  Indian  English  learners,’’  in   Proc.   5th   Int.   Conf.   Pervasive
+        ‘‘Prediction of speech intelligibility with DNN-based performance mea-                                        Comput.   Social   Netw.   (ICPCSN),  May  2025,  pp. 1407–1413,  doi:
+        sures,’’ Comput. Speech Lang., vol. 74, Jul. 2022, Art. no. 101329, doi:                                      10.1109/icpcsn65854.2025.11035325.
+        10.1016/j.csl.2021.101329.                                                                           [110]  Y.  Wang,  F.  Li,  X.  Zhang,  P.  Wang,  Y.  Li,  and  Y.  Zhang,  ‘‘Intra-
+ [93]  S. S. Mahmoud, R. F. Pallaud, A. Kumar, S. Faisal, Y. Wang, and Q.                                             subject  enveloped  multilayer  fuzzy  sample  compression  for  speech
+        Fang, ‘‘A comparative investigation of automatic speech recognition plat-                                     diagnosis    of    Parkinson’s    disease,’’    Med.    Biol.    Eng.    Comput.,
+        forms for aphasia assessment batteries,’’ Sensors, vol. 23, no. 2, p. 857,                                    vol.  62,  no.  2,  pp. 371–388,  Feb.  2024,  doi:  10.1007/s11517-023-
+        Jan. 2023, doi: 10.3390/s23020857.                                                                            02944-6.
+ [94]  S. S. Tankasala, S. H. Peddi, S. Bodpati, J. Kuddigana, and C. P. Prathib-                            [111]  G. Muhammad, M. F. Alhamid, M. Alsulaiman, and B. Gupta, ‘‘Edge
+        hamol,  ‘‘Enhancing  emotion  classification  through  CNN  models  for                                       computing  with  cloud  for  voice  disorder  assessment  and  treatment,’’
+        speech analysis,’’ in Proc. Int. Conf. ICT Sustain. Develop., Feb. 2025,                                      IEEE  Commun.  Mag.,  vol.  56,  no.  4,  pp. 60–65,  Apr.  2018,  doi:
+        pp. 125–134, doi: 10.1007/978-981-97-8605-3_12.                                                               10.1109/MCOM.2018.1700790.
+
+
+177158                                                                                                                                                                                                                                                                               VOLUME 13, 2025
+
+===== PDF PAGE 24 =====
+M. S. Remya et al.: AI for Speech Classification and Enhancement of Speech and Language Disorders
+
+
+
+
+[112]  L. Verde, N. Brancati, G. De Pietro, M. Frucci, and G. Sannino, ‘‘A deep                                                          RAGHU    RAMAN    (Senior   Member,   IEEE)
+        learning approach for voice disorder detection for smart connected living                                                        received  the  Ph.D.  degree  in  management  from
+        environments,’’ ACM Trans. Internet Technol., vol. 22, no. 1, pp. 1–16,                                                          Amrita  Vishwa  Vidyapeetham,  India,  and  the
+        Feb. 2022, doi: 10.1145/3433993.                                                                                                 M.B.A. degree from the Haas School of Business,
+[113]  S.  Dhahbi,  N.  Saleem,  T.  Surya  Gunawan,  S.  Bourouis,  I.  Ali,  A.                                                        UC  Berkeley,  Berkeley,  CA,  USA.  He  is  cur-
+        Trigui, and A. D. Algarni, ‘‘Lightweight real-time recurrent models for                                                          rently the Dean of the School of Business, Amrita
+        speech  enhancement  and  automatic  speech  recognition,’’  Int.  J.  Inter-                                                    Vishwa Vidyapeetham. He has over 30 years of
+        act.  Multimedia  Artif.  Intell., vol. 8, no. 6, pp. 74–85, Jun. 2024, doi:                                                     executive management experience at a variety of
+        10.9781/ijimai.2024.04.003.                                                                                                      Fortune 500 companies and has been with Amrita
+[114]  X. Xu, J. Li, Y. Zhang, W. Tu, and Y. Yang, ‘‘Spatial information aided                                                           Vishwa Vidyapeetham, since its founding in 2003.
+        speech and noise feature discrimination for monaural speech enhance-                            He established the Center for Research in Analytics and Technologies for
+        ment,’’  Expert  Syst.  Appl.,  vol.  269,  Apr.  2025,  Art. no. 126349,  doi:                 Education (CREATE), with over U.S. $5 million in research funding. He was
+        10.1016/j.eswa.2024.126349.                                                                     a recipient of the President of India Gold Medal in 1986. He serves on the
+[115]  S. Yechuri and S. Vanambathina, ‘‘A nested U-Net with efficient channel                          Board of Directors for Amrita Technology Business Incubator. He is the Past
+        attention  and  D3Net  for  speech  enhancement,’’  Circuits,  Syst.,  Signal                   Chair of the IEEE Education Society Chapter in India.
+        Process., vol. 42, no. 7, pp. 4051–4071, Jul. 2023, doi:          10.1007/s00034-
+        023-02300-x.
+[116]  S.  Pascual,  A.  Bonafonte,  J.  Serrá,  and  J.  A.  G.  López,  ‘‘Whispered-
+        to-voiced alaryngeal speech conversion with generative adversarial net-
+        works,’’ in Proc. 4th Int. Conf., IberSPEECH, Aug. 2018, pp. 117–121,
+        doi: 10.21437/IberSPEECH.2018-25.                                                                                                RAVI SANKARAN received the M.B.B.S. degree
+[117]  V. Karishma, J. Sathika, K. B. Arthiya, S. Sasikala, and S. A. Kumar,
+        ‘‘Dysarthric speech enhancement using hybrid model involving dynamic                                                             from  Manipal  University,  the  M.D.  degree  in
+        time  warping  and  feed  forward  neural  network,’’  in  Proc.  1st  IEEE                                                      internal medicine from Michigan State University,
+        Int. Conf. Innov. High Speed Commun. Signal Process. (IHCSP), 2023,                                                              and  the  M.D.  degree  in  physical  medicine  and
+        pp. 342–346, doi: 10.1109/IHCSP56702.2023.10127166.                                                                              rehabilitation from the Amrita Institute. He is cur-
+[118]  M.  K.  Yagnavajjula,  K.  R.  Mittapalle,  P.  Alku,  K.  S.  Rao,  and  P.                                                      rently a Professor with the Department of Physical
+        Mitra, ‘‘Automatic classification of neurological voice disorders using                                                          Medicine and Rehabilitation, Amrita Institute of
+        wavelet  scattering  features,’’  Speech  Commun.,  vol.  157,  Feb.  2024,                                                      Medical  Sciences,  Kochi.  He  received  advanced
+        Art. no. 103040, doi: 10.1016/j.specom.2024.103040.                                                                              certifications  in  hyperbaric  medicine,  spasticity
+[119]  G. Sharma, X.-P. Zhang, K. Umapathy, and S. Krishnan, ‘‘Audio texture                                                             surgery,  neural  therapy,  and  noninvasive  brain
+        and  age-wise  analysis  of  disordered  speech  in  children  having  spe-                     stimulation from assistance for India’s first hand-transplants and introduced
+        cific language impairment,’’ Biomed. Signal Process. Control, vol. 66,                          groundbreaking therapies in Southeast Asia, including hyperbaric oxygen
+        Apr. 2021, Art. no. 102471, doi: 10.1016/j.bspc.2021.102471.                                    therapy (HBOT), pelvic floor rehabilitation, and neural therapy.
+[120]  S.  P.  Kumar,  N.  Narayanan,  J.  Ramachandran,  and  B.  Thangavel,
+        ‘‘Convolutional neural network for voice disorders classification using
+        kymograms,’’  Biomed.  Signal  Process.  Control,  vol.  86,  Sep.  2023,
+        Art. no. 105159, doi: 10.1016/j.bspc.2023.105159.
+[121]  A.  Jain,  K.  Abedinpour,  O.  Polat,  M.  M.  Çalışkan,  A.  Asaei,  F.  M.
+        J. Pfister, U. M. Fietzek, and M. Cernak, ‘‘Voice analysis to differen-                                                          VINOD  NAMBOODIRI  is currently a Full Pro-
+        tiate  the  dopaminergic  response  in  people  with  Parkinson’s  disease,’’                                                    fessor  with  Lehigh  University.  He  holds  a  joint
+        Frontiers  Human  Neurosci., vol. 15, May 2021, Art. no. 667997, doi:                                                            appointment  between  the  Department  of  Bio-
+        10.3389/fnhum.2021.667997.                                                                                                       statistics  and  Health  Data  Science,  College  of
+[122]  L.  Ali,  C.  Chakraborty,  Z.  He,  W.  Cao,  Y.  Imrana,  and  J.  J.  P.  C.                                                   Health, and the Department of Computer Science
+        Rodrigues, ‘‘A novel sample and feature dependent ensemble approach                                                              and  Engineering,  Rossin  College  of  Engineer-
+        for Parkinson’s disease detection,’’ Neural Comput. Appl., vol. 35, no. 22,                                                      ing and Applied Science. He holds the Forlenza
+        pp. 15997–16010, Aug. 2023, doi: 10.1007/s00521-022-07046-2.                                                                     Endowed  Chair  in  Health  Innovation  and  Tech-
+[123]  D.  R.  Rizvi,  I.  Nissar,  S.  Masood,  M.  Ahmed,  and  F.  Ahmad,                                                             nology  and  serves  as  the  Director  for  the  Cen-
+        ‘‘An     LSTM     based     deep     learning     model     for     voice-based
+        detection   of   Parkinson’s   disease,’’    Int.    J.    Adv.    Sci.    Technol.,                                             ter for Community-Driven Assistive Technologies
+        vol.     29,     no.     5,     pp. 337–343,     2020.     [Online].     Available:             (CDAT). He also directs the Assistive and Accessible Computing (ACCESS)
+        https://www.researchgate.net/publication/341463528                                              Research Laboratory.
+
+
+
+
+                                                                                                                                         PREMA NEDUNGADI received the Ph.D. degree
+                                                                                                                                         in computer science and engineering from Amrita
+                                                                                                                                         Vishwa  Vidyapeetham,  India.  She  is  currently
+                                 M.   S.   REMYA   received  the  M.Tech.  degree                                                        the  Director  of  the  Amrita  Center  for  Research
+                                 in    computer    science    from    Amrita    Vishwa                                                   in Analytics, Technologies and Education (Amri-
+                                 Vidyapeetham,  India.  She  is  currently  pursuing                                                     taCREATE),  Amrita  University,  and  a  Professor
+                                 the  Ph.D.  degree  in  computer  science  and  engi-                                                   with  the  Amrita  School  of  Computing,  Amrita
+                                 neering  with  the  Amrita  School  of  Computing,                                                      Vishwa Vidyapeetham. She was a recipient of the
+                                 Amrita Vishwa Vidyapeetham. She is a Research                                                           Digital  India  Award  from  the  Ministry  of  Elec-
+                                 Associate  with  the  Amrita  Center  for  Research                                                     tronics and Information Technology, India, in the
+                                 in Analytics, Technologies and Education (Amri-                        category of digital empowerment. She was a Finalist in the U.S. $7 million
+                                 taCREATE), Amrita University.                                          Barbara Bush Foundation Adult Literacy XPRIZE Competition.
+
+
+
+
+
+
+
+
+
+
+VOLUME 13, 2025                                                                                                                                                                                                                                        177159

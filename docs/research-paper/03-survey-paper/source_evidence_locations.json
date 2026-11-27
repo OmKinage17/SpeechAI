@@ -1,0 +1,352 @@
+[
+  {
+    "path": "backend/main.py",
+    "anchor": "get_whisper_model",
+    "lines": [
+      89,
+      100,
+      665,
+      1551
+    ]
+  },
+  {
+    "path": "backend/main.py",
+    "anchor": "analyze_speech",
+    "lines": [
+      1527
+    ]
+  },
+  {
+    "path": "backend/main.py",
+    "anchor": "duration_sec = 1.0",
+    "lines": [
+      1581
+    ]
+  },
+  {
+    "path": "backend/main.py",
+    "anchor": "filler_score =",
+    "lines": [
+      1636
+    ]
+  },
+  {
+    "path": "backend/main.py",
+    "anchor": "pause_score =",
+    "lines": [
+      1642
+    ]
+  },
+  {
+    "path": "backend/main.py",
+    "anchor": "clarity_score =",
+    "lines": [
+      1632
+    ]
+  },
+  {
+    "path": "backend/main.py",
+    "anchor": "score_source =",
+    "lines": [
+      1706,
+      1716
+    ]
+  },
+  {
+    "path": "backend/main.py",
+    "anchor": "app.include_router",
+    "lines": [
+      69
+    ]
+  },
+  {
+    "path": "backend/main.py",
+    "anchor": "compute_user_analytics",
+    "lines": [
+      1136,
+      1426
+    ]
+  },
+  {
+    "path": "backend/main.py",
+    "anchor": "generate_token",
+    "lines": [
+      149,
+      717
+    ]
+  },
+  {
+    "path": "backend/video_module/scoring.py",
+    "anchor": "compute_speech_scores",
+    "lines": [
+      13
+    ]
+  },
+  {
+    "path": "backend/video_module/scoring.py",
+    "anchor": "compute_visual_scores",
+    "lines": [
+      62
+    ]
+  },
+  {
+    "path": "backend/video_module/scoring.py",
+    "anchor": "compute_overall_scores",
+    "lines": [
+      102
+    ]
+  },
+  {
+    "path": "backend/video_module/scoring.py",
+    "anchor": "r_neg =",
+    "lines": [
+      90
+    ]
+  },
+  {
+    "path": "backend/video_module/scoring.py",
+    "anchor": "p_norm =",
+    "lines": [
+      49
+    ]
+  },
+  {
+    "path": "backend/video_module/scoring.py",
+    "anchor": "F = round",
+    "lines": [
+      45
+    ]
+  },
+  {
+    "path": "backend/video_module/jobs.py",
+    "anchor": "async def process_video_job",
+    "lines": [
+      31
+    ]
+  },
+  {
+    "path": "backend/video_module/jobs.py",
+    "anchor": "total_proc_time =",
+    "lines": [
+      185
+    ]
+  },
+  {
+    "path": "backend/video_module/jobs.py",
+    "anchor": "rtf =",
+    "lines": [
+      186
+    ]
+  },
+  {
+    "path": "backend/video_module/jobs.py",
+    "anchor": "Persist in MongoDB",
+    "lines": [
+      209
+    ]
+  },
+  {
+    "path": "backend/video_module/jobs.py",
+    "anchor": "has_audio and",
+    "lines": [
+      80,
+      135,
+      136
+    ]
+  },
+  {
+    "path": "backend/video_module/jobs.py",
+    "anchor": "frame_emotions=[]",
+    "lines": [
+      129
+    ]
+  },
+  {
+    "path": "backend/video_module/router.py",
+    "anchor": "get_user_id",
+    "lines": [
+      29,
+      62,
+      157,
+      186
+    ]
+  },
+  {
+    "path": "backend/video_module/router.py",
+    "anchor": "get_session_status",
+    "lines": [
+      131
+    ]
+  },
+  {
+    "path": "backend/video_module/router.py",
+    "anchor": "asyncio.create_task",
+    "lines": [
+      113
+    ]
+  },
+  {
+    "path": "backend/video_module/router.py",
+    "anchor": "whisper_model =",
+    "lines": [
+      112
+    ]
+  },
+  {
+    "path": "backend/video_module/vision_features.py",
+    "anchor": "aggregate_visual_session",
+    "lines": [
+      163
+    ]
+  },
+  {
+    "path": "backend/video_module/vision_features.py",
+    "anchor": "\"emotion_distribution\": {\"neutral\": 0.85",
+    "lines": [
+      221
+    ]
+  },
+  {
+    "path": "backend/video_module/speech_features.py",
+    "anchor": "extract_speech_features",
+    "lines": [
+      173
+    ]
+  },
+  {
+    "path": "backend/video_module/speech_features.py",
+    "anchor": "duration_min =",
+    "lines": [
+      203
+    ]
+  },
+  {
+    "path": "backend/video_module/speech_features.py",
+    "anchor": "pause_ratio =",
+    "lines": [
+      229
+    ]
+  },
+  {
+    "path": "backend/ml_model/inference.py",
+    "anchor": "class SpeechScorerInference",
+    "lines": [
+      16
+    ]
+  },
+  {
+    "path": "backend/ml_model/inference.py",
+    "anchor": "def predict",
+    "lines": [
+      93
+    ]
+  },
+  {
+    "path": "backend/ml_model/inference.py",
+    "anchor": "composite_score =",
+    "lines": [
+      120
+    ]
+  },
+  {
+    "path": "speech_scoring_model/dataset.py",
+    "anchor": "class ParameterScaler",
+    "lines": [
+      18
+    ]
+  },
+  {
+    "path": "speech_scoring_model/dataset.py",
+    "anchor": "def transform",
+    "lines": [
+      42
+    ]
+  },
+  {
+    "path": "speech_scoring_model/dataset.py",
+    "anchor": "max_audio_length_seconds",
+    "lines": [
+      149
+    ]
+  },
+  {
+    "path": "speech_scoring_model/train.py",
+    "anchor": "train_test_split",
+    "lines": [
+      19,
+      101
+    ]
+  },
+  {
+    "path": "speech_scoring_model/train.py",
+    "anchor": "scaler.fit",
+    "lines": [
+      112
+    ]
+  },
+  {
+    "path": "speech_scoring_model/evaluate.py",
+    "anchor": "def run_evaluation",
+    "lines": [
+      32
+    ]
+  },
+  {
+    "path": "speech_scoring_model/evaluate.py",
+    "anchor": "mae =",
+    "lines": [
+      92
+    ]
+  },
+  {
+    "path": "speech_scoring_model/evaluate.py",
+    "anchor": "rmse =",
+    "lines": [
+      93
+    ]
+  },
+  {
+    "path": "speech_scoring_model/evaluate.py",
+    "anchor": "pearsonr",
+    "lines": [
+      15,
+      97
+    ]
+  },
+  {
+    "path": "frontend/src/modules/video/VideoAnalysisModule.tsx",
+    "anchor": "1500",
+    "lines": [
+      96
+    ]
+  },
+  {
+    "path": "frontend/src/App.tsx",
+    "anchor": "new MediaRecorder",
+    "lines": [
+      787,
+      789
+    ]
+  },
+  {
+    "path": "frontend/src/App.tsx",
+    "anchor": "rec.lang",
+    "lines": [
+      595
+    ]
+  },
+  {
+    "path": "frontend/src/modules/video/hooks/useMediaRecorder.ts",
+    "anchor": "getUserMedia",
+    "lines": [
+      35
+    ]
+  },
+  {
+    "path": "frontend/src/modules/video/hooks/useMediaRecorder.ts",
+    "anchor": "recorder.start",
+    "lines": [
+      151
+    ]
+  }
+]

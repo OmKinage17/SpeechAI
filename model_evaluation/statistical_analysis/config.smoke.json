@@ -1,0 +1,44 @@
+{
+  "evaluation_dir": "E:/Speech_ML/model_evaluation",
+  "dataset_metadata": "E:/Speech_ML/dataset/metadata.csv",
+  "scaler_path": "E:/Speech_ML/checkpoints/scaler.json",
+  "output_dir": "E:/Speech_ML/model_evaluation/statistical_analysis",
+  "random_seed": 42,
+  "alpha": 0.05,
+  "n_permutations": 200,
+  "n_bootstrap": 200,
+  "benchmark_resamples": 50,
+  "parameters": [
+    "wpm",
+    "filler_count",
+    "stammer_count",
+    "pause_count",
+    "clarity",
+    "wer"
+  ],
+  "parameter_labels": {
+    "wpm": "Speech rate",
+    "filler_count": "Filler count",
+    "stammer_count": "Stammer count",
+    "pause_count": "Pause count",
+    "clarity": "Clarity proxy",
+    "wer": "WER proxy"
+  },
+  "parameter_units": {
+    "wpm": "words/min",
+    "filler_count": "count",
+    "stammer_count": "count",
+    "pause_count": "count",
+    "clarity": "score",
+    "wer": "proxy ratio"
+  },
+  "classification_parameters": [
+    "filler_count",
+    "stammer_count",
+    "pause_count"
+  ],
+  "classification_threshold": 0.5,
+  "classification_rule": "proxy-target nonzero agreement: actual > 0; prediction >= 0.5",
+  "primary_grouping": "recording_id",
+  "fallback_grouping": "clip"
+}

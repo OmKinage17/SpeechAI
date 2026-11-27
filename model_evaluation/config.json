@@ -1,0 +1,10 @@
+{
+  "data_dir": "../dataset",
+  "metadata_file": "metadata.csv",
+  "checkpoint": "../checkpoints/best_model.pt",
+  "scaler": "../checkpoints/scaler.json",
+  "validation_fraction": 0.2,
+  "random_seed": 42,
+  "batch_size": 2,
+  "num_workers": 0
+}

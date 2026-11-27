@@ -1,0 +1,99 @@
+layer (ﬂuent or dysﬂuent speech) or a 5-class classiﬁcation
+layer (ﬂuent speech, word repetition (Wd), sound repetition
+(Sd), interjection (Int) or prolongation (Pro)).
+2.4. Loss Functions
+In therapy, it is important not to over-detect stuttering, espe-
+cially when there is no stuttering as this could be detrimental
+for the patients. So our custom loss function for stuttering
+detection takes a weighted average between speciﬁcity and
+recall, the focus being on speciﬁcity to reduce false positives.
+custom loss = 1 − (0.85 ∗ speciﬁcity + 0.15 ∗ recall) (1)
+For dysﬂuency classiﬁcation, we use a custom correla-
+tion coefﬁcient loss function. To rigorously test the proposed
+model, we employ 10-fold cross validation where each audio
+ﬁle is randomly assigned to one fold. We conducted 10 ex-
+periments where the networks learns on 90% of the data and
+tests on the remaining10%. The reported results represent the
+average between 10 experiments. Models were trained with
+a batch size of 32, using the Adam optimizer, with a learning
+rate of 0.0001. Early stopping was used based on loss with an
+early stopping criteria of 15.
+2.5. Evaluation & Metrics
+We evaluate our model using Accuracy
+(
+T P
+T P +T N
+)
+, Recall(
+T P
+T P +F N
+)
+, F1-score
+(
+T P
+T P +0.5(F P +F N)
+)
+and speciﬁcity(
+T N
+T N+F P
+)
+.
+3. RESULTS
+We evaluated the performance of the model with different in-
+put features: MFCC, phoneme class probabilities and both
+combined. We also compared our results to published results
+on the same datasets, when available.
+3.1. Stuttering Detection
+In this section, we consider the stuttering detection output of
+our network. For FluencyBank, our MFCCS network per-
+formed better than the other two with an accuracy of 88.3%,
+F1-score of 88% and recall of 82.3%. It outperformed re-
+ported results by [6] in terms of F1-score (80.8%). Regard-
+ing UCLASS, our network outperformed [10] in every aspect.
+However, [2] outperformed our model in terms of accuracy
+([2]: 91.2%, both: 82.6%). For extensive results, see the last
+column of Tables 1, 2 and 3.
+3.2. Dysﬂuency Classiﬁcation
+See Tables 1, 2 and 3 for the results of cross-validation on
+the FluencyBank and UCLASS datasets. For UCLASS, our
+network trained on MFCC and phoneme probabilities outper-
+forms reported results for dysﬂuency classiﬁcation. For Flu-
+encyBank, results with MFCC or phoneme probabilities only
+are slightly better than the combination of both on a case by
+case basis but the network trained on MFCC and phoneme
+probabilities still performs better overall. As an example, we
+provide the ROC curve and confusion matrix for the network
+trained on FluencyBank with both MFCC and phoneme prob-
+abilities features (See Fig. 2).
+(a) ROC curve
+ (b) Confusion matrix
+Fig. 2. Results for dysﬂuency classiﬁcation on FluencyBank
+FluencyBank Accuracy
+Wd Sd Int Pro Any
+MFCC 82.4 79.5 81.1 91.1 88.3
+phonemes 86.5 75.3 81.5 93.1 83.9
+MFCC + phonemes 86.0 78.7 81.4 93.0 82.1
+UCLASS Accuracy
+Wd Sd Int Pro Any
+Reported by [10] 24.0 NA NA 13.0 50.8
+Reported by [2] 96.6 84.1 81.4 94.1.0 91.2
+MFCC 97.9 77.3 91.5 99.2 73.5
+phonemes 97.9 86.2 89.2 99.1 71.5
+MFCC + phonemes 98.0 89.6 93.6 99.4 82.6
+Table 1. Accuracy results on the FluencyBank and UCLASS
+datasets
+3.3. Generalization
+Moreover, as UCLASS and FluencyBank are very small
+datasets, networks trained on them are unable to generalize to
+another dataset. To address this issue, we trained the network
+on different combinations of the UCLASS, FluencyBank
+and SEP-28K datasets (See Table 4 for the results on binary
+classiﬁcation). In this section, the network was trained on
+70% of the data, validated on 20% and tested on 10%. The
+data was split randomly. Regarding dysﬂuency classiﬁcation
+while training on SEP-28K + FluencyBank + UCLASS, we
+obtained the following F1-scores: 82.9 for wordrep, 83.9 for
+soundrep, 82.7 for interjection and 83.8 for prolongation (See
+Fig. 3). When training on FluencyBank + UCLASS, we
+6484
+Authorized licensed use limited to: GOVERNMENT COLLEGE OF ENGINEERING. Downloaded on March 14,2026 at 07:11:56 UTC from IEEE Xplore.  Restrictions apply. 

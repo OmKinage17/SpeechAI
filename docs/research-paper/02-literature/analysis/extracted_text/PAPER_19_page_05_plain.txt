@@ -1,0 +1,135 @@
+IEEE TRANSACTIONS ON VISUALIZATION AND COMPUTER GRAPHICS, VOL. 30, NO. 1, JANUARY  2024
+610
+the following speech-related features from multimodal inputs including
+visual, vocal, and textual. The multimodal features are aligned based
+on the timestamps of the script’s words.
+• Facial expression: The face of speaker in each frame is detected by
+face_recognition [19] and clustered out from other faces by DBSCAN
+[17]. We apply AffectNet [36] to predict valence and arousal values
+(ranging from [-1, 1]) from face images. AffectNet is a widely used
+baseline method for predicting facial expression, valence and arousal
+from images in the wild. A convolutional neural network [2] is used
+to classify face images into seven classic emotion categories [20].
+• Eye contact: We apply OpenFace Toolkit [3, 63] to estimate the eye
+gaze direction of both eyes. The eye gaze direction of each eye is
+represented as a normalized 3D vector in world coordinates. Average
+eye gaze direction is converted to radians in world coordinates. The
+angle of watching the camera is calculated by averaging the angle
+obtained from the 3D position vector of the eyes relative to the
+camera and the vector of the eye gaze direction.
+• Body gesture: We adopt MMPose [12], a widely used open-source
+toolbox for pose estimation, to predict the 2D body keypoints from
+videos. We use Faster R-CNN model [46] with a ResNet-50-FPN
+backbone for human bounding box detection. HRNet [55] pre-trained
+on COCO [31] detects 2D keypoints from video frames with the
+Human3.6M [24] format. We set up rules to retain the body keypoints
+of the speaker. We calculate the kinetic energy [37] of the speaker’s
+upper body as the gesture energy based on the offset of the keypoints
+in adjacent frames and the mass distribution of human body [42].
+Gesture diversity is determined by the standard deviation of the
+cosine distances between the upper body keypoints of each frame
+and the first frame. The body keypoints are first aligned by the thorax
+and normalized to a fixed width of shoulder.
+• Use of stage: We utilize the z-axis position of the speaker’s head rela-
+tive to the camera estimated by OpenFace Toolkit [3], as the distance
+between the speaker and the camera. The position of the speaker
+in the video frame is determined by the center of the bounding box
+detected by MMPose during body gesture extraction.
+• V oice:The loudness and pitch data is extracted by Parselmouth [25],
+a Python library for Praat [7] which is a widely used speech analysis
+software in phonetics. We use the “sound to intensity” and “sound
+to pitch” functions to capture the loudness (in dB) and frequency (in
+Hz) of a speech, respectively.
+• Pace: We compute the pauses between different words and different
+sentences according to the timestamps of each sentence and word.
+The speaking rate is determined by the duration per syllable of each
+word. The syllable of word is counted by the vowel sounds in a word
+with the CMUdict corpus [27] in NLTK Language Toolkit [5].
+• Script: Each video is transcribed by Azure Cognitive Speech to Text
+Service [35] with timestamps of each sentence and word. We use
+the Universal Sentence Encoder [10] to encode script texts into 512
+dimensional vectors while maintaining the semantic information.
+4.4 Factor Analysis Module
+The visual and vocal features extracted from the videos are time series,
+which are difficult for understanding and comparison. Considering the
+domain requirements, we calculate the factors as shown in Table 1.
+The methods of factor calculation are as follows: A veragerepresents
+the mean value of data over time. V olatility, representing data change
+over time, is calculated using the CID algorithm [4] with normalization.
+CID measures the complexity of time-series data, capturing patterns
+like peaks and valleys. Dispersion is determined by the variance of
+the time-series data, obtained by dividing the standard deviation by the
+mean. Ratio of watching camera indicates the proportion of frames
+that the speaker is looking directly at the camera within a 5-degree
+angle. Diversity of facial expression type represents the variety and
+relative abundance of the emotions [44]. The time-series emotion type
+data are represented as D = {dt }T t=1, where dt indicates the t-th sample of emotion type data. Let ri denote the proportion of the same emotion
+type as di in D. Diversity is calculated in diversity = ∑T i=1(ri × ln ri).
+With the speech factors and contest placements of speeches indi-
+cating speech effectiveness, we build the effectiveness relationship of
+each factor with a regression method [22]. Specifically, we conducted
+parallel line tests and observed significance with p < 0.05. Then a
+multi-class ordinal regression is employed to evaluate the significance
+of speech factor effectiveness and the regression results are presented
+in Table 1. We predict the effectiveness of each factor based on its
+significant relationship with speech effectiveness.
+4.5 Recommendation Module
+To enable users to quickly find the presentation examples that are similar
+or different to the speech for analysis (DC2), our system recommends
+relevant speeches from our data collection for their reference.
+The recommendation module grants users the option to manually
+select from two granularity levels (speech or sentence) and two rec-
+ommendation modes (factor or script) through the interface. The
+granularity levels determine the extent of the search range, which spans
+either the entire speeches or individual sentences. The recommendation
+modes dictate the method of similarity calculation, which can either
+rely on speech factors or the transcribed script content.
+The recommendation consists of three steps: (1) Prepare the query
+and candidate data. The module calculates the query data of selected
+period in the analyzed speech, as well as the data of candidates accord-
+ing to the selected granularity level. (2) Extract the feature vectors for
+both query and candidates. For the factor recommendation mode, we
+join the values of the factors selected on the interface into a vector after
+a min-max normalization. For the script recommendation mode, we
+use the textual semantic embedding vectors for both input and candi-
+date scripts. (3) Fetch the most similar or different candidates to the
+query. We calculate the similarity distances between the query and the
+candidates by Euclidean distance for vectors in the factor mode and
+cosine distance for vectors in the script mode. Heap queue algorithm is
+used to obtain the results with largest or smallest similarity.
+5U SER INTERFACE DESIGN
+In this section, we introduce the general principles for design, the
+interface, and visualization designs.
+The design of our visualizations aimed to be intuitively understood
+by an audience with minimal visualization literacy, which would allow
+our interface to be used by a wider audience with minimal training.
+We iterated our design closely with potential users and in the process
+created design principles that guided our work. In our initial designs
+we found significant difficulty in understanding the concepts in our in-
+terface. In order to increase the intuitiveness of our system, we sought
+design principles that followed several principles given by Blair et
+al. [6] and reflections by Böttinger et al. [9], including: (DP1) making
+consistent use of visual elements, (DP2) providing elements in prox-
+imity to the content, (DP3) offering interactions as direct with content
+as possible, (DP4) showing understandable explanatory visualizations
+to a broader audience. The design alternatives in our design iteration
+process are introduced in Section. 4.1 of the supplemental material.
+5.1 Icons and Color Encodings
+Repetition of elements in the design of icons, as shown in Figure 3,
+was used to both aid in the understanding of intricate concepts and used
+throughout the three panels in the system to allow rapid understanding.
+(DP1) The icons were designed as pictographs that resemble the con-
+cepts they are linked to. For example, the position of a speaker on the
+screen was given by a figure icon surrounded by a screen.
+We applied consistent use of color encoding for effectiveness across
+the three panels of our interface using a diverging color scale that em-
+phasizes the data of two extremes, as shown in Figure 1 (A1). (DP1)
+This color scheme is a scale with dark red signifying very low effective-
+ness metrics to a dark blue signifying very high effectiveness metrics. A
+light gray is used to indicate factors that were not significantly related to
+effectiveness. Another color encoding scheme for emotion is employed
+in SpeechTwin, which will be further introduced in subsubsection 5.3.1.
+5.2 Interface Panels
+Our interface is composed of four panels that support the design con-
+siderations as described in subsection 3.2.
+Authorized licensed use limited to: COLLEGE OF ENGINEERING - Pune. Downloaded on March 15,2026 at 11:44:16 UTC from IEEE Xplore.  Restrictions apply. 

@@ -1,0 +1,128 @@
+adaptive platforms that cater to diverse learning styles and 
+offer actionable insights for improvement. 
+Barambones et al. [1] conducted a study using ChatGPT 
+as a tool to train human -computer interaction (HCI) students 
+on persona creation. By simulating user personas with 
+ChatGPT, students were able to practice identifying and 
+empathizing with fictitious user profiles. The study concluded 
+that AI -generated personas are effective for educati onal 
+training, as they allow students to gain insights without real 
+user involvement. However, the study pointed out that 
+response variability was limited, which could restrict the 
+authenticity of persona creation in some training scenarios. 
+Smart Prep ali gns with this study by utilizing AI -driven 
+responses to allow users to practice and develop interview 
+skills, ensuring that learners can repeatedly engage with 
+domain-specific questions in a controlled, simulated 
+environment before facing real interviewers. 
+Jiang et al. [2] developed CommunityBots, a multi -agent 
+chatbot platform designed for gathering public input on 
+diverse topics through separate, specialized agents. In 
+CommunityBots, each agent is designated to handle 
+conversations in a specific domain, such as healthcare or 
+work, and the Conversation and Topic Management (CTM) 
+mechanism ensures seamless transitions between topics and 
+agents, reducing conversational interruptions. This multi -
+agent design resulted in higher engagement and response 
+quality, as users could interact more comfortably across 
+domains. While Smart Prep focuses on interview preparation 
+rather than public input, it could similarly benefit from 
+adopting domain-specific agents to handle questions in areas 
+such as technical skills, behavioral assessment, and situational 
+judgment. This would enable users to receive tailored, 
+domain-relevant feedback, fostering a more in -depth 
+interview practice experience. 
+Gul et al. [3] focused on self -assessment in interview 
+preparation, introducing a bot capable of analyzing video and 
+audio data to provide feedback on a user’s emotional 
+expression and confidence levels. Leveraging NLP for 
+semantic understanding and CNNs for visual analysis, this bot 
+offered a feedback loop for users to assess and refin e their 
+readiness in terms of both technical and soft skills. The study 
+highlights the importance of emotion and confidence in 
+interview success, areas that Smart Prep also seeks to address 
+by providing constructive feedback on users' answers. This 
+self-assessment model complements Smart Prep’s feedback 
+mechanism, offering users additional insights into their non -
+verbal cues and emotional readiness, which are critical in real-
+world interview settings. 
+Waghmare et al. [4] designed an interactive chatbot for 
+interview preparation that utilizes ChatGPT and Whisper 
+APIs to create a bidirectional interview simulation. This 
+system allows users not only to answer questions but also to 
+ask the chatbot clarifying questions, mimicking the dynamic 
+nature of real interviews. Built on React and FastAPI, this bot 
+offers a modern approach to training, addressing key aspects 
+such as user engagement and realistic conversational flow. 
+This research aligns closely with Smart Prep’s objective, 
+particularly in how both platforms create immersive 
+environments for users to enhance their interview 
+performance. By including both text and voice response 
+options, Smart Prep mirrors the interactive dialogue model 
+used by Waghmare et al., facilitating an experience that 
+mirrors the spontaneity and engagement of actual interviews. 
+TABLE I.  COMPARISON OF AI-BASED INTERVIEW PREPARATION 
+TOOLS  
+Feature Smart 
+Prep 
+Community 
+Bots [2] 
+Self-
+Assessment 
+Bot [3] 
+AI Bot For 
+Interview 
+Preparation 
+[4] 
+Multi-agent 
+system 
+Yes Yes No No 
+Real-Time 
+Feedback 
+Yes No Yes Yes 
+Domain-
+Specific 
+Agents 
+Yes Yes No No 
+Adaptive 
+Prompting 
+Yes No Yes Limited 
+Feedback 
+Type 
+Contex
+tual 
+General Emotion/ 
+Confidence 
+Basic 
+ 
+Recent studies show that AI plays a key role in improving 
+interview preparation. Mandal et al. [ 10] and Suen  et al. [9] 
+discussed how emotion analysis and personality prediction 
+help in candi date evaluation. Lee and Kim [ 8] focused on 
+detailed assessment methods, while Albassam [6] and Nawaz 
+et al. [7] highlighted the benefits of AI for scalability and 
+personalization. Jöhnk et al. [5] talked about the importance 
+of preparing organizations for AI adoption. Smart Prep builds 
+on these ideas by adding domain-specific agents and adaptive 
+feedback to meet modern interview training needs. 
+Although recent advances have improved interview 
+preparation tools, many still fail to capture the dynamic nature 
+of real interviews. These tools often lack adaptability and the 
+ability to offer domain-specific, real-time feedback. As shown 
+in  Table  I. ,  *Smart Prep* bridges this gap with a multi-agent 
+framework that tailors feedback to each user’s progress. It 
+adapts based on the user's journey, continuing where they left 
+off. This design creates a more realistic, evolving interview 
+experience. It helps users build confidence and better prepares 
+them for live interview challenges. 
+III.  PROPOSED SYSTEM : SMART PREP 
+      Smart Prep is a platform designed to help users practice 
+interviews with AI-powered agents or virtual teams. It brings 
+together different tec hnologies to improve user experience, 
+performance, and flexibility while allowing future upgrades. 
+It uses Svelte for the frontend, Flask for backend processing, 
+and OpenAI’s API to generate real -time feedback. The 
+overall design of Smart Prep is shown in Fig. 1. 
+ 
+Fig. 1.  Architecture of Proposed Smart Prep 
+Authorized licensed use limited to: GOVERNMENT COLLEGE OF ENGINEERING. Downloaded on March 14,2026 at 07:20:39 UTC from IEEE Xplore.  Restrictions apply. 

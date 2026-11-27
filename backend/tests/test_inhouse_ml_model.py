@@ -6,6 +6,7 @@ Verifies checkpoint detection, loading, inference, and response format.
 import os
 import sys
 import asyncio
+from unittest.mock import patch
 
 backend_dir = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 if backend_dir not in sys.path:
@@ -15,7 +16,8 @@ from ml_model.service import (
     find_checkpoint_and_scaler,
     is_local_model_available,
     get_scorer_instance,
-    evaluate_speech_with_inhouse_model
+    evaluate_speech_with_inhouse_model,
+    evaluate_speech_with_inhouse_model_result,
 )
 
 def test_checkpoint_availability():
@@ -79,11 +81,43 @@ def test_async_evaluate_service():
         assert params is not None and "wpm" in params
         print("Async service evaluation test passed successfully!")
 
+def test_service_returns_model_composite_and_sub_scores():
+    expected_sub_scores = {
+        "filler_score": 8.5,
+        "stammer_score": 9.0,
+        "pause_score": 8.0,
+        "rate_score": 7.5,
+        "clarity_score": 8.0,
+    }
+
+    class FakeScorer:
+        def predict(self, audio_path):
+            return {
+                "parameters": {"wpm": 130.0},
+                "composite_fluency_score": 8.2,
+                "sub_scores": expected_sub_scores,
+                "feedback": ["Keep practicing."],
+            }
+
+    with patch("ml_model.service.get_scorer_instance", return_value=FakeScorer()):
+        feedback, source, params, score, sub_scores = asyncio.run(
+            evaluate_speech_with_inhouse_model_result(
+                audio_path="unused.wav",
+                transcript="Sample speech",
+            )
+        )
+
+    assert feedback is not None
+    assert source == "In-House Speech Scorer"
+    assert params == {"wpm": 130.0}
+    assert score == 8.2
+    assert sub_scores == expected_sub_scores
+
 if __name__ == "__main__":
     print("Testing In-House Speech Scorer ML pipeline...")
     test_checkpoint_availability()
     test_scorer_loading()
     test_scorer_inference()
     test_async_evaluate_service()
+    test_service_returns_model_composite_and_sub_scores()
     print("ALL IN-HOUSE ML MODEL TESTS PASSED SUCCESSFULLY!")
-

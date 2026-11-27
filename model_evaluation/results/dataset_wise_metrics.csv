@@ -1,0 +1,5 @@
+dataset,evaluated_samples,aggregation,included_tasks,task_count,accuracy,precision,recall,f1,evaluation_scope
+LibriStutter,973,unweighted across valid proxy tasks; heterogeneous meanings,stammer_count;pause_count,2,0.9614594039054472,0.9764923597852213,0.8941663928366057,0.9322083126373303,full_reconstructed_validation_diagnostic
+SEP-28k,5539,unweighted across valid proxy tasks; heterogeneous meanings,filler_count;stammer_count;pause_count,3,0.7671059758079076,0.7383277505331707,0.6373841408445492,0.6840623630869809,full_reconstructed_validation_diagnostic
+UCLASS,962,unweighted across valid proxy tasks; heterogeneous meanings,filler_count;stammer_count;pause_count,3,0.8849618849618849,0.8075731826381949,0.7625403559992802,0.7763022481246861,full_reconstructed_validation_diagnostic
+Combined,7474,unweighted across valid proxy tasks; heterogeneous meanings,filler_count;stammer_count;pause_count,3,0.8091606457943091,0.774264866962663,0.6828180872004449,0.7254633711294841,full_reconstructed_validation_diagnostic

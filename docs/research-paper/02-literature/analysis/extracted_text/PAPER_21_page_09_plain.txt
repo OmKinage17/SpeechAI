@@ -1,0 +1,52 @@
+M. Abubakar et al.: StutterNet: Stuttering Disfluencies Detection in Synthetic Speech Signals
+FIGURE 5. RF model for stuttering detection employed in this study.
+F1-score of the model was 9.54%, representing the harmonic
+mean of accuracy and recall. The RNN obtained an accuracy
+of 89.32%. The recall score of the model was 86%, indicating
+that it correctly recognised 86% of the real positive instances.
+The LSTM model attained a precision rate of 84%. In general,
+the StutterNet model provided in the study achieved the best
+level of accuracy compared to the other models. The LSTM
+model had the lowest level of precision, while the RNN model
+had the highest level of f1 score.
+TABLE 4. Performance of deep learning for stuttering detection.
+A confusion matrix [27] is a reliable approach to evaluate
+the efficacy of a classification model. It provides a visual
+representation of the model’s ability to distinguish between
+multiple target classes and accurately forecast the true class
+of each occurrence in the test set. CP and WP predicted by
+the models using confusion matrix is shown in Figure 6. The
+dimensions of the matrix are N by N, where N represents the
+total number of target classes involved in the issue. Each cell
+in the confusion matrix represents the number of instances
+in the test set that the model predicted to belong to a given
+class and their actual class. A confusion matrix provides
+only a partial view of the model’s performance, hence it is
+crucial to note that it should be used in conjunction with other
+performance measures. Through matrix we can calculate the
+total correct predictions (CP) and total wrong predictions
+(WP). The equations for calculating the prediction is shown
+in Table 5.
+Table 5 illustrate that SVM achieved 778 CP out of 931 and
+its performance is unsatisfactory. On the other hand, the
+proposed deep model achieved 874 CP and just 57 WP .
+The proposed deep model achieved outstanding performance.
+Performance of various models for stuttering detection is
+presented in Figure 7.
+CP = (TP + TN ) (1)
+WP = (FP + FN ) (2)
+TP = (TP + FN + FP + TN ) (3)
+Employing k-fold cross-validation to assess the efficacy of
+a machine and deep learning algorithm on a specific dataset is
+a generally acknowledged approach in the medical field. The
+k-fold cross-validation process generates k non-overlapping
+folds from a small dataset. While the rest of the folds serve as
+the training dataset, each of the k folds can also be used as a
+separate test set. The average performance is presented after
+fitting and evaluating a complete set of k models on k hold-out
+test sets. Partition the dataset into k sets, or ‘‘folds,’’ in a
+random manner, ensuring that each class has approximately
+the same size. Select a fold that will serve as the survivor
+set. The model is fitted on the remaining k-1 folds. The test
+mean squared error will be computed using the observations
+99316 VOLUME 12, 2024

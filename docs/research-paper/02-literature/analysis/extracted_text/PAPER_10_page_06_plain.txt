@@ -1,0 +1,117 @@
+3)  Listenability: The increase in listenability scores 
+reflects that students in the experimental group became 
+more engaging and easier to follow, likely due to t he  
+immediate feedback provided by the AI-driven 
+platform. 
+4)  Filler Words: The reduction in the use of filler words 
+in the experimental group demonstrates the efficacy of 
+real-time corrections and practice opportunities within 
+the VR environment. 
+5)  Content:  The enhancement in content quality indicates 
+that students could better organize and articulate their 
+thoughts, benefiting from the immersive practice 
+sessions. 
+6)  Body Language: The improvement in body language 
+scores suggests that the VR environment allowed 
+students to practice and refine their physical pres ence 
+and gestures during communication.  
+D. Qualitative Feedback 
+ Qualitative feedback from pre- and post-interventi on 
+surveys captured subjective experiences. The feedback focused 
+on the perceived effectiveness of training methods,  
+engagement levels, and overall satisfaction, using a scale from 
+1 to 5 (1 = Not at all, 5 = Extremely). Survey resu lts showed 
+higher engagement and greater perceived improvement  in the 
+experimental group (Table 6 and Table 7). 
+TABLE 6: SURVEY RESULTS FOR THE CONTROL GROUP 
+Question 
+ 
+1  
+ 
+2  3 4  5  
+Interest in training 
+materials and methods 
+1 2 1 0 0 
+Perceived improvement in 
+communication skills 
+1 1 1 1 0 
+Satisfaction with feedback 
+and evaluation 
+2 1 1 0 0 
+     This table presents the survey responses from the control 
+group, reflecting their interest in the training ma terials, 
+perceived improvement in communication skills, and 
+satisfaction with feedback.  
+TABLE 7: SURVEY RESULTS FOR THE EXPERIMENTAL GROUP 
+Question 
+ 
+1  2 3  4  5  
+Interest in training 
+materials and methods  
+0 0 1 1 2 
+Perceived improvement in 
+communication skills  
+0 0 0 1 3 
+Satisfaction with feedback 
+and evaluation  
+0 0 0 2 2 
+     This table shows the survey responses from the  
+experimental group, highlighting their increased en gagement, 
+perceived improvement in communication skills, and 
+satisfaction with AI and VR-based training. 
+E.  Open-ended Responses Summary: 
+1)  Control Group: 
+• "Studying the materials on my own was not very 
+engaging." 
+• "I found it hard to stay motivated and apply the 
+feedback effectively." 
+• "The traditional methods felt outdated and didn't 
+help much with real-world scenarios." 
+2)  Experimental Group: 
+• "The VR simulations were very immersive and 
+made practicing much more enjoyable." 
+• "Getting instant feedback from the AI helped me 
+understand my mistakes and improve quickly." 
+• "The guided courses were very helpful and made 
+the learning process interactive and fun." 
+Qualitative feedback underscores AI and VR's 
+effectiveness in enhancing the learning experience.  The 
+experimental group showed significant improvements in 
+communication skills and reported higher engagement  and 
+satisfaction with the training methods. In contrast , the control 
+group's feedback highlighted the limitations of traditional self-
+study methods, lacking interactivity and personaliz ation. This 
+feedback aligns with the quantitative findings, reinforcing that 
+integrating AI and VR into communication skills training leads 
+to more effective and enjoyable learning experiences. 
+V.  DISCUSSION  
+A.  Interpretation of Results   
+ 
+      The results demonstrate that AI and VR techno logies 
+significantly enhance communication skills in highe r 
+education students. The experimental group showed m arked 
+improvements in speaking pace, eye contact, listena bility, 
+filler words, content, and body language compared t o the 
+control group. 
+ 
+1)  Speaking Pace : The VR environment helped students 
+manage their speech delivery better, aligning with De 
+Grez et al. [12] who found immersive environments 
+improve oral presentation skills. 
+ 
+2)  Eye Contact:  VR scenarios simulate real-life 
+interactions, enhancing non-verbal communication 
+skills. This finding supports Quigley [6], who 
+showed similar benefits in healthcare 
+communication. 
+ 
+3)  Listenability : AI-driven platforms improved vocal 
+tone and engagement, consistent with Singh and 
+Sunita [3], who explored AI's role in developing 
+emotional intelligence and communication. 
+ 
+4)  Filler Words:  Real-time feedback reduced the use of 
+filler words, corroborating Makhlouf [7], who noted  
+improvements in language fluency through AI. 
+ 
+Authorized licensed use limited to: GOVERNMENT COLLEGE OF ENGINEERING. Downloaded on March 14,2026 at 07:13:49 UTC from IEEE Xplore.  Restrictions apply. 

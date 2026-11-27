@@ -1,0 +1,149 @@
+M. S. Remya et al.: AI for Speech Classification and Enhancement of Speech and Language Disorders
+[40] D. O’Shaughnessy, ‘‘Speech enhancement—A review of modern meth-
+ods,’’ IEEE Trans. Hum.-Mach. Syst., vol. 54, no. 1, pp. 110–120,
+Feb. 2024, doi: 10.1109/THMS.2023.3339663.
+[41] C. Jannu and S. D. V anambathina, ‘‘An overview of speech enhancement
+based on deep learning techniques,’’ Int. J. Image Graph., vol. 25, no. 1,
+Jul. 2023, Art. no. 2550001, doi: 10.1142/s0219467825500019.
+[42] S. Natarajan, S. A. Rahman Al-Haddad, F. A. Ahmad, R. Kamil,
+M. K. Hassan, S. Azrad, J. F. Macleans, S. H. Abdulhussain,
+B. M. Mahmmod, N. Saparkhojayev, and A. Dauitbayeva, ‘‘Deep
+neural networks for speech enhancement and speech recognition:
+A systematic review,’’ Ain Shams Eng. J., vol. 16, no. 7, Jul. 2025,
+Art. no. 103405, doi: 10.1016/j.asej.2025.103405.
+[43] S. T. Y ousif and B. M. Mahmmod, ‘‘Speech enhancement algorithms:
+A systematic literature review,’’ Algorithms, vol. 18, no. 5, p. 272,
+May 2025, doi: 10.3390/a18050272.
+[44] M. Yildirim, S. Kiziloluk, S. Aslan, and E. Sert, ‘‘A new hybrid approach
+based on AOA, CNN and feature fusion that can automatically diag-
+nose Parkinson’s disease from sound signals: PDD-AOA-CNN,’’ Signal,
+Image Video Process., pp. 1227–1240, Nov. 2023, doi: 10.1007/s11760-
+023-02826-2.
+[45] M. B. Pedersen, S. H. Jensen, Z.-H. Tan, and J. Jensen, ‘‘Data-driven
+non-intrusive speech intelligibility prediction using speech presence
+probability,’’ IEEE/ACM Trans. Audio, Speech, Language. Process.,
+vol. 32, pp. 55–67, 2024, doi: 10.1109/TASLP .2023.3321964.
+[46] B. Akila and J. J. V . Nayahi, ‘‘Parkinson classification neural network
+with mass algorithm for processing speech signals,’’ Neural Comput.
+Appl., vol. 36, no. 17, pp. 10165–10181, Jun. 2024, doi: 10.1007/s00521-
+024-09596-z.
+[47] M. Geng, X. Xie, Z. Y e, T. Wang, G. Li, S. Hu, X. Liu, and H. Meng,
+‘‘Speaker adaptation using spectro-temporal deep features for dysarthric
+and elderly speech recognition,’’ IEEE/ACM Trans. Audio, Speech, Lan-
+guage Process., vol. 30, pp. 2597–2611, Mar. 2022.
+[48] Y . Ying, T. Y ang, and H. Zhou, ‘‘Multimodal fusion for Alzheimer’s
+disease recognition,’’ Int. J. Speech Technol., vol. 53, no. 12,
+pp. 16029–16040, Jun. 2023, doi: 10.1007/s10489-022-04255-z.
+[49] C. Laganas, D. Iakovakis, S. Hadjidimitriou, V . Charisis, S. B. Dias,
+S. Bostantzopoulou, Z. Katsarou, L. Klingelhoefer, H. Reichmann, D.
+Trivedi, K. R. Chaudhuri, and L. J. Hadjileontiadis, ‘‘Parkinson’s dis-
+ease detection based on running speech data from phone calls,’’ IEEE
+Trans. Biomed. Eng., vol. 69, no. 5, pp. 1573–1584, May 2022, doi:
+10.1109/TBME.2021.3116935.
+[50] S. Liu, M. Geng, S. Hu, X. Xie, M. Cui, J. Y u, X. Liu, and H.
+Meng, ‘‘Recent progress in the CUHK dysarthric speech recognition
+system,’’ IEEE/ACM Trans. Audio, Speech, Language Process., vol. 29,
+pp. 2267–2281, 2021, doi: 10.1109/TASLP .2021.3091805.
+[51] K. Basak, N. Mishra, and H.-T. Chang, ‘‘TranStutter: A convolution-
+free transformer-based deep learning method to classify stuttered speech
+using 2D mel-spectrogram visualization and attention-based feature
+representation,’’ Sensors, vol. 23, no. 19, p. 8033, Sep. 2023, doi:
+10.3390/s23198033.
+[52] L. Zhang, Z. Zhao, C. Ma, L. Shan, H. Sun, L. Jiang, S. Deng, and
+C. Gao, ‘‘End-to-end automatic pronunciation error detection based on
+improved hybrid CTC/attention architecture,’’ Sensors, vol. 20, no. 7,
+p. 1809, Mar. 2020, doi: 10.3390/s20071809.
+[53] J. Bettany-Saltikov, How to Do a Systematic Literature Review in Nurs-
+ing: A Step-by-Step Guide, 1st ed., Maidenhead, U.K.: Open University
+Press, 2012. [Online]. Available: https://www.openup.co.uk/books/how-
+to-do-a-systematic-literature-review-in-nursing
+[54] D. M. Waigandt and R. M. T. Lothringer. (2011). Telling a
+Research Story: Writing a Literature Review. [Online]. Available:
+https://www.researchgate.net/publication/277666477
+[55] A. Booth, Systematic Approaches to a Successful Literature Review, 2nd
+ed., London, U.K.: SAGE Publications Ltd, 2016.
+[56] A. Butler, H. Hall, and B. Copnell, ‘‘A guide to writing a qualitative
+systematic review protocol to enhance evidence-based practice in nursing
+and health care,’’ Worldviews Evidence-Based Nursing, vol. 13, no. 3,
+pp. 241–249, Jun. 2016, doi: 10.1111/wvn.12134.
+[57] J. Considine, R. Z. Shaban, M. Fry, and K. Curtis, ‘‘Evidence based
+emergency nursing: Designing a research question and searching the
+literature,’’ Int. Emergency Nursing, vol. 32, pp. 78–82, May 2017, doi:
+10.1016/j.ienj.2017.02.001.
+[58] M. J. Page et al., ‘‘The PRISMA 2020 statement: An updated guideline
+for reporting systematic reviews,’’ BMJ, vol. 372, p. 71, Mar. 2021, doi:
+10.1136/bmj.n71.
+[59] K. Radha, M. Bansal, and V . R. Dhulipalla, ‘‘V ariable STFT layered
+CNN model for automated dysarthria detection and severity assess-
+ment using raw speech,’’ Circuits, Syst., Signal Process., vol. 43, no. 5,
+pp. 3261–3278, May 2024, doi: 10.1007/s00034-024-02611-7.
+[60] S. Chandrakala and N. Rajeswari, ‘‘Representation learning based speech
+assistive system for persons with dysarthria,’’ IEEE Trans. Neural
+Syst. Rehabil. Eng., vol. 25, no. 9, pp. 1510–1517, Sep. 2017, doi:
+10.1109/TNSRE.2016.2638830.
+[61] J. C. V asquez-Correa, T. Arias-V ergara, J. R. Orozco-Arroyave,
+B. Eskofier, J. Klucken, and E. Noth, ‘‘Multimodal assessment of
+Parkinson’s disease: A deep learning approach,’’ IEEE J. Biomed.
+Health Informat., vol. 23, no. 4, pp. 1618–1630, Jul. 2019, doi:
+10.1109/JBHI.2018.2866873.
+[62] G. Dişken, ‘‘Multi-label voice disorder classification using raw wave-
+forms,’’Turkish J. Electr . Eng. Comput. Sci., vol. 32, no. 4, pp. 590–604,
+Jul. 2024, doi: 10.55730/1300-0632.4089.
+[63] N. Kasture and P . Jain, ‘‘Automatic recognition of disordered children’s
+speech signal in dyadic interaction using deep learning models,’’ Mul-
+timedia Tools Appl., vol. 83, no. 16, pp. 49493–49513, Nov. 2023, doi:
+10.1007/s11042-023-17461-9.
+[64] A.-K. Al-Banna, E. Edirisinghe, H. Fang, and W. Hadi, ‘‘Stuttering
+disfluency detection using machine learning approaches,’’ J. Inf. Knowl.
+Manage., vol. 21, no. 2, Jun. 2022, Art. no. 2250020, doi: 10.1142/
+s0219649222500204.
+[65] A. Hernandez, S. Kim, and M. Chung, ‘‘Prosody-based measures for
+automatic severity assessment of dysarthric speech,’’ Appl. Sci., vol. 10,
+no. 19, p. 6999, Oct. 2020, doi: 10.3390/app10196999.
+[66] J. Shen and X. Zhang, ‘‘Individual-independent and cross-language detec-
+tion of speech disfluencies in stuttering based on multi-adversarial tasks
+and self-training,’’ Biomed. Signal Process. Control, vol. 100, Feb. 2025,
+Art. no. 107051, doi: 10.1016/j.bspc.2024.107051.
+[67] S. Belabbas, D. Addou, and S. A. Selouani, ‘‘Pathological voice
+classification system based on CNN-BiLSTM network using speech
+enhancement and multi-stream approach,’’ Int. J. Speech Technol.,
+vol. 27, no. 2, pp. 483–502, Jun. 2024, doi: 10.1007/s10772-024-
+10120-w.
+[68] S. Srinivasan, P . Ramadass, S. K. Mathivanan, K. P . Selvam,
+B. D. Shivahare, and M. A. Shah, ‘‘Detection of Parkinson disease using
+multiclass machine learning approach,’’Sci. Rep., vol. 14, no. 1, p. 13813,
+Jun. 2024, doi: 10.1038/s41598-024-64004-9.
+[69] H. C. Tunc, C. O. Sakar, H. Apaydin, G. Serbes, A. Gunduz, M. Tutuncu,
+and F. Gurgen, ‘‘Estimation of Parkinson’s disease severity using speech
+features and extreme gradient boosting,’’ Med. Biol. Eng. Comput.,
+vol. 58, no. 11, pp. 2757–2773, Nov. 2020, doi: 10.1007/s11517-020-
+02250-5.
+[70] A. Lauraitis, R. Maskeliunas, R. Damasevicius, and T. Krilavi-
+cius, ‘‘Detection of speech impairments using cepstrum, auditory
+spectrogram and wavelet time scattering domain features,’’ IEEE
+Access, vol. 8, pp. 96162–96172, 2020, doi: 10.1109/ACCESS.2020.
+2995737.
+[71] M. A. Motin, N. D. Pah, S. Raghav, and D. K. Kumar, ‘‘Parkin-
+son’s disease detection using smartphone recorded phonemes in real
+world conditions,’’ IEEE Access, vol. 10, pp. 97600–97609, 2022, doi:
+10.1109/ACCESS.2022.3203973.
+[72] A. Gallardo-Antolín and J. M. Montero, ‘‘An auditory saliency pooling-
+based LSTM model for speech intelligibility classification,’’ Symmetry,
+vol. 13, no. 9, p. 1728, Sep. 2021, doi: 10.3390/sym13091728.
+[73] J.-C. Xie, Y . Gan, P . Liang, R. Lan, and H. Gao, ‘‘Exploring robust
+computer-aided diagnosis of Parkinson’s disease based on various voice
+signals,’’ Frontiers Phys., vol. 10, Nov. 2022, Art. no. 1048833, doi:
+10.3389/fphy.2022.1048833.
+[74] A. Ditthapron, A. C. Lammert, and E. O. Agu, ‘‘Continuous TBI mon-
+itoring from spontaneous speech using parametrized sinc filters and a
+cascading GRU,’’ IEEE J. Biomed. Health Informat., vol. 26, no. 7,
+pp. 3517–3528, Jul. 2022, doi: 10.1109/JBHI.2022.3158840.
+[75] P . Janbakhshi, I. Kodrasi, and H. Bourlard, ‘‘Automatic pathologi-
+cal speech intelligibility assessment exploiting subspace-based analy-
+ses,’’ IEEE/ACM Trans. Audio, Speech, Language Process., vol. 28,
+pp. 1717–1728, 2020, doi: 10.1109/TASLP .2020.2997197.
+[76] K. Y adav, ‘‘Automatic detection of vocal cord disorders using machine
+learning method for healthcare system,’’ Int. J. Syst. Assurance Eng.
+Manage., vol. 15, no. 1, pp. 429–438, Jan. 2024, doi: 10.1007/s13198-
+022-01761-8.
+VOLUME 13, 2025 177157

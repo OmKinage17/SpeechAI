@@ -1,0 +1,135 @@
+A. Al-Ali et al.: Detection of Dysarthria Severity Levels Using AI Models: A Review
+[90] S. A. Kumar, T. Keerthivasan, and S. Sasikala, ‘‘Towards improving
+the performance of dysarthric speech severity assessment system,’’
+in Proc. Int. Conf. Comput. Commun. Informat. (ICCCI), Jan. 2022,
+pp. 1–6.
+[91] S. H. Lee, M. Kim, H. G. Seo, B.-M. Oh, G. Lee, and J.-H. Leigh,
+‘‘Assessment of dysarthria using one-word speech recognition with
+hidden Markov models,’’ J. Korean Med. Sci., vol. 34, no. 13, pp. 1–9,
+2019.
+[92] A. A. Joshy and R. Rajan, ‘‘Dysarthria severity assessment using squeeze-
+and-excitation networks,’’ Biomed. Signal Process. Control, vol. 82,
+Apr. 2023, Art. no. 104606.
+[93] H. Chandrashekar, V . Karjigi, and N. Sreedevi, ‘‘Investigation of different
+time-frequency representations for intelligibility assessment of dysarthric
+speech,’’ IEEE Trans. Neural Syst. Rehabil. Eng., vol. 28, no. 12,
+pp. 2880–2889, Dec. 2020.
+[94] B. Suhas, J. Mallela, A. Illa, B. Y amini, N. Atchayaram, R. Y adav,
+D. Gope, and P . K. Ghosh, ‘‘Speech task based automatic classification
+of ALS and Parkinson’s disease and their severity using log mel
+spectrograms,’’ in Proc. Int. Conf. Signal Process. Commun. (SPCOM),
+Jul. 2020, pp. 1–5.
+[95] M. Fernández-Díaz and A. Gallardo-Antolín, ‘‘An attention long
+short-term memory based system for automatic classification of
+speech intelligibility,’’ Eng. Appl. Artif. Intell., vol. 96, Nov. 2020,
+Art. no. 103976.
+[96] F. J. Montalbo, ‘‘Dysarnet: A densely squeezed-and-excited attention-
+gated residual deep learning model for dysarthric speech recognition and
+severity estimation,’’ SSRN J., Jan. 2023.
+[97] S. Gupta, A. T. Patil, M. Purohit, M. Parmar, M. Patel, H. A. Patil, and
+R. C. Guido, ‘‘Residual neural network precisely quantifies dysarthria
+severity-level based on short-duration speech segments,’’ Neural Netw.,
+vol. 139, pp. 105–117, Jul. 2021.
+[98] H. M. Chandrashekar, V . Karjigi, and N. Sreedevi, ‘‘Spectro-temporal
+representation of speech for intelligibility assessment of dysarthria,’’
+IEEE J. Sel. Topics Signal Process., vol. 14, no. 2, pp. 390–399,
+Feb. 2020.
+[99] S. Akkoç, ‘‘An empirical comparison of conventional techniques, neural
+networks and the three stage hybrid adaptive neuro fuzzy inference
+system (ANFIS) model for credit scoring analysis: The case of Turkish
+credit card data,’’ Eur . J. Oper . Res., vol. 222, no. 1, pp. 168–178,
+Oct. 2012.
+[100] A. Subasi, ‘‘Application of adaptive neuro-fuzzy inference
+system for epileptic seizure detection using wavelet feature
+extraction,’’ Comput. Biol. Med., vol. 37, no. 2, pp. 227–244,
+Feb. 2007.
+[101] O. Geman, ‘‘Data processing for Parkinson’s disease: Tremor, speech
+and gait signal analysis,’’ inProc. E-Health Bioengineering Conf. (EHB),
+Nov. 2011, pp. 1–4.
+[102] A. P . Accardo and E. Mumolo, ‘‘An algorithm for the automatic differ-
+entiation between the speech of normals and patients with Friedreich’s
+ataxia based on the short-time fractal dimension,’’ Comput. Biol. Med.,
+vol. 28, no. 1, pp. 75–89, Jan. 1998.
+[103] F. Rudzicz, ‘‘Towards a noisy-channel model of dysarthria in speech
+recognition,’’ inProc. Workshop Speech Lang. Process. Assistive Technol.
+(NAACL HLT), 2010, pp. 80–88.
+[104] E. S. Jackson, M. Tiede, M. A. Riley, and D. H. Whalen, ‘‘Recur-
+rence quantification analysis of sentence-level speech kinematics,’’
+J. Speech, Lang., Hearing Res., vol. 59, no. 6, pp. 1315–1326,
+Dec. 2016.
+[105] N. Lévêque, A. Slis, L. Lancia, G. Bruneteau, and C. Fougeron, ‘‘Acoustic
+change over time in spastic and/or flaccid dysarthria in motor neuron
+diseases,’’J. Speech, Lang., Hearing Res., vol. 65, no. 5, pp. 1767–1783,
+May 2022.
+[106] Z. Y ue, E. Loweimi, and Z. Cvetkovic, ‘‘Raw source and fil-
+ter modelling for dysarthric speech recognition,’’ in Proc. IEEE
+Int. Conf. Acoust., Speech Signal Process. (ICASSP), May 2022,
+pp. 7377–7381.
+[107] M. V ainio and T. Altosaar, ‘‘Modeling the microprosody of pitch and
+loudness for speech synthesis with neural networks,’’ in Proc. ICSLP,
+1998, Paper 0886.
+[108] J. Lee, M. Bell, and Z. Simmons, ‘‘Articulatory kinematic characteristics
+across the dysarthria severity spectrum in individuals with amyotrophic
+lateral sclerosis,’’ Amer . J. Speech-Language Pathol., vol. 27, no. 1,
+pp. 258–269, Feb. 2018.
+AFNAN AL-ALI was born in Iraq. She received the Master of Science
+degree in computer engineering from the University of Basra, Basra, Iraq,
+and the Ph.D. degree in computing from Qatar University. Her research
+interests include machine learning, AI, computer vision, object tracking,
+health informatics, and fuzzy logic.
+SOMAYA AL-MAADEED(Senior Member, IEEE) received the Ph.D. degree
+in computer science from the University of Nottingham, U.K., in 2004. She
+is currently with the Department of Computer Science and Engineering,
+Qatar University, Doha, Qatar, and the Computer Vision and AI Research
+Group Coordinator. She enjoys excellent collaboration with national and
+international institutions and industry. She is a Principal Investigator of
+several funded research projects generating approximately five million. She
+has published extensively in the field of pattern recognition and delivered
+workshops on teaching programming for undergraduate students. She has
+attended workshops on higher education strategy, assessment methods, and
+interactive teaching. She was elected as the IEEE Chair for the Qatar Section,
+in 2015.
+MOUTAZ SALEH received the Ph.D. degree in
+computer science from Universiti Kebangsaan
+Malaysia, in 2008. He is currently an Assis-
+tant Professor with the Department of Com-
+puter Science and Engineering, Qatar University.
+He has published over 70 refereed papers in
+reputable international journals and conferences.
+His research interests include assistive technology,
+adaptive learning, computer vision, and artificial
+intelligence. He has served as a Technical Program
+Committee for Computer Communications (Elsevier), IEEE TRANSACTIONS
+ON LEARNING TECHNOLOGIES, Education and Information Technologies
+(Springer), Multimedia Tools and Applications (Springer), IEEE ACCESS,
+and IEEE (LCN, ICT, AICCSA, APCC, GCC, ICC, EDUCON, and TALE)
+conferences. He received several professional awards and collaborated as
+a Principal Investigator in multiple internal and externally funded research
+projects.
+RANI CHINNAPPA NAIDU received the B.Eng.
+(Hons.) and M.Tech. degrees in electrical engi-
+neering from VIT University, V ellore, India, in
+1998 and 2006, respectively, and the Ph.D. degree
+in electrical engineering from Northumbria Uni-
+versity, Newcastle upon Tyne, U. K., in 2014. After
+that, she joined the Northumbria Photovoltaic
+Applications Centre, Northumbria University, as a
+Postdoctoral Researcher. She is currently an Asso-
+ciate Professor with VIT University. She leads
+an appreciable number of research groups and projects in areas, such as
+solar photovoltaic, wind energy, power generation dispatch, power system
+optimization, and artificial intelligence techniques.
+ZACHARIAH C. ALEX was born in Kerala, India,
+in March 1964. He received the B.Sc. degree in
+physics and the M.Sc. degree in physics with
+electronics from Kerala University, Thiruvanan-
+thapuram, Kerala, in 1984 and 1986, respectively,
+and the Ph.D. degree from Jamia Millia Islamia
+Central University, New Delhi, India, in 1996.
+He is currently a Professor with the Higher
+Academic Level with the Department of Sensor
+and Biomedical Technology, School of Electronics
+Engineering, VIT University, V ellore, India. His current research interests
+include antenna design, microwave electronics, metamaterials, MEMS, and
+fiber optic sensors for health care.
+VOLUME 12, 2024 48237

@@ -1,0 +1,93 @@
+having to be done by a professional. Deep models 
+combined with plain interfaces enhance such 
+products to f unction more effectively and efficiently 
+in speech therapy.[5] 
+ 
+ 
+Fig 2: Waveform plot of an example speech 
+II.  PROBLEM STATEMENT 
+Speech disorders such as aphasia, stuttering, and 
+dysarthria impede communication and social 
+interaction. Existing therapy is dependent on human 
+evaluation using manual assessment, which is time -
+consuming, subjective, and expensive. Additionally, 
+the lack of qualified speech therapists limits 
+accessibility. This work proposes an AI -based speech 
+diagnosis system with deep learning models trained on 
+MFCC features. The proposed system achieves real -
+time diagnosis, interactive training for rehabilitation, 
+and progress tracking to maximize therapy efficiency. 
+With advances in speech recognition, current solutions 
+for the most part do n ot incorporate interactive and 
+motivational aspects that appeal to patient motivation. 
+In contrast, standard assessment methods usually 
+involve the use of subjective measures, and therefore, 
+the results of therapy become inconsistent. There is a 
+pressing necessity for a system to offer objective, data-
+based analysis of speech disorders along with real -
+time feedback and dynamically adaptive therapy 
+exercises. 
+III.  OBJECTIVES 
+The project is going to introduce the design and 
+integration of a speech disorder detec tion system 
+based on AI using deep learning methods. The system 
+will aim to: 
+ Automatically detect speech disabilities 
+accurately 
+ Minimize dependence on traditional diagnosis 
+ Provide real -time monitoring and updates on 
+progress 
+ Enhance rehabilitation with gamified practice 
+ Provide a simple interface for the patient as well 
+as the therapist 
+ Enhance accessibility for the individuals living 
+in remote areas 
+ Provide cloud storage for monitoring therapy 
+progress 
+ Provide real-time interaction between therapists 
+and patients 
+IV.  SCOPE OF THE PROJECT 
+The project involves the whole process of speech 
+disorder diagnosis and therapy support from speech 
+data collection to feature extraction, model training, 
+and real -time inference. The system is designed to 
+accommodate a range of speech disorders such that 
+therapists can track the progress of patients over 
+time. The classification model based on deep 
+learning is the central part of the system, which takes 
+in MFCC features extracted from speech recordings 
+and identifies the presence and type of the disorder. 
+Also, a web and mobile -based interface is 
+implemented using Streamlit (for web) and Flutter 
+(for mobile) such that the system can be accessed 
+from different devices. The project also features real-
+time data visualization, enabling therapists and 
+patients t o track progress in graphical reports and 
+performance trends. 
+V.  MOTIVATION 
+The motivation for this research is the increasing 
+demand for quality and affordable speech therapy 
+solutions. Speech disorders in the majority of people 
+are susceptible to delays in accessing quality therapy 
+because of the shortage of qualified speech therapists 
+and the expense of consultations. Early intervention 
+and diagnosis are required to optimize speech 
+outcomes, but current practice is not automated and 
+not objectively evalua ted. Through this project, 
+through the application of AI and deep learning, 
+speech diagnosis will be made effective, affordable, 
+and accessible and will democratize speech therapy. 
+Further, gamification and real -time tracking of 
+improvement make users inte ract more with their 
+therapy, which gives better long-term outcomes. 
+VI.  LITERATURE SURVEY 
+First, in 2024, Nguyen et al . [ 6] introduced a new 
+hybrid AI-based system with a combination of speech 
+recognition and emotion detection for people with 
+speech disorde rs, especially those with affective 
+communication challenges such as apraxia. The 
+research showed that adding emotional context to 
+speech therapy might lead to more tailored and 
+empathetic care for those at risk of complex 
+communication disorders. 
+Authorized licensed use limited to: COLLEGE OF ENGINEERING - Pune. Downloaded on March 15,2026 at 11:12:39 UTC from IEEE Xplore.  Restrictions apply. 

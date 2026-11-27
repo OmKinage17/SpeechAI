@@ -1,0 +1,65 @@
+ 
+Fig 8: User interface for speech input and real-time 
+analysis  
+ 
+Fig 9: Speech Feature Extraction Process 
+ 
+Fig 10: Gamified therapy exercise interface 
+Fig 1 1: Progress tracking and report generation 
+module 
+IX.  FUTURE ENHANCEMENTS 
+User interface, accessibility, and personalization are 
+future upgrades of the AI speech therapy system. AI 
+learning customized to individual needs will be 
+incorporated into the system, which will learn to 
+modify the therapy exercises according to user 
+performance and speech patterns. Multilingual support 
+will be incorporated to assist users with varying 
+language backgrounds. There will be increased 
+gamification, i.e., speech -to-speech games with real -
+time interaction, such that the therapy session is highly 
+interactive. Wearable technology incorporation will 
+facilitate real -time monitoring of speech to facilitate 
+real-time measurement outside the clinic. There would 
+be an online platform for therapy to facilitate direct 
+patient-therapist communication to maximize therapy. 
+Advanced analytics would be employed to track long-
+term speech recovery trends, which would allow 
+clinicians and caregivers to have in-depth insights. All 
+these would render the system a better and functional 
+speech therapy system. 
+X.  CONCLUSION 
+Artificial intelligence-based speech therapy system is 
+a step in the direction of the future of speech-language 
+pathology, far from the conventional limits of 
+therapeutic practice with real -time feedback and in 
+automated practice. Due  to the algorithms  of deep 
+learning, the system effectively and correctly detects 
+speech disorders and recommends tailored treatments. 
+Contrary to extensive therapist interaction common in 
+conventional therapy, the system conducts standard 
+automated tests with lesser therap ist interaction and 
+increased patient accessibility. Gamified exercises 
+accompanying the system also raise patient interaction 
+to the point that speech rehabilitation is fun and 
+engaging. Early indicators have a great future prospect 
+for application at the  clinic level with fluency 
+improvement and accurate articulation. With 
+impending upgrades in line including multiplicity aid 
+in language, wearables inclusion, and more accurate 
+analyses, the platform is capable of making speech 
+therapy profitable, enjoyabl e, and mass consumable 
+for patients and therapists alike. 
+REFERENCES 
+[1] Deka, Chinmoy & Shrivastava, Abhishek & Abraham, Ajish & 
+Nautiyal, Saurabh & Chauhan, Praveen. (2022). “AI -Based 
+Automated Speech Therapy Tools for Persons with Speech Sound 
+Disorders: A Systematic Literature Review.” 
+10.21203/rs.3.rs1517404/v2.  
+[2] Geertruida Aline Attwell, Kwabena Ebo Bennin, Bedir 
+Tekinerdogan . (2023) “Reference architecture design for computer-
+based speech therapy systems,” Computer Speech & Language, 
+Volume 78, 2023,101465, ISSN 0885-2308.  
+[3] Jasper Oster, Laura Taschen, Bernd T. Meyer, (2023) 
+“Selfconducted speech audiometry using automatic speech 
+Authorized licensed use limited to: COLLEGE OF ENGINEERING - Pune. Downloaded on March 15,2026 at 11:12:39 UTC from IEEE Xplore.  Restrictions apply. 

@@ -1,0 +1,121 @@
+The overall performance was evaluated as illustrated in 
+Figure 11. Accuracy values approached 90%, indicating strong 
+reliability in classification. Precision scores were slightly 
+higher than recall, showing that most predictions made we re 
+correct. Recall values confirmed that most true instances were 
+successfully identified. The F1-score, which balances precision 
+and recall, was also reported at a high level. These results 
+highlighted that the model performed consistently across all 
+metrics. Therefore, the AI -powered conversational tool 
+demonstrated strong potential for effective interaction support 
+for children with ASD. 
+V. CONCLUSION 
+In this research, an AI-powered conversational support tool 
+for children with ASD was presented and evaluated. The system 
+was designed to provide personalized learning experiences 
+through scenario -based interactions. Experimental results 
+demonstrated that children were able to engage with real -life 
+situations, practice social communication, and receive 
+constructive feedback. Performance metrics indicated that the 
+model achieved high accuracy, precision, recall, and F1-scores, 
+ensuring reliable interaction. The progress tracking dashboard 
+showed that gamified rewards encouraged continuous 
+participation. Th erefore, it was concluded that the tool 
+successfully enhanced social learning opportunities for children 
+with ASD.  Future improvements are expected to focus on 
+expanding the diversity and complexity of social scenarios 
+provided. Adaptive difficulty levels will be introduced to ensure 
+that challenges evolve as the child progresses. Multimodal 
+inputs such as speech, gestures, and facial expressions will be 
+integrated for a more natural interaction experience. Long-term 
+studies will be conducted to assess the impact of the tool on 
+behavioral and social outcomes. Collaboration with educators, 
+therapists, and parents will be prioritized to refine the system 
+further. Finally, large -scale deployment will be pursued to 
+validate effectiveness across diverse user populations. 
+ACKNOWLEDGMENT  
+Authors thank Saveetha Engineering College for their 
+technical assistance during the research. 
+REFERENCES 
+[1] R. Latha, R. Vamsinath, T. Thirupathi, S. Kanagamalliga, and S. Shyam , 
+“Brain computer interface for physically disabled people,” in Proc. 10th 
+Int. Conf. Commun. Signal Process. (ICCSP), pp. 171–176, 2024. 
+[2] K. Ananthajothi, E. Mohanapriya, and S. S. Mukhilan, “Autism Spectrum 
+Disorder Analysis and Detection System,” in 2025  3rd International 
+Conference on Intelligent Data Communication Technologies and Internet 
+of Things, pp. 1319–1324, 2025. 
+[3] G. Bharathi, A. Venugopal, and B. Vellingiri, “Music therapy as a 
+therapeutic tool in improving the social skills of autistic children ,” The 
+Egyptian Journal of Neurology, Psychiatry and Neurosurgery, vol. 55, no. 
+1, p. 44, 2019. 
+[4] J. Bino, S. Pratheeksha, and S. I. Shameera, “Detecting Childhood 
+Austistic Spectrum Disorder And Enhancing Their Reading Skills,” in 
+2025 Eleventh Internationa l Conference on Bio Signals, Imag es, and 
+Instrumentation, pp. 1–8, 2025. 
+[5] S. R. Chesnut, T. Wei, L. Barnard -Brak, and D. M. Richman, “A meta -
+analysis of the social communication questionnaire: Screening for autism 
+spectrum disorder,” Autism, vol. 21, no. 8, pp. 920–928, 2017. 
+[6] F. Craig, A. Lorenzo, E. Lucarelli, L. Russo, I. Fanizza, and A. Trabacca, 
+“Motor competency and social communication skills in preschool children 
+with autism spectrum disorder,” Autism Research, vol. 11, no. 6, pp. 893–
+902, 2018. 
+[7] S. Ka nagamalliga and S. Rajappriadharshine, “Cutting -Edge AI 
+technologies in neurological diagnosis current trends and future 
+perspectives,” in Proc. 4th Int. Conf. Soft Comput. Secur. Appl. (ICSCSA), 
+pp. 362–367, 2024. 
+[8] V. Palani, K. Subramaniyan, and N. Subram ani, “An instant medical 
+assistance structure (IMAS) based on artificial intelligence,” AIP Conf. 
+Proc., vol. 3159, no. 1, p. 020038, 2025. 
+[9] P. Mihova, M. Stankova, F. Andonov, and S. Stoyanov, “The use of serious 
+games for developing social and communicati on skills in children with 
+autism spectrum disorders,” in Artificial Intelligence and Machine 
+Learning for Healthcare: Vol. 2: Emerging Methodologies and Trends, pp. 
+181–196, 2022. 
+[10] V. R. Murthy, “Novel Application to Improve Communication for Children 
+Affected by Autism Spectrum Disorder,” in 2021 IEEE Integrated STE M 
+Education Conference, pp. 201–201, 2021. 
+[11] F. Sartorato, L. Przybylowski, and D. K. Sarko, “Improving therapeutic 
+outcomes in autism spectrum disorders: Enhancing social communication 
+and sensory processing through the use of interactive robots,” Journal of 
+Psychiatric Research, vol. 90, pp. 1–11, 2017. 
+[12] S. Y. Shire, W. Shih, Y. C. Chang, and C. Kasari, “Short Play and 
+Communication Evaluation: Teachers’ assessment of core social 
+communication and play skills with young children with autism,” Autism, 
+vol. 22, no. 3, pp. 299–310, 2018. 
+[13] R. West and M. J. Silverman, “Social skills instruments for children with 
+autism spectrum disorder: A critical interpretive synthesis,” Journal of 
+Music Therapy, vol. 58, no. 2, pp. 121–154, 2021. 
+[14] S. Kanagamalliga, S. Rajalingam, E. Ramyha, and P. Yogalakshmi, “A 
+motion-based message conveyor system for enhanced emergency 
+communication in disabilities,” in Proc. 10th Int. Conf. Commun. Signal 
+Process. (ICCSP), pp. 13–17, 2024. 
+[15] M. Zhang, H. Ding, M. Naumceska, and Y. Zhang, “Virtual reality 
+technology as an educational and intervention tool for children with autism 
+spectrum disorder: current perspectives and future directions,” Behavioral 
+Sciences, vol. 12, no. 5, p. 138, 2022. 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Proceedings of the 7th International Conference on Innovative Data Communication Technologies and Application (ICIDCA-2025)
+IEEE Xplore Part Number: CFP25CR5-ART; ISBN: 979-8-3315-1414-3
+979-8-3315-1414-3/25/$31.00 ©2025 IEEE 1448
+Authorized licensed use limited to: GOVERNMENT COLLEGE OF ENGINEERING. Downloaded on March 14,2026 at 07:21:43 UTC from IEEE Xplore.  Restrictions apply. 

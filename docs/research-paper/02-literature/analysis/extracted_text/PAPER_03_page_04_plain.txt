@@ -1,0 +1,77 @@
+ 
+ 
+ (2)
+  
+IV. RESULTS AND DISCUSSION 
+The assessment of performance of the suggested 
+algorithm's Python execution can be found in the results 
+portion. 
+A. Testing and Training Accuracy 
+The AI -Driven Cross -Cultural Communication Enhancer, 
+with the aid of a GNN, recorded a training accuracy and 
+testing accuracy of 95.1 percent. The above high accuracy 
+can be attributed to the model’s superior ability to embrace 
+as well as analyse linguistic and cultural contexts. 
+Discriminative training abilities were then distinguished by 
+the GNN with interdependences between the language 
+features and cultural aspects, and these were assessed and 
+validated with differential intercultural corpora. That the 
+model performs well consistently for the different 
+communication contexts shows that it has strength in 
+delivering accurate feedback to learners should strengthen 
+its learning effectiveness for language learning and 
+intercultural competencies.  Fig 2 describes the graph 
+showing the training and testing accuracy. 
+ 
+Fig. 2. Training and Testing Accuracy 
+B. Testing and Training Loss 
+During the training and testing process of the system 
+which is known as the AI -Driven Cross -Cultural 
+Communication Enhancer and employ a GNN, the loss 
+ratio was measured to be just 0.2%. Such a small amount 
+of loss shows that the model has a high degree of 
+dispersion in terms of determining linguistic 
+characteristics and their relationship with cultural ones. 
+As training proceeded, GNN effectively fine-tuned errors 
+and was notably adept at picking up on the operations 
+between words and phrases and the cultural implications. 
+The low loss rate that is normally realized during testing 
+assures the real outside world that facia offers accurate 
+feedback that is highly real, real time and context 
+sensitive. This shows how the suggested system brings 
+about the enhancement of language acquisition as well as 
+cross culturalism for the English learners. Training and 
+testing loss graph is described in fig 3. 
+ 
+Fig. 3. Training and Testing Loss 
+C. Performance Metrics 
+ The whole performance of the suggested GNN is shown 
+in Table 1 and Figure 4 below. The evaluations of the AI -
+Driven Cross -Cultural Communication Enhancer, using 
+GNN, show the advantage of the proposed model over the 
+existing techniques, such as Decision Trees, Random Forest, 
+Gradient Boosting Classifier, and Support Vector Machine. 
+Compared to other models, the proposed GNN model gave 
+the following classification statistic; Accuracy of 95.1%, 
+Precision 94.4%, Recall 91.8% and F1 Score of 92.5%. Such 
+high performing demonstrates the GNN’s strength in 
+understanding and modelling intricate linguistic and Cultural 
+interactions, which provides a solid foundation for 
+facilitating cross cultural characteristic of English learner. 
+ 
+Fig 4. Performance Metrics of GNN Method 
+TABLE I.  PERFORMANCE METRICS COMPARISON 
+Methods Performance Metrics Accuracy (%) Precision (%) Recall (%) F1-Score (%) 
+DT [5] 71 72 72 72 
+RF  [5] 86 86 86 86 
+GBC  [5] 86 85 85 85 
+SVM  [5] 89 87 87 87 
+Proposed 
+GNN 
+95.1 94.4 91.8 92.5 
+D. Discussion 
+The development of the AI -Driven Cross -Cultural 
+Communication Enhancer makes use of GNN in order 
+counteract the intricate interactions between language and 
+culture for English learning. In contradistinction to 
+Authorized licensed use limited to: GOVERNMENT COLLEGE OF ENGINEERING. Downloaded on March 14,2026 at 07:16:04 UTC from IEEE Xplore.  Restrictions apply. 

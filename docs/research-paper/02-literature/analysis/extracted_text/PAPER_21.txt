@@ -1,0 +1,948 @@
+===== PDF PAGE 1 =====
+Received 14 June 2024, accepted 8 July 2024, date of publication 16 July 2024, date of current version 26 July 2024.
+
+Digital Object Identifier 10.1109/ACCESS.2024.3429343
+
+
+StutterNet: Stuttering Disfluencies Detection in
+Synthetic Speech Signals via Mel Frequency
+Cepstral Coefficients Features Using
+Deep Learning
+
+MUHAMMAD ABUBAKAR1, MUHAMMAD MUJAHID                                           2, KHADIJA KANWAL3, SAJID IQBAL                        4,
+MUHAMMAD NABEEL ASGHAR4, AND ABDULLAH ALAULAMIE4
+1Department of Computer Science, Khwaja Fareed University of Engineering and Information Technology, Rahim Yar Khan 64500, Pakistan
+2Artificial Intelligence and Data Analytics (AIDA) Lab, CCIS, Prince Sultan University, Riyadh 11586, Saudi Arabia
+3Institute of Computer Science and Information Technology, The Women University, Multan 60000, Pakistan
+4Department of Information Systems, College of Computer Science and Information Technology, King Faisal University, Al-Ahsa 31982, Saudi Arabia
+Corresponding authors: Khadija Kanwal (khadijakanwal.6022@wum.edu.pk) and Sajid Iqbal (siqbal@kfu.edu.sa)
+This work was supported by the Deanship of Scientific Research, Vice Presidency for Graduate Studies and Scientific Research,
+King Faisal University, Saudi Arabia, under Grant No. KFU241162.
+
+
+  ABSTRACT  Stuttering is a speech disorder characterised by the repetition, prolongation, or blocking of
+  sounds, syllables, or words, which can cause significant social and emotional difficulties for those who
+  experience it. To help find and diagnose stuttering early, it is important for clinicians and researchers to
+  accurately separate stuttering from normal speech. This helps them understand the disorder, find possible
+  causes, and come up with effective interventions and treatments. The UCLASS dataset was used in this
+  study, and 40 MFCC features were taken out to see how well different machine learning classifiers could
+  indicate the difference between normal and stuttering speech. The major problem is the UCLASS imbalanced
+  dataset. The authors address it with the synthetic minority oversampling technique. After machine learning
+  experimentation’s, we propose a novel hybrid model that performs better than individual machine learning.
+  In hybrid, the lightweight SutterNet model takes the best features from the data and then make prediction.
+  The results indicate that the evaluated classifiers showed varying levels of performance. Overall, the results
+  suggest that hybrid classifiers have the potential to accurately classify normal and stuttering speech, which
+  could have important implications for the early identification and diagnosis of stuttering, as well as the
+  development of assistive technologies and effective interventions and treatments.
+
+
+  INDEX TERMS  Stuttering detection, machine learning, MFCC features, speech signals, BiLSTM.
+
+
+
+I.  INTRODUCTION                                                                    in  the  normal  flow  of  speech  as  well  as  the  repetition  or
+Speech   is   the   most   common   form   of   communication                       lengthening of sounds, syllables, or phrases. Speech stutters
+because it allows a person to express thoughts and feelings.                        can  make  speech-based  communication  more  challenging
+Additionally,  it  is  a  human  trait  that  develops  in  early                   to  understand  and  less  effective,  so  they  must  be  able  to
+childhood, particularly between the ages of three and five.                         be  identified  and  corrected  by  speech  therapy  and  speech
+At  this  stage,  any  flaw  could  result  in  speech  disorders                   recognition systems. One percent of the world’s population
+like  cluttering  or  stuttering.  A  speech  disorder  known  as                   struggles  with  the  neuro  developmental  speech  disorder
+stuttering  or  stammering  is  characterized  by  interruptions                    known as stuttering [1].
+                                                                                       The main speech symptoms are repetition, interruption of
+   The  associate  editor  coordinating  the  review  of  this  manuscript  and     the  rhythmic  flow  of  the  speech  block,  and  prolongation.
+approving it for publication was Ines Domingues      .                              Common  behavioral  signs  include  head  movement,  foot
+
+
+                           
+ 2024 The Authors. This work is licensed under a Creative Commons Attribution-NonCommercial-NoDerivatives 4.0 License.
+99308                                          For more information, see https://creativecommons.org/licenses/by-nc-nd/4.0/                                                            VOLUME 12, 2024
+
+===== PDF PAGE 2 =====
+M. Abubakar et al.: StutterNet: Stuttering Disfluencies Detection in Synthetic Speech Signals
+
+
+
+tapping, nose flaring, and grimaces. Physical concomitants                          appear  disorganized.  At  times,  the  inconsistent  choice  of
+are the name given to these symptoms. These concomitants                            words  and  odd  speed  create  the  perception  of  a  ‘‘jerky’’
+are used by a stutterer to mask their dis-fluency. Stuttering                       speaking style. Some individuals may struggle to understand
+speech  symptoms  are  divided  into  four  groups  in  speech                      the content of their speech due to the frequent usage of um and
+pathology,   like   as   Repetition,   interjection,   blocks,   and                uhs. Without therapy, this condition may deteriorate to the
+prolongation are some of these groups. Extra filler words like                      extent that communication becomes extremely challenging
+exclamations and discourse markers will cause interjections,                        for individuals in your vicinity to comprehend [7]. Cluttering,
+which  will  stop  the  rhythmic  flow  of  speech.  These  four                    like stuttering, need timely diagnosis for proper treatment.
+groups of symptoms are frequently monitored and observed                            You may monitor a few important indicators:This statement
+by speech-language pathologists (SLPs) to assess the severity                       is not mere meaningless rhetoric. Listeners may experience
+of stuttering[2].                                                                   difficulty  comprehending  or  tracking  the  speaker’s  speech
+   Involuntary,  audible  or  silent,  repeats  or  prolongations                   due  to  the  rapid  pace  and  consequent  slurring  of  words.
+of  sounds  or  phrases  are  the  hallmark  of  the  speech                        The  listener  may  experience  confusion  due  to  the  lack  of
+disorder  known  as  stuttering.  These  aren’t  easy  to  rein  in                 logical coherence in the speaker’s words, which may result
+and  sometimes  come  with  additional  erratic  motions  and                       in a perceived absence of connections or conclusions. The
+unpleasant  feelings  like  panic,  humiliation,  or  annoyance.                    excessive  utilization  of  verbal  fillers,  in  contrast  to  their
+Although  stuttering  is  technically  a  symptom  and  not  a                      seldom usage, has resulted in a decrease in the coherence and
+disease,  the  term  is  commonly  used  to  describe  both[3].                     naturalness of speech [8].
+A person with this disorder has a good idea of what they                               Fluent speech with brief pauses may be mistakenly labelled
+want to say but is unable to articulate it clearly. Stuttering,                     as  stuttered  speech  if  the  threshold  is  set  too  low,  and
+lisping, and articulation disorders are just a few of the many                      conversely, instances of stuttering speech with longer gaps
+forms of speech impairment that affect millions of people                           may go unnoticed if the level is set too high. It is usual practise
+today.  They  are  therefore  frequently  unable  to  use  speech                   to employ an algorithm that adjusts to the properties of the
+recognition systems and other technologies that most people                         speech signal, such as the dispersion of pause lengths in the
+take  for  granted.  Disruptions  in  the  production  of  speech                   speech signal, in order to determine an ideal threshold [9].
+sounds, known as disfluencies, are diagnostic of stuttering                         Implementing a Hidden Markov Model algorithm, a pause
+disorder[4].                                                                        duration-based technique is used to identify speech that is
+   The  Pause  Duration-based  Approach  (PDBA)  measures                           stuttering. The methodology was designed to overcome the
+the  length  of  delays  in  an  audio  recording  and  identifies                  drawbacks  of  earlier  energy-based  methods,  which  might
+instances when the pause duration exceeds a threshold value.                        not have been as resistant to changes in the level of speech
+This  can  suggest  slurred  speech.  Using  a  vocal  activity                     data.  The  pauses  and  speech  levels  in  the  voice  signal
+detection (VAD) algorithm, the speech signal is first divided                       were represented by a two-state model in the HMM-based
+into discrete speech units, or segments. using a voice activity                     technique. To determine the model’s transition and emission
+detection (VAD) algorithm, the VAD algorithm divides the                            probabilities, the HMM was trained using a labelled dataset
+voice signal into speech and non-speech parts. Calculating                          of speech sounds. The emission probabilities reflected the
+the pause interval between related speech segments comes                            likelihood of seeing a pause length or speech segment in each
+next once the speech sections have been recognised. A key                           state, while the transition probabilities showed the likelihood
+component  of  this  strategy  is  the  length  of  the  pause.                     of switching from the paused state to the speech state and vice
+Repeated words or long stretches of speech with more pauses                         versa [10].
+and hesitation are common in speech that is stuttered. The
+length of these pauses can be used to tell fluent speech from                       A.   PROBLEM STATEMENT
+stuttering. Another crucial parameter for this strategy is the                      Efficiently  identifying  and  diagnosing  stuttering  is  crucial
+critical value for the pause length [5].                                            for clinicians and researchers to comprehend the disorder’s
+   The  primary  indication  of  stuttering  is  the  challenge  in                 nature,  identify  potential  causes,  and  develop  effective
+articulating and enunciating words, sometimes accompanied                           interventions  and  treatments.  Clinicians  typically  diagnose
+by a sensation of being unable to smoothly produce certain                          stuttering  by  determining  the  severity  of  the  condition  by
+sounds.  Conversely,  when  individuals  speak  rapidly  and                        counting  the  number  of  stuttering  events.  This  can  be
+incoherently,  it  leads  to  cluttering,  which  is  characterized                 done in real time, using pen and paper, while the child is
+by  irregular  speech  patterns.  During  the  initial  stages  of                  reading a predetermined passage, referred to as the original
+language acquisition, infants frequently encounter difficulties                     prompt  in  this  study.  The  effectiveness  of  this  strategy
+in effectively expressing themselves, a phenomenon referred                         depends heavily on experience. Alternately, clinicians may
+to  as  dysfluency  [6].  However,  if  your  infant  continues                     first transcribe a recorded session before categorizing each
+to  experience  speech  disruptions  at  a  specific  stage  of                     stuttering  event  into  one  of  several  categories.  However,
+development, it might indicate a more significant underlying                        recording  and  manually  transcribing  stuttering  speech  is
+condition.  During  a  state  of  congestion,  an  individual’s                     costly,  laborious,  and  time-consuming  due  to  the  need
+speech  becomes  abnormally  rapid  and  their  thinking  may                       to  record  each  spoken  word.  Therefore,  automatic  speech
+
+
+VOLUME 12, 2024                                                                                                                                                                                                                                         99309
+
+===== PDF PAGE 3 =====
+                                                                       M. Abubakar et al.: StutterNet: Stuttering Disfluencies Detection in Synthetic Speech Signals
+
+
+
+detection model is needed for the recognition to automate                           find  it  difficult,  if  not  impossible,  to  use  voice  control
+the  transcription  of  the  recorded  speech  could  expedite                      systems.  Their  effort  intends  to  enhance  the  identification
+the  assessment  of  children’s  speech  and  make  it  easier  to                  of  stuttering  in  speech  signals  and  investigate  strategies
+archive the data for future evaluation. In recent years, speech                     for incorporating these classifiers into automatic stuttering
+recognition  has  become  an  increasingly  popular  method                         models,  so  they  can  more  effectively  filter  out  stuttered
+for  controlling  a  variety  of  applications.  Initially,  speech                 speech  when  processing  these  speech  signals.  With  an
+recognition systems were only able to recognize single words                        accuracy  of  85.40%  on  men’s  data  and  78%  on  women’s
+or numbers, requiring a pause between each word or number.                          data  using  mean  characteristics,  they  developed  a  neural
+As a result of extensive research in speech recognition, we can                     network model with 6 hidden layers. On both datasets, the
+now  recognize  continuous  speech  such  as  conversational                        machine learning models don’t perform well. They explored
+speech.                                                                             techniques for incorporating a few categories into models,
+                                                                                    which would impede the efficient segregation of stuttering
+B.   CONTRIBUTION                                                                   speech  prior  to  processing  these  signals.  Their  detection
+The most often mentioned current datasets for speech studies                        results indicate a few instances of stuttering in voice signals.
+with  stuttering  signals  are  those  that  University  College                    The high degree of inaccuracy poses a significant challenge,
+London  has  made  available.  Both  releases  include  data  in                    if not an insurmountable one, for those affected to effectively
+MP3 and WAV formats. This dataset represents the unequal                            operate  voice  control  systems  on  a  consistent  basis.  Long
+distribution  of  male  and  female  data  samples.  There  is  a                   Short-Term Memory was employed by Girirajan et al. [12] for
+problem with our classifiers trained on this data being capable                     automatic speech recognition with stuttering speech removal.
+of performing well on both genders because there are much                           In order to create the appropriate text sequence for the given
+more samples from male speakers than from female speakers.                          stuttering speech signal, they concentrated on identifying and
+The  Classification  and  Recognition  of  Stuttered  Speech                        eliminating prolongation, quiet pauses, and repetition. The
+technique takes on the issue from two aspects: classifier-level                     automatic  speech  recognition  test  and  classification  using
+and ASR-level. To better determine if a five-second audio                           LSTM  are  the  two  steps  of  the  recognition  of  stuttering.
+sample  featured  stuttering  or  not,  we  sought  to  develop  a                  The present study uses MATLAB to analyze the UCLASS
+model for our classifier.                                                           Stuttering dataset and achieves an accuracy improvement of
+   •  A novel StutterNet-based hybrid lightweight model with                        4% to 6% over ANN and SVM. The authors did not utilized
+      8 layers is proposed for the detection of stuttering events                   or adopted advance feature selection or extraction techniques
+      from audio datasets. The best features are extracted from                     to enhance the results.
+      the dataset using the MFCC, and then model is used to                             Dash et al. [3] proposes strategies for stutter detection and
+      detect the stuttered voice.                                                   correction under reasonable time constraints. A neural net-
+   •  The  stuttering  dataset  suffers  from  class  imbalance                     work technique called amplitude thresholding is developed to
+      problems.  In  order  to  tackle  the  problem  of  class                     eliminate prolongations from the sample. Using an existing
+      imbalance,  we  have  employed  a  synthetic  minority                        Text-to-Speech  system,  repetitions  are  eliminated  using  a
+      oversampling technique that balances the classes.                             string repetition reduction technique. Therefore, the output
+   •  The experiments are conducted by employing individual                         signal generates improved speech recognition since it is free
+      machine and deep learning models and then evaluating                          of any stutters. ANN, HMM, SVM, and sophisticated Digital
+      their  robustness  by  comparing  them  with  the  hybrid                     Signal Processing techniques were employed in methods to
+      model.  Furthermore,  the  proposed  hybrid  model  and                       identify  stutter  from  voice  samples  in  order  to  filter  out
+      alternative models are analysed using cross-validation                        noise  and  subsequently  fix  the  data.  The  primary  goal  of
+      with 10 folds.                                                                this  study  was  to  identify  these  stuttering  speech  samples
+   •  The deep model developed in our study is very effective                       in real-time mode, correct them, and provide the corrected
+      in automatically detecting stuttering disfluencies and has                    speech  samples  that  were  stutter-free.  To  identify  and  fix
+      a lightweight design. Additionally, the model may be                          the  voice,  a  neural  network  technique  with  a  few  string
+      used in clinical practice by speech therapists to detect                      operations was suggested. In order to enable persons with
+      and  resolve  speech  disfluencies,  provide  treatment                       this speech physical disability to use their gadgets verbally,
+      to  patients,  and  make  crucial  choices  promptly  and                     this  technology  may  then  be  combined  with  phones  and
+      effectively. Prior to incorporating them into their inter-                    computers.  The  submitted  study  lacks  proper  organization
+      vention programs, it is necessary to have an extensive                        and  produces  7  incorrect  predictions.  Neural  networks
+      knowledge of the patient’s stuttering background for the                      are  used  in  [13]  to  create  the  stuttering  pruning  speech
+      evaluations.                                                                  repair approach. In this technique, trained neural networks
+                                                                                    input  the  speech  signal’s  maximum  amplitude  and  output
+II.  LITERATURE REVIEW                                                              a  threshold  for  that  value.  To  eliminate  any  quiet  pauses
+The research[11]used a dataset that included audio data in                          and prolongations from the stuttering sample, the network’s
+the mp3 and wav formats from male and female individuals                            threshold output is utilized as the reference. The benefit of
+aged 5 to 47. People who encounter this degree of inaccuracy                        this approach is that the person’s original speech is recreated
+
+
+99310                                                                                                                                                                                                                                                                                VOLUME 12, 2024
+
+===== PDF PAGE 4 =====
+M. Abubakar et al.: StutterNet: Stuttering Disfluencies Detection in Synthetic Speech Signals
+
+
+
+without any stuttering. However, this approach only achieved                        prolongations of sounds as well as repetitions of syllables
+a  62%  accuracy  rate.  By  utilizing  additional  training  data                  or sentences. A strategy was created to enhance the quality
+and adding other parameters like energy and frequency of the                        of  speech  signals  by  employing  a  classification  algorithm
+audio input for training, its accuracy may be increased even                        known  as  CNN  to  analyse  stuttering  voice  signals.  The
+further. Even though the average amount of stuttering was                           process of converting data into intelligible speech involves
+reduced by 62%, certain non-stuttering portions of the output                       several steps. First, the input audio, which is the speech signal
+speech sample were also cleaned. This research intends to                           produced by an individual, is captured using a microphone.
+enhance  this  approach  by  increasing  the  neural  network’s                     Next,  any  extraneous  noises  and  speech  impediments  are
+output  of  an  adequate  threshold  required  to  eliminate  the                   eliminated.  Following  this,  relevant  features  are  extracted
+stutter and increasing the accuracy of the neural network by                        from the speech data. Finally, the speech data is categorised
+utilizing  additional  training  data.  But  an  issue  with  voice                 based on its characteristics. The performance of the algorithm
+recognition  software  is  its  inability  to  detect  when  a  user                is  evaluated  by  employing  various  filters,  including  the
+stutters  due  to  its  assumption  that  the  user  has  completed                 Median Filter and Gaussian Filter. These systems are unable
+speaking before analyzing the following sound.                                      to recognize when individuals who have a speech impediment
+   The last technique for identifying stuttering speech is to                       are using them because they presume that the speaker has
+translate  the  stuttering  speech  into  comparable  text  before                  completed their speech and do not analyze any further words
+translating it back into speech, as suggested in the study [14].                    when stuttering occurs.
+Using  this  technique,  comparable  texts  are  created  from                         The   study   [16]   presents   a   novel   method   that   inte-
+words.  Each  word  in  the  voice  is  recognized  using  robust                   grates  many  features  and  is  based  on  attention  processes.
+artificial  neural  networks.  The  speech  material  that  was                     To  improve  the  model’s  ability  to  detect  stuttering  core
+previously in writing form is then converted back to speech.                        behaviors,  it  uses  a  plethora  of  acoustic  variables  derived
+The reversion process creates the text corresponding audio                          from  artificial  speech  recognition.  The  authors  discussed
+for each word using machine learning algorithms. The speech                         FluentNet, an all-encompassing deep neural network capable
+that  was  stuttered  may  be  improved  with  this  technique.                     of  identifying  various  forms  of  stammering.  This  network
+It  had  an  accuracy  rate  of  80%.  Here,  full  phrases  as                     facilitates  the  acquisition  of  precise  spectral  frame-level
+well  as  single  taught  words  were  recognized.  In  order  to                   representations  [17].  They  offered  StutterNet,  which  was
+eliminate  any  prolongations  from  the  sample  of  stuttering                    able  to  identify  and  categorize  a  wide  range  of  stuttering
+speech, this approach needs strong neural networks. It failed                       types.  They  utilize  a  TDNN,  trained  on  the  MFCC  input
+to  eliminate  any  repeats  from  the  stuttering  speech.  The                    characteristics, within the process framework. This research
+approach which was now being used can be truly terrible in                          focused solely on the fluent portion of stuttering speech and
+terms of performanc. The research [15] suggests employing                           the basic behaviors associated with it. The results show that
+signal  processing  methods  to  automatically  fix  stutters  in                   StutterNet is much better than the previously thought-to-be-
+dis-fluent  speech  via  repeats,  prolongations,  and  extended                    the-best method, which used residual neural networks and
+pauses. The features were extracted using linear predictive                         BiLSTM, with overall average accuracy going up by 4.69%
+coefficients and mel frequency cepstral coefficients (MFCC).                        and MCC going down by 0.03% [18].
+The  features  taken  into  consideration  for  the  elimination                       Mean Square Error (MSE), Signal to Noise ratio (SNR),
+of repeats and prolongations, respectively, were short time                         Cross-correlation  (CC),  Mean  Absolute  Error  (MAE),  and
+energy and correlation between frames. In order to eliminate                        Peak Signal to Noise ratio (PSNR) are the metrics that form
+lengthy  pauses  while  preserving  the  natural  gap  between                      the basis of the evaluation. The empirical findings show that,
+syllables,  the  input  voice  samples  were  transformed  to                       when  it  comes  to  maintaining  the  overall  intelligibility  of
+a  sampling  rate  of  22.05  kHz.  The  amount  of  work  on                       stuttering speech signals, the suggested technique performs
+concurrently correcting the three forms of stutters had not                         better  than  current  approaches.  This  is  accomplished  by
+been documented, although there had been some limited work                          precisely recognizing stuttering words and eliminating any
+on  automated  stutter  correction  utilizing  signal  processing                   instances of extension or repetition.
+techniques. Therefore, it is required to identify each word
+in  the  speech  sample  that  was  stuttering.  Based  on  the                      III.  MATERIALS AND METHODS
+voice signal’s energy and the appropriate threshold, words                          This  section  describes  the  methodology  of  the  proposed
+are  isolated.  The  prolongations  may  be  totally  eliminated                    system.  The  proposed  methodology  diagram  is  shown  in
+to  produce  speech  that  is  stutter-free  by  comparing  the                     Figure  1.  Firstly,  a  sound  dataset  containing  stuttering
+correlation factor values for each of the coefficients with a                       and  normal  speech  is  downloaded  from  the  University
+predetermined threshold. e, and it was only utilized for certain                    College  London’s  (UCL)  database.  Then  MFCC  features
+cases of silent pause stuttering sentences.                                         were extracted from the dataset and stored along with labels.
+   The objective of the study [1] is to improve the fluency of                      The dataset was then divided into training and testing sets.
+speech in individuals with stuttering and develop an advanced                       The hybrid and individual models were trained and evaluated
+speech recognition system that effectively reduces accidental                       on this dataset.
+
+
+
+
+VOLUME 12, 2024                                                                                                                                                                                                                                         99311
+
+===== PDF PAGE 5 =====
+                                                                           M. Abubakar et al.: StutterNet: Stuttering Disfluencies Detection in Synthetic Speech Signals
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+           FIGURE 1.  Methodology diagram for stuttering.
+
+
+TABLE 1.  Summary of demographic samples and along with their ages.
+
+
+
+
+
+
+
+
+
+
+
+A.  DATASET
+UCL’s UCLASS stuttering dataset is used in this study. The
+UCLASS stuttering dataset is a collection of audio recordings
+and  associated  information  that  can  be  used  for  research
+and  teaching  purposes  related  to  stuttering.  The  dataset
+includes recordings of speakers who stutter, made in normal
+speaking conditions and in conditions where the sound of the
+speaker’s voice was altered as they spoke. The recordings are
+available in WAV and MP3 formats, and are accompanied by
+transcriptions in various formats. The dataset also includes
+ancillary details regarding the speakers and the circumstances
+of the recording. The UCLASS stuttering dataset is freely
+available for download and use. Summary of Demographics
+samples and along with their ages are shown in Table 1. The
+UCLASS database comprises audio recordings from those
+with speech disfluency caused by stuttering. The UCLASS
+dataset is extensively utilized in biomedical research. This
+compilation  has  456  records  of  individuals  with  a  speech
+disorder  that  involves  stuttering,  ranging  in  age  from  five
+to  47.  The  corpus,  first  released  in  2004,  consists  of                          FIGURE 2.  Count of Sounds for both classes (a) Imbalance dataset,
+                                                                                         (b) Balanced dataset.
+monologue  voice  recordings  from  138  different  speakers,
+with 120 being male and 18 being female.
+                                                                                         The voice contains excessive and redundant information due
+B.  PREPROCESSING AND SMOTE                                                              to its complexity. Sound data analysis in machine learning
+A  typical  method  involves  reprocessing  speech  data  to  a                          systems has traditionally relied on low-level characteristics.
+consistent  sample  rate,  removing  unnecessary  silence,  and                          Due  to  these  characteristics,  machine  learning  methods
+standardizing the sound duration prior to doing an analysis.                             trained  on  them  need  lower  computational  resources  and
+
+
+99312                                                                                                                                                                                                                                                                                VOLUME 12, 2024
+
+===== PDF PAGE 6 =====
+M. Abubakar et al.: StutterNet: Stuttering Disfluencies Detection in Synthetic Speech Signals
+
+
+
+often  require  less  training  data.  Denoising  enhances  the
+quality of speech production. This enhances the dependability
+of speech, because ambient noise significantly impacts the
+preparation  of  words.  Figure  2  shows  the  count  of  both
+stuttering and normal sounds.
+   The   SMOTE   is   used   in   the   study   to   balance   the
+imbalanced  class  data  and  increase  the  performance.  The
+process  for  building  prediction  models  with  datasets  for
+classification  that  show  significant  variations  in  the  fre-                  FIGURE 3.  Steps to derive MFCC features.
+quency  of  instances  between  various  classes  is  known  as
+‘‘imbalanced classification.’’ The problem with imbalanced                             The MFCC approach is an effective instrument that may be
+datasets  comes  from  the  fact  that  most  machine  learning                     used in audio processing jobs for the purpose of describing
+algorithms  ignore  the  minority  class  and  perform  poorly                      acoustic  aspects.  MFCC  features  are  selected  and  utilized
+on   it,   even   though   the   minority   class   performance   is                in this speech detection, due to their high performance and
+typically  extremely  significant  [19].  Using  the  method  of                    most common technique. It also extract perceptual patterns
+oversampling  the  minority  class  is  an  effective  strategy                     and features from the human voice. Using this method, the
+for  handling  imbalanced  datasets.  Replicating  instances                        perceptual properties of the audio stream are captured, and
+from  the  underrepresented  class  is  a  simple  approach,  but                   a condensed representation is produced. This representation
+these  instances  don’t  provide  any  new  information  to  the                    may then be used as input for machine and deep learning
+model.  As  an  alternative,  the  existing  instances  might  be                   frameworks. Steps to Derive MFCC features are presented
+combined  to  generate  new  ones.  The  SMOTE  technique                           in Figure3.
+is a type of data augmentation designed with the minority                              In the study, the MFCC features [29] were used to develop
+class.                                                                              a stuttering detection system:
+
+C.  MFCC FEATURES                                                                      The steps involved in the MFCC execution are as follows:
+The study employed 40 Mel-frequency cepstral coefficients                              •  The length of the signal is reduced by framing it in short
+(MFCC)  as  acoustic  features  to  train  machine  and  deep                             frames.
+learning algorithms for stuttering detection. The MFCC is a                            •  The  power  spectrum  period  gramme  is  estimated  for
+commonly used technique in speech processing and music                                    each frame.
+recognition tasks due to its ability to capture the spectral and                       •  The energy from each filter is added, and the Mel-filter
+perceptual characteristics of an audio signal [20].                                       bank is applied to the power spectra.
+   The MFCC technique involves several steps [28].                                     •  The logarithm is found by adding all of the filter bank
+                                                                                          energies.
+   •  First,  the  audio  signal  is  divided  into  short  frames,                    •  The DCT of the log filter bank energies is considered.
+      typically 20 milliseconds in duration.                                           •  DCT  coefficients  1-40  should  be  retained,  while  the
+   •  A periodogram of the power spectrum is estimated for                                remainder should be discarded.
+      each frame. The Mel filter bank is then applied to the                           A  sequence  processing  model  made  up  of  two  Long
+      power spectra to obtain the energies in each filter.                          Short-Term Memory (LSTM) units is called a Bidirectional
+   •  The logarithm of the filter bank energies is then taken,                      Long Short-Term Memory. The input is progressively anal-
+      and  the  discrete  cosine  transform  is  applied  to  the                   ysed in a forward direction by one of the Long Short-Term
+      logarithmic filter bank energies.                                             Memory units, and a reverse manner by the other unit. The
+   •  The resulting DCT coefficients represent the MFCCs.                           effective use of BiLSTMs increases the network’s capacity
+      Typically,  the  first  12-13  coefficients  are  considered                  to gather more data, which in turn improves the algorithm’s
+      to  be  the  most  informative,  representing  the  spectral                  access to contextual information. Two unidirectional LSTMs,
+      envelope of the signal.                                                       one  for  each  direction  forward  and  backward  are  used
+   •  The remaining coefficients, up to a total of 40, represent                    in  a  bidirectional  LSTM  architecture.  Two  distinct  LSTM
+      higher-order spectral features.                                               networks might be considered to constitute the components of
+   In  the  study,  each  audio  frame  contained  40  MFCCs,                       this architecture. The sequence of tokens is processed by one
+resulting in a matrix B with 216 rows and 40 columns for a                          network in the present order and by another network in the
+5-second acoustic audio signal. The mean of each column of                          opposite order. Both of these LSTM networks provide as their
+matrix B was taken to obtain a vector D of size 40, which was                       output the combination of these two different probabilities,
+stored in matrix ‘A.’ The resulting matrix ‘A’ had 1625 rows                        which  is  the  ultimate  outcome.  Sequential  input  process-
+and 40 columns, with each element representing the value of                         ing  and  capturing  extended  dependencies  are  strengths  of
+an MFCC coefficient for a specific crack type and frame. The                        LSTM  [21].  Large  amounts  of  training  data  are  required
+machine  learning  techniques  employed  for  fault  detection                      for LSTMs, and they can result in significant computational
+were trained and evaluated using the aforementioned features.                       costs. StutterNet model architecture is depicted in Figure 4.
+
+
+VOLUME 12, 2024                                                                                                                                                                                                                                         99313
+
+===== PDF PAGE 7 =====
+                                                                         M. Abubakar et al.: StutterNet: Stuttering Disfluencies Detection in Synthetic Speech Signals
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+           FIGURE 4.  StutterNet model architecture.
+
+
+D.  CLASSIFICATION ALGORITHMS                                                          trees from the training data and then uses majority voting
+This study made use of five different classification. These                            to make predictions. The decision tree is known for having
+models   were   chosen   due   to   the   positive   results   that                    low  bias  and  high  variance,  and  by  averaging  the  results
+were provided regarding their results. The research makes                              of  many  trees,  the  variance  is  reduced  while  the  low
+use   of   RF,   ETC,   SVM,   and   MLP   classifiers   for   the                     bias is maintained. Extra Tree Classifier differs from other
+experiments.  These  models  are  customized  to  achieve  the                         tree-based ensemble methods in two ways: firstly, it breaks
+highest  accuracy  by  utilizing  a  variety  of  hyperparameter                       nodes by arbitrarily choosing cut-points and secondly, it uses
+values   for   the   categorization   algorithms,   as   shown   in                    the  entire  learning  sample  to  grow  the  trees  instead  of  a
+Table2.                                                                                bootstrap  replica.  This  allows  the  Extra  Tree  Classifier  to
+                                                                                       have increased flexibility and adaptability compared to other
+TABLE 2.  Best parameters choices for training machine learning models.                tree-based ensemble methods. The Extra Tree Classifier is
+                                                                                       well-suited for working with numerical and categorical data.
+                                                                                       Additionally, it randomizes the feature selection at the split
+                                                                                       point of each decision tree, which can help reduce overfitting
+                                                                                       and improve the model’s overall performance.
+                                                                                          SVM are popular ML model that employ the kernel trick
+                                                                                       to classify input data into their respective outputs. The SVM
+                                                                                       algorithm then finds an optimal boundary that separates the
+   The classification of data is accomplished with the help of                         outputs for prediction purposes. The ability to use various
+this tree-based ensemble model. The amount of decision trees                           kernel functions enables the SVM model to be adaptable to a
+used in RF is combined using majority voting as the criterion.                         variety of data types and improve prediction accuracy [23].
+Each tree makes a prediction based on the sample data, and                                The ADB algorithm is a boosting-based ensemble method
+the final prediction is made based on these predictions after                          that  sequentially  integrates  multiple  decision  trees,  where
+they have been voted on [22]. We utilized a hundred different                          the output of one tree is used as input for the next in the
+decision trees under RF in this particular study. Each decision                        sequence. In  this manner,  errors made  by one  DT will be
+tree will generate forecasts for both the liquidate and the non-                       taken into consideration by the subsequent tree, which will
+bankrupt classes. In this study, a maximum depth of 100 was                            result  in  those  errors  being  decreased.  The  ADB  groups
+set for the hyper-parameter of the tree, limiting the depth of                         together the weaker learners in sequential order on various
+each tree to a maximum of 100 levels. Figure 5 shows the RF                            facts. If the first weak learner makes an incorrect prediction,
+model.                                                                                 more  consideration  is  given  to  the  observation,  and  the
+   Extra  Tree  Classifier  is  an  ensemble  ML  model  that  is                      responsibility for making an accurate forecast is passed on
+composed of many decision trees. It creates many decision                              to the next weak learner [24].
+
+
+
+99314                                                                                                                                                                                                                                                                                VOLUME 12, 2024
+
+===== PDF PAGE 8 =====
+M. Abubakar et al.: StutterNet: Stuttering Disfluencies Detection in Synthetic Speech Signals
+
+
+
+   An ANN[25]referred to as a DNN a deep neural network                            Voice  production  improves  with  denoising.  Noise  has  a
+its  depth  and  ability  to  learn  more  complex  relationships                  significant  impact  on  word  preparation,  making  speech  as
+between input and output data. Each neuron in a DNN has                            reliable as possible.
+a  bias  and  a  set  of  weights  assigned  to  its  inputs.  The
+bias is usually assumed to have a value of 1.0 and is also                         IV.  RESULTS AND DISCUSSION
+weighted. Weights are usually initialized with small random                        The  study  utilized  five  machine  learning  classifiers  that
+values, although there are more advanced methods for weight                        were selected based on their demonstrated success in prior
+initialization. The goal of a DNN is to learn how to map input                     research.  Specifically,  the  research  employed  RF,  ETC,
+data to the desired output, through a process of supervised                        SVM,  MLP  and  ADB  ML  classifiers  for  conducting  the
+learning. A DNN has several components, including neurons,                         experiments.  Also,  three  deep  learning  models  such  as
+synapses, weights, biases, and activation functions.                               BiLSTM,  RNN  and  LSTM  are  selected  in  this  study.
+   The  activation  function  of  a  neuron  is  responsible  for                  These  classifiers  were  chosen  for  their  ability  to  produce
+generating  an  output  signal  based  on  the  weighted  input                    favorable results and have been widely recognized for their
+signal. The output signal of a neuron is then passed on to the                     accuracy, scalability, and robustness. After these experiments,
+next layer of the network, where it becomes the input signal                       authors propose StutterNet model that performed outclass as
+for the next set of neurons. The input layer takes in the input                    compared to ML.
+data and the hidden layers are responsible for learning and                           Table3       shows the accuracy, precision, recall, and F1-score
+mapping the relationships between the input and output data.                       of five different machine learning classifiers that were evalu-
+The final layer, the output layer, outputs the final prediction                    ated in the study. RF achieved an accuracy of 85.15%. It had
+in the desired format[26].                                                         a precision score of 81.45%, which means that out of all the
+                                                                                   predicted positive cases, 79% were correctly classified as pos-
+E.  MODEL SELECTION, PARAMETERS AND                                                itive. Its recall score was 0.82%, which means that out of all
+PREPROCESSING                                                                      the actual positive cases, 82% were correctly identified by the
+We evaluate the efficacy of machine learning classifiers in                        model. The F1-score of RF was 79%, which is the harmonic
+medical-related prediction and classification tasks through-                       mean  of  precision  and  recall.  ETC  achieved  an  accuracy
+out the selection procedure. However, the proposed approach,                       of 84.43%. Its precision score was 79%, which means that
+BiLSTM, is extremely efficient at extracting complex pat-                          out of all the predicted positive cases, 79% were correctly
+terns from data, such as the spectral features found in MFCCs.                     classified  as  positive.  Its  recall  score  was  0.81%,  which
+BiLSTM networks excel at handling temporal connections.                            means that out of all the actual positive cases, 81% we are
+The amalgamation of the two models led to improvements                             correctly identified by the model. SVM achieved an accuracy
+in both the precision of detection and overall performance.                        of 83.56%. Its precision score was 0.79%. Its recall score was
+To provide the best possible performance, we identified the                        0.80%. MLP achieved an accuracy of 84.84%. ADB achieved
+hyperparameters for the deep learning and machine learning                         an accuracy of 84.49%. Overall, ETC and RF achieved the
+models via thorough training and cross-validation. Prior to                        highest accuracy among the classifiers evaluated in the study,
+determining these criteria, we conducted training and testing                      while SVM had the lowest precision and ADB had the highest
+using a diverse range of values. The parameters were chosen                        precision. It is important to note that accuracy alone is not
+based on the available models, since they produced the most                        always sufficient to evaluate the performance of a classifier,
+favorable outcomes. The proposed deep model was trained                            as precision and recall can also provide valuable insights into
+using  the  Adam  optimizer.  We  set  the  batch  size  to  16,                   the model’s ability to correctly classify positive cases.
+determined a learning rate of 0.001, and stopped the training
+early when the validation loss was reached. The parameters                         TABLE 3.  Performance of machine learning for stuttering detection.
+have been fine-tuned to obtain the ideal equilibrium between
+the model’s rate of convergence and its overall performance
+via thorough validation. MFCCs are widely used for feature
+extraction  in  speech  processing  because  they  provide  a
+precise  depiction  of  how  the  human  ear  perceives  sound.
+Multi-frequency continuous-wave (MFCC) is a method that
+shows  the  power  spectrum  of  audible  sound  over  a  short
+period of time.
+   Before performing experiments, it is common to prepro-
+cess speech data to a constant sample rate, remove silence,                           Table4 displays  the  accuracy,  precision,  recall,  and
+and standardize sound length. Because of their complexity,                         F1-score of deep learning classifiers that were assessed in
+voices provide superfluous information. Low-level features                         the study. The BiLSTM model had an accuracy of 92.67%.
+have   typically   dictated   machine   learning   data   analysis                 The  accuracy  score  was  92.67%,  indicating  that  92.6%
+reliability.  These  traits  make  them  resource-efficient  and                   of the anticipated positive cases were accurately identified
+require less training data for machine learning algorithms.                        as positive. The recall score of the model was 90.35%. The
+
+
+VOLUME 12, 2024                                                                                                                                                                                                                                         99315
+
+===== PDF PAGE 9 =====
+                                                                          M. Abubakar et al.: StutterNet: Stuttering Disfluencies Detection in Synthetic Speech Signals
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+                FIGURE 5.  RF model for stuttering detection employed in this study.
+
+F1-score of the model was 9.54%, representing the harmonic                              only a partial view of the model’s performance, hence it is
+mean of accuracy and recall. The RNN obtained an accuracy                               crucial to note that it should be used in conjunction with other
+of 89.32%. The recall score of the model was 86%, indicating                            performance measures. Through matrix we can calculate the
+that it correctly recognised 86% of the real positive instances.                        total  correct  predictions  (CP)  and  total  wrong  predictions
+The LSTM model attained a precision rate of 84%. In general,                            (WP). The equations for calculating the prediction is shown
+the StutterNet model provided in the study achieved the best                            in Table 5.
+level of accuracy compared to the other models. The LSTM                                   Table 5 illustrate that SVM achieved 778 CP out of 931 and
+model had the lowest level of precision, while the RNN model                            its  performance  is  unsatisfactory.  On  the  other  hand,  the
+had the highest level of f1 score.                                                      proposed  deep  model  achieved  874  CP  and  just  57  WP.
+                                                                                        The proposed deep model achieved outstanding performance.
+TABLE 4.  Performance of deep learning for stuttering detection.                        Performance  of  various  models  for  stuttering  detection  is
+                                                                                        presented in Figure 7.
+
+                                                                                                             CP = (TP  + TN)                                     (1)
+                                                                                                            WP = (FP  + FN)                                    (2)
+                                                                                                             TP = (TP  + FN + FP + TN)                  (3)
+
+                                                                                           Employing k-fold cross-validation to assess the efficacy of
+                                                                                        a machine and deep learning algorithm on a specific dataset is
+   A confusion matrix [27] is a reliable approach to evaluate                           a generally acknowledged approach in the medical field. The
+the  efficacy of  a classification  model.  It provides  a visual                       k-fold cross-validation process generates k non-overlapping
+representation of the model’s ability to distinguish between                            folds from a small dataset. While the rest of the folds serve as
+multiple target classes and accurately forecast the true class                          the training dataset, each of the k folds can also be used as a
+of each occurrence in the test set. CP and WP predicted by                              separate test set. The average performance is presented after
+the models using confusion matrix is shown in Figure 6. The                             fitting and evaluating a complete set of k models on k hold-out
+dimensions of the matrix are N by N, where N represents the                             test sets. Partition the dataset into k sets, or ‘‘folds,’’ in a
+total number of target classes involved in the issue. Each cell                         random manner, ensuring that each class has approximately
+in the confusion matrix represents the number of instances                              the same size. Select a fold that will serve as the survivor
+in the test set that the model predicted to belong to a given                           set. The model is fitted on the remaining k-1 folds. The test
+class  and  their  actual  class.  A  confusion  matrix  provides                       mean squared error will be computed using the observations
+
+
+99316                                                                                                                                                                                                                                                                                VOLUME 12, 2024
+
+===== PDF PAGE 10 =====
+M. Abubakar et al.: StutterNet: Stuttering Disfluencies Detection in Synthetic Speech Signals
+
+
+
+
+TABLE 5.  Confusion matrix results.                                                 A.  VOICE ACTIVITY DETECTION (VAD)
+                                                                                    Figure 10 presents the original and updated voice. Figure 10a
+                                                                                    shows that the original stutter frequency of the speech signal
+                                                                                    was measured at 229 Hz. This means that the person was
+                                                                                    repeating  or  prolonging  sounds,  syllables,  or  words  at  a
+                                                                                    rate  of  229  times  per  second  during  speech.  This  can  be
+                                                                                    a  significant  source  of  disruption  in  speech  fluency  and
+                                                                                    can impact communication effectiveness. After applying the
+                                                                                    stutter removal technique, the stutter frequency was measured
+                                                                                    at 395 Hz as shown in Figure 10b. This indicates that the
+                                                                                    stutter  has  been  effectively  removed  or  reduced  from  the
+                                                                                    speech  signal.  The  processed  speech  signal  has  a  stutter
+                                                                                    frequency that is significantly higher than the original stutter
+                                                                                    frequency.  This  is  a  positive  result,  as  it  suggests  that  the
+                                                                                    stutter has been reduced or eliminated from the speech signal.
+
+                                                                                    B.  DISCUSSION AND ANALYSIS
+                                                                                    The work focuses on a significant field in the identification
+                                                                                    of  speech  disorders,  and  the  proposed  StutterNet  model
+                                                                                    shows  potential.  We  present  an  innovative  hybrid  model
+                                                                                    that  outperforms  standalone  machine-learning  approaches.
+                                                                                    The SutterNet model, which is lightweight, utilizes a hybrid
+FIGURE 6.  CP and WP predicted by the models using confusion matrix.                approach to extract the most salient characteristics from the
+                                                                                    data and then provide predictions. Efficiently discerning and
+in  the  held-out  set.  Allocate  a  separate  set  as  the  holdout               diagnosing stuttering is vital for clinicians and researchers to
+set for each of the k iterations of this procedure. Then we                         fully grasp the nature of the illness, pinpoint probable causes,
+determined the total mean squared error of the test. Table 6                        and devise effective interventions and therapies. Clinicians
+show the cross validation results. Through cross-validation                         often diagnose stuttering by quantifying its occurrences to
+using 10 folds of the dataset, we achieved better performance,                      assess  its  severity.  For  experiments,  we  use  the  stuttering
+and our proposed model achieved 92.85% accuracy. Cross-                             dataset.  The  stuttering  dataset  exhibits  class  distribution
+validation results showed that deep learning also performed                         imbalances. To address the issue of class imbalance, we have
+well.                                                                               implemented a synthetic minority oversampling strategy to
+   Figure  8  shows  the  training  and  validation  accuracy                       achieve class balance.
+of   the   proposed   model.   The   deep   learning   model   is                      The study chose five machine learning classifiers based on
+evaluated  using  a  total  of  50  epochs.  During  the  initial                   their effectiveness. The study used RF, ETC, SVM, MLP, and
+epochs, there is a noticeable difference between the accu-                          ADB ML classifiers to perform the validation. This research
+racy  of  the  training  and  validation  sets.  However,  after                    also chooses three deep learning models because we chose
+20  epochs,  this  difference  gradually  decreases.  At  epoch                     these  classifiers  based  on  their  capacity  to  provide  good
+48,   the   validation   accuracy   reaches   its   highest   point,                outcomes and their well-acknowledged accuracy, scalability,
+achieving  an  accuracy  of  93.99%.  After  50  epochs  of                         and resilience. For these tests, the authors present a StutterNet
+training, the accuracy is 96.02% and the validation accuracy                        model that outperformed ML.The accuracy achieved by RF
+is 93.84%.                                                                          was 85.15%. The Random Forest’s F1 score achieved a value
+   Figure 9 presents a visual representation of the training and                    of  79%,  representing  the  harmonic  mean  of  accuracy  and
+validation losses for the proposed model.The training loss is                       recall. ETC attained a precision rate of 84.43%. The SVM
+measured at 0.31 whereas the validation loss is measured at                         model  attained  a  classification  accuracy  of  83.56%.  The
+0.42 in the first few epochs. Nevertheless, after fifteen epochs,                   precision  score  achieved  was  0.79.  Overall,  the  classifiers
+there is a discernible shrinking of the gap. At epoch 15, the                       ETC and RF demonstrated the best level of accuracy in the
+validation loss reached to 0.23. During the validation process,                     investigation, while SVM had the lowest level of precision
+a loss of 0.03 is incurred, but during training, a loss of 0.01 is                  and  ADB  had  the  highest  level  of  precision.The  BiLSTM
+experienced at epoch 49.                                                            model achieved an accuracy rate of 92.67%. The accuracy
+   We also validated our proposed lightweight hybrid model                          score of 92.67% signifies the correct identification of 92.6%
+using the UCLASS and LIBRISTUTTER datasets using dif-                               of the expected positive cases as positive. The RNN achieved
+ferent performance metrics. The proposed average score was                          an accuracy of 89.32%. The model achieved a recall score of
+93.36% for UCLASS data and 87.18% for LIBRISTUTTER                                  86%, indicating that it correctly identified 86% of the actual
+data,  which  shows  outclass  performance  as  illustrated  in                     positive events. The LSTM model achieved an accuracy rate
+Table 7.                                                                            of 84%.
+
+
+VOLUME 12, 2024                                                                                                                                                                                                                                         99317
+
+===== PDF PAGE 11 =====
+                                                                           M. Abubakar et al.: StutterNet: Stuttering Disfluencies Detection in Synthetic Speech Signals
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+              FIGURE 7.  Performance of various models for stuttering detection.
+
+TABLE 6.  Cross validation results through 10fold.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+                                                                                          FIGURE 9.  Training and Validation loss of the proposed model.
+
+                                                                                          the  validation  procedure,  the  proposed  model  loses  0.03;
+                                                                                          however, during the training phase, at epoch 49, it loses 0.01.
+
+
+                                                                                          C.  PRACTICAL APPLICATION OF PROPOSED APPROACH
+                                                                                          Stuttering detection enhances the accuracy and effectiveness
+                                                                                          of  voice  and  speech  recognition  systems.  Certainly,  it  is
+                                                                                          more  feasible  to  enhance  the  training  of  the  proposed
+FIGURE 8.  Training and Validation accuracy of the proposed model.                        approach to further optimize its speech processing capabil-
+                                                                                          ities,  thereby  increasing  its  dependability,  particularly  for
+   The research work presented the StutterNet model, which                                those affected by speech abnormalities. Timely identification
+achieved  the  highest  degree  of  accuracy  compared  to  the                           of  classroom  interruptions  enables  prompt  assistance  for
+other  models.  The  LSTM  model  had  the  lowest  degree                                children  with  speech  challenges.  The  proposed  approach
+of  accuracy,  whereas  the  RNN  model  got  the  greatest  f1                           enabled speech pathologists to detect patients who required
+score.  Both  models  were  evaluated  differently.  We  proved                           further  assistance,  allowing  them  to  provide  the  necessary
+that the proposed deep model performed very well. In order                                support  as  soon  as  possible.  The  automated  identification
+to determine which models are most helpful in identifying                                 of  deficiencies  in  synthetic  speech  signals  aids  physicians
+stuttering,  we  conducted  an  evaluation.  We  were  able  to                           in  improving  the  efficacy  of  speech  challenges.  Through
+improve performance by using cross-validation with tenfolds                               continuous  monitoring  of  the  patient’s  speech,  physicians
+of  the  dataset,  and  our  proposed  model’s  accuracy  was                             may analyze the patient’s advancement and implement any
+92.85%.  In  addition,  the  results  of  the  cross-validation                           required modifications to the treatment plan. Consequently,
+demonstrated that deep learning worked quite well. During                                 the therapy becomes more effective and accurate.
+
+
+99318                                                                                                                                                                                                                                                                                VOLUME 12, 2024
+
+===== PDF PAGE 12 =====
+M. Abubakar et al.: StutterNet: Stuttering Disfluencies Detection in Synthetic Speech Signals
+
+
+
+
+TABLE 7.  Validation of proposed model using UCLASS and LIBRISTUTTER                         A.  LIMITATIONS AND FUTURE WORK
+dataset.
+                                                                                             Although   the   present   study   on   Stuttering   Disfluencies
+                                                                                             Detection achieved favorable results on a UCLASS dataset,
+                                                                                             it has limitations. The system’s ability to generalize is initially
+                                                                                             limited when faced with unknown input because of a small
+                                                                                             amount  of  training  data,  leading  to  overfitting.  Adapting
+                                                                                             to  unknown  environmental  situations  is  very  challenging.
+                                                                                             Although  deep  models  provide  good  results,  they  need
+                                                                                             a  significant  volume  of  data  for  training.  Furthermore,
+                                                                                             acquiring datasets that have an equal distribution of samples
+                                                                                             across  different  classes  might  be  a  difficult  task.  The
+                                                                                             UCLASS  dataset  for  voice  subjects  is  expensive,  and  the
+                                                                                             dominant class does not correctly depict the underrepresented
+                                                                                             class. Additionally, to speed up processing and minimize time
+                                                                                             consumption, we abstained from using any feature reduction
+                                                                                             or feature fusion methods. Instead, we used the MFCC feature
+                                                                                             extraction method to extract the speech features.
+                                                                                                In  the  future,  we  will  use  additional  large  datasets  to
+                                                                                             address the issue of limited datasets, mitigate concerns about
+                                                                                             overfitting in the data, and strengthen the model’s robustness.
+                                                                                             To  address  the  issue  of  class  imbalance,  we  may  use
+                                                                                             additional sampling strategies on the large dataset. In order to
+                                                                                             enhance precision and minimize processing time, we will use
+                                                                                             feature selection approaches and fusion methods in the future.
+
+                                                                                             CONFLICTS OF INTEREST
+FIGURE 10.  Original and updated stuttered voice frequency.                                  The authors declare no conflict of interest.
+
+
+V.  CONCLUSION                                                                               REFERENCES
+Stuttering classification is important because it can aid in the                              [1]  A.-K.  Al-Banna,  E.  Edirisinghe,  and  H.  Fang,  ‘‘Stuttering  detection
+                                                                                                   using atrous convolutional neural networks,’’ in Proc. 13th Int. Conf. Inf.
+early identification and diagnosis of the disorder. Accurately                                     Commun. Syst. (ICICS), Jun. 2022, pp. 252–256.
+classifying stuttering from normal speech can help clinicians                                 [2]  C. Büchel and M. Sommer, ‘‘What causes stuttering?’’ PLoS Biol., vol. 2,
+and researchers better understand the nature of the disorder,                                      no. 2, p. e46, Feb. 2004, doi: 10.1371/journal.pbio.0020046.
+identify risk factors and potential causes, and develop effec-                                [3]  A.  Dash,  N.  Subramani,  T.  Manjunath,  V.  Yaragarala,  and  S.  Tripathi,
+                                                                                                   ‘‘Speech  recognition  and  correction  of  a  stuttered  speech,’’  in  Proc.
+tive interventions and treatments. Here in this study UCLASS                                       Int.  Conf.  Adv.  Comput.,  Commun.  Informat.  (ICACCI),  Sep.  2018,
+dataset  was  used  and  40  MFCC  features  were  extracted.                                      pp. 1757–1760.
+Based on the results of the study, it can be concluded that                                   [4]  E. G. Conture, Stuttering: Its Nature, Diagnosis, and Treatment. London,
+                                                                                                   U.K.: Pearson, 2001.
+the  machine  learning  classifiers  evaluated  in  the  research                             [5]  H. H. Gregory, J. H. Campbell, C. B. Gregory, and D. G. Hill, Stuttering
+showed varying levels of performance in classifying normal                                         Therapy: Rationale and Procedures. Boston, MA, USA: Allyn & Bacon,
+and stuttering speech. Both RF and MLP classifiers achieved                                        2003.
+                                                                                              [6]  K. S. Scott, E. Gurtizen, K. Giacumbo, and J. Kisenwether, ‘‘A perceptual
+a relatively high accuracy of around 85%. SVM on the other                                         study  of  communication  effectiveness  in  cluttering,’’  Perspect.  ASHA
+hand,  had  the  lowest  precision  score.  The  deep  learning                                    Special Interest Groups, vol. 7, no. 5, pp. 1347–1356, Oct. 2022.
+BiLSTM  model  and  LSTM  achieved  better  results  than                                     [7]  M.   Sommer,   A.   Waltersbacher,   A.   Schlotmann,   H.   Schröder,   and
+RF and MLP.                                                                                        A. Strzelczyk, ‘‘Prevalence and therapy rates for stuttering, cluttering, and
+                                                                                                   developmental disorders of speech and language: Evaluation of German
+   These results suggest that deep learning classifiers have the                                   health insurance data,’’ Frontiers Human Neurosci., vol. 15, Apr. 2021,
+potential to accurately detect the stuttered voice. Therefore,                                     Art. no. 645292.
+we used StutteredNet deep model that consist total 8 layers                                   [8]  K. S. Scott, ‘‘Cluttering symptoms in school-age children by communica-
+                                                                                                   tive context: A preliminary investigation,’’ Int. J. Speech-Lang. Pathol.,
+and lightweight for the detection. In addition, further research                                   vol. 22, no. 2, pp. 174–183, Mar. 2020.
+is needed to determine the generalizability of these findings                                 [9]  S.  Alharbi,  M.  Hasan,  A.  J.  H.  Simons,  S.  Brumfitt,  and  P.  Green,
+to other datasets and populations. The results show that the                                       ‘‘Sequence labeling to detect stuttering events in read speech,’’ Comput.
+stutter frequency in the processed speech signal (395 Hz) is                                       Speech Lang., vol. 62, Jul. 2020, Art. no. 101052.
+                                                                                             [10]  M.  A.  Anusuya  and  S.  K.  Katti,  ‘‘Speech  recognition  by  machine,  a
+significantly higher than the stutter frequency in the original                                    review,’’ 2010, arXiv:1001.2267.
+speech signal (229 Hz). This indicates that the stutter has been                             [11]  M.  Chopra,  K.  Khieu,  and  T.  Liu,  ‘‘Classification  and  recognition
+effectively removed or reduced from the processed speech                                           of    stuttered    speech,’’    Stanford    Univ.,    Stanford,    CA,    USA,
+                                                                                                   Tech. Rep. CS224s, 2020. [Online]. Available: https://api.semanticscholar.
+signal.                                                                                            org/CorpusID:237384023
+
+
+VOLUME 12, 2024                                                                                                                                                                                                                                         99319
+
+===== PDF PAGE 13 =====
+                                                                                        M. Abubakar et al.: StutterNet: Stuttering Disfluencies Detection in Synthetic Speech Signals
+
+
+
+
+[12]  S.  Girirajan,  R.  Sangeetha,  T.  Preethi,  and  A.  Chinnappa,  ‘‘Automatic                                                      MUHAMMAD MUJAHID received the master’s
+       speech recognition with stuttering speech removal using long short-term                                                            degree in computer science from The Islamia Uni-
+       memory (LSTM),’’  Int.  J.  Recent  Technol.  Eng.  (IJRTE), vol. 8, no. 5,                                                        versity of Bahawalpur, Pakistan. He is currently
+       pp. 1677–1681, Jan. 2020.                                                                                                          pursuing the Ph.D. degree. His research interests
+[13]  A. A. Surya and S. M. Varghese, ‘‘Automatic speech recognition system                                                               include text mining, machine learning, deep learn-
+       for stuttering disabled persons,’’ Int. J. Control Theory Appl., vol. 9, no. 43,                                                   ing,  artificial  intelligence,  bio-informatics,  the
+       pp. 16–20, 2016.                                                                                                                   Internet  of  Things,  natural  language  processing,
+[14]  C. O. Prakash, Y. P. Sai, and V. N. Kumar, ‘‘Design and implementation of                                                           transformers,  and  sentiment  analysis.  He  is  a
+       silent pause stuttered speech recognition system,’’ Int. J. Adv. Res. Elect.,                                                      reviewer  of  The  Journal  of  Super  Computing,
+       Electron. Instrum. Eng., vol. 4, no. 3, pp. 1253–1260, 2018.                                                                       PLOS  One,  IEEE  JOURNALS,               Indonesian  Journal
+[15]  K.  N.  Arjun,  S.  Karthik,  D.  Kamalnath,  P.  Chanda,  and  S.  Tripathi,                      of Electrical Engineering and Computer Science,             Signal, Image and Video
+       ‘‘Automatic correction of stutter in disfluent speech,’’ Proc. Comput. Sci.,                      Processing,               Knowledge and Information System,            Social Network Analysis
+       vol. 171, pp. 1363–1370, Jan. 2020.                                                               and  Mining,             Scientific  Reports,              Applied  Artificial  Intelligence,         Discover
+[16]  A.-K. Al-Banna, H. Fang, and E. Edirisinghe, ‘‘A novel attention model
+       across heterogeneous features for stuttering event detection,’’ Expert Syst.                      Artificial Intelligence,        Journal of Computational Biology, and some other
+       Appl., vol. 244, Jun. 2024, Art. no. 122967.                                                      journals.
+[17]  T.  Kourkounakis,  A.  Hajavi,  and  A.  Etemad,  ‘‘FluentNet:  End-to-end
+       detection of stuttered speech disfluencies with deep learning,’’ IEEE/ACM
+       Trans. Audio, Speech, Language Process., vol. 29, pp. 2986–2999, 2021.
+[18]  S. A. Sheikh, M. Sahidullah, F. Hirsch, and S. Ouni, ‘‘StutterNet: Stuttering
+       detection  using  time  delay  neural  network,’’  in  Proc.  29th  Eur.  Signal                  KHADIJA  KANWAL  received the M.S. degree in computer science from
+       Process. Conf. (EUSIPCO), Aug. 2021, pp. 426–430.                                                 Bahauddin Zakariya University, Multan, Pakistan, in 2010, and the Ph.D.
+[19]  S. A. Waheed and P. S. A. Khader, ‘‘A machine learning approach for                                degree from the University of Science and Technology of China (USTC),
+       managing  the  potential  risk  of  odds  of  developmental  stuttering,’’  Int.                  Hefei, China, in 2022. She is currently working as an Assistant Professor
+       J.  Syst.  Assurance  Eng.  Manage.,  vol.  12,  pp.  1–18,  Jun.  2021,  doi:                    with the Institute of CS and IT, The Women University, Multan. Her research
+       10.1007/s13198-021-01151-6.                                                                       interests include pattern recognition, image enhancement, image processing
+[20]  U.  Mehrotra,  S.  Garg,  K.  Gurugubelli,  and  A.  K.  Vuppala,  ‘‘Towards                       and machine learning, deep learning, big data, and computer vision.
+       improving disfluency detection from speech using shifted delta cepstral
+       coefficients,’’  in  Proc.  14th  Int.  Conf.  Contemp.  Comput.,  Aug.  2022,
+       pp. 350–355.
+[21]  S.  Gupta,  R.  S.  Shukla,  R.  K.  Shukla,  and  R.  Verma,  ‘‘Deep  learning
+       bidirectional  LSTM  based  detection  of  prolongation  and  repetition  in
+       stuttered speech using weighted MFCC,’’ Int. J. Adv. Comput. Sci. Appl.,                          SAJID IQBAL received the Ph.D. degree from the Department of Computer
+       vol. 11, no. 9, 2020.                                                                             Science,  University  of  Engineering  and  Technology,  Lahore,  Pakistan.
+[22]  A.-K.  Al-Banna,  E.  Edirisinghe,  H.  Fang,  and  W.  Hadi,  ‘‘Stuttering                        He is currently an Assistant Professor with the Department of Information
+       disfluency detection using machine learning approaches,’’ J. Inf. Knowl.                          Systems, College of Computer Science and Information Technology, King
+       Manage., vol. 21, no. 2, Jun. 2022, Art. no. 2250020.                                             Faisal  University,  Al-Ahsa,  Saudi  Arabia.  He  has  published  more  than
+[23]  P.  Mahesha  and  D.  S.  Vinod,  ‘‘Classification  of  speech  dysfluencies                       35 papers in local and international journals and conferences. His research
+       using speech parameterization techniques and multiclass SVM,’’ in Proc.                           interests include medical image analysis, natural language processing, and
+       Int. Conf. Heterogeneous Netw. Quality, Rel., Secur. Robustness Berlin,
+       Germany: Springer, Jan. 2013, pp. 298–308.                                                        computer vision.
+[24]  S. C. Pravin and M. Palanivelan, ‘‘A hybrid deep ensemble for speech
+       disfluency classification,’’ Circuits, Syst., Signal Process., vol. 40, no. 8,
+       pp. 3968–3995, Aug. 2021.
+[25]  G. Manjula, M. Shivakumar, M. Latha, and M. K. Kumar, ‘‘Development of
+       an adaptive optimization ANN model for an automatic identification and                                                             MUHAMMAD NABEEL ASGHAR received the
+       classification of stuttering in speech,’’ Social Netw. Comput. Sci., vol. 4,                                                       Ph.D. degree in machine vision modeling, from the
+       no. 4, p. 361, Apr. 2023.                                                                                                          University of Bedfordshire, U.K., with a focus on
+[26]  K.  Basak,  N.  Mishra,  and  H.-T.  Chang,  ‘‘TranStutter:  A  convolution-                                                        digital imagery’s widespread applications. With a
+       free transformer-based deep learning method to classify stuttered speech                                                           rich academic and research background spanning
+       using  2D  mel-spectrogram  visualization  and  attention-based  feature                                                           prestigious  institutions  in  Pakistan  and  U.K.,
+       representation,’’ Sensors, vol. 23, no. 19, p. 8033, Sep. 2023.                                                                    including Express Communication Services Ltd.,
+[27]  N. M. Sharma, V. Kumar, P. K. Mahapatra, and V. Gandhi, ‘‘Comparative
+       analysis  of  various  feature  extraction  techniques  for  classification  of                                                    U.K., the Al-Hira Educational Centre, U.K., the
+       speech disfluencies,’’ Speech Commun., vol. 150, pp. 23–31, May 2023.                                                              University of Bedfordshire, U.K., the Government
+[28]  A.  Das,  S.  Guha,  P.  K.  Singh,  A.  Ahmadian,  N.  Senu,  and  R.  Sarkar,                                                     College University, Pakistan, the Central College,
+       ‘‘A  hybrid  meta-heuristic  feature  selection  method  for  identification  of                  Pakistan, and Bahauddin Zakariya University, Pakistan, he brings a wealth
+       Indian  spoken  languages  from  audio  signals,’’  IEEE  Access,  vol.  8,                       of experience to his current role as an Associate Professor with King Faisal
+       pp. 181432–181449, 2020.                                                                          University, Saudi Arabia. His research interests include machine learning
+[29]  R. S. Chavan and G. S. Sable, ‘‘An overview of speech recognition using                            techniques for video content analysis across diverse domains, information
+       HMM,’’ Int. J. Comput. Sci. Mobile Comput., vol. 2, no. 6, pp. 233–238,                           retrieval, computer graphics, computer vision, image processing, visualiza-
+       Jun. 2013.                                                                                        tion, graphics modeling, CR MAC protocol design, the Internet of Things,
+                                                                                                         and wireless communication security.
+                                 MUHAMMAD  ABUBAKAR  received  the  mas-
+                                 ter’s degree in computer science from the National
+                                 University   of   Modern   Languages,   Islamabad,
+                                 Pakistan, and the M.S. degree in computer science
+                                 from  the  Khwaja  Fareed  University  of  Engi-                        ABDULLAH  ALAULAMIE  is  currently  an  Assistant  Professor  with  the
+                                 neering and Information Technology, Rahim Yar                           Department  of  Information  Systems,  College  of  Computer  Science  and
+                                 Khan,  Pakistan.  His  research  interests  include                     Information Technology, King Faisal University, Saudi Arabia. His research
+                                 data   mining,   health   informatics,   and   pattern                  interests include E-commerce, E-learning, human–computer interaction, and
+                                 recognition.                                                            the Internet of Things.
+
+
+
+99320                                                                                                                                                                                                                                                                                VOLUME 12, 2024

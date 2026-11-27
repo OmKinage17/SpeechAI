@@ -1,0 +1,44 @@
+IV. RESULTS AND DISCUSSION 
+During the initial phase of the experiment, user profile 
+creation was tested using  the interface shown in Figure 2 . The 
+child was asked to provide a name, age, and learning level to 
+customize the experience. It was observed that the interface 
+successfully adapted to different age groups and learning 
+stages. Three learning levels, namely "Just Starting," "Getting 
+Better," and "Almost Expert," were included to capture skill 
+progression. Personalization was achieved by tailoring the 
+content and scenarios based on these levels. The system 
+recorded user preferences effectively, enabling a child-friendly 
+entry point. This phase demonstrated that adaptive 
+customization could be achieved for each user before training. 
+ 
+Fig.2. User Profile Initialization 
+ 
+Fig.3. Scenario Selection Interface 
+The scenario selection process was  evaluated, as shown in 
+Figure 3. Multiple real-life situations, such as “Meeting a New 
+Friend,” “Handling Classroom Disagreement,” “Sharing There 
+Feelings,” and “Asking for Help,” were made available. Each 
+scenario was designed with clear themes and difficulty levels to 
+match the user’s developmental stage. A search and filter option 
+was provided to simplify navigation and selection. It was found 
+that users were able to independently choose scenarios relevant 
+to their needs. Accessibility was ensured through beginner -
+friendly icons and visual supports. This result confirmed that 
+scenario-based learning could be delivered in a structured and 
+engaging way. 
+ 
+Fig.4. Scenario Interaction and Responses 
+ 
+Fig.5. Scenario based on behaving in classroom 
+ 
+Fig.6. Scenario based on interaction with the new friend 
+The interaction process was tested across different 
+scenarios, as represented in Figures 4–8. In the “Sharing There 
+Feelings” scenario, the user was guided through multiple steps 
+that encouraged emotional expression. Positive reinforcement 
+was provided by the system when appropriate responses were 
+Proceedings of the 7th International Conference on Innovative Data Communication Technologies and Application (ICIDCA-2025)
+IEEE Xplore Part Number: CFP25CR5-ART; ISBN: 979-8-3315-1414-3
+979-8-3315-1414-3/25/$31.00 ©2025 IEEE 1446
+Authorized licensed use limited to: GOVERNMENT COLLEGE OF ENGINEERING. Downloaded on March 14,2026 at 07:21:43 UTC from IEEE Xplore.  Restrictions apply. 

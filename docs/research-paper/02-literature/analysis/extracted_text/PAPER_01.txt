@@ -1,0 +1,504 @@
+===== PDF PAGE 1 =====
+2025 International Conference on Information, Implementation, and Innovation in Technology (I2ITCON)
+Pune, India. July 04 - 05, 2025
+  AI-Based Communication Interface for Special Needs
+                                                                    Children
+
+
+                                 Sanju Bhaskar                                                           Dr. Cerene Mariam Abraham
+               Dept. of Artificial Intelligence and Data Science                               Dept. of Artificial Intelligence and Data Science
+                 Muthoot Institute of Technology and Science                                     Muthoot Institute of Technology and Science
+                             Varikoli,Kerala,India                                                           Varikoli, Kerala,India
+                           sanju.vinod@gmail.com                                                          cerenemariam@mgits.ac.in
+
+
+      Abstract— According to the latest survey by the Department of                of speech therapy and communication aids, existing tools are
+  Economics and Statistics, Kerala State, more than one lakh kids in               often designed in English or other dominant languages, limiting
+  Kerala (0.3 percent of the total population) have learning and                   their effectiveness for Malayalam-speaking users. Moreover,
+  speech disability. The articulation problem impacts their overall                conventional methods do not adequately support children in
+  development and restricts their ability to communicate with                      interpreting non-verbal cues, such as facial expressions and tone,
+  society. This work aims to develop an AI-based communication                     particularly for those with autism. Many digital AAC devices do
+  interface to address these challenges. The interface employs a                   not provide Malayalam interfaces or real-time feedback on
+  combination of AI technologies, including a fine-tuned OpenAI                    articulation and pronunciation, making them less effective for
+  Whisper-small model built upon the Transformer architecture for                  children with articulation difficulties. The lack of adaptive,
+  robust Malayalam speech recognition, a CNN-based emotion                         culturally-relevant tools hampers educational outcomes and
+  recognition system for interpreting facial expressions, a                        social integration, highlighting the urgent need for personalized,
+  transformer-based encoder-decoder architecture (MBart) for an                    language-aware communication systems tailored to Malayalam-
+  emotion-aware Malayalam chatbot, and deep learning models for                    speaking special needs children. This work aims to develop an
+  core components, supported by standard hardware and libraries                    accessible and intuitive communication interface in Malayalam
+  like librosa and sound device for audio processing and recording,
+  alongside a rule-based Malayalam transliteration module.                         that enables special needs children to improve their
+  Chatbot is designed to facilitate communication in Malayalam,                    communication skills effectively, even with limited verbal skills.
+  which is often a critical need for children in the region. The system            The primary goal is to support and enhance the communication
+  utilizes deep learning models, standard hardware (microphone,                    abilities of children with special needs through a multimodal
+  camera), and a tailored software platform. There is a notable lack               interactive system. The functionalities included in the system are
+  of AI-based technologies specifically designed for teaching and                  as follows
+  assisting special needs children, particularly in languages like                      x   Transformer-Based Speech Recognition: Utilizes a
+  Malayalam. This work seeks to address this gap by providing a
+  language-specific solution in Malayalam that can significantly                             fine-tuned OpenAI Whisper-small model for real-time
+  improve communication abilities, provide personalized and                                  Malayalam speech-to-text conversion, integrated with a
+  adaptive interaction, and ultimately enhance the learning                                  rule-based Manglish-to-Malayalam transliteration
+  experience for children with limited verbal skills. The model was                          system.
+  successfully implemented, with results analyzed for special needs                     x  CNN-Based Emotion Detection: Employs a
+  kids. The developed interface can serve as a valuable model for                            convolutional neural network trained on the FER
+  educators, therapists, and families of Malayalam-speaking kids.
+                                                                                             dataset for facial emotion classification, enabling
+      Keywords—Whisper-based speech recognition, mBart Chatbot                               context-aware, adaptive interactions based on real-time
+  Malayalam, CNN-based facial emotion recognition, articulation                              webcam input.
+  feedback, assistive communication, multimodal interaction,                            x   mBART-Based Emotional Chatbot: Implements a
+  Malayalam NLP, low-resource language AI.                                                   multilingual transformer (mBART) fine-tuned with
+                           I.      INTRODUCTION                                              emotion-conditioned Malayalam dialogue data using
+       Children with special needs in the Malayalam-speaking                                 Seq2SeqTrainer for generating empathetic, emotion-
+  Community, especially those with conditions such as autism                                 aligned responses.
+  spectrum disorder, Down syndrome, cerebral palsy, and speech-                         x        Multimodal Assistive Interface: Integrates TTS (gTTS
+  language impairments, face significant communication                                       + Pygame), articulation feedback using STT similarity,
+  challenges. In Kerala, where early childhood education and                                 and an inclusive UI with large icons and visual
+  healthcare is relatively accessible, and early intervention is                             reinforcements to support children with speech and
+  available, but often lacks linguistic and cultural personalization.                        cognitive impairments.
+  Malayalam-speaking children with special needs frequently                             x     .Multilingual Support: The primary language used is
+  struggle to express emotions, form peer relationships, and                                 Malayalam, for supporting special kids in their local
+  understand language nuances, including idioms and regional                                 language
+  variations. These challenges profoundly affect their social
+  development and emotional well-being. Despite the availability
+
+
+
+
+
+979-8-3315-3482-0/25/$31.00 ©2025 IEEE                                                               1
+ Authorized licensed use limited to: GOVERNMENT COLLEGE OF ENGINEERING. Downloaded on March 14,2026 at 07:16:52 UTC from IEEE Xplore.  Restrictions apply.
+
+===== PDF PAGE 2 =====
+                     II.     LITERATURE REVIEW                                   learning disorders. Sotirios Panagiotou, Panagiotis Lameras,
+     Recent research highlights the growing potential of AI-                     and Haitham Al-Samarraie [14] conducted a systematic review
+ driven chatbots and speech technologies in supporting children                  revealing that AI chatbots can enhance executive functions in
+ with special educational needs (SEN). Juan C. Torrado, Caroline                 children with cognitive challenges when used effectively. Lastly,
+ Bakke, and Elia Gabarron [1] conducted a scoping review that                    Demetrios Hadjistassou and Theocharis Hadjistassou [15]
+ found chatbots to be promising tools for competence training,                   demonstrated that multimodal AI systems combining text, voice,
+ emotional regulation, and communication support. However, the                   and visual signals lead to better engagement in intelligent
+ review emphasized that most existing chatbots lack participatory                tutoring systems for children with special needs. All of this
+ design and co-development with end users.  Yuxuan Lyu, Peng                     literature underlines the increasing effectiveness of AI-driven,
+ An, Hao Zhang, Koji Katsuragawa, and Jianwei Zhao [2]                           emotion-aware, and personalized assistive technologies in
+ developed AI-enabled games that generate personalized social                    improving communication, learning, and emotional engagement
+ stories to foster social-emotional learning among children with                 for children with special needs. However, a major research gap
+ autism spectrum disorder (ASD).In a related study, Adriana                      persists in the development of localized, language-specific
+ Tapus, Cristian Tapus, and Maja J. Mataric [3] demonstrated that                solutions, particularly for Malayalam-speaking children, which
+ children with autism exhibited increased social engagement                      this work aims to address.  The objectives of this work are
+ when interacting with an imitative robot, compared to a human                       x  Develop a robust speech improvement system for
+ partner, during motor imitation tasks. Stefano Federici, Maria L.                         special kids.
+ de Filippis, Maria Letizia Mele, Stefano Borsci, Maria
+ Bracalenti, Giulia Gaudino, and Andrea Cocco [4] conducted a                        x    Integrate emotion recognition to understand the child's
+ systematic review. He found that only 15 out of 192 studies                               emotional state.
+ assessed user-perceived chatbot quality, revealing a significant                    x   Implement a natural language processing module for
+ gap in standardized evaluation frameworks for assistive AI                                generating appropriate responses.
+ systems. In the context of Down Syndrome education, Sahan
+ Wellala, S. A. Thathsarani, Dishan Senaratne, Pavan                                 x      Design a user-friendly interface that is easy for children
+ Samaranayake, and Anuradha Jayakody [5] developed a web-                                  to use.
+ based assistive learning platform that incorporates facial                          x     Evaluate system's effectiveness in a real-world setting.
+ emotion recognition and personalized content delivery, showing
+ cognitive and motor improvements in 31 out of 50 children.                                             III.     METHODOLOGY
+ Similarly, Sahan Silva, Chathura Dissanayake, Shavinda
+ Jayasinghe, Vinuri Vidhanaarachchi, Rashmitha Dilshan, and                          The proposed AI-based communication interface for
+ Damith De Silva [6] introduced a mobile deep learning system                    children with special needs integrates multiple intelligent
+ using CNN, LSTM, and ConvLSTM models, achieving over 90%                        components—speech recognition, emotion detection, chatbot
+ accuracy in supporting speech and cognitive development in                      interaction, and articulation practice—into a unified and child-
+ children with Down Syndrome. Complementing this, A. S. T.                       friendly interface. This multi-module architecture is designed to
+ Sampath and M. W. Vidanapathirana [7] built an AI-based e-                      address key communication barriers such as articulation
+ learning system combining speech, image, and handwriting                        difficulties, emotional misinterpretation, and gaps in language
+ recognition to evaluate and enhance educational skills in special               processing. Each module has been thoughtfully crafted using
+ children through drawing, reading, and prediction activities. In                deep learning and rule-based techniques to support real-time,
+ the area of emotion recognition, Mahzuzah Afrin, Kazi Ekramul                   adaptive, and emotionally intelligent interactions in Malayalam.
+ Hoque, and Rajasree Das Chaiti [8] proposed a hybrid model                      The methodology combines fine-tuned transformer-based
+ based on DenseNet121 and MobileNetV2, outperforming                             models, real-time audio and video processing, and interactive
+ traditional CNN models such as ResNet18 and VGG16 in                            learning strategies to deliver a robust assistive tool tailored for
+ identifying emotional expressions in autistic children. Fatma M.                children with speech and cognitive challenges. The following
+ Talaat [9] contributed a CNN-based real-time emotion                            sections describe each module in detail.
+ recognition system optimized with fog computing to reduce
+ latency in autism-related applications. Akriti Jaiswal, A. K. Raju,
+ and S. Deb [10] also demonstrated that CNN models trained on
+ FERC2013 and JAFFE datasets significantly improved facial
+ emotion classification. Hari Kishan Kondaveeti and Moglia
+ Vishal Goud [11] employed pre-trained architectures like
+ VGG16, ResNet152v2, and Xception to extract deep facial
+ features using hybrid datasets like CK+ and JAFFE. In speech
+ recognition, Kumud Tripathi, Raj Gothi, and Pankaj Wasnik [12]
+ improved Whisper’s performance for Indian languages by
+ leveraging prompt-tuning and custom tokenization, suggesting
+ its applicability for language-specific systems, including
+ Malayalam. Generative AI is also making headway; Stefano D.
+ Urzo and Filippo Sciarrone [13] developed AI4LA, a generative
+ chatbot to support dyslexic learners, showcasing how
+ personalized conversational models can address specific                                                 Fig. 1.   System architecture
+
+
+
+
+
+                                                                              2
+Authorized licensed use limited to: GOVERNMENT COLLEGE OF ENGINEERING. Downloaded on March 14,2026 at 07:16:52 UTC from IEEE Xplore.  Restrictions apply.
+
+===== PDF PAGE 3 =====
+ A.  Speech Recognition Module                                                    maintain linguistic accuracy. This method ensures that user input
+     The speech recognition module for this work is a finetuned                   in Manglish is reliably transformed into readable and
+ openAI whisper-small. Whisper has got sequence to sequence                       grammatically correct Malayalam text.
+ transformer architecture model. The model begins by processing
+ raw audio input through a feature extractor, which converts the
+ sound waves into a sequence of log Mel spectrogram features.
+ These features are then fed into a multi-layer Transformer
+ encoder. The encoder uses self-attention mechanisms to
+ understand the context within the audio. The output of the
+ encoder is passed to a Transformer decoder. Conditioned on the
+ desired task (speech recognition in this case) and the target
+ language (Malayalam), the decoder uses cross-attention to focus
+ on the relevant parts of the encoded audio and autoregressively
+ generates a sequence of token probabilities, ultimately
+ producing the transcribed text.
+     The training of Whisper for Malayalam speech-to-text
+ involved fine-tuning a pre-trained "openai/whisper-small"
+ model. The model uses the "ai4bharat/Shrutilipi" dataset for
+ training in the Malayalam language. The audio data was pre-
+ processed using Whisper's feature extractor, and the
+ corresponding text was tokenized. These audio features and
+ tokenized labels were then organized into batches using a data
+ collator. The model was trained using an AdamW optimizer, and
+ the training loop involved a forward pass to calculate the loss
+ between the model's predictions and the true labels, followed by
+ a backward pass to update the model's weights. During fine
+ tuning, the checkpoints of the model were saved periodically,                                         Fig. 2.   Speech Detection system
+ and the final fine-tuned model is used for converting Malayalam
+ speech to text.                                                                  B.  Emotion Recognition Module
+     . The module uses the powerful capabilities of the Whisper                       In an AI-based communication interface designed for special
+ architecture, which has been further adapted to understand the                   kids, integrating an emotion classification system is profoundly
+ nuances of Malayalam phonetics and script. It begins by loading                  important. Many children with special needs, such as those on
+ a pre-trained processor and model from a specified directory,                    the autism spectrum or with speech and language impairments,
+ intelligently assigning computation to either a GPU or CPU                       may struggle to express their feelings verbally or recognize
+ based on availability. The input audio is pre-processed using                    emotional cues from others. By using facial expression
+ librosa to standardize the sampling rate, and then converted into                recognition, the system can intelligently interpret the child’s
+ log-Mel spectrogram features suitable for the Whisper model.                     emotional state in real-time, such as identifying whether the
+ These features are passed through the model to generate token                    child is happy, anxious, sad, or frustrated. This allows the
+ sequences, which are decoded into readable Malayalam text. To                    chatbot or interface to respond more empathetically and
+ enhance the quality of the transcription, the module performs                    appropriately, adapting its tone, suggestions, or support based on
+ post-processing steps like removing unwanted spaces and fixing                   the detected emotion. For example, if the system detects that a
+ script-specific anomalies such as double viramas. Robust error                   child is confused or sad, it can slow down interactions, offer
+ handling ensures stability, making this module efficient,                        visual cues, or even provide comforting responses. Emotion
+ accurate, and well-suited for real-world applications in                         awareness not only improves user engagement but also builds a
+ Malayalam                                                                        more meaningful and supportive interaction experience tailored
+     There is a Malayalam Transliteration module which uses a                     to the child’s emotional and cognitive needs—making the AI
+ rule-based approach to convert Manglish words written in the                     communication system not just functional, but truly child-
+ English alphabet to Malayalam script. The algorithm begins by                    centric and compassionate.
+ checking whether the input already contains Malayalam                                The Emotion Model Creation process involves training a
+ characters, in which case no conversion is needed. Otherwise, it                 deep learning model using the FER (Facial Expression
+ evaluates the presence of common Manglish patterns to decide                     Recognition) dataset to detect human emotions from facial
+ if transliteration is appropriate. If so, it processes each word by              images. In the first phase, the dataset is loaded and preprocessed
+ first checking for exact matches in a predefined dictionary of                   by converting image pixels into NumPy arrays and normalized.
+ frequently used Manglish words. For unmatched words, it                          To enhance model robustness and prevent overfitting, data
+ applies a greedy matching algorithm using a sorted mapping of                    augmentation techniques such as image rotation, width and
+ character patterns to replace syllables and letters with their                   height shifting, and horizontal flipping are applied. A
+ corresponding Malayalam Unicode equivalents. The system                          Convolutional Neural Network (CNN) is then designed,
+ also intelligently appends vowel signs and virama characters to                  consisting of three convolutional layers with ReLU activation
+
+
+
+
+
+
+                                                                              3
+Authorized licensed use limited to: GOVERNMENT COLLEGE OF ENGINEERING. Downloaded on March 14,2026 at 07:16:52 UTC from IEEE Xplore.  Restrictions apply.
+
+===== PDF PAGE 4 =====
+ functions, followed by MaxPooling layers and a dense Softmax                        The emotion-based response generation module plays a
+ output layer to classify images into one of seven emotion                       central role in enabling emotionally intelligent interactions
+ categories. The model is compiled using the categorical cross-                  between the chatbot and special kids. When a user inputs a
+ entropy loss function and the Adam optimizer, and it is trained                 message—either in Malayalam or Manglish—the system first
+ using the prepared training and validation sets. The model is                   transliterates it into Malayalam script if needed, ensuring
+ saved in the HDF5 format as emotion-model.h5 for use in real-                   smooth processing regardless of typing style. The message is
+ time emotion detection applications.                                            then combined with a detected or selected emotion (such as
+     The capture emotion function captures a real-time image                     “Happy”, “Fear”, or “Sad”) using a special [SEP] token to give
+ from the webcam and detects the facial emotion present in the                   the chatbot contextual awareness. The pre-processed input is
+ frame. It starts by initializing the webcam using OpenCV's                      tokenized and passed to a fine-tuned mBART model that
+ Video Capture and reads a single frame. If the frame is                         generates a response tailored to both the message and its
+ successfully captured, it is horizontally flipped for a mirror                  emotional context. This mechanism enables the chatbot to
+ effect and passed to the detect_emotion function for analysis.                  respond not just intelligently, but also empathetically, aligning
+ Once the emotion is detected, the frame is converted from BGR                   its tone and content with the user’s emotional state—thus
+ to RGB format and resized before being stored in a gallery of                   making it more supportive and effective for children with special
+ captured images. The UI is then updated to reflect the current                  communication needs. The chatbot's dialog management system
+ emotion by displaying it in both the image gallery and a                        is responsible for maintaining coherent, context-aware
+ dedicated text display section. Additionally, the detected                      Malayalam conversations by tracking user inputs and emotional
+ emotion is logged to the chat output for user reference                         context throughout the interaction.
+                                                                                     The feedback mechanism incorporates visual reinforcement
+                                                                                 through image associations: Feedback messages are provided in
+                                                                                 Malayalam. Positive reinforcement for successful pronunciation
+                                                                                 and encouraging feedback for attempts requiring improvement.
+                                                                                 This native language feedback creates a more immersive
+                                                                                 learning environment. This multimodal feedback approach
+                                                                                 engages visual learning pathways alongside auditory ones,
+                                                                                 enhancing cognitive reinforcement.
+                                                                                     The articulation practice button in the AI-based
+                                                                                 communication interface is designed to support speech
+                                                                                 development in special needs through structured pronunciation
+                                                                                 exercises. It begins with a function, which initializes the session,
+                                                                                 resets any previous data, and updates the interface to guide the
+                                                                                 user. Also, there is another function that retrieves a random word
+                                                                                 for practice with different levels. This program is designed to
+                                                                                 capture audio and transcribe it using a Malayalam Speech-to-
+                                                                                 Text model, and evaluates pronunciation accuracy, providing
+                           Fig. 3.   Emotion Model                               both visual and score-based feedback. Audio preprocessing is
+                                                                                 done, which enhances clarity through noise reduction and
+ C.  Malayalam Chatbot                                                           silence trimming. Additional functions are provided to terminate
+     To enable emotionally intelligent conversations, we fine-                   practice and clear practice history, and manage session
+ tuned a multilingual transformer model from facebook (mBART)                    termination and reset operations, while the interface also allows
+ to generate emotion-specific responses for children with special                the user to select different difficulty levels, personalizing the
+ needs. A custom CSV dataset was created containing user                         experience. This comprehensive flow ensures a child-friendly,
+ queries paired with seven emotional contexts (Happy, Sad,                       adaptive, and interactive environment that encourages correct
+ Angry, Fear, Surprise, Disgust, Neutral). Each query was                        articulation through engaging feedback.
+ combined with an emotion tag using a special [SEP] token to                     D.  User Interface Design
+ help the model differentiate context. The dataset was pre-                          The UI design of the AI-based communication interface was
+ processed and reshaped into input-target pairs and tokenized                    developed with inclusive design principles tailored to children
+ using MBart50TokenizerFast with Malayalam as the source                         with special needs, emphasizing clarity, simplicity, and
+ language. The model was then fine-tuned using the                               engagement. The interface integrates several assistive features
+ Seq2SeqTrainer from Hugging Face's Transformers library for                     such as a prominent microphone button for easy speech input,
+ three epochs. Once trained, the model was able to generate                      real-time transcription display of the child's spoken Malayalam
+ appropriate responses tailored to both the query and the                        words, and large, icon-based response buttons for interaction.
+ emotional tone provided, enabling a more empathetic and                         These components were arranged to minimize cognitive load
+ context-aware chatbot system. This approach plays a crucial role                and support children with limited reading or motor skills.
+ in enhancing communication with special kids by adapting                        Navigation is linear and straightforward, with immediate visual
+ responses to their emotional states.                                            and auditory feedback ensuring that users remain engaged and
+
+                                                                                 confident during interaction. Visually, the interface uses high-
+
+
+
+
+
+                                                                              4
+Authorized licensed use limited to: GOVERNMENT COLLEGE OF ENGINEERING. Downloaded on March 14,2026 at 07:16:52 UTC from IEEE Xplore.  Restrictions apply.
+
+===== PDF PAGE 5 =====
+ contrast colors, large buttons with child-friendly icons, and a
+ structured layout divided into clearly defined sections: speech                                                              Deep Learning Model (CNN
+ input, emotion recognition output, and chatbot response area.                             Emotion Recognition           architecture), - FER (Facial Expression
+ Meanwhile, emotion detection is represented with facial display                                  Module                  Recognition) dataset, - Haar cascade
+ or textual emotion tags. The chatbot responses are dynamically                                                               classifier (for face detection)
+ generated and displayed using large fonts and, where applicable,
+ supported by audio  playback and relevant images to aid                                                                 mBART 50-based Malayalam chatbot
+ comprehension.                                                                             Malayalam Chatbot               (fine-tuned transformer model) ,
+                                                                                                 Creation                   CustomCSV dataset for emotion-
+                                                                                                                         specific 7 responses for each question,
+                                                                                                                                     Seq2SeqTrainer
+
+                                                                                                                         Google Text-to-Speech(gTTS) library ,
+                                                                                           Text-to-Speech (TTS)           - Pygame mixer (for audio playback),
+                                                                                                  Module                  Pitch manipulation (Dora-style voice
+                                                                                                                               customization using pydub)
+
+                                                                                                  Fig. 5.   Table of various modules and technology used
+
+                                                                                                       IV.    RESULTS AND DISCUSSION
+                                                                                           Testing was performed in three phases: functionality testing,
+                                                                                      usability testing, and performance evaluation. Functionality was
+                                                                                      verified by manually testing each module—audio transcription
+                        Fig. 4.   Communication Interface                             accuracy, facial emotion detection robustness, and response
+                                                                                      relevance of the chatbot. Usability was assessed with sample
+ E.  Text to Speech Module                                                            interaction sessions simulating different emotional states,
+      To enhance interaction for non-verbal or low-literacy users,                    ensuring the system delivered varied and appropriate responses.
+ the interface includes a text-to-speech (TTS) module and an                          Performance metrics included WER rate for speech detection,
+ emotion-linked story playback system. After each chatbot                             F1-scores for emotion detection and BLEU rate for chatbot. The
+ response, a dedicated "Play Response" button allows children to                      emotion model performed best on the "happy" and "surprise"
+ hear the output in Malayalam, powered by the gTTS engine and                         classes, achieving F1-scores of 0.7302 and 0.6904 respectively.
+ integrated with pygame for smooth playback. This feature                             However, performance was relatively low for emotions like
+ ensures that even children who cannot read can engage                                "fear" (F1 = 0.3508) and "sad" (F1 = 0.3781), suggesting
+ meaningfully with the chatbot. Furthermore, the interface                            difficulty distinguishing among subtle negative emotions. Class
+ includes a "Play Story" tab that automatically selects and plays                     imbalance and possible overlap in visual features between
+ a story aligned with the detected emotion, such as joyful stories                    emotions could be contributing factors to misclassification.
+ for "Happy" or comforting ones for "Sad” reinforcing emotional
+ intelligence and providing empathetic engagement. All audio
+ responses are triggered with large, accessible buttons, and the
+ media playback is handled in background threads to ensure a
+ responsive and non-blocking user experience. These audio-
+ centric elements make the interface multimodal and emotionally
+ adaptive, significantly improving its effectiveness for special
+ needs education and communication.  To enhance child
+ engagement, especially for children with speech or emotional
+ challenges, a "Dora-style" voice customization technique is
+ applied using the Pydub library
+
+       Main Component                       AI Technologies Used
+
+
+         Pronunciation             Malayalam Speech-to-Text model (fine-
+     Practice / Articulation          tuned Whisper) - Similarity-based                                 Fig. 6.   F1 score Emotion Detection System
+            Practice                          articulation check
+
+                                                                                           The fair performance is likely due to class imbalance and
+                                    Fine-tuned OpenAI Whisper model, -                limited model complexity, which can be improved by using
+      Speech Recognition           Transformer model architecture, Feature            deeper architectures (e.g.,ResNet), applying advanced data
+             Module                 extractor (log Mel spectrograms), Data            augmentation, and balancing the dataset through oversampling
+                                    fine-tuning with "ai4bharat/Shrutilipi"           or class weighting.
+                                                    dataset
+
+
+
+
+
+
+
+                                                                                   5
+Authorized licensed use limited to: GOVERNMENT COLLEGE OF ENGINEERING. Downloaded on March 14,2026 at 07:16:52 UTC from IEEE Xplore.  Restrictions apply.
+
+===== PDF PAGE 6 =====
+     The mBART-based emotional chatbot achieved a BLEU
+ score of 23.25 after 3 epochs, demonstrating its ability to
+ generate moderately accurate and context-aware responses in
+ Malayalam conditioned on different emotional cues. This BLEU
+ 3 indicates moderate translation quality for the multilingual
+ emotional chatbot, suggesting that the model has learned
+ meaningful mappings between prompts and emotion-specific
+ responses. Further fine-tuning or data augmentation could help
+ push BLEU beyond 30, which is generally considered strong in
+ generative tasks..
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+                                                                                               Fig. 9.   Interface used by a down syndrome child
+
+                                                                                      The multi-level difficulty system proved effective in
+                                                                                 adapting to individual learning paces, with observed
+                                                                                 improvements in pronunciation accuracy as learners progressed
+                                                                                 from basic to advanced levels. The integrated visual feedback
+              Fig. 7.   BLEU Score  mBart Based Chatbot Model                    system, employing native Malayalam messages and emotionally
+     The Whisper-small model, fine-tuned on 1000 Malayalam                       reinforcing imagery (e.g., "Very Good!" or "Try Again!"), was
+                                                                                 consistently well-received. This multimodal feedback
+ sentences, achieved a higher WER of 53%, demonstrating its                      mechanism not only enhanced engagement but also provided
+ potential even with limited resources. With access to more                      clear, immediate cues for articulation refinement, fostering a less
+ powerful GPUs, training larger variants like Whisper-medium                     intimidating and more encouraging learning environment for the
+ or large could significantly enhance transcription accuracy and                 target users. Preliminary data suggests that the combination of
+ performance.                                                                    adaptive difficulty and culturally relevant visual feedback
+                                                                                 contributed to sustained user interest and measurable progress in
+                                                                                 speech development.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+                Fig. 8.   Whisper Fine Tuned Model evaluation
+
+ A.  Overall Performance Evaluation
+     System-level performance was measured through user                                                  Fig. 10. Articulation Practise
+ engagement and communication effectiveness. During testing
+ with children and educators, users showed an engagement rate                               V.     FUTURE WORK AND CONCLUSION
+ of over 85%, with repeated interactions. Communication
+ effectiveness, evaluated through human observation and                               While the current system demonstrates promising results in
+ feedback, was rated as "very effective" in over 75% of the                      enhancing communication for Malayalam-speaking children
+ sessions, indicating that the integration of emotion-awareness                  with special needs, several areas offer scope for future
+ significantly improved user experience. The evaluation of the                   enhancement. One key direction is to expand language support
+ articulation improvement section in  AI-based communication                     beyond Malayalam, enabling broader adoption across diverse
+ interface revealed significant positive outcomes in promoting                   linguistic communities. Improving the robustness and accuracy
+ Malayalam pronunciation skills among special children.                          of the AI models—especially in noisy environments and under
+
+
+
+
+                                                                              6
+Authorized licensed use limited to: GOVERNMENT COLLEGE OF ENGINEERING. Downloaded on March 14,2026 at 07:16:52 UTC from IEEE Xplore.  Restrictions apply.
+
+===== PDF PAGE 7 =====
+ varying lighting conditions for emotion detection—is another                               [3]   A. Tapus, C. Tapus, and M. J. Mataric, “Social engagement of children
+ priority. Future iterations could incorporate personalized                                       with autism during interaction with a robot,” *arXiv preprint*
+ learning modules and gamified therapy sessions to maintain                                       arXiv:2002.12360, 2020.
+ engagement and support individual learning goals. More                                     [4]   S. Federici et al., “Inside Pandora’s box: A systematic review of the
+ extensive clinical testing and user trials with therapists and                                   assessment of the perceived quality of chatbots for people with disabilities
+                                                                                                  or special needs,” *Disability and Rehabilitation: Assistive Technology*,
+ educators can provide valuable feedback to refine the system’s                                   vol. 15, no. 7, pp. 832–837, Oct. 2020.
+ usability and effectiveness. Hardware-independent deployment                               [5]   S. Wellala, S. A. Thathsarani, D. Senaratne, P. Samaranayake, and A.
+ options, such as mobile apps or low-cost embedded systems,                                       Jayakody, “Assistive learning platform for children with Down
+ could also increase accessibility for rural or resource-                                         Syndrome,” in *Proc. 20th Int. Conf. on Advances in ICT for Emerging
+ constrained settings. Furthermore, integrating symbolic AI or                                    Regions (ICTer)*, pp. 294–295, IEEE, 2020.
+ rule-based systems alongside deep learning may enhance                                     [6]   S. Silva et al., “Effectiveness of deep learning technologies to assist
+ interpretability and reliability, especially for articulation error                              educational inclusion for children with Down Syndrome,” in *Proc. 2023
+ correction and emotional response generation                                                     5th Int. Conf. on Advancements in Computing (ICAC)*, IEEE, 2023, doi:
+                                                                                                  10.1109/ICAC60630.2023.10417312.
+      This work presents a comprehensive AI-based                                           [7]   A. S. T. Sampath and M. W. Vidanapathirana, “E-learning education
+ communication interface designed specifically to support                                         system for children with Down Syndrome,” in *2022 IEEE 10th Region
+ special needs children with speech and language difficulties. By                                 10 Humanitarian Technology Conference (R10-HTC)*, pp. 450–455,
+                                                                                                  IEEE, 2022.
+ integrating fine-tuned deep learning models for Malayalam                                  [8]    M. Afrin, K. E. Hoque, and R. D. Chaiti, “Emotion recognition of autistic
+ speech recognition, facial emotion detection, and an emotion-                                    children from facial images using hybrid model,” in *Proc. 15th Int. Conf.
+ aware chatbot, the system offers a multimodal, adaptive, and                                     on Computing, Communication and Networking Technologies
+ culturally relevant solution. It empowers children with limited                                  (ICCCNT)*, IIT Mandi, India, June 2024.
+ verbal ability to express themselves, receive appropriate                                  [9]  F. M. Talaat, “Real-time facial emotion recognition system among
+ feedback, and engage in meaningful dialogue through a child-                                     children with autism based on deep learning and IoT,” *Neural
+ friendly interface. The inclusion of articulation practice,                                      Computing and Applications*, vol. 35, no. 17, pp. 12717–12728, 2023.
+ transliteration support, and personalized voice feedback further                           [10]  A. Jaiswal, A. K. Raju, and S. Deb, “Facial emotion detection using deep
+                                                                                                  learning,” in *Proc. 2020 Int. Conf. for Emerging Technology (INCET)*,
+ enhances its utility in therapeutic and educational settings.                                    IEEE, pp. 1–5, 2020.
+ Through real-time emotional adaptation and accessibility-first                             [11]  H. K. Kondaveeti and M. V. Goud, “Emotion detection using deep facial
+ design, the system not only bridges communication gaps but                                       features,” in *Proc. 2020 IEEE Int. Conf. on Advent Trends in
+ also fosters inclusion, emotional well-being, and learning                                       Multidisciplinary Research and Innovation (ICATMRI)*, pp. 1–8, IEEE,
+ opportunities. With further refinement and expansion, this                                       2020.
+ system has the potential to become a vital assistive tool that                             [12]  K. Tripathi, R. Gothi, and P. Wasnik, “Enhancing Whisper’s accuracy and
+ improves the quality of life for special needs children and their                                speed for Indian languages through prompt-tuning and tokenization,”
+                                                                                                  *arXiv preprint* arXiv:2412.19785, 2024.
+ families.                                                                                  [13] S. D. Urzo and F. Sciarrone, “AI4LA: An intelligent chatbot for
+                                   REFERENCES                                                     supporting students with dyslexia, based on generative AI,” in *Proc. 20th
+                                                                                                  Int. Conf. on Intelligent Tutoring Systems (ITS 2024)*, Thessaloniki,
+ [1]   J. C. Torrado, C. Bakke, and E. Gabarron, “Chatbots and children with                      Greece, June 2024.
+       special educational needs,” in *Universal Access in Human-Computer                   [14]  S. Panagiotou, P. Lameras, and H. Al-Samarraie, “AI chatbots and
+       Interaction*, vol. 13798, pp. 443–452, Springer, 2023.                                     cognitive control: Enhancing executive functions through chatbot
+ [2]   Y. Lyu, P. An, H. Zhang, K. Katsuragawa, and J. Zhao, “Designing AI-                       interactions—A systematic review,” *Brain Sciences*, vol. 15, no. 1, p.
+       enabled games to support social-emotional learning for children with                       47, 2025.
+       autism spectrum disorders,” *arXiv preprint* arXiv:2404.15576, 2024.                 [15]  D. Hadjistassou and T. Hadjistassou, “Multimodal AI in enhancing
+                                                                                                  intelligent tutoring systems,” *E-SPIN Group*, 2024.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+                                                                                        7
+Authorized licensed use limited to: GOVERNMENT COLLEGE OF ENGINEERING. Downloaded on March 14,2026 at 07:16:52 UTC from IEEE Xplore.  Restrictions apply.

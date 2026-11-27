@@ -1,0 +1,44 @@
+M. S. Remya et al.: AI for Speech Classification and Enhancement of Speech and Language Disorders
+FIGURE 2. Architecture of speech and language disorder classification.
+ment for people who stutter has been identified [31]. In the
+pediatric context, automated speech tools can outperform
+traditional evaluations, supporting early assistive interven-
+tions [8]. Speech-based methods are cost-effective, noninva-
+sive assistive technologies for managing Parkinson’s disease
+and Alzheimer’s disease, respectively [29] and [38]. In par-
+allel, recent literature on speech enhancement has advanced
+the development of intelligent pre-processing modules that
+improve speech intelligibility and quality in noisy, resource-
+constrained, or pathological speech settings. Reviews by
+[39] and [41], and others have underscored the importance
+of deep learning architectures—such as CRNNs, GANs,
+and Stacked Encoder-Decoder Architecture (SEGAN)—in
+enabling real-time and low-power enhancement pipelines that
+can be embedded in assistive systems. These enhancement
+models not only facilitate clearer speech perception for lis-
+teners and AI systems but also improve the accuracy of down-
+stream classification tasks. While prior reviews largely focus
+on classification or detection, this work uniquely integrates
+the growing body of enhancement literature, emphasizing
+its role in building robust, end-to-end AI-driven assistive
+technologies capable of supporting a broader range of clinical
+and functional impairments.
+III. SPEECH AND LANGUAGE DISORDER CLASSIFICATION
+ARCHITECTURE
+A typical comprehensive speech and language disorder clas-
+sification model [35] has a three-stage architecture: data
+collection, feature extraction, and classification, as shown
+in Fig. 2. In the data collection stage, diverse speech sam-
+ples from individuals with and without speech and language
+disorders are gathered. The datasets gathered must cover
+various disorders, such as stuttering, dysarthria, and apraxia,
+to capture the unique characteristics of each condition.
+Speech recordings are commonly complemented with
+multimodal data [44], such as video for facial movements
+or physiological data, to capture the full range of disor-
+dered speech behaviors. Multimodal data further allow deep
+insight into complex patterns of speech, thus justifying robust
+models for real applications. After the data are collected,
+preprocessing techniques such as noise reduction, volume
+normalization, and segmentation are applied to enhance the
+VOLUME 13, 2025 177141

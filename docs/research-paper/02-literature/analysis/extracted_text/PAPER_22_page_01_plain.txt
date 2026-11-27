@@ -1,0 +1,72 @@
+Received 2 January 2024, accepted 23 March 2024, date of publication 28 March 2024, date of current version 5 April 2024.
+Digital Object Identifier 10.1 109/ACCESS.2024.3382574
+The Detection of Dysarthria Severity Levels Using
+AI Models: A Review
+AFNAN AL-ALI
+ 1, SOMAYA AL-MAADEED
+ 1, (Senior Member, IEEE), MOUTAZ SALEH
+ 1,
+RANI CHINNAPPA NAIDU
+ 2, ZACHARIAH C. ALEX
+ 2, PRAKASH RAMACHANDRAN 2,
+RAJEEV KHOODEERAM
+ 3, AND RAJESH KUMAR M
+ 2, (Member, IEEE)
+1Computer Science and Engineering Department, Qatar University, Doha, Qatar
+2V ellore Institute of Technology, V ellore 632 014, India
+3Faculty of Sustainable Development and Engineering, Université des Mascareignes, Beau Bassin-Rose Hill 71203, Mauritius
+Corresponding author: Afnan Al-Ali (aa1805360@qu.edu.qa)
+This work was supported by the International Research Collaboration Co-Fund (IRCC) Cycle 06 (2023–2024) from Qatar University
+under Grant IRCC-2023-223.
+ABSTRACT Dysarthria, a speech disorder stemming from neurological conditions, affects communication
+and life quality. Precise classification and severity assessment are pivotal for therapy but are often
+subjective in traditional speech-language pathologist evaluations. Machine learning models offer objective
+assessment potential, enhancing diagnostic precision. This systematic review aims to comprehensively
+analyze current methodologies for classifying dysarthria based on severity levels, highlighting effective
+features for automatic classification and optimal AI techniques. We systematically reviewed the literature
+on the automatic classification of dysarthria severity levels. Sources of information will include electronic
+databases and grey literature. Selection criteria will be established based on relevance to the research
+questions. The findings of this systematic review will contribute to the current understanding of dysarthria
+classification, inform future research, and support the development of improved diagnostic tools. The
+implications of these findings could be significant in advancing patient care and improving therapeutic
+outcomes for individuals affected by dysarthria.
+INDEX TERMS Dysarthria, classification, severity levels, artificial intelligence (AI)-based models,
+intelligibility.
+I. INTRODUCTION
+Speech is a distinctive, intricate, dynamic motor activity
+that enables us to articulate our thoughts and emotions and
+interact with and regulate our surroundings. Furthermore,
+it constitutes one of the five heritable verbal traits, encom-
+passing speech, language, reading, writing, and spelling.
+Speech involves integrating neurocognitive processes for
+organizing thoughts into language, motor speech planning
+for executing verbal messages, and neuromuscular execution
+for coordinating speech muscles. Together, these processes
+constitute motor speech activities.
+When neurologic impairments affect these motor speech
+activities, a speech disorder will result, which can also be
+known as Motor speech disorder (MSD) [1], [2].
+The associate editor coordinating the review of this manuscript and
+approving it for publication was Rongbo Zhu
+ .
+There are two main types of MSD: dysarthrias and apraxia
+of speech. Dysarthria is a group of neurological speech
+disorders involving abnormalities in speech production and
+movement. These disorders manifest as changes in strength,
+speed, range, steadiness, tone, or accuracy of movements
+required for breathing, phonation, resonance, articulation,
+or prosody. Sensorimotor abnormalities, such as weakness,
+spasticity, incoordination, involuntary movements, or varia-
+tions in muscle tone, underlie dysarthria. The condition is
+specifically neurologic and can be categorized into distinct
+types based on perceptual characteristics and underlying
+neuropathophysiology. It is essential to define dysarthria
+accurately to differentiate it from other speech and language
+disorders and to ensure its meaningful application in research
+and clinical settings [2]. V erbal apraxia, also known as
+apraxia of speech, is a contentious condition that some view
+as a deficit in the motor planning of speech. This disorder
+VOLUME 12, 2024
+
+ 2024 The Authors. This work is licensed under a Creative Commons Attribution 4.0 License.
+For more information, see https://creativecommons.org/licenses/by/4.0/ 48223

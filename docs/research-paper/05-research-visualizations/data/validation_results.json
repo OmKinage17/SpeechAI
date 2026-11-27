@@ -1,0 +1,635 @@
+{
+  "date": "2026-11-12",
+  "checks": [
+    {
+      "check": "raw history copy is byte-identical",
+      "passed": true
+    },
+    {
+      "check": "raw scaler copy is byte-identical",
+      "passed": true
+    },
+    {
+      "check": "F01 exact original losses and epochs",
+      "passed": true
+    },
+    {
+      "check": "F02 exact original MAE series",
+      "passed": true
+    },
+    {
+      "check": "F03 exact original MAE series",
+      "passed": true
+    },
+    {
+      "check": "F04 exact original MAE series",
+      "passed": true
+    },
+    {
+      "check": "F05 exact original MAE series",
+      "passed": true
+    },
+    {
+      "check": "F06 exact original MAE series",
+      "passed": true
+    },
+    {
+      "check": "F07 exact original MAE series",
+      "passed": true
+    },
+    {
+      "check": "all metadata numeric columns/source rows copied exactly",
+      "passed": true
+    },
+    {
+      "check": "F08 source counts reconcile exactly",
+      "passed": true
+    },
+    {
+      "check": "UCLASS exact annotation numeric columns",
+      "passed": true
+    },
+    {
+      "check": "F09 numerator/denominator/percentage source agreement",
+      "passed": true
+    },
+    {
+      "check": "SEP-28k exact annotation numeric columns",
+      "passed": true
+    },
+    {
+      "check": "F10 threshold 1 exact coverage",
+      "passed": true
+    },
+    {
+      "check": "F10 threshold 2 exact coverage",
+      "passed": true
+    },
+    {
+      "check": "F11 wpm/UCLASS exact full-range/quartiles",
+      "passed": true
+    },
+    {
+      "check": "F11 wpm/LibriStutter exact full-range/quartiles",
+      "passed": true
+    },
+    {
+      "check": "F11 wpm/SEP-28k exact full-range/quartiles",
+      "passed": true
+    },
+    {
+      "check": "F11 filler_count/UCLASS exact full-range/quartiles",
+      "passed": true
+    },
+    {
+      "check": "F11 filler_count/LibriStutter exact full-range/quartiles",
+      "passed": true
+    },
+    {
+      "check": "F11 filler_count/SEP-28k exact full-range/quartiles",
+      "passed": true
+    },
+    {
+      "check": "F11 stammer_count/UCLASS exact full-range/quartiles",
+      "passed": true
+    },
+    {
+      "check": "F11 stammer_count/LibriStutter exact full-range/quartiles",
+      "passed": true
+    },
+    {
+      "check": "F11 stammer_count/SEP-28k exact full-range/quartiles",
+      "passed": true
+    },
+    {
+      "check": "F11 pause_count/UCLASS exact full-range/quartiles",
+      "passed": true
+    },
+    {
+      "check": "F11 pause_count/LibriStutter exact full-range/quartiles",
+      "passed": true
+    },
+    {
+      "check": "F11 pause_count/SEP-28k exact full-range/quartiles",
+      "passed": true
+    },
+    {
+      "check": "F11 clarity/UCLASS exact full-range/quartiles",
+      "passed": true
+    },
+    {
+      "check": "F11 clarity/LibriStutter exact full-range/quartiles",
+      "passed": true
+    },
+    {
+      "check": "F11 clarity/SEP-28k exact full-range/quartiles",
+      "passed": true
+    },
+    {
+      "check": "F11 wer/UCLASS exact full-range/quartiles",
+      "passed": true
+    },
+    {
+      "check": "F11 wer/LibriStutter exact full-range/quartiles",
+      "passed": true
+    },
+    {
+      "check": "F11 wer/SEP-28k exact full-range/quartiles",
+      "passed": true
+    },
+    {
+      "check": "checkpoint has only approved inert configuration global",
+      "passed": true
+    },
+    {
+      "check": "F12 wpm errors match checkpoint",
+      "passed": true
+    },
+    {
+      "check": "F12 filler_count errors match checkpoint",
+      "passed": true
+    },
+    {
+      "check": "F12 stammer_count errors match checkpoint",
+      "passed": true
+    },
+    {
+      "check": "F12 pause_count errors match checkpoint",
+      "passed": true
+    },
+    {
+      "check": "F12 clarity errors match checkpoint",
+      "passed": true
+    },
+    {
+      "check": "F12 wer errors match checkpoint",
+      "passed": true
+    },
+    {
+      "check": "checkpoint/history selected epoch and loss match",
+      "passed": true
+    },
+    {
+      "check": "recovered historical batch size is 2",
+      "passed": true
+    },
+    {
+      "check": "F13 exact physical bytes/MiB",
+      "passed": true
+    },
+    {
+      "check": "LibriStutter 4736 selected files/aggregates reconcile",
+      "passed": true
+    },
+    {
+      "check": "LibriStutter original per-file hashes unchanged",
+      "passed": true
+    },
+    {
+      "check": "F14 denominator and positive counts",
+      "passed": true
+    },
+    {
+      "check": "F01 PNG DPI/width",
+      "passed": true
+    },
+    {
+      "check": "F01 one-page 84 mm vector PDF",
+      "passed": true
+    },
+    {
+      "check": "F01 SVG parses and caption exists",
+      "passed": true
+    },
+    {
+      "check": "F02 PNG DPI/width",
+      "passed": true
+    },
+    {
+      "check": "F02 one-page 84 mm vector PDF",
+      "passed": true
+    },
+    {
+      "check": "F02 SVG parses and caption exists",
+      "passed": true
+    },
+    {
+      "check": "F03 PNG DPI/width",
+      "passed": true
+    },
+    {
+      "check": "F03 one-page 84 mm vector PDF",
+      "passed": true
+    },
+    {
+      "check": "F03 SVG parses and caption exists",
+      "passed": true
+    },
+    {
+      "check": "F04 PNG DPI/width",
+      "passed": true
+    },
+    {
+      "check": "F04 one-page 84 mm vector PDF",
+      "passed": true
+    },
+    {
+      "check": "F04 SVG parses and caption exists",
+      "passed": true
+    },
+    {
+      "check": "F05 PNG DPI/width",
+      "passed": true
+    },
+    {
+      "check": "F05 one-page 84 mm vector PDF",
+      "passed": true
+    },
+    {
+      "check": "F05 SVG parses and caption exists",
+      "passed": true
+    },
+    {
+      "check": "F06 PNG DPI/width",
+      "passed": true
+    },
+    {
+      "check": "F06 one-page 84 mm vector PDF",
+      "passed": true
+    },
+    {
+      "check": "F06 SVG parses and caption exists",
+      "passed": true
+    },
+    {
+      "check": "F07 PNG DPI/width",
+      "passed": true
+    },
+    {
+      "check": "F07 one-page 84 mm vector PDF",
+      "passed": true
+    },
+    {
+      "check": "F07 SVG parses and caption exists",
+      "passed": true
+    },
+    {
+      "check": "F08 PNG DPI/width",
+      "passed": true
+    },
+    {
+      "check": "F08 one-page 84 mm vector PDF",
+      "passed": true
+    },
+    {
+      "check": "F08 SVG parses and caption exists",
+      "passed": true
+    },
+    {
+      "check": "F09 PNG DPI/width",
+      "passed": true
+    },
+    {
+      "check": "F09 one-page 84 mm vector PDF",
+      "passed": true
+    },
+    {
+      "check": "F09 SVG parses and caption exists",
+      "passed": true
+    },
+    {
+      "check": "F10 PNG DPI/width",
+      "passed": true
+    },
+    {
+      "check": "F10 one-page 84 mm vector PDF",
+      "passed": true
+    },
+    {
+      "check": "F10 SVG parses and caption exists",
+      "passed": true
+    },
+    {
+      "check": "F11 PNG DPI/width",
+      "passed": true
+    },
+    {
+      "check": "F11 one-page 84 mm vector PDF",
+      "passed": true
+    },
+    {
+      "check": "F11 SVG parses and caption exists",
+      "passed": true
+    },
+    {
+      "check": "F12 PNG DPI/width",
+      "passed": true
+    },
+    {
+      "check": "F12 one-page 84 mm vector PDF",
+      "passed": true
+    },
+    {
+      "check": "F12 SVG parses and caption exists",
+      "passed": true
+    },
+    {
+      "check": "F13 PNG DPI/width",
+      "passed": true
+    },
+    {
+      "check": "F13 one-page 84 mm vector PDF",
+      "passed": true
+    },
+    {
+      "check": "F13 SVG parses and caption exists",
+      "passed": true
+    },
+    {
+      "check": "F14 PNG DPI/width",
+      "passed": true
+    },
+    {
+      "check": "F14 one-page 84 mm vector PDF",
+      "passed": true
+    },
+    {
+      "check": "F14 SVG parses and caption exists",
+      "passed": true
+    },
+    {
+      "check": "all titles/labels/legend texts/annotations fit canvas",
+      "passed": true
+    },
+    {
+      "check": "all protected inputs unchanged",
+      "passed": true
+    },
+    {
+      "check": "14 supported figures/42 exported files",
+      "passed": true
+    },
+    {
+      "check": "all four categories document missing evidence",
+      "passed": true
+    }
+  ],
+  "passed": 93,
+  "failed": 0,
+  "figures": 14,
+  "exports": 42,
+  "format_checks": [
+    {
+      "figure": "F01",
+      "png_pixels": [
+        992,
+        765
+      ],
+      "png_dpi": [
+        299.9994,
+        299.9994
+      ],
+      "pdf_width_mm": 84.00000000000972,
+      "files": [
+        "01-training-results/01_training_validation_loss.png",
+        "01-training-results/01_training_validation_loss.pdf",
+        "01-training-results/01_training_validation_loss.svg"
+      ]
+    },
+    {
+      "figure": "F02",
+      "png_pixels": [
+        992,
+        705
+      ],
+      "png_dpi": [
+        299.9994,
+        299.9994
+      ],
+      "pdf_width_mm": 84.00000000000972,
+      "files": [
+        "01-training-results/02_validation_mae_wpm.png",
+        "01-training-results/02_validation_mae_wpm.pdf",
+        "01-training-results/02_validation_mae_wpm.svg"
+      ]
+    },
+    {
+      "figure": "F03",
+      "png_pixels": [
+        992,
+        705
+      ],
+      "png_dpi": [
+        299.9994,
+        299.9994
+      ],
+      "pdf_width_mm": 84.00000000000972,
+      "files": [
+        "01-training-results/03_validation_mae_filler_count.png",
+        "01-training-results/03_validation_mae_filler_count.pdf",
+        "01-training-results/03_validation_mae_filler_count.svg"
+      ]
+    },
+    {
+      "figure": "F04",
+      "png_pixels": [
+        992,
+        705
+      ],
+      "png_dpi": [
+        299.9994,
+        299.9994
+      ],
+      "pdf_width_mm": 84.00000000000972,
+      "files": [
+        "01-training-results/04_validation_mae_stammer_count.png",
+        "01-training-results/04_validation_mae_stammer_count.pdf",
+        "01-training-results/04_validation_mae_stammer_count.svg"
+      ]
+    },
+    {
+      "figure": "F05",
+      "png_pixels": [
+        992,
+        705
+      ],
+      "png_dpi": [
+        299.9994,
+        299.9994
+      ],
+      "pdf_width_mm": 84.00000000000972,
+      "files": [
+        "01-training-results/05_validation_mae_pause_count.png",
+        "01-training-results/05_validation_mae_pause_count.pdf",
+        "01-training-results/05_validation_mae_pause_count.svg"
+      ]
+    },
+    {
+      "figure": "F06",
+      "png_pixels": [
+        992,
+        705
+      ],
+      "png_dpi": [
+        299.9994,
+        299.9994
+      ],
+      "pdf_width_mm": 84.00000000000972,
+      "files": [
+        "01-training-results/06_validation_mae_clarity.png",
+        "01-training-results/06_validation_mae_clarity.pdf",
+        "01-training-results/06_validation_mae_clarity.svg"
+      ]
+    },
+    {
+      "figure": "F07",
+      "png_pixels": [
+        992,
+        705
+      ],
+      "png_dpi": [
+        299.9994,
+        299.9994
+      ],
+      "pdf_width_mm": 84.00000000000972,
+      "files": [
+        "01-training-results/07_validation_mae_wer.png",
+        "01-training-results/07_validation_mae_wer.pdf",
+        "01-training-results/07_validation_mae_wer.svg"
+      ]
+    },
+    {
+      "figure": "F08",
+      "png_pixels": [
+        992,
+        705
+      ],
+      "png_dpi": [
+        299.9994,
+        299.9994
+      ],
+      "pdf_width_mm": 84.00000000000972,
+      "files": [
+        "02-dataset-comparisons/08_dataset_source_composition.png",
+        "02-dataset-comparisons/08_dataset_source_composition.pdf",
+        "02-dataset-comparisons/08_dataset_source_composition.svg"
+      ]
+    },
+    {
+      "figure": "F09",
+      "png_pixels": [
+        992,
+        780
+      ],
+      "png_dpi": [
+        299.9994,
+        299.9994
+      ],
+      "pdf_width_mm": 84.00000000000972,
+      "files": [
+        "02-dataset-comparisons/09_uclass_multilabel_coverage.png",
+        "02-dataset-comparisons/09_uclass_multilabel_coverage.pdf",
+        "02-dataset-comparisons/09_uclass_multilabel_coverage.svg"
+      ]
+    },
+    {
+      "figure": "F10",
+      "png_pixels": [
+        992,
+        930
+      ],
+      "png_dpi": [
+        299.9994,
+        299.9994
+      ],
+      "pdf_width_mm": 84.00000000000972,
+      "files": [
+        "02-dataset-comparisons/10_sep28k_vote_threshold_coverage.png",
+        "02-dataset-comparisons/10_sep28k_vote_threshold_coverage.pdf",
+        "02-dataset-comparisons/10_sep28k_vote_threshold_coverage.svg"
+      ]
+    },
+    {
+      "figure": "F11",
+      "png_pixels": [
+        992,
+        1395
+      ],
+      "png_dpi": [
+        299.9994,
+        299.9994
+      ],
+      "pdf_width_mm": 84.00000000000972,
+      "files": [
+        "02-dataset-comparisons/11_metadata_target_distributions.png",
+        "02-dataset-comparisons/11_metadata_target_distributions.pdf",
+        "02-dataset-comparisons/11_metadata_target_distributions.svg"
+      ]
+    },
+    {
+      "figure": "F12",
+      "png_pixels": [
+        992,
+        1335
+      ],
+      "png_dpi": [
+        299.9994,
+        299.9994
+      ],
+      "pdf_width_mm": 84.00000000000972,
+      "files": [
+        "03-model-accuracy/12_checkpoint_validation_mae_rmse.png",
+        "03-model-accuracy/12_checkpoint_validation_mae_rmse.pdf",
+        "03-model-accuracy/12_checkpoint_validation_mae_rmse.svg"
+      ]
+    },
+    {
+      "figure": "F13",
+      "png_pixels": [
+        992,
+        555
+      ],
+      "png_dpi": [
+        299.9994,
+        299.9994
+      ],
+      "pdf_width_mm": 84.00000000000972,
+      "files": [
+        "04-model-performance/13_checkpoint_storage_footprint.png",
+        "04-model-performance/13_checkpoint_storage_footprint.pdf",
+        "04-model-performance/13_checkpoint_storage_footprint.svg"
+      ]
+    },
+    {
+      "figure": "F14",
+      "png_pixels": [
+        992,
+        795
+      ],
+      "png_dpi": [
+        299.9994,
+        299.9994
+      ],
+      "pdf_width_mm": 84.00000000000972,
+      "files": [
+        "02-dataset-comparisons/14_libristutter_annotation_coverage.png",
+        "02-dataset-comparisons/14_libristutter_annotation_coverage.pdf",
+        "02-dataset-comparisons/14_libristutter_annotation_coverage.svg"
+      ]
+    }
+  ],
+  "protected_input_files": 426,
+  "additional_libristutter_annotation_files_hashed": 4736,
+  "changed_protected_inputs": [],
+  "visual_layout_inspection": [
+    "F01",
+    "F09",
+    "F10",
+    "F11",
+    "F12",
+    "F13",
+    "F14"
+  ],
+  "new_model_inference_or_training": false,
+  "scope": "Source-value/format/preservation validation, not independent predictive accuracy or clinical validation"
+}

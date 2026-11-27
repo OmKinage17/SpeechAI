@@ -1,0 +1,147 @@
+A. Al-Ali et al.: Detection of Dysarthria Severity Levels Using AI Models: A Review
+[7] G. Noffs, T. Perera, S. C. Kolbe, C. J. Shanahan, F. M. C. Boonstra,
+A. Evans, H. Butzkueven, A. van der Walt, and A. P . V ogel, ‘‘What
+speech can tell us: A systematic review of dysarthria characteristics in
+multiple sclerosis,’’ Autoimmunity Rev., vol. 17, no. 12, pp. 1202–1209,
+Dec. 2018.
+[8] P . Gandhi, S. Tobin, M. V ongphakdi, A. Copley, and K. Watter,
+‘‘A scoping review of interventions for adults with dysarthria following
+traumatic brain injury,’’ Brain Injury, vol. 34, no. 4, pp. 466–479,
+Mar. 2020.
+[9] C. Mackenzie, ‘‘Dysarthria in stroke: A narrative review of its description
+and the outcome of intervention,’’ Int. J. Speech-Language Pathol.,
+vol. 13, no. 2, pp. 125–136, Apr. 2011.
+[10] J. Lee, A. Madhavan, E. Krajewski, and S. Lingenfelter, ‘‘Assessment of
+dysarthria and dysphagia in patients with amyotrophic lateral sclerosis:
+Review of the current evidence,’’ Muscle Nerve , vol. 64, no. 5,
+pp. 520–531, Nov. 2021.
+[11] E. Finch, A. F. Rumbach, and S. Park, ‘‘Speech pathology management
+of non-progressive dysarthria: A systematic review of the literature,’’
+Disability Rehabil., vol. 42, no. 3, pp. 296–306, Jan. 2020.
+[12] C. Whillans, M. Lawrie, E. A. Cardell, C. Kelly, and R. Wenke,
+‘‘A systematic review of group intervention for acquired dysarthria in
+adults,’’ Disability Rehabil., vol. 44, no. 13, pp. 3002–3018, Jun. 2022.
+[13] Y .-J. Park and J.-M. Lee, ‘‘Effect of acupuncture intervention and
+manipulation types on poststroke dysarthria: A systematic review
+and meta-analysis,’’ Evidence-Based Complementary Alternative Med.,
+vol. 2020, pp. 1–17, Sep. 2020.
+[14] A. K. Shanmugam and R. Marimuthu, ‘‘A critical analysis and review of
+assistive technology: Advancements, laws, and impact on improving the
+rehabilitation of dysarthric patients,’’ in Handbook of Decision Support
+Systems for Neurological Disorders. Amsterdam, The Netherlands:
+Elsevier, 2021, pp. 263–281.
+[15] H. P . Rowe, S. E. Gutz, M. F. Maffei, K. Tomanek, and J. R. Green,
+‘‘Characterizing dysarthria diversity for automatic speech recognition:
+A tutorial from the clinical perspective,’’ Frontiers Comput. Sci., vol. 4,
+p. 43, Apr. 2022.
+[16] R. Chiaramonte and M. V ecchio, ‘‘A systematic review of measures of
+dysarthria severity in stroke patients,’’PM&R, vol. 13, no. 3, pp. 314–324,
+Mar. 2021.
+[17] R. Palmer and P . Enderby, ‘‘Methods of speech therapy treatment for
+stable dysarthria: A review,’’ Adv. Speech Lang. Pathol. , vol. 9, no. 2,
+pp. 140–153, Jan. 2007.
+[18] A. Huang, K. Hall, C. Watson, and S. R. Shahamiri, ‘‘A review of
+automated intelligibility assessment for dysarthric speakers,’’ in Proc.
+Int. Conf. Speech Technol. Human-Comput. Dialogue (SpeD), Oct. 2021,
+pp. 19–24.
+[19] K. L. Stipancic, K. M. Palmer, H. P . Rowe, Y . Y unusova, J. D. Berry,
+and J. R. Green, ‘‘‘Y ou say severe, I say mild’: Toward an empirical
+classification of dysarthria severity,’’ J. Speech, Lang., Hearing Res.,
+vol. 64, no. 12, pp. 4718–4735, Dec. 2021.
+[20] M. R. McNeil, K. J. Ballard, J. R. Duffy, J. Wambaugh, P . van Lieshout,
+B. Maassen, and H. Terband, ‘‘Apraxia of speech theory, assessment,
+differential diagnosis, and treatment: Past, present, and future,’’ inSpeech
+Motor Control in Normal and Disordered Speech: Future Developments
+in Theory and Methodology. Rockville, MD, USA: ASHA Press, 2017,
+pp. 195–221.
+[21] J. M. Barkmeier-Kraemer and H. M. Clark, ‘‘Speech–language pathology
+evaluation and management of hyperkinetic disorders affecting speech
+and swallowing function,’’Tremor Other Hyperkinetic Movements, vol. 7,
+p. 489, Sep. 2017.
+[22] P . Enderby, ‘‘Frenchay dysarthria assessment,’’ Brit. J. Disorders
+Commun., vol. 15, no. 3, pp. 165–173, 1980.
+[23] K. M. Y orkston, D. R. Beukelman, and C. Traynor, ‘‘Assessment of
+intelligibility of dysarthric speech,’’ Austin, TX, USA, Tech. Rep., 1984.
+[24] S. J. Robertson, ‘‘Dysarthria profile,’’ in Communication Skill Builders.
+Buckinghamshire: Winslow, Communication Skill Builders, 1987.
+[25] B. H. Jacobson, A. Johnson, C. Grywalski, A. Silbergleit, G. Jacobson,
+M. S. Benninger, and C. W. Newman, ‘‘The voice handicap index (VHI)
+development and validation,’’ Amer . J. Speech-Language Pathol., vol. 6,
+no. 3, pp. 66–70, 1997.
+[26] D. B. Freed, Motor Speech Disorders: Diagnosis and Treatment.
+San Diego, CA, USA: Plural Publishing, 2018.
+[27] S. Blaustein and A. Bar, ‘‘Reliability of perceptual voice assessment,’’
+J. Commun. Disorders, vol. 16, no. 2, pp. 157–161, Mar. 1983.
+[28] S. A. S. A. Y aari and N. Almaflehi, ‘‘V alidation of communication
+activities of daily living- second edition (CADL-2) on Arab aphasics:
+Controlled study,’’ J. Study English Linguistics , vol. 1, no. 2, p. 99,
+Dec. 2013.
+[29] A. M. Altaher, S. Y . Chu, R. B. M. Kam, and R. A. Razak, ‘‘A report of
+assessment tools for individuals with dysarthria,’’ Open Public Health J.,
+vol. 12, no. 1, pp. 384–386, Sep. 2019.
+[30] J. I. Godino-Llorente and P . Gomez-Vilda, ‘‘Automatic detection of voice
+impairments by means of short-term cepstral parameters and neural
+network based detectors,’’ IEEE Trans. Biomed. Eng., vol. 51, no. 2,
+pp. 380–384, Feb. 2004.
+[31] A. Hernandez, S. Kim, and M. Chung, ‘‘Prosody-based measures for
+automatic severity assessment of dysarthric speech,’’ Appl. Sci., vol. 10,
+no. 19, p. 6999, Oct. 2020.
+[32] A. Gallardo-Antolín and J. M. Montero, ‘‘An auditory saliency pooling-
+based LSTM model for speech intelligibility classification,’’ Symmetry,
+vol. 13, no. 9, p. 1728, Sep. 2021.
+[33] J. C. V . Correa, T. Arias, J. R. Orozco-Arroyave, and E. Nöth,
+‘‘A multitask learning approach to assess the dysarthria severity in
+patients with Parkinson’s disease,’’ in Proc. INTERSPEECH, Sep. 2018,
+pp. 456–460.
+[34] L. Parisi, N. RaviChandran, and M. L. Manaog, ‘‘Feature-driven machine
+learning to improve early diagnosis of Parkinson’s disease,’’ Expert Syst.
+Appl., vol. 110, pp. 182–190, Nov. 2018.
+[35] L. Xu, J. Liss, and V . Berisha, ‘‘Dysarthria detection based on a deep
+learning model with a clinically-interpretable layer,’’ JASA Exp. Lett.,
+vol. 3, no. 1, Jan. 2023, Art. no. 015201.
+[36] R. D. Kent, G. Weismer, J. F. Kent, H. K. V orperian, and J. R. Duffy,
+‘‘Acoustic studies of dysarthric speech: Methods, progress, and poten-
+tial,’’ J. Commun. Disorders, vol. 32, no. 3, pp. 141–186, 1999.
+[37] S. Sapir, L. O. Ramig, J. L. Spielman, and C. Fox, ‘‘Formant
+centralization ratio: A proposal for a new acoustic measure of dysarthric
+speech,’’ J. Speech, Lang., Hearing Res., vol. 53, no. 1, pp. 114–125,
+Feb. 2010.
+[38] H. Kim, M. Hasegawa-Johnson, and A. Perlman, ‘‘V owel contrast and
+speech intelligibility in dysarthria,’’ F olia Phoniatrica Logopaedica,
+vol. 63, no. 4, pp. 187–194, 2011.
+[39] J. R. Orozco-Arroyave, J. D. Arias-Londoño, J. F. V argas-Bonilla,
+M. C. Gonzalez-Rátiva, and E. Nöth, ‘‘New Spanish speech corpus
+database for the analysis of people suffering from Parkinson’s disease,’’
+in Proc. LREC, 2014, pp. 342–347.
+[40] G. Tartarisco, R. Bruschetta, S. Summa, L. Ruta, M. Favetta,
+M. Busà, A. Romano, E. Castelli, F. Marino, A. Cerasa, T. Schirinzi,
+M. Petrarca, E. Bertini, G. V asco, and G. Pioggia, ‘‘Artificial intelligence
+for dysarthria assessment in children with ataxia: A hierarchical
+approach,’’ IEEE Access, vol. 9, pp. 166720–166735, 2021.
+[41] D. Kempler and D. V . Lancker, ‘‘Effect of speech task on intelligibility
+in dysarthria: A case study of Parkinson’s disease,’’ Brain Lang., vol. 80,
+no. 3, pp. 449–464, Mar. 2002.
+[42] U. Ayvaz, H. Gürüler, F. Khan, N. Ahmed, T. Whangbo, and
+A. A. Bobomirzaevich, ‘‘Automatic speaker recognition using mel-
+frequency cepstral coefficients through machine learning,’’ Comput.,
+Mater . Continua, vol. 71, no. 3, pp. 5511–5521, 2022.
+[43] A. A. Joshy and R. Rajan, ‘‘Dysarthria severity classification using multi-
+head attention and multi-task learning,’’ Speech Commun., vol. 147,
+pp. 1–11, Feb. 2023.
+[44] A. Bandini, J. R. Green, B. Taati, S. Orlandi, L. Zinman, and Y . Y unusova,
+‘‘Automatic detection of amyotrophic lateral sclerosis (ALS) from video-
+based analysis of facial movements: Speech and non-speech tasks,’’
+in Proc. 13th IEEE Int. Conf. Autom. Face Gesture Recognit. (FG),
+May 2018, pp. 150–157.
+[45] H. Ackermann, I. Hertrich, and G. Scharf, ‘‘Kinematic analysis of lower
+lip movements in ataxic dysarthria,’’ J. Speech, Lang., Hearing Res.,
+vol. 38, no. 6, pp. 1252–1259, Dec. 1995.
+[46] W. Xue, R. van Hout, C. Cucchiarini, and H. Strik, ‘‘Assessing
+speech intelligibility of pathological speech in sentences and word lists:
+The contribution of phoneme-level measures,’’ J. Commun. Disorders,
+vol. 102, Mar. 2023, Art. no. 106301.
+[47] W. Xue, R. van Hout, C. Cucchiarini, and H. Strik, ‘‘Assessing speech
+intelligibility of pathological speech: Test types, ratings and transcription
+measures,’’ Clin. Linguistics Phonetics, vol. 37, no. 1, pp. 52–76,
+Jan. 2023.
+VOLUME 12, 2024 48235

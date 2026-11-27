@@ -1,0 +1,92 @@
+contrast colors, large buttons with child-friendly icons, and a 
+structured layout divided into clearly defined sections: speech 
+input, emotion recognition output, and chatbot response area. 
+Meanwhile, emotion detection is represented with facial display 
+or textual emotion tags. The chatbot responses are dynamically 
+generated and displayed using large fonts and, where applicable, 
+supported by audio  playback and relevant  images  to aid 
+comprehension. 
+ 
+Fig. 4. Communication Interface 
+E. Text to Speech Module 
+To enhance interaction for non-verbal or low-literacy users, 
+the interface includes a text-to-speech (TTS) module and an 
+emotion-linked story playback system. After each chatbot 
+response, a dedicated "Play Response" button allows children to 
+hear the output in Malayalam, powered by the gTTS engine and 
+integrated with pygame for smooth playback. This feature 
+ensures that even children who cannot read can engage 
+meaningfully with the chatbot. Furthermore, the interface 
+includes a "Play Story" tab that automatically selects and plays 
+a story aligned with the detected emotion, such as joyful stories 
+for "Happy" or comforting ones for "Sad” reinforcing emotional 
+intelligence and providing empathetic engagement. All audio 
+responses are triggered with large, accessible buttons, and the 
+media playback is handled in background threads to ensure a 
+responsive and non-blocking user experience. These audio-
+centric elements make the interface multimodal and emotionally 
+adaptive, significantly improving its effectiveness for special 
+needs education and communication.  To enhance child 
+engagement, especially for children with speech or emotional 
+challenges, a "Dora-style" voice customization technique is 
+applied using the Pydub library 
+Main Component AI Technologies Used 
+Pronunciation 
+Practice / Articulation 
+Practice 
+Malayalam Speech-to-Text model (fine-
+tuned Whisper) - Similarity-based 
+articulation check 
+Speech Recognition 
+Module 
+Fine-tuned OpenAI Whisper model, - 
+Transformer model architecture, Feature 
+extractor (log Mel spectrograms), Data 
+fine-tuning with "ai4bharat/Shrutilipi" 
+dataset 
+Emotion Recognition 
+Module 
+Deep Learning Model (CNN 
+architecture), - FER (Facial Expression 
+Recognition) dataset, - Haar cascade 
+classifier (for face detection) 
+Malayalam Chatbot 
+Creation 
+mBART 50-based Malayalam chatbot 
+(fine-tuned transformer model) , 
+CustomCSV dataset for emotion-
+specific 7 responses for each question, 
+Seq2SeqTrainer  
+Text-to-Speech (TTS) 
+Module 
+Google Text-to-Speech(gTTS) library , 
+- Pygame mixer (for audio playback), 
+Pitch manipulation (Dora-style voice 
+customization using pydub) 
+Fig. 5. Table of various modules and technology used 
+IV. RESULTS AND DISCUSSION 
+Testing was performed in three phases: functionality testing, 
+usability testing, and performance evaluation. Functionality was 
+verified by manually testing each module—audio transcription 
+accuracy, facial emotion detection robustness, and response 
+relevance of the chatbot. Usability was assessed with sample 
+interaction sessions simulating different emotional states, 
+ensuring the system delivered varied and appropriate responses. 
+Performance metrics included WER rate for speech detection, 
+F1-scores for emotion detection and BLEU rate for chatbot. The 
+emotion model performed best on the "happy" and "surprise" 
+classes, achieving F1-scores of 0.7302 and 0.6904 respectively. 
+However, performance was relatively low for emotions like 
+"fear" (F1 = 0.3508) and "sad" (F1 = 0.3781), suggesting 
+difficulty distinguishing among subtle negative emotions. Class 
+imbalance and possible overlap in visual features between 
+emotions could be contributing factors to misclassification. 
+ 
+Fig. 6. F1 score Emotion Detection System 
+The fair performance is likely due to class imbalance and 
+limited model complexity, which can be improved by using 
+deeper architectures (e.g.,ResNet), applying advanced data 
+augmentation, and balancing the dataset through oversampling 
+or class weighting. 
+5
+Authorized licensed use limited to: GOVERNMENT COLLEGE OF ENGINEERING. Downloaded on March 14,2026 at 07:16:52 UTC from IEEE Xplore.  Restrictions apply. 

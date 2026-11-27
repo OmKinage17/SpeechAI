@@ -1,0 +1,91 @@
+C. Integration with OpenAI API 
+      The integration with the OpenAI API is one of the core 
+components of Smart Prep. The OpenAI API is known for its 
+advanced natural language processing (NLP) capabilities, 
+which allow for the generation of highly relevant and 
+contextually appropriate feedback. I n Smart Prep, this 
+capability is used to simulate realistic interview scenarios by 
+generating dynamic responses based on user inputs. 
+ User answers are sent to the OpenAI API for 
+processing. 
+ The API gives feedback, including suggestions and 
+alternative ways to respond. 
+ Flask sends this feedback to the Svelte frontend, 
+which displays it to the user immediately. 
+This integration allows Smart Prep to adapt to each user’s 
+response, providing personalized feedback. It ensures users 
+are practicing with real-time, dynamic interactions rather than 
+static questions and answers. 
+D. Agent Configuration and Prompt Design 
+     In Smart Prep, the interview agents are skillfully designed 
+using prompt engineering techniques to replicate various 
+types of interviews, creating a highly adaptive and realistic 
+experience. Instead of relying on static, pre-written questions, 
+these agents dynamically adjust their inquiries based on the 
+type of interview selected. This adaptability is achieved 
+through advanced prompts that guide the OpenAI API to 
+generate questions specifically to each interview style. 
+    This dynamic, context -specific approach ensures that the 
+practice sessions are closely aligned with real-world interview 
+situations. Users are exposed to varied and comprehensive 
+scenarios, making them better prepared for different interview 
+formats. 
+E. Speech-to-Text Functionality 
+      A key feature of Smart Prep is its speech -to-text 
+functionality, which allows users to respond to questions 
+verbally, simulating a more natural inte rview environment. 
+This feature enhances the realism of the platform, as users can 
+practice their verbal communication skills —a critical aspect 
+of real-life interviews. The steps involved in the speech-to-text 
+functionality are illustrated in Fig. 3. 
+ 
+Fig. 3.  Speech-to-Text Process Diagram 
+The speech-to-text module works as follows: 
+1. Users speak their answers into their device’s 
+microphone. 
+2. The spoken input is transcribed into text by the 
+speech-to-text engine. 
+3. The transcribed text is sent to the Flask backend for 
+further processing, just like a typed response. 
+4. Feedback is generated in the same manner and 
+returned to the user, allowing them to improve both 
+their verbal and content -related aspects of 
+communication. 
+ 
+This feature is particularly valuable for users who want to 
+practice answering questions verbally, helping them gain 
+confidence in delivering responses out loud and refining their 
+verbal communication skills. 
+ 
+F. Session Tracking with Thread and Message IDs 
+      Session tracking in Smart Prep  is managed using a 
+combination of thread and message IDs. Each interaction is 
+associated with a unique thread ID, which links together all 
+related messages and feedback from that session. 
+ Thread IDs ensure that all user interactions within a 
+specific session are grouped together, allowing users 
+to review entire sessions, including questions, 
+answers, and feedback. 
+ Message IDs are assigned to individual exchanges 
+within the session, ensuring that each question -
+answer pair is uniquely identifiable 
+G. Scenario of an interviewee giving an interview 
+      Here is the scenario where Interviewee introducing herself 
+or himself and selecting the Dev Ops Engineer, HR Manger , 
+and Software Engineer as interviewers for the interview. 
+The process begins with the interviewee introducing 
+themselves, as depicted in Fig.  4. These agents then ask 
+questions separately, analysing her answers and providing 
+insights into areas she needs to focus on for her main 
+interview, along with suggestions for self-improvement. 
+Fig. 5 . illustrates the questions posed by the DevOps 
+Engineer, HR Manager, and Software Engineer during the 
+interview. The evaluation of the interviewee's answers is 
+detailed in Fig. 6. 
+Further, Fig. 7.  highlights the evaluation conducted by 
+each interviewer individually. Finally, the overall evaluation 
+and suggested improvements for the interviewee are 
+summarized in Fig. 8. 
+ 
+Fig. 4.  Interviewee introduces him/her self 
+Authorized licensed use limited to: GOVERNMENT COLLEGE OF ENGINEERING. Downloaded on March 14,2026 at 07:20:39 UTC from IEEE Xplore.  Restrictions apply. 

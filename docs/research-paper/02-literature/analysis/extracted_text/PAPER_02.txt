@@ -1,0 +1,468 @@
+===== PDF PAGE 1 =====
+        AI-Based English Vowel Formant Recognition and
+                                Pronunciation Correction Platform
+
+                                Jianying Deng                                                                        Chuang Liu*
+            School of Foreign Languages, Shenzhen University                                Shenzhen Nanshan District Arts and Sciences Experimental
+                              Shenzhen, China                                                                           School
+                         Faculty of Foreign Studies                                                                Shenzhen, China
+                 Beijing Language and Culture University                                       * Corresponding author: Liuchuang618@outlook.com
+                                Beijing, China
+                            506513879@qq.com
+
+                                 Zixin Zhou
+     College of Letters & Science, University of Wisconsin-Madison
+                               Madison, USA
+                             zhou588@wisc.edu
+
+       Abstract—English vowel pronunciation is very challenging for                      Currently, English pronunciation correction primarily relies
+   non-native English learners, as it requires precise articulation                  on teacher feedback and imitation exercises, which falls short
+   often guided by subjective feedback without objective standard.                   when addressing subtle differences in vowel sounds. The
+   Existing tools give overall scores based on speech recognition, but               articulation of vowels involves complex mechanisms, such as
+   lack real-time corrective feedback for articulatory details like                  tongue height, front-back position, and lip rounding. These
+   tongue position, placement, and lip shape. They also show that                    intricacies make it challenging to correct specific pronunciation
+   there is no well-established digital standard for the measurement                 errors. Although some speech recognition technologies have
+   of English vowel pronunciation, which can hinder reliability in                   been applied to pronunciation training, such as automated
+   training for this reason. In this study, we present a pronunciation
+   correction platform based on AI and formant analysis (F1, F2, F3)                 pronunciation scoring systems [4], [5], [6], [7] , they often focus
+   for providing real-time feedback and visualization of the                         on overall speech quality and lack fine-grained analysis and
+   articulatory adjustments. Over the course of their study, learners                real-time feedback for specific articulatory features like vowel
+   get feedback that gives them precise direction on tongue height,                  formants (F1, F2).
+   front-back location, as well as degree of lip rounding, to conform
+   more closely to standard pronunciation. It introduces three                           Moreover, there is a noticeable gap in the digital standards
+   principal innovations: (1) Fine-Grained Formant Analysis, which                   for pronunciation training. There is no widely accepted
+   provides informative feedback that connects different articulatory                quantitative standard to guide learners in adjusting their
+   features to very specific linguistic patterns; (2) Visualization                  pronunciation accurately, which limits the consistency and
+   Feedback, modeling in a visual interface the detailed deviations                  scientific foundation of training methods. Therefore, a
+   from target pronunciation; (3) AI-Driven Personalization, offering                pronunciation correction tool that offers visual and personalized
+   automated personalized feedback generated dynamically based on                    guidance is needed to help learners improve pronunciation
+   an individual's learning needs. This platform fills a significant gap             systematically. As shown in Figure 1 and Table 1.
+   by creating a digital standard for vowel pronunciation and
+   enhancing pedagogy through detailed feedback as well as
+   visualization. Its applications include, but are not limited to,
+   language learning, speech therapy, and accent modification.
+
+       Keywords-AI-assisted pronunciation; formant analysis;
+   pronunciation correction; vowel
+
+                             I.     INTRODUCTION
+       In the context of increasing globalization, English has
+   emerged as a primary language for international
+   communication. For non-native speakers, accurate English
+   pronunciation is crucial, not only for enhancing communication
+   clarity and confidence [1] but also for meeting practical needs
+   in academic, business, and social settings [2], [3]. However,
+   standardized pronunciation training remains a significant
+   challenge in language learning. Traditional teaching methods
+   lack precise quantitative metrics, making it difficult for learners
+   to identify specific areas for improvement. Consequently,                                          Fig.1: Spectrograms of British Vowels [8]
+   developing a scientific and objective pronunciation correction
+   tool is an urgent need in the field.
+
+       ACKNOWLEDGMENT. The author acknowledges the financial support
+   of School of Foreign Languages, Shenzhen University (Grant number: 202305)
+   and Beijing Language and Culture University (Grant number: 401230171).
+
+
+
+
+
+
+
+Authorized licensed use limited to: GOVERNMENT COLLEGE OF ENGINEERING. Downloaded on March 14,2026 at 07:14:44 UTC from IEEE Xplore.  Restrictions apply.
+
+===== PDF PAGE 2 =====
+                           Table 1: Formant frequency                               placement, and lip configuration, enabling learners to achieve
+     Vowel       F1 Range (Hz)        F2 Range (Hz)         F3 Range (Hz)           autonomous pronunciation improvement.
+
+     /iː  /     250 - 350            2000 - 2500           2800 - 3500                                       II.     RELATED WORK
+     /ɪ/        300 - 450            1600 - 2100           2400 - 3400              A. Review of Existing Pronunciation Correction Methods
+     /e/        400 - 600            1800 - 2400           2500 - 3300                  Traditional English pronunciation training depends
+     /æ/        600 - 900            1400 - 1800           2500 - 3300              significantly on teacher feedback and imitation exercises.
+     /ɑː/       600 - 900            1000 - 1400           2400 - 3100              Although this method is intuitive, there are no objective
+                                                                                    quantitative criteria, which makes it also hard for learners to
+     /ɒ/        500 - 700            900 - 1200            2400 - 3100              precisely adjust their pronunciation. The growth of speech
+     /ɔː/       400 - 600            800 - 1200            2500 - 3200              recognition technology has enabled the automatic assessment
+     /ʊ/        300 - 500            900 - 1500            2200 - 3000              and learning through pronunciation practice [6]. However,
+                                                                                    these frameworks present two significant limitations: first, they
+     /uː/       250 - 450            600 - 1200            2400 - 3200              deliver merely holistic assessments based on aggregate speech
+     /ʌ/        500 - 700            1100 - 1500           2400 - 3200              performance metrics, overlooking fine-grain vowel-specific
+                                                                                    examination; second, they reveal considerable deficiencies in
+     /ə/        400 - 500            1400 - 1600           2500 - 3300              diagnosing and rehabilitating specific pronunciation parameters
+                                                                                    like tongue elevation or jaw placement or lip rounding. While
+       Formant analysis plays a significant role in acoustic                        existing pronunciation software does record pronunciation and
+   phonetics, as it provides valuable insights into vowel quality.                  provide feedback, the comprehensive error analysis and
+   The first three formants (F1, F2, F3) correspond to tongue                       targeted remediation protocols in English are still absent. This
+   height, tongue position, and lip rounding, respectively. Through                 lack in specificity of feedback mechanisms fundamentally
+   the formant frequency ranges, the system can conduct                             affects learning outcomes — without detailed articulatory
+   approximate assessment and provide corresponding feedback.                       guidance, learners are less able to target exact pronunciation
+   Leveraging artificial intelligence (AI) technology, this method                  mistakes and thus may not be on their optimum trajectory.
+   can automatically detect and analyze learners' pronunciation                     B. Review of Formant Analysis Techniques
+   issues while generating real-time targeted improvement                               Formant analysis (F1, F2, F3), as a primary methodology to
+   suggestions, such as mouth shape and articulation position. As                   probe and explore the acoustics of vowels in acoustic phonetics,
+   shown in Figure 2, there is a corresponding relationship                         can be converted into accurate quantification using this
+   between the articulation position and formant values, where F1                   framework. Such acoustic properties have been shown to vary
+   represents the height of the articulation position, and F2                       reliably with critical articulatory parameters that pertain
+   indicates the depth. This enables precise and objective feedback                 especially to tongue position and lip shape. By analyzing the
+   by localizing the learner's voice production. We can observe                     frequency changes in vowel formants, we can learn about what
+   that the coordinate system generated by F1 and F2 has a close                    is going on with vocal (tract) shape and motion during
+   relationship with vowels.                                                        articulation right at this level. This technology lays down a solid
+                                                                                    scientific basis for speech recognition and oral pronunciation
+                                                                                    training, hence allowing automatic grading to be more objective
+                                                                                    and accurate.
+                                                                                        In professional fields such as speech pathology and speech
+                                                                                    synthesis, formant analysis technology has demonstrated
+                                                                                    remarkable value. For example, speech therapists diagnose
+                                                                                    speech disorders by analyzing patients' formant characteristics,
+                                                                                    while speech synthesis systems enhance the naturalness of
+                                                                                    synthetic speech through precise control of formant parameters.
+                                                                                    Nevertheless, current applications are primarily confined to
+                                                                                    professional domains, and there remains a lack of practical
+                                                                                    solutions that transform formant analysis technology into
+                                                                                    accessible tools, particularly systems capable of providing
+   Fig. 2: Formant Frequency vs. Vowel Articulatory Position. Adapted from [9]      personalized real-time feedback for ordinary language learners.
+       This research aims to develop an English vowel                               C. Application of Artificial Intelligence in Speech Processing
+   pronunciation correction platform incorporating deep learning                        With the rapid development of artificial intelligence
+   technology, which provides real-time visual diagnostic                           technology, particularly breakthroughs in deep learning
+   feedback to learners through formant analysis. The platform                      algorithms, speech processing technology has achieved
+   precisely extracts formant frequency characteristics (F1, F2, F3)                revolutionary progress. In core application areas such as speech
+   of vowels and conducts intelligent matching analysis with                        recognition, speech synthesis, and emotion detection, deep
+   standard pronunciation parameters, thereby offering precise                      learning models have demonstrated performance advantages far
+   adjustment suggestions for tongue position, articulatory                         superior to traditional methods, providing a new technical
+
+
+
+
+
+
+
+
+
+
+
+
+Authorized licensed use limited to: GOVERNMENT COLLEGE OF ENGINEERING. Downloaded on March 14,2026 at 07:14:44 UTC from IEEE Xplore.  Restrictions apply.
+
+===== PDF PAGE 3 =====
+   paradigm for speech analysis and processing. These AI                           reduced F2 values indicate that anterior displacement of the
+   techniques are capable of learning complex patterns from                        lingual high back position needs to be carried out. This data-
+   massive datasets, enabling highly accurate speech recognition                   driven analytic model offers measurable and statistically
+   and analysis in real-time applications.                                         accurate corrective instructions to help language learners
+   D. Limitations of Current Methods                                               maximize the efficiency of their pronunciation modification
+       Most current pronunciation scoring systems only provide                     methods.
+
+   general evaluations of pronunciation quality, rather than
+   detailed feedback on specific articulatory features such as
+   tongue height, vowel placement, and lip rounding.
+   Consequently, learners may not be able to understand the exact
+   nature of their pronunciation errors or how to make specific
+   corrections, limiting the impact of pronunciation training.
+   Additionally, although formant analysis has found applications
+   in speech pathology and synthesis, there are few accessible
+   tools that utilize formant-based methods for personalized
+   language learning. This lack of real-time visual feedback
+   remains a significant gap in the field.
+                   III.    THEORETICAL BACKGROUND
+   A. Definition and Acoustic Basis of Formants
+       Formants are resonant frequencies in the vocal tract that
+   correspond to acoustic enhancements at specific frequencies.
+   These resonances appear as energy peaks in the speech
+   spectrum and are considered one of the primary acoustic                          Fig. 3: 3D Vowel Space Based on Formant Frequencies. Adapted from [11].
+   characteristics of speech signals. Formants occur due to the                    C. Innovations in Formant Analysis for This Study
+   natural resonance of the vocal tract at particular frequency
+   ranges, which amplifies specific frequency components of the                        The new methodological integration of the formant
+   speech signal. On a spectrogram, formants are observed as local                 physioacoustic properties and AI algorithms in real-time
+   maxima along the frequency axis, representing frequencies at                    dynamics is a quite unusual investigative paradigm, which
+   which the sound waves are amplified due to the shape and                        helps to quantify the three essential parameters of F1, F2, and
+   configuration of the vocal tract. By analyzing formant                          F3. This analytical framework is then synthesized for the
+   frequency values, it is possible to infer changes in the vocal                  system to produce highly accurate articulatory diagnostics and
+   tract's shape during speech production [10].                                    provide individualized remediation plans that allow learners to
+   B. Role of Formants in Pronunciation Analysis                                   implement targeted modifications in their vowel productions.
+       Formants F1 and F2 constitute fundamental determinants of                   Finally, this methodological innovation introduces grounded
+   vowel qualities. The distributional analysis of F1 and F2                       quantification metrics based on acoustic measures to establish
+   parameters facilitates the construction of an acoustic vowel                    an objective evaluation system of vowel articulation instruction,
+   mapping system that delineates the distinctive characteristics                  which effectively resolves the inherent limitations
+   among phonemic elements. As illustrated in Figure 3, within                     demonstrated in modern pronunciation enhancement methods.
+   the domain of speech recognition, formant frequency                                            IV.    TECHNICAL IMPLEMENTATION
+   distributions serve as discriminative features for vowel                            This section on methodology elucidates the basic
+   differentiation and consonantal attribute classification, thereby               technological architecture of the AI-equipped vowel formant
+   enabling the systematic categorization of diverse phonological                  detection and pronunciation enhancement program. The system
+   components. This formant-based analytical framework thus                        features a new, integrated approach to acoustic feature
+   establishes the methodological foundation for automatic speech                  extraction and deep learning algorithm development that
+   recognition (ASR) and speech synthesis applications, yielding                   supports high-resolution vowel classification using signal-level
+   critical parametric data for the development of precise speech                  information processed hierarchically in each stage of
+   modeling algorithms.                                                            processing. This systematic approach involves two separate
+       Regarding the evaluation of a pronunciation training system,                stages of operation: model training and real-time application.
+   quantifying how much learners' F1, F2, and (sometimes) F3                       A. Dataset Selection and Implementation:
+   frequency patterns deviate from native model norms can give                         To enhance the model's ability to generalize and adapt to
+   general feedback about vowel articulations being accurate or                    various accents, this study utilizes a combination of datasets.
+   not. This method applies real-time comparative analysis of                      The LibriSpeech corpus [12], specifically its high-fidelity train-
+   learner-generated formant frequencies and standardized                          clean-100.tar.gz subset, serves as the primary training dataset
+   pronunciation exemplars to pinpoint articulatory deviations.                    due to its exceptional acoustic clarity and standardized
+   Specifically, raised F1 values compared to the established                      phonological features.
+   norms indicate that more elevation of the tongue is needed, and
+
+
+
+
+
+
+
+
+
+
+
+
+Authorized licensed use limited to: GOVERNMENT COLLEGE OF ENGINEERING. Downloaded on March 14,2026 at 07:14:44 UTC from IEEE Xplore.  Restrictions apply.
+
+===== PDF PAGE 4 =====
+       To expand the model's exposure to a wider range of accents
+   and linguistic diversity, additional datasets are incorporated:
+   LibriSpeech ASR Corpus (SLR12). To further ensure the
+   model's robustness in handling regional accents, the Santa
+   Barbara Corpus of Spoken American English (SLR155) is used
+   during testing. This dataset evaluates the model's ability to
+   adapt to non-standard pronunciations and dialectal variations.
+       By integrating datasets that cover both standard English
+   pronunciations (e.g., American and British) and regional
+   dialects, this study provides a comprehensive framework for
+   training, evaluating, and adapting the model to diverse
+   linguistic contexts.
+       There are two basic procedural elements within the main
+   processing protocol:                                                                                    Fig.4: Confusion Matrix
+       1.Acoustic Segmentation Analysis: The system applies                           Evaluation: The experimental section presents the
+   adaptive segmentation algorithms for acoustic signal                           evaluation of the computational model using a series of strict
+   processing to extract target vowel segments with high temporal                 cross-validation methodologies with statistically independent
+   resolution, based on accurate phonetic annotations. This                       test datasets. The Q-MAS model measures the effectiveness of
+   methodological framework allows for more reliable phonemic                     a classification algorithm on combined precision, recall, and F1
+   boundary delineation while preserving essential contextual                     score performance across vowel categories. Results from
+   acoustic information.                                                          empirical studies show that the proposed algorithmic
+       2.Spectral Parameter Extraction: High-resolution formant                   framework leads to better classification performance and
+   tracking protocols are executed using the industry-standard                    stronger robustness in mapping formant parameters to
+   Parselmouth analytical toolkit to quantify three important                     corresponding phonemic categories.
+   formant parameters (F1, F2, and F3) from the segmented
+   acoustic signals. This analytical process integrates dynamic
+   time warping techniques to reinforce feature extraction stability
+   and reliability, thereby providing accurate acoustic parameter
+   foundations for subsequent articulatory evaluation procedures.
+   B. Model Training
+       Overview of the Model Design: This study proposes a novel
+   deep hybrid neural network model utilizing both Convolutional
+   Neural Networks (CNN) and Bidirectional Long Short-Term
+   Memory (BiLSTM) frameworks to analyze multidimensional
+   formant features. The architecture concept integrates
+   convolutional kernels optimized for efficient feature extraction
+   from local acoustic representations within a multilayered CNN                                     Fig.5: Model Robustness Under Noise
+   framework and employs BiLSTM networks to capture temporal                      C. Real-Time Application
+   interactions over extended regions of formant sequences.
+   Implemented in Keras, the computational framework involves                         IPA Chart Visualization: This platform utilizes a real-time
+   a series of convolutional modules with corresponding batch                     visualization architecture with advanced 3D VP space to IPA
+   normalization techniques, adaptive max-pooling layers,                         (International Phonetic Alphabet) mapping, enabling the visual
+   bidirectional LSTM units, and a densely connected neural                       representation of the dynamic placement of vowel articulatory
+   network layer for performing highly accurate vowel                             parameters. The system detects a formant extraction protocol
+   classification via softmax activations.                                        (F1, F2) from the user-generated phonological input and
+       Training Process: The proposed solution includes a                         performs accurate topographical mapping onto standardized
+   hierarchical training approach which feeds the extracted high-                 vowel spatial coordinates. In visualization approach, learners
+   dimensional formant feature sequences as input factors to                      can see and understand exactly where they have placed their
+   corresponding normalized vowel classifications for                             articulators in space.
+   development. A portion of the corpus is partitioned using a                        Feedback Protocols: With the aid of deep learning
+   systematically devised data stratification protocol and then                   algorithmic analysis, vowel classification occurs in near real-
+   divided into training and validation subsets at optimum                        time, accompanied by a comprehensive articulatory assessment
+   statistical ratios. As shown in Figure 4, adding an adaptive                   and correction framework. When pronunciation differences are
+   learning rate modulation with validation-based early stopping,                 detected, the system assembles individualized optimization
+   the system prevents overfitting and enhances the model’s                       protocols that include quantitative specifications for lingual
+   generalization power.                                                          elevation adjustments, measurement standards for front-back
+                                                                                  positioning modifications, and tailored labial configuration
+
+
+
+
+
+
+
+
+
+
+
+Authorized licensed use limited to: GOVERNMENT COLLEGE OF ENGINEERING. Downloaded on March 14,2026 at 07:14:44 UTC from IEEE Xplore.  Restrictions apply.
+
+===== PDF PAGE 5 =====
+   changes. This method enables learners to make precise, fine-
+   grained changes in their articulatory gestures with high-
+   precision synchronous feedback, enhancing the parametric
+   specificity of their adjustments.
+
+
+
+
+
+
+
+
+
+
+
+
+
+                                                                                            Fig.8: Pronunciation Improvement for /ʊ/, /ʌ/, /ə/ over Three Weeks
+
+                                                                                       E. Challenges and Limitations
+                Fig.6: Demonstration of a Vowel Correction System                           While the system performs effectively with standard
+        Implementation Details: The synchronous vowel                                  English pronunciations, variations in accents and background
+   classification and feedback architecture uses custom                                noise can impact its recognition accuracy. To address these
+   computational libraries supported by librosa, parselmouth, and                      challenges, future enhancements could focus on fine-tuning the
+   matplotlib, among others, for audio signal processing, feature                      model for diverse accents and incorporating advanced noise
+   extraction protocols, and graphical presentation of the visual                      reduction techniques.
+   analytics. As illustrated in Figure 6, the optimized CNN +                                         V.     CONCLUSION AND FUTURE WORK
+   BiLSTM computational model performs real-time inferential                                This study presents a quantitative analysis approach for
+   analysis on continuous audio streams, enabling instantaneous                        English pronunciation correction based on acoustic features,
+   articulatory feedback generation.                                                   combined with AI technology to provide an innovative solution.
+   D.  System Performance                                                              By leveraging formant analysis (F1, F2, F3) and AI-based
+        Model Accuracy: As shown in Figure 7, the system                               modeling, the system delivers accurate and personalized
+   demonstrated high accuracy in vowel classification, with                            feedback for improving vowel pronunciation. The integration
+   precision, recall, and F1-scores exceeding 80% across most                          of formant features with deep learning architectures, such as
+   vowel categories. As illustrated in Figure 5, the real-time                         CNN and BiLSTM, facilitates precise recognition and
+   feedback system exhibited minimal latency, ensuring                                 correction of vowel sounds, representing a significant
+   responsiveness and suitability for practical pronunciation                          advancement in pronunciation training methodologies. This
+   training applications.                                                              approach establishes a digital framework for the assessment and
+        Beyond measuring the model's accuracy and efficiency, a                        correction of vowel articulation, with promising applications in
+   longitudinal study was conducted to observe the pronunciation                       language learning, speech therapy, and accent modification.
+   improvements of learners over a three-week period. This study                       Future efforts will include expanding the dataset, further
+   involved 62 participants and focused on challenging vowels                          validating the system's performance, and optimizing algorithms
+   such as /ʊ/, /ʌ/, and /ə/. Figure 8 showcases the improvement in                    to enhance the effectiveness and usability of the platform.
+   average recognition accuracy for these vowels, highlighting                                                         REFERENCES
+   significant progress through consistent practice.                                   [1] Morley, J. (1998). Trippingly on the tongue: Putting serious
+                                                                                             speech/pronunciation instruction back in the TESOL equation. ESL
+                                                                                             Magazine, 1(1), 20–23.
+                                                                                       [2]   Borg, S., & Al-Busaidi, S. (2012). Learner autonomy: English language
+                                                                                             teachers’ beliefs and practices. British Council.
+                                                                                       [3]    Hosoda, M., Nguyen, L. T., & Stone-Romero, E. F. (2012). The effect of
+                                                                                             Hispanic accents on employment decisions. Journal of Managerial
+                                                                                             Psychology, 27(4), 347–364. doi:10. 1108/02683941211220162
+                                                                                       [4]   Brett, D. (2004). Computer generated feedback on vowel production by
+                                                                                             learners of English as a second language. ReCALL, 16(1), 103–113.
+                                                                                       [5]     Garcia, C., Kolat, M., & Morgan, T. A. (2018). Self-correction of second-
+                                                                                             language pronunciation via online, real-time, visual
+                                                                                             feedback. Pronunciation in Second Language Learning and Teaching
+                                                                                             Proceedings, 9(1).
+                                                                                       [6]    Neri, A., Mich, O., Gerosa, M., & Giuliani, D. (2008). The effectiveness
+             Fig.7: Vowel Recognition Accuracy of the Trained Model                          of computer assisted pronunciation training for foreign language learning
+                                                                                             by children. Computer Assisted Language Learning, 21(5), 393–408.
+                                                                                             DOI:10.1080/09588220802447651
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Authorized licensed use limited to: GOVERNMENT COLLEGE OF ENGINEERING. Downloaded on March 14,2026 at 07:14:44 UTC from IEEE Xplore.  Restrictions apply.
+
+===== PDF PAGE 6 =====
+    [7]  Wang, Y. H., & Young, S. C. (2015). Effectiveness of feedback for                             [11] Panayotov, V., Chen, G., Povey, D., & Khudanpur, S. (2015, April).
+          enhancing English pronunciation in an ASR-based CALL system. Journal                               Librispeech: an asr corpus based on public domain audio books. In 2015
+          of Computer Assisted Learning, 31(6), 493–504. doi:10.1111/jcal.12079                              IEEE international conference on acoustics, speech and signal processing
+    [8]  Ladefoged, P. (2006). A course in phonetics. California, Thomson                                    (ICASSP) (pp. 5206-5210). IEEE.
+          Wadsworth Corporation.                                                                       [12] Lindblom, B., Sundberg, J. (2007). The Human Voice in Speech and
+    [9]     Bartha-Doering, L., Birkholz, P., Casanova, C., de Jong, F., Decoster, W.,                       Singing. In: Rossing, T. (eds) Springer Handbook of Acoustics. Springer
+          Denizoglu, I., & Pantev, C. (2019). Basics of Phoniatrics. Phoniatrics I:                          Handbooks. Springer, New York, NY. https://doi.org/10.1007/978-0-387-
+          Fundamentals–Voice Disorders–Disorders of Language and Hearing                                     30425-0_16
+          Development, 3-124.
+    [10]  Peterson, G. E., & Barney, H. L. (1952). Control Methods Used in a Study
+          of the Vowels. The Journal of the Acoustical Society of America, 24(2),
+          175–184. doi:https://doi.org/10.1121/1.1917300
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Authorized licensed use limited to: GOVERNMENT COLLEGE OF ENGINEERING. Downloaded on March 14,2026 at 07:14:44 UTC from IEEE Xplore.  Restrictions apply.

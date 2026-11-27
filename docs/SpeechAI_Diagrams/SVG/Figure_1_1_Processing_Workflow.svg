@@ -1,0 +1,154 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="8.4in" height="11.76in" viewBox="0 0 1050 1470" role="img" aria-labelledby="title desc">
+<title id="title">Figure 1.1. SpeechAI Processing Workflow</title>
+<desc id="desc">SpeechAI branches into synchronous audio analysis and asynchronous video analysis. Session reports draw from saved history.</desc>
+<rect width="1050" height="1470" fill="white"/>
+<polyline points="525.00,85.00 525.00,100.00" fill="none" stroke="black" stroke-width="1.8"/>
+<polygon points="525.00,111.00 520.40,100.00 529.60,100.00" fill="black"/>
+<polyline points="410.00,151.00 230.00,151.00 230.00,198.00" fill="none" stroke="black" stroke-width="1.8"/>
+<polygon points="230.00,209.00 225.40,198.00 234.60,198.00" fill="black"/>
+<polyline points="640.00,151.00 820.00,151.00 820.00,198.00" fill="none" stroke="black" stroke-width="1.8"/>
+<polygon points="820.00,209.00 815.40,198.00 824.60,198.00" fill="black"/>
+<text x="312" y="136.00" text-anchor="middle" dominant-baseline="central" font-family="Times New Roman, Liberation Serif, serif" font-size="18" fill="black">Audio practice</text>
+<text x="735" y="136.00" text-anchor="middle" dominant-baseline="central" font-family="Times New Roman, Liberation Serif, serif" font-size="18" fill="black">Video presentation</text>
+<polyline points="230.00,281.00 230.00,299.00" fill="none" stroke="black" stroke-width="1.8"/>
+<polygon points="230.00,310.00 225.40,299.00 234.60,299.00" fill="black"/>
+<polyline points="230.00,382.00 230.00,400.00" fill="none" stroke="black" stroke-width="1.8"/>
+<polygon points="230.00,411.00 225.40,400.00 234.60,400.00" fill="black"/>
+<polyline points="230.00,483.00 230.00,501.00" fill="none" stroke="black" stroke-width="1.8"/>
+<polygon points="230.00,512.00 225.40,501.00 234.60,501.00" fill="black"/>
+<polyline points="230.00,584.00 230.00,602.00" fill="none" stroke="black" stroke-width="1.8"/>
+<polygon points="230.00,613.00 225.40,602.00 234.60,602.00" fill="black"/>
+<polyline points="230.00,685.00 230.00,704.00" fill="none" stroke="black" stroke-width="1.8"/>
+<polygon points="230.00,715.00 225.40,704.00 234.60,704.00" fill="black"/>
+<polyline points="230.00,819.00 230.00,851.00" fill="none" stroke="black" stroke-width="1.8"/>
+<polygon points="230.00,862.00 225.40,851.00 234.60,851.00" fill="black"/>
+<polyline points="230.00,934.00 230.00,955.00" fill="none" stroke="black" stroke-width="1.8"/>
+<polygon points="230.00,966.00 225.40,955.00 234.60,955.00" fill="black"/>
+<polyline points="230.00,1038.00 230.00,1059.00" fill="none" stroke="black" stroke-width="1.8"/>
+<polygon points="230.00,1070.00 225.40,1059.00 234.60,1059.00" fill="black"/>
+<polyline points="820.00,281.00 820.00,299.00" fill="none" stroke="black" stroke-width="1.8"/>
+<polygon points="820.00,310.00 815.40,299.00 824.60,299.00" fill="black"/>
+<polyline points="820.00,382.00 820.00,400.00" fill="none" stroke="black" stroke-width="1.8"/>
+<polygon points="820.00,411.00 815.40,400.00 824.60,400.00" fill="black"/>
+<polyline points="820.00,483.00 820.00,501.00" fill="none" stroke="black" stroke-width="1.8"/>
+<polygon points="820.00,512.00 815.40,501.00 824.60,501.00" fill="black"/>
+<polyline points="820.00,584.00 820.00,602.00" fill="none" stroke="black" stroke-width="1.8"/>
+<polygon points="820.00,613.00 815.40,602.00 824.60,602.00" fill="black"/>
+<polyline points="820.00,685.00 820.00,704.00" fill="none" stroke="black" stroke-width="1.8"/>
+<polygon points="820.00,715.00 815.40,704.00 824.60,704.00" fill="black"/>
+<polyline points="820.00,787.00 820.00,808.00" fill="none" stroke="black" stroke-width="1.8"/>
+<polygon points="820.00,819.00 815.40,808.00 824.60,808.00" fill="black"/>
+<polyline points="820.00,891.00 820.00,911.00" fill="none" stroke="black" stroke-width="1.8"/>
+<polygon points="820.00,922.00 815.40,911.00 824.60,911.00" fill="black"/>
+<polyline points="820.00,1022.00 820.00,1059.00" fill="none" stroke="black" stroke-width="1.8"/>
+<polygon points="820.00,1070.00 815.40,1059.00 824.60,1059.00" fill="black"/>
+<text x="244" y="397.00" text-anchor="start" dominant-baseline="central" font-family="Times New Roman, Liberation Serif, serif" font-size="17" fill="black">Audio and optional target</text>
+<text x="833" y="397.00" text-anchor="start" dominant-baseline="central" font-family="Times New Roman, Liberation Serif, serif" font-size="17" fill="black">Queued job</text>
+<polyline points="640.00,346.00 621.00,346.00 621.00,855.00 629.00,855.00" fill="none" stroke="black" stroke-width="1.8"/>
+<polygon points="640.00,855.00 629.00,859.60 629.00,850.40" fill="black"/>
+<text x="608" y="810.00" text-anchor="end" dominant-baseline="central" font-family="Times New Roman, Liberation Serif, serif" font-size="17" fill="black">Job ID</text>
+<text x="833" y="909.00" text-anchor="start" dominant-baseline="central" font-family="Times New Roman, Liberation Serif, serif" font-size="17" fill="black">Status and payload</text>
+<polyline points="376.00,767.00 418.00,767.00 418.00,898.00 421.00,898.00" fill="none" stroke="black" stroke-width="1.8"/>
+<polygon points="410.00,898.00 421.00,893.40 421.00,902.60" fill="black"/>
+<text x="395" y="747.00" text-anchor="middle" dominant-baseline="central" font-family="Times New Roman, Liberation Serif, serif" font-size="17" fill="black">No</text>
+<text x="424" y="811.48" text-anchor="start" dominant-baseline="central" font-family="Times New Roman, Liberation Serif, serif" font-size="17" fill="black">Use rule</text>
+<text x="424" y="830.52" text-anchor="start" dominant-baseline="central" font-family="Times New Roman, Liberation Serif, serif" font-size="17" fill="black">score</text>
+<text x="245" y="839.00" text-anchor="start" dominant-baseline="central" font-family="Times New Roman, Liberation Serif, serif" font-size="17" fill="black">Use model score</text>
+<polyline points="410.00,447.00 480.00,447.00 480.00,524.00" fill="none" stroke="black" stroke-width="1.8"/>
+<polygon points="480.00,535.00 475.40,524.00 484.60,524.00" fill="black"/>
+<text x="444" y="432.00" text-anchor="middle" dominant-baseline="central" font-family="Times New Roman, Liberation Serif, serif" font-size="17" fill="black">Error</text>
+<polyline points="410.00,548.00 441.00,548.00" fill="none" stroke="black" stroke-width="1.8"/>
+<polygon points="452.00,548.00 441.00,552.60 441.00,543.40" fill="black"/>
+<polyline points="669.00,972.00 599.00,972.00" fill="none" stroke="black" stroke-width="1.8"/>
+<polygon points="588.00,972.00 599.00,967.40 599.00,976.60" fill="black"/>
+<text x="629" y="953.00" text-anchor="middle" dominant-baseline="central" font-family="Times New Roman, Liberation Serif, serif" font-size="17" fill="black">Failed</text>
+<text x="834" y="1045.00" text-anchor="start" dominant-baseline="central" font-family="Times New Roman, Liberation Serif, serif" font-size="17" fill="black">Completed</text>
+<polyline points="50.00,1002.00 30.00,1002.00 30.00,1268.00 339.00,1268.00" fill="none" stroke="black" stroke-width="1.8"/>
+<polygon points="350.00,1268.00 339.00,1272.60 339.00,1263.40" fill="black"/>
+<polyline points="1000.00,751.00 1020.00,751.00 1020.00,1268.00 711.00,1268.00" fill="none" stroke="black" stroke-width="1.8"/>
+<polygon points="700.00,1268.00 711.00,1263.40 711.00,1272.60" fill="black"/>
+<text x="201" y="1252.00" text-anchor="middle" dominant-baseline="central" font-family="Times New Roman, Liberation Serif, serif" font-size="17" fill="black">Saved audio sessions</text>
+<text x="847" y="1252.00" text-anchor="middle" dominant-baseline="central" font-family="Times New Roman, Liberation Serif, serif" font-size="17" fill="black">Saved video sessions</text>
+<polyline points="230.00,1142.00 230.00,1189.00 415.00,1189.00 415.00,1221.00" fill="none" stroke="black" stroke-width="1.8" stroke-dasharray="6 5"/>
+<polygon points="415.00,1232.00 410.40,1221.00 419.60,1221.00" fill="black"/>
+<polyline points="820.00,1142.00 820.00,1189.00 635.00,1189.00 635.00,1221.00" fill="none" stroke="black" stroke-width="1.8" stroke-dasharray="6 5"/>
+<polygon points="635.00,1232.00 630.40,1221.00 639.60,1221.00" fill="black"/>
+<text x="318" y="1174.00" text-anchor="middle" dominant-baseline="central" font-family="Times New Roman, Liberation Serif, serif" font-size="17" fill="black">Open history</text>
+<text x="730" y="1174.00" text-anchor="middle" dominant-baseline="central" font-family="Times New Roman, Liberation Serif, serif" font-size="17" fill="black">Open history</text>
+<polyline points="525.00,1304.00 525.00,1341.00" fill="none" stroke="black" stroke-width="1.8"/>
+<polygon points="525.00,1352.00 520.40,1341.00 529.60,1341.00" fill="black"/>
+<text x="540" y="1328.00" text-anchor="start" dominant-baseline="central" font-family="Times New Roman, Liberation Serif, serif" font-size="17" fill="black">Session history</text>
+<rect x="333.0" y="21.0" width="384" height="64" rx="10" fill="white" stroke="black" stroke-width="1.8"/>
+<text x="525" y="53.00" text-anchor="middle" dominant-baseline="central" font-family="Times New Roman, Liberation Serif, serif" font-size="21" fill="black">Learner opens SpeechAI</text>
+<polygon points="525,111.0 640.0,151 525,191.0 410.0,151" fill="white" stroke="black" stroke-width="1.8"/>
+<text x="525" y="151.00" text-anchor="middle" dominant-baseline="central" font-family="Times New Roman, Liberation Serif, serif" font-size="21" fill="black">Choose task</text>
+<rect x="50.0" y="209.0" width="360" height="72" rx="10" fill="white" stroke="black" stroke-width="1.8"/>
+<text x="230" y="233.24" text-anchor="middle" dominant-baseline="central" font-family="Times New Roman, Liberation Serif, serif" font-size="21" fill="black">Free speech or guided practice</text>
+<text x="230" y="256.76" text-anchor="middle" dominant-baseline="central" font-family="Times New Roman, Liberation Serif, serif" font-size="21" fill="black">Optional passage and reference TTS</text>
+<rect x="50.0" y="310.0" width="360" height="72" rx="10" fill="white" stroke="black" stroke-width="1.8"/>
+<text x="230" y="334.24" text-anchor="middle" dominant-baseline="central" font-family="Times New Roman, Liberation Serif, serif" font-size="21" fill="black">Record microphone audio</text>
+<text x="230" y="357.76" text-anchor="middle" dominant-baseline="central" font-family="Times New Roman, Liberation Serif, serif" font-size="21" fill="black">Submit for synchronous analysis</text>
+<rect x="50.0" y="411.0" width="360" height="72" rx="10" fill="white" stroke="black" stroke-width="1.8"/>
+<text x="230" y="435.24" text-anchor="middle" dominant-baseline="central" font-family="Times New Roman, Liberation Serif, serif" font-size="21" fill="black">Convert to mono WAV with FFmpeg</text>
+<text x="230" y="458.76" text-anchor="middle" dominant-baseline="central" font-family="Times New Roman, Liberation Serif, serif" font-size="21" fill="black">Transcribe with local Whisper</text>
+<rect x="50.0" y="512.0" width="360" height="72" rx="10" fill="white" stroke="black" stroke-width="1.8"/>
+<text x="230" y="536.24" text-anchor="middle" dominant-baseline="central" font-family="Times New Roman, Liberation Serif, serif" font-size="21" fill="black">Measure pace, fillers, stammers,</text>
+<text x="230" y="559.76" text-anchor="middle" dominant-baseline="central" font-family="Times New Roman, Liberation Serif, serif" font-size="21" fill="black">pauses, clarity and optional WER</text>
+<rect x="50.0" y="613.0" width="360" height="72" rx="10" fill="white" stroke="black" stroke-width="1.8"/>
+<text x="230" y="637.24" text-anchor="middle" dominant-baseline="central" font-family="Times New Roman, Liberation Serif, serif" font-size="21" fill="black">Calculate rule score and match drills</text>
+<text x="230" y="660.76" text-anchor="middle" dominant-baseline="central" font-family="Times New Roman, Liberation Serif, serif" font-size="21" fill="black">Attempt local Wav2Vec2 inference</text>
+<polygon points="230,715.0 376.0,767 230,819.0 84.0,767" fill="white" stroke="black" stroke-width="1.8"/>
+<text x="230" y="755.24" text-anchor="middle" dominant-baseline="central" font-family="Times New Roman, Liberation Serif, serif" font-size="21" fill="black">Finite local</text>
+<text x="230" y="778.76" text-anchor="middle" dominant-baseline="central" font-family="Times New Roman, Liberation Serif, serif" font-size="21" fill="black">model score?</text>
+<rect x="50.0" y="862.0" width="360" height="72" rx="10" fill="white" stroke="black" stroke-width="1.8"/>
+<text x="230" y="886.24" text-anchor="middle" dominant-baseline="central" font-family="Times New Roman, Liberation Serif, serif" font-size="21" fill="black">Resolve coaching text</text>
+<text x="230" y="909.76" text-anchor="middle" dominant-baseline="central" font-family="Times New Roman, Liberation Serif, serif" font-size="21" fill="black">Local model, Gemini, Groq or rules</text>
+<rect x="50.0" y="966.0" width="360" height="72" rx="10" fill="white" stroke="black" stroke-width="1.8"/>
+<text x="230" y="990.24" text-anchor="middle" dominant-baseline="central" font-family="Times New Roman, Liberation Serif, serif" font-size="21" fill="black">Update streak and attempt to save</text>
+<text x="230" y="1013.76" text-anchor="middle" dominant-baseline="central" font-family="Times New Roman, Liberation Serif, serif" font-size="21" fill="black">audio session to MongoDB</text>
+<rect x="50.0" y="1070.0" width="360" height="72" rx="10" fill="white" stroke="black" stroke-width="1.8"/>
+<text x="230" y="1094.24" text-anchor="middle" dominant-baseline="central" font-family="Times New Roman, Liberation Serif, serif" font-size="21" fill="black">Show speech scores, feedback</text>
+<text x="230" y="1117.76" text-anchor="middle" dominant-baseline="central" font-family="Times New Roman, Liberation Serif, serif" font-size="21" fill="black">and recording playback</text>
+<rect x="640.0" y="209.0" width="360" height="72" rx="10" fill="white" stroke="black" stroke-width="1.8"/>
+<text x="820" y="233.24" text-anchor="middle" dominant-baseline="central" font-family="Times New Roman, Liberation Serif, serif" font-size="21" fill="black">Set presentation task context</text>
+<text x="820" y="256.76" text-anchor="middle" dominant-baseline="central" font-family="Times New Roman, Liberation Serif, serif" font-size="21" fill="black">Record camera and microphone</text>
+<rect x="640.0" y="310.0" width="360" height="72" rx="10" fill="white" stroke="black" stroke-width="1.8"/>
+<text x="820" y="334.24" text-anchor="middle" dominant-baseline="central" font-family="Times New Roman, Liberation Serif, serif" font-size="21" fill="black">Upload video and queue analysis</text>
+<text x="820" y="357.76" text-anchor="middle" dominant-baseline="central" font-family="Times New Roman, Liberation Serif, serif" font-size="21" fill="black">Return HTTP 202 and job ID</text>
+<rect x="640.0" y="411.0" width="360" height="72" rx="10" fill="white" stroke="black" stroke-width="1.8"/>
+<text x="820" y="435.24" text-anchor="middle" dominant-baseline="central" font-family="Times New Roman, Liberation Serif, serif" font-size="21" fill="black">Worker extracts audio and</text>
+<text x="820" y="458.76" text-anchor="middle" dominant-baseline="central" font-family="Times New Roman, Liberation Serif, serif" font-size="21" fill="black">samples video frames with FFmpeg</text>
+<rect x="640.0" y="512.0" width="360" height="72" rx="10" fill="white" stroke="black" stroke-width="1.8"/>
+<text x="820" y="536.24" text-anchor="middle" dominant-baseline="central" font-family="Times New Roman, Liberation Serif, serif" font-size="21" fill="black">Whisper speech features and</text>
+<text x="820" y="559.76" text-anchor="middle" dominant-baseline="central" font-family="Times New Roman, Liberation Serif, serif" font-size="21" fill="black">MediaPipe / OpenCV visual features</text>
+<rect x="640.0" y="613.0" width="360" height="72" rx="10" fill="white" stroke="black" stroke-width="1.8"/>
+<text x="820" y="638.36" text-anchor="middle" dominant-baseline="central" font-family="Times New Roman, Liberation Serif, serif" font-size="19" fill="black">Fuse 5-second windows; score available</text>
+<text x="820" y="659.64" text-anchor="middle" dominant-baseline="central" font-family="Times New Roman, Liberation Serif, serif" font-size="19" fill="black">dimensions; add rule / Gemini coaching</text>
+<rect x="640.0" y="715.0" width="360" height="72" rx="10" fill="white" stroke="black" stroke-width="1.8"/>
+<text x="820" y="739.24" text-anchor="middle" dominant-baseline="central" font-family="Times New Roman, Liberation Serif, serif" font-size="21" fill="black">Update job cache and attempt to save</text>
+<text x="820" y="762.76" text-anchor="middle" dominant-baseline="central" font-family="Times New Roman, Liberation Serif, serif" font-size="21" fill="black">video status or report to MongoDB</text>
+<rect x="640.0" y="819.0" width="360" height="72" rx="10" fill="white" stroke="black" stroke-width="1.8"/>
+<text x="820" y="843.24" text-anchor="middle" dominant-baseline="central" font-family="Times New Roman, Liberation Serif, serif" font-size="21" fill="black">Browser polls job ID</text>
+<text x="820" y="866.76" text-anchor="middle" dominant-baseline="central" font-family="Times New Roman, Liberation Serif, serif" font-size="21" fill="black">API reads cache, then MongoDB</text>
+<polygon points="820,922.0 971.0,972 820,1022.0 669.0,972" fill="white" stroke="black" stroke-width="1.8"/>
+<text x="820" y="960.24" text-anchor="middle" dominant-baseline="central" font-family="Times New Roman, Liberation Serif, serif" font-size="21" fill="black">Terminal</text>
+<text x="820" y="983.76" text-anchor="middle" dominant-baseline="central" font-family="Times New Roman, Liberation Serif, serif" font-size="21" fill="black">job status?</text>
+<rect x="640.0" y="1070.0" width="360" height="72" rx="10" fill="white" stroke="black" stroke-width="1.8"/>
+<text x="820" y="1094.24" text-anchor="middle" dominant-baseline="central" font-family="Times New Roman, Liberation Serif, serif" font-size="21" fill="black">Show video scores, feedback</text>
+<text x="820" y="1117.76" text-anchor="middle" dominant-baseline="central" font-family="Times New Roman, Liberation Serif, serif" font-size="21" fill="black">and presentation timeline</text>
+<rect x="452.0" y="535.0" width="146" height="70" rx="10" fill="white" stroke="black" stroke-width="1.8"/>
+<text x="525" y="560.48" text-anchor="middle" dominant-baseline="central" font-family="Times New Roman, Liberation Serif, serif" font-size="17" fill="black">Analysis failed</text>
+<text x="525" y="579.52" text-anchor="middle" dominant-baseline="central" font-family="Times New Roman, Liberation Serif, serif" font-size="17" fill="black">HTTP error; retry</text>
+<rect x="438.0" y="942.0" width="150" height="60" rx="10" fill="white" stroke="black" stroke-width="1.8"/>
+<text x="513" y="962.48" text-anchor="middle" dominant-baseline="central" font-family="Times New Roman, Liberation Serif, serif" font-size="17" fill="black">Show error</text>
+<text x="513" y="981.52" text-anchor="middle" dominant-baseline="central" font-family="Times New Roman, Liberation Serif, serif" font-size="17" fill="black">Allow retry</text>
+<polyline points="971.00,972.00 1009.00,972.00 1009.00,855.00 1011.00,855.00" fill="none" stroke="black" stroke-width="1.8"/>
+<polygon points="1000.00,855.00 1011.00,850.40 1011.00,859.60" fill="black"/>
+<text x="991" y="944.00" text-anchor="end" dominant-baseline="central" font-family="Times New Roman, Liberation Serif, serif" font-size="16" fill="black">Pending</text>
+<rect x="350.0" y="1232.0" width="350" height="72" rx="10" fill="white" stroke="black" stroke-width="1.8"/>
+<text x="525" y="1256.24" text-anchor="middle" dominant-baseline="central" font-family="Times New Roman, Liberation Serif, serif" font-size="21" fill="black">Read saved session history</text>
+<text x="525" y="1279.76" text-anchor="middle" dominant-baseline="central" font-family="Times New Roman, Liberation Serif, serif" font-size="21" fill="black">and calculate progress</text>
+<rect x="349.0" y="1352.0" width="352" height="72" rx="10" fill="white" stroke="black" stroke-width="1.8"/>
+<text x="525" y="1376.24" text-anchor="middle" dominant-baseline="central" font-family="Times New Roman, Liberation Serif, serif" font-size="21" fill="black">Show progress dashboard</text>
+<text x="525" y="1399.76" text-anchor="middle" dominant-baseline="central" font-family="Times New Roman, Liberation Serif, serif" font-size="21" fill="black">and previous session reports</text>
+</svg>

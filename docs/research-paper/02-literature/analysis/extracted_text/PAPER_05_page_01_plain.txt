@@ -1,0 +1,96 @@
+Boli: A dataset for understanding stuttering
+experience and analyzing stuttered speech
+Ashita Batra 1, Mannas Narang 2, Neeraj Kumar Sharma 2, Pradip K. Das 1
+1Department of Computer Science and Engineering, 2Mehta Family School of Data Science and AI,
+Indian Institute of Technology Guwahati, Guwahati-781039, India
+b.ashita@iitg.ac.in, n.mannas@op.iitg.ac.in, neerajs@iitg.ac.in, pkdas@iitg.ac.in
+Abstract—There is a growing need for diverse, high-quality
+stuttered speech data, particularly in the context of Indian
+languages. This paper introduces Project Boli, a multi-lingual
+stuttered speech dataset designed to advance scientific under-
+standing and technology development for individuals who stutter,
+particularly in India. The dataset constitutes (a) anonymized
+metadata (gender, age, country, mother tongue) and responses
+to a questionnaire about how stuttering affects their daily lives,
+(b) captures both read speech (using the Rainbow Passage) and
+spontaneous speech (through image description tasks) for each
+participant and (c) includes detailed annotations of five stutter
+types: blocks, prolongations, interjections, sound repetitions and
+word repetitions. We present a comprehensive analysis of the
+dataset, including the data collection procedure, experience
+summarization of people who stutter, severity assessment of
+stuttering events and technical validation of the collected data.
+The dataset is released as an open access to further speech
+technology development.
+Index Terms—Indian stuttered speech dataset, Intelligibility
+assessment, read speech, spontaneous speech, Stuttering event
+detection
+I. I NTRODUCTION
+Stuttering (or stammering) refers to atypical speech patterns
+characterized by significant uncontrollable pauses, filler words
+(e.g. umm, uhh, syllable or word repetitions, and other speech
+disturbances. Table I details these atypicalities, while Figure
+1 presents spectrographic visualizations of some examples.
+Stuttering affects approximately 12 million individuals in
+India [1]. Despite the recent proliferation of voice-based AI
+assistants like Cortana, Siri, Alexa and Google Assistant, these
+technologies are significantly challenged when processing and
+recognizing stuttered speech [2]–[5]. While several datasets
+have been created in this field, there remains a lack of balanced
+classes, word-level transcriptions and speaker information re-
+lated to stuttering experiences.
+Existing research on stutter analysis focuses primarily on the
+following datasets (tabulated in II): UCLASS [6]: A publicly
+available clinical English dataset from the University College
+of London (UCL), focusing on stuttered speech in children
+aged 7-17 years. It comprises 1 hour of audio recordings,
+with 138 recordings in release 1, containing annotations for 25
+children (2 female, 23 male). Studies using this dataset have
+employed spectrograms as features and trained Bi-LSTMs for
+multi-class classification of different stutter types [7]. This
+work was extended in [8], replacing residual layers with
+squeeze & excitation (SE) layers and an attention mechanism.
+KSoF [9]: A German speech therapy-based stuttered speech
+dataset containing 214 recordings from 37 individuals. Sep-
+28k [10]: The largest publicly available English stutter dataset,
+comprising 28,177 audio files (≈ 3 seconds each) from natural
+conversations in podcasts. It provides file-level annotations
+for various stutter types: prolongation (PR), interjection (IN),
+sound repetition (SR), word repetition (WR) and block (B).
+FluencyBank [11]: An interview-based dataset of 32 individ-
+uals (≈ 3.5 hours) with labeling similar to the Sep-28k dataset.
+Recent additions to stutter datasets include a Mandarin corpus
+[12], which is twice the size of Sep-28k, and a syllable-level
+stutter dataset in Kannada [13]. Additionally, LibriStutter
+[8] is a publicly available, synthetically generated English
+dataset derived from the LibriSpeech ASR corpus, containing
+time-aligned transcriptions from 20 hours of audio data (50
+individuals: 23 male, 27 female).
+This paper introduces the Boli dataset, documenting de-
+mographic information, experiential data, and read and spon-
+taneous speech recordings from individuals who stutter. The
+Hindi word Boli means a person’s unique speaking style and
+hence is considered an appropriate name for this dataset. The
+dataset was collected through crowd-sourcing1 and is manually
+curated and validated. Section II documents the data collection
+and curation procedures. Section III presents the validation
+of the dataset for the detection of stuttering from speech
+recordings. SectionIV presents a summary of the experiential
+data collected using a questionnaire. Section V presents the
+conclusion.
+TABLE I: Types of Stutter
+Stuttering Type Definition & Examples
+Prolongation (PR) Extended phonemes within a word. Eg: ”S[sss]ee. ”
+Block (B) Pauses or stoppages in speech. Eg: ”My . . . name. ”
+Sound Repetition (SR) Repetition of phonemes or syllables. Eg: ”[bu-bu-]butterfly. ”
+Word Repetition (WR) Repetition of whole words. Eg: ”I [I] am. ”
+Interjection (IN) Insertion of unnecessary phonemes or syllables. Eg: ”[Um, uh,] yes!”
+II. D ATA COLLECTION AND CURATION
+Data are collected from participants in a crowd-sourcing
+manner, through a custom-designed website for this task. No
+person identification data is collected. A participant first fills
+the demographic information (namely, age, gender, country,
+1The project website used for collecting the data can be accessed through
+https://project-boli.vercel.app/
+ICASSP 2025 - 2025 IEEE International Conference on Acoustics, Speech and Signal Processing (ICASSP) | 979-8-3503-6874-1/25/$31.00 ©2025 IEEE | DOI: 10.1109/ICASSP49660.2025.10888349
+Authorized licensed use limited to: GOVERNMENT COLLEGE OF ENGINEERING. Downloaded on March 16,2026 at 11:33:43 UTC from IEEE Xplore.  Restrictions apply. 

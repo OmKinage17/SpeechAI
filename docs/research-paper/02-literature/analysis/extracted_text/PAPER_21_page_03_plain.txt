@@ -1,0 +1,112 @@
+M. Abubakar et al.: StutterNet: Stuttering Disfluencies Detection in Synthetic Speech Signals
+detection model is needed for the recognition to automate
+the transcription of the recorded speech could expedite
+the assessment of children’s speech and make it easier to
+archive the data for future evaluation. In recent years, speech
+recognition has become an increasingly popular method
+for controlling a variety of applications. Initially, speech
+recognition systems were only able to recognize single words
+or numbers, requiring a pause between each word or number.
+As a result of extensive research in speech recognition, we can
+now recognize continuous speech such as conversational
+speech.
+B. CONTRIBUTION
+The most often mentioned current datasets for speech studies
+with stuttering signals are those that University College
+London has made available. Both releases include data in
+MP3 and W A V formats. This dataset represents the unequal
+distribution of male and female data samples. There is a
+problem with our classifiers trained on this data being capable
+of performing well on both genders because there are much
+more samples from male speakers than from female speakers.
+The Classification and Recognition of Stuttered Speech
+technique takes on the issue from two aspects: classifier-level
+and ASR-level. To better determine if a five-second audio
+sample featured stuttering or not, we sought to develop a
+model for our classifier.
+• A novel StutterNet-based hybrid lightweight model with
+8 layers is proposed for the detection of stuttering events
+from audio datasets. The best features are extracted from
+the dataset using the MFCC, and then model is used to
+detect the stuttered voice.
+• The stuttering dataset suffers from class imbalance
+problems. In order to tackle the problem of class
+imbalance, we have employed a synthetic minority
+oversampling technique that balances the classes.
+• The experiments are conducted by employing individual
+machine and deep learning models and then evaluating
+their robustness by comparing them with the hybrid
+model. Furthermore, the proposed hybrid model and
+alternative models are analysed using cross-validation
+with 10 folds.
+• The deep model developed in our study is very effective
+in automatically detecting stuttering disfluencies and has
+a lightweight design. Additionally, the model may be
+used in clinical practice by speech therapists to detect
+and resolve speech disfluencies, provide treatment
+to patients, and make crucial choices promptly and
+effectively. Prior to incorporating them into their inter-
+vention programs, it is necessary to have an extensive
+knowledge of the patient’s stuttering background for the
+evaluations.
+II. LITERATURE REVIEW
+The research [11] used a dataset that included audio data in
+the mp3 and wav formats from male and female individuals
+aged 5 to 47. People who encounter this degree of inaccuracy
+find it difficult, if not impossible, to use voice control
+systems. Their effort intends to enhance the identification
+of stuttering in speech signals and investigate strategies
+for incorporating these classifiers into automatic stuttering
+models, so they can more effectively filter out stuttered
+speech when processing these speech signals. With an
+accuracy of 85.40% on men’s data and 78% on women’s
+data using mean characteristics, they developed a neural
+network model with 6 hidden layers. On both datasets, the
+machine learning models don’t perform well. They explored
+techniques for incorporating a few categories into models,
+which would impede the efficient segregation of stuttering
+speech prior to processing these signals. Their detection
+results indicate a few instances of stuttering in voice signals.
+The high degree of inaccuracy poses a significant challenge,
+if not an insurmountable one, for those affected to effectively
+operate voice control systems on a consistent basis. Long
+Short-Term Memory was employed by Girirajan et al.[12] for
+automatic speech recognition with stuttering speech removal.
+In order to create the appropriate text sequence for the given
+stuttering speech signal, they concentrated on identifying and
+eliminating prolongation, quiet pauses, and repetition. The
+automatic speech recognition test and classification using
+LSTM are the two steps of the recognition of stuttering.
+The present study uses MA TLAB to analyze the UCLASS
+Stuttering dataset and achieves an accuracy improvement of
+4% to 6% over ANN and SVM. The authors did not utilized
+or adopted advance feature selection or extraction techniques
+to enhance the results.
+Dash et al. [3] proposes strategies for stutter detection and
+correction under reasonable time constraints. A neural net-
+work technique called amplitude thresholding is developed to
+eliminate prolongations from the sample. Using an existing
+Text-to-Speech system, repetitions are eliminated using a
+string repetition reduction technique. Therefore, the output
+signal generates improved speech recognition since it is free
+of any stutters. ANN, HMM, SVM, and sophisticated Digital
+Signal Processing techniques were employed in methods to
+identify stutter from voice samples in order to filter out
+noise and subsequently fix the data. The primary goal of
+this study was to identify these stuttering speech samples
+in real-time mode, correct them, and provide the corrected
+speech samples that were stutter-free. To identify and fix
+the voice, a neural network technique with a few string
+operations was suggested. In order to enable persons with
+this speech physical disability to use their gadgets verbally,
+this technology may then be combined with phones and
+computers. The submitted study lacks proper organization
+and produces 7 incorrect predictions. Neural networks
+are used in [13] to create the stuttering pruning speech
+repair approach. In this technique, trained neural networks
+input the speech signal’s maximum amplitude and output
+a threshold for that value. To eliminate any quiet pauses
+and prolongations from the stuttering sample, the network’s
+threshold output is utilized as the reference. The benefit of
+this approach is that the person’s original speech is recreated
+99310 VOLUME 12, 2024

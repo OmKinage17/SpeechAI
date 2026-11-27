@@ -1,0 +1,19 @@
+{
+  "generated_at": "2026-11-25T03:49:07.213928+00:00",
+  "script": "model_evaluation/statistical_analysis/run_statistical_analysis.py",
+  "config_path": "E:\\Speech_ML\\model_evaluation\\statistical_analysis\\config.json",
+  "input_hashes": {
+    "predictions.csv": "f2c9b323f54858e146bd667a7cf76c5a76061a6a83508555d00d55c79e779b34",
+    "validation_split_manifest.csv": "6593a59906aec565d112ffdfea5146ef29376e3c716731c6f71c51b3cb5e0f62",
+    "metadata.csv": "816dffd6306908a6f8e348625efbd6039b51625e3ef233793c6ab074911bcc6e"
+  },
+  "python": "3.12.10 (tags/v3.12.10:0cc8128, Apr  8 2025, 12:21:36) [MSC v.1943 64 bit (AMD64)]",
+  "platform": "win32",
+  "numpy": "2.5.3",
+  "pandas": "3.1.1",
+  "scipy": "1.18.1",
+  "n_permutations": 10000,
+  "n_bootstrap": 10000,
+  "seed": 42,
+  "grouping": "recording_id"
+}

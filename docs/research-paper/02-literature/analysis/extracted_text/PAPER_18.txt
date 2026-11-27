@@ -1,0 +1,441 @@
+===== PDF PAGE 1 =====
+                  Smart Prep: AI Based Interactive Interview
+                                                        Preparation System
+
+
+
+               Rajal M. Marvaniya                                            Avi S. Acharya                                            Dipali M. Detroja
+           BTech (IT) Student, Dept. of                              BTech (IT) Student, Dept. of                               BTech (IT) Student, Dept. of
+             Information Technology                                     Information Technology                                     Information Technology
+          Dharmsinh Desai University                                 Dharmsinh Desai University                                 Dharmsinh Desai University
+              Nadiad,Gujarat, India                                      Nadiad,Gujarat, India                                      Nadiad,Gujarat, India
+         rajalmarvaniya71@gmail.com                                    aviacharya07@gmail.com                                     detrojadipali@gmail.com
+
+                  Vipul K. Dabhi                                      Harshadkumar B. Prajapati
+        Dept. of Information Technology                            Dept. of Information Technology
+          Dharmsinh Desai University                                 Dharmsinh Desai University
+              Nadiad,Gujarat, India                                      Nadiad,Gujarat, India
+             vipuldabhi.it@ddu.ac.in                                    prajapatihb.it@ddu.ac.in
+
+        Abstract—This paper introduces Smart Prep, an interactive                        studies   have   shown   that   domain        -specific   AI   agents   can
+    platform where users can choose to interact with an agents or                        simulate user interactions effectively, enhancing engagement
+    professional team to practice interviewing. During each session,                     and  skill  acquisition  in  targeted  area        s  [1].  Another  study
+    Smart Prep staff, AI agents, ask domain-specific questions, to                       highlights the use of multi        -agent systems to gather domain            -
+    which users respond by writing or speaking their answers. The                        specific input, improving the quality and depth of interactions
+    agents  then  analyze  these  responses         and  provide  users  with            [2]. Despite these advancements, tools designed for interview
+    constructive   feedback   and   suggestions   to   improve   their                   preparation still face notable limitations. Many r             ely on static
+    interviewing  skills.  Powered  by  OpenAI  ChatGPT  and  with                       question sets or simple chatbots that fail to adapt dynamically
+    speech and text capabilities, Smart Prep provides a virtual and                      to a candidate’s responses in real time [3]. Additionally, they
+    helpful  environment  for  users  to  practice,  improving  their                    lack multi   -agent frameworks capable of simulating the natural
+    interview performance Built with Svelte for front-end and Flask                      flow  of  a  real  interview,  including  follow        -up  questions  and
+    for back-end, Smart Prep demonstrates significant potential as                       context-aware feedback [4]. These gaps underscore the need
+    a valuable training tool in professional and educational settings.                   for  a  more  advanced  solution  that  offers  adaptability  and
+
+        Keywords—Smart    Prep,            Multi-Agent    Systems,    Prompt             personalized feedback, which Smart Prep seeks to address.
+    Engineering,   Interview   Simulation,   Speech-to-Text,   OpenAI                         This  paper  presents  Smart  Prep  as  a  solution  to  these
+    API,AI-driven   Feedback,   Svelte   Frontend,             Flask   Backend,          limitations,  bridgi    ng  the  gap  between  traditional  interview
+    Educational  Technology,         Skill  Development    , Realistic  Practice         tools  and  candidates’  evolving  needs.  Unlike  static  tools,
+    Environment,  Interactive Learning, Domain            -Specific Agents               Smart Prep’s multi       -agent framework simulates the fluidity of
+                               I.  INTRODUCTION                                          real  interviews,  using  OpenAI’s  ChatGPT  to  provide  real                -
+         Interview preparation goes beyond rote answers, requiring                       time, personalized feedback. This struc           ture allows Smart Prep
+    candidates  to  build  confidence,  communication  skills,  and                      to   deliver   domain     -specific   questions   and   contextualized
+    adaptability. Traditional tools, limited to static question banks                    feedback,  making  it  an  interactive  and  effective  tool  for
+    or   simple   chatbots,   lack   the   interactive   nature   of   real              interview preparation.
+    interviews.  This  gap  has  motivated  the  creation  of  Smart                          The  remainder  of  this  paper  is  organized  as  follows:
+    Prep—an AI-driven, multi-agent system designed to offer a                            Section II presents related work, discussin             g recent advances
+    realistic interview simulation.                                                      in  AI-driven  interview  simulation.  Section  III  details  the
+         AI-powered  educational  tools  have  proven  effective  in                     proposed system architecture, including Smart Prep's use of
+    enhancing  learning  through  realistic  interactions.              Domain-          the OpenAI API for dynamic response generation. Section IV
+    specific AI agents can simulate user interactions, increasing                        outlines  the  system’s  effectiveness  based  on  experimental
+    engagement  and  skill  acquisition.  Additionally,  multi             -agent        results, while Section V discusses Smart Prep's contributions
+    systems  allow  for  more  complex  interactions  across  fields,                    and future directions. Section VI concludes, summarizing the
+    setting    the    foundation    for    Smart    Prep’s    multi        -agent        impact of this AI-based solution on interview readiness.
+    configuration  th     at  delivers  domain      -specific  questions  and                                      II.  RELATED WORK
+    real-time, context     -aware feedback.                                                   AI-powered  chatbots  have  gained  traction  in  interview
+         Most interview tools today depend on static question sets                       preparation,  public  engagement,  and  skill  development  by
+    or simple chatbots, unable to adapt to a candidate’s responses.                      offering interactive, user       -focused environments. These tools
+    They also lack multi      -agent frameworks to simulate the nat           ural       provide a flexible, scalable approach for practicing vital skills
+    flow  of  an  interview  with  follow       -up  questions  and  context      -      such as communication, problem            -solving, and adaptability. AI
+    aware feedback. This leaves candidates unprepared for real                    -      bots simulate realisti     c conversations, enabling users to engage
+    world  interviews,  underscoring  the  need  for  an  advanced                       in  personalized  learning  experiences.  This  section  reviews
+    solution.                                                                            studies   advancing   AI      -driven   bots   in   training   and   input
+         AI-powered   educational   tools   have   made   significant                    collection,  laying  the  groundwork  for  platforms  like  Smart
+    strides,  demonstrating  their  potential  to  improve  learning                     Prep.   These   innovations   help   bridge   the   g          ap   between
+    through  realistic  and  interactive  experiences.  For  instance,                   traditional  training  and  modern  needs,  creating  dynamic,
+
+
+
+
+    979-8-3315-3536-0/25/$31.00 ©2025 IEEE
+
+Authorized licensed use limited to: GOVERNMENT COLLEGE OF ENGINEERING. Downloaded on March 14,2026 at 07:20:39 UTC from IEEE Xplore.  Restrictions apply.
+
+===== PDF PAGE 2 =====
+    adaptive  platforms  that  cater  to  diverse  learning  styles  and                     TABLE I.         COMPARISON OF TOOLS AI-BASED  INTERVIEW PREPARATION
+    offer actionable insights for improvement.
+         Barambones et al. [1] conducted a study using ChatGPT                                Feature        Smart      Community            Self-         AI Bot For
+                                                                                                              Prep         Bots [2]      Assessment         Interview
+    as a tool to train human-computer interaction (HCI) students                                                                            Bot [3]       Preparation
+    on   persona   creation.   By   simulating   user   personas   with                                                                                         [4]
+    ChatGPT,  students  were  able  to  practice  identifying  and                          Multi-agent        Yes           Yes              No                No
+    empathizing with fictitious user profiles. The study concluded                             system
+    that   AI-generated   personas   are   effective   for   educational                     Real-Time         Yes           No               Yes              Yes
+    training, as they allow students to gain insights without real                           Feedback
+    user   involvement.   However,   the   study   pointed   out   that                       Domain-          Yes           Yes              No                No
+    response  variability  was  limited,  which  could  restrict  the                         Specific
+    authenticity  of  persona  creation  in  some  training  scenarios.                        Agents
+    Smart  Prep  aligns  with  this  study  by  utilizing  AI-driven                          Adaptive         Yes           No               Yes            Limited
+    responses  to  allow  users  to  practice  and  develop  interview                       Prompting
+    skills,  ensuring  that  learners  can  repeatedly  engage  with                         Feedback        Contex       General          Emotion/           Basic
+    domain-specific    questions    in    a    controlled,    simulated                         Type           tual                       Confidence
+    environment before facing real interviewers.
+         Jiang et al. [2] developed CommunityBots, a multi-agent
+    chatbot  platform  designed  for  gathering  public  input  on                             Recent studies show that AI plays a key role in improving
+    diverse   topics   through   separate,   specialized   agents.   In                   interview preparation. Mandal et al. [            10] and Suen et al. [9]
+    CommunityBots,    each    agent    is    designated    to    handle                   discussed  how  emotion  analysis  and  personality  prediction
+    conversations  in  a  specific  domain,            such  as  healthcare  or           help  in  candidate  evaluation.  Lee  and  Kim  [           8]  focused  on
+    work, and the Conversation and Topic Management (CTM)                                 detailed assessment methods, while Albassam [6] and Nawaz
+    mechanism ensures seamless transitions between topics and                             et  al.  [7]  highlighted  the  benefits  of  AI  for  scalability  and
+    agents,  reducing  conversational  interruptions.  This  multi-                       personalization. Jöhnk et al. [5] talked about the importance
+    agent  design  resulted  in  higher  engagement  and  response                        of preparing organizations for AI adoption.              Smart Prep builds
+    quality,    as  users  could  interact  more  comfortably  across                     on these ideas by adding domain            -specific agents and adaptive
+    domains. While Smart Prep focuses on interview preparation                            feedback to meet modern interview training needs.
+    rather  than  public  input,  it  could  similarly  benefit  from                          Although   recent   advances   have             improved   interview
+    adopting domain-specific agents to handle questions in areas                          preparation tools, many still fail to capture the dynamic nature
+    such as technical skills, behavioral assessment, and situational                      of real interviews. These tools often lack adaptability and the
+    judgment.   This   would   enable   users   to   receive   tailored,                  ability to offer domain-specific, real-time feedback. As shown
+    domain-relevant    feedback,    fostering    a    more    in-depth                    in  Table    I. ,  *Smart Prep* bridges this gap with a multi           -agent
+    interview practice experience.                                                        framework  that  tailors  feedback  to  each  user’s  progress.  It
+         Gul  et  al.  [3]  focused  on  self-assessment  in  interview                   adapts based on the user's journey, continuing where they left
+    preparation, introducing a bot capable of analyzing video and                         off. This design  creates  a  more realistic, evolving interview
+    audio   data   to   provide   feedback   on   a   user’s   emotional                  experience. It helps      users build confidence and better prepares
+    expression   and   confidence   levels.   Leveraging   NLP   for                      them for live interview challenges.
+    semantic understanding and CNNs for visual analysis, this bot
+    offered  a  feedback  loop  for  users to  assess  and  refine  their                               III.  PROPOSED SYSTEM : SMART PREP
+    readiness in terms of both technical and soft skills. The study                             Smart Prep is a platform designed to help users practice
+    highlights  the  importance  of  emotion  and  confidence  in                         interviews with AI-powered agents or virtual teams. It brings
+    interview success, areas that Smart Prep also seeks to address                        together different technologies to improve user experience,
+    by  providing  constructive  feedback  on  users'  answers.  This                     performance, and flexibility while allowing future upgrades.
+    self-assessment  model  complements  Smart  Prep’s  feedback                          It uses Svelte for the frontend, Flask for backend processing,
+    mechanism, offering users additional insights into their non-                         and  OpenAI’s  API  to  generate  real-time  feedback.  The
+    verbal cues and emotional readiness, which are critical in real-                      overall design of Smart Prep is shown in Fig. 1.
+    world interview settings.
+         Waghmare  et  al. [4]  designed  an  interactive  chatbot  for
+    interview  preparation  that  utilizes  ChatGPT  and  Whisper
+    APIs  to  create  a  bidirectional  interview  simulation.  This
+    system allows users not only to answer questions but also to
+    ask the chatbot clarifying questions, mimicking the dynamic
+    nature of real interviews. Built on React and FastAPI, this bot
+    offers a modern approach to training, addressing key aspects
+    such  as  user  engagement  and  realistic  conversational  flow.
+    This  research  aligns  closely  with  Smart  Prep’s  objective,
+    particularly   in   how   both   platforms              create   immersive
+    environments    for    users    to    enhance    their    interview
+    performance.  By  including  both  text  and  voice  response
+    options,  Smart  Prep  mirrors  the  interactive  dialogue  model
+    used  by  Waghmare  et  al.,  facilitating  an  experience  that
+    mirrors the spontaneity and engagement of actual interviews.                          Fig. 1.  Architecture of Proposed Smart Prep
+
+
+
+
+
+
+
+Authorized licensed use limited to: GOVERNMENT COLLEGE OF ENGINEERING. Downloaded on March 14,2026 at 07:20:39 UTC from IEEE Xplore.  Restrictions apply.
+
+===== PDF PAGE 3 =====
+    Research Components and Decision-Making :                                           which  is  crucial  for  delivering  a  responsive  and  interactive
+    Throughout    the   development   of    Smart   Prep,    various                    user experience.
+    technological options were explored to determine the best fit                       In  the  context  of  Smart  Prep,  the  Svelte  frontend  plays  a
+    for each component. For the frontend, frameworks like React,                        critical role in managing user interactions. It allows users to:
+    Angular, and Svelte were reviewed to assess their speed and                                    Select  an  interview  agent  from  a  list  of  available
+    efficiency. Finally, Svelte was selected due to its compile-time                                agents,  each  of  which  is  tailored  to  simulate  a
+    optimization,  which  reduces memory  use  and  shortens  load                                  specific type of interview.
+    times,   enhancing   responsiveness.   On   the   backend   side,
+    options such as Django, Node.js, and Flask were considered.                                    Respond to interview questions by either typing or
+    Flask’s streamlined and adaptable structure stood out as the                                    using the speech-to-text functionality.
+    ideal choice, supporting a high volume of concurrent requests
+    while keeping the platform modular and scalable. To provide                                    View    real  -time    feedback    generated    from    the
+    real-time,   adaptive      feedback,   several   NLP   models   were                            responses, enabling users to adjust their answers and
+    evaluated,   with   OpenAI’s   API   emerging   as   the   most                                 improve their interview performance.
+    contextually  aware  and  effective  for  simulating  interview                     Svelte updates the interface immediately when users interact,
+    dynamics. Each decision reflects a thorough balance between                         like  answering  questions  or  choosing  agents,  ensuring  a
+    performance,  flexibility,  and  ease  of  integration,  creating  a                seamless experience. Its flexible design also makes it easy to
+    seamless and adaptive interview practice experience for users                       add features like more interview types or real            -time analytics.
+    across various scenarios.
+    System Architecture Overview :                                                      B.   Backend Processing with Flask
+        The Smart Prep platform is built on a robust client-server                           Flask was chosen for its simplicity and flexibility, making
+    architecture, designed to streamline communication between                          it  perfect  for  handling  many  requests  while  keeping  the
+    the   user   interface   and   backend   services   for  a   seamless               codebase easy to manage. It handles server tasks like routing,
+    experience.  This  architecture  ensures  an  organized  flow  of                   session management, and connecting to external APIs.
+    information,   where   every   user   interaction   is   efficiently
+    captured,    processed,    and    responded    to    in    real-time.
+    Comprising  three  core  layers—the  user  interface,  backend
+    server,  and  external  API  integrations—this  model  divides
+    responsibilities    clearly    to    maximize    efficiency    and
+    responsiveness.  The  user  interface  enables  users  to  interact
+    with the system smoothly, while the backend server manages
+    data processing and business logic. Meanwhile, external APIs,
+    such   as   the   OpenAI   API,   provide   core   functionalities,
+    enhancing both user experience and system performance.
+              The   Smart   Prep   platform   provides   an   intuitive
+               interface for interactive interview practice. Users can
+               select agents, respond via text or speech, and receive
+               instant feedback, creating an engaging and effective
+               preparation environment.
+              The backend handles requests from the UI, manages
+               core logic, and connects with external APIs to ensure                    Fig. 2.  Backend Processing Workflow Diagram
+               smooth, responsive operation.
+              Smart   Prep   uses   the   OpenAI   API   to   provide                  When the Svelte frontend sends a request—such as when a
+               customized,  context-aware  responses,  giving  users                    user  answers  a  question—the  request  is  sent  to  the  Flask
+               realistic  interview  practice.  By  tailoring  feedback                 backend, which processes it in the following stages, as show
+               based on the interview type, Smart Prep helps users                      in Fig. 2:
+               prepare  effectively  with  specific  tips and  authentic                      1.    Routing Requests: Flask directs user inputs to the
+               scenarios, making it an intelligent, engaging tool for                               right handler for processing.
+               interview readiness across different fields.                                   2.    Interaction with OpenAI API: Flask forwards the
+    Fig 1. illustrates the flow of data and control through these                                   user’s input to the OpenAI API for processing. The
+    components,  showing  how  the  various  elements  interact  to                                 API generates a response  based on the user's input.
+    provide a unified user experience.                                                        3.    Session   Management:   Flask   also   tracks   user
+    A.  User Interface with Svelte                                                                  sessions  using  unique  thread  and  message  IDs,
+                                                                                                    ensuring that all inputs and responses are properly
+         Svelte is  used  to build  the  user  interface  of  Smart Prep.                           organized.
+    Unlike traditional JavaScript frameworks, Svelte shifts much                              4.    Returning    Feedback:    After    processing    the
+    of the work to compile time, resulting in optimized, efficient                                  response  from  the  OpenAI  API,  Flask  sends  the
+    code    that    enhances    performance.    Svelte    was    chosen                             feedback back to the frontend, where it is displayed
+    specifically for its ability to reduce the size of the frontend                                 to the user in real-time.
+    codebase,  minimizing  both  load  times  and  memory  usage,
+
+
+
+
+
+
+
+
+Authorized licensed use limited to: GOVERNMENT COLLEGE OF ENGINEERING. Downloaded on March 14,2026 at 07:20:39 UTC from IEEE Xplore.  Restrictions apply.
+
+===== PDF PAGE 4 =====
+    C.   Integration with OpenAI API                                                          2.    The  spoken  input  is  transcribed  into  text  by  the
+          The integration with the OpenAI API is one of the core                                    speech-to-text engine.
+    components of Smart Prep. The OpenAI API is known for its                                 3.    The transcribed text is sent to the Flask backend for
+    advanced  natural  language  processing  (NLP)  capabilities,                                   further processing, just like a typed response.
+    which   allow   for   the   generation   of   highly   relevant   and                     4.    Feedback  is  generated  in  the  same  manner  and
+    contextually   appropriate   feedback.   In   Smart   Prep,   this                              returned to the user, allowing them to improve both
+    capability is used to simulate realistic interview scenarios by                                 their    verbal    and    content-related    aspects    of
+    generating dynamic responses based on user inputs.                                              communication.
+               User  answers  are  sent  to  the  OpenAI  API  for
+                processing.                                                              This  feature  is  particularly  valuable for  users  who  want  to
+               The API gives feedback, including suggestions and                        practice  answering  questions  verbally,  helping  them  gain
+                alternative ways to respond.                                             confidence in delivering responses out loud and refining their
+               Flask  sends  this  feedback  to  the  Svelte  frontend,                 verbal communication skills.
+                which displays it to the user immediately.
+                                                                                         F.  Session Tracking with Thread and Message IDs
+    This  integration  allows  Smart  Prep  to  adapt  to  each  user’s                        Session  tracking  in  Smart  Prep           is  managed  using  a
+    response,  providing  personalized  feedback.  It  ensures  users                    combination of thread and message IDs. Each interaction is
+    are practicing with real-time, dynamic interactions rather than                      associated with a unique thread ID, which links together all
+    static questions and answers.                                                        related messages and feedback from that session.
+    D.   Agent Configuration and Prompt Design                                                     Thread IDs ensure that all user interactions within a
+         In Smart Prep, the interview agents are skillfully designed                                specific session are grouped together, allowing users
+    using  prompt  engineering  techniques  to  replicate  various                                  to   review   entire   sessions,   including   questions,
+    types  of  interviews,  creating a  highly  adaptive  and realistic                             answers, and feedback.
+    experience. Instead of relying on static, pre-written questions,                               Message IDs are assigned to individual exchanges
+    these agents dynamically adjust their inquiries based on the                                    within  the  session,  ensuring  that  each  question-
+    type  of  interview  selected.  This  adaptability  is  achieved                                answer pair is uniquely identifiable
+    through  advanced  prompts  that  guide  the              OpenAI  API  to
+    generate questions specifically to each interview style.                             G.  Scenario of an interviewee giving an interview
+        This  dynamic,  context-specific  approach  ensures  that  the                         Here is the scenario where Interviewee introducing herself
+    practice sessions are closely aligned with real-world interview                      or himself and selecting the DevOps Engineer, HR Manger,
+    situations.  Users  are  exposed  to  varied  and  comprehensive                     and Software Engineer as interviewers for the interview.
+    scenarios, making them better prepared for different interview                           The  process  begins  with  the            interviewee  introducing
+    formats.                                                                             themselves,  as  depicted  in  Fig.         4.  These  agents  then  ask
+    E.   Speech-to-Text Functionality                                                    questions  separately,       analysing    her  answers  and  providing
+          A   key   feature   of   Smart   Prep   is   its   speech      -to-text        insights  into  areas  she  needs  to  focus  on  for  her  main
+    functionality,  which  allows  users  to  respond  to  questions                     interview, along with suggestions for self-improvement.
+    verbally,  simulating  a  more  natural  interview  environment.                         Fig.  5.   illustrates  the  questions  posed  by  the  DevOps
+    This feature enhances the realism of the platform, as users can                      Engineer,  HR  Manager,  and  Software  Engineer  during  the
+    practice their verbal communication skills—a critical aspect                         interview.  The  evaluation  of  the  interviewee's  answers  is
+    of real-life interviews. The steps involved in the speech-to-text                    detailed in Fig. 6.
+    functionality are illustrated in       Fig. 3.                                           Further,    Fig.  7.  highlights  the  evaluation  conducted  by
+                                                                                         each interviewer individually. Finally, the overall evaluation
+                                                                                         and   suggested   improvements   for   the   interviewee   are
+                                                                                         summarized in Fig. 8.
+
+
+
+
+
+
+
+
+
+    Fig. 3.  Speech-to-Text Process Diagram
+    The speech-to-text module works as follows:
+          1.    Users   speak   their   answers   into   their   device’s                Fig. 4.  Interviewee introduces him/her self
+                microphone.
+
+
+
+
+
+
+
+
+
+
+Authorized licensed use limited to: GOVERNMENT COLLEGE OF ENGINEERING. Downloaded on March 14,2026 at 07:20:39 UTC from IEEE Xplore.  Restrictions apply.
+
+===== PDF PAGE 5 =====
+                                                                                           B.  Key Findings from User feedback
+                                                                                                Table  II. presents the summarized responses from the user
+                                                                                           survey, highlighting overall satisfaction and effectiveness
+
+                                                                                                       TABLE II.      SUMMARY OF USER FEEDBACK RATINGS
+                                                                                             Feedback            Positive             Neutral             Negative
+                                                                                             Criteria            Responses(%)         Responses(%)        Responses(%)
+                                                                                             Ease of Use         80%                  15%                 5%
+                                                                                             Visual Design       85%                  10%                 5%
+                                                                                             & UI
+    Fig. 5. The questions asked by DevOps Eng., Software Eng., and HR Manager                Relevance of        90%                  7%                  3%
+                                                                                             Questions
+                                                                                             Clarity of          85%                  12%                 3%
+                                                                                             Feedback
+
+
+
+
+
+
+
+
+
+                                                                                           The  results  indicate  that  the  majority  of  users  found  Smart
+                                                                                           Prep  easy  to  use,     visually  engaging,  and  highly  relevant  to
+                                                                                           their interview preparation needs. The clarity of feedback also
+                                                                                           received a strong positive response, reinforcing the platform's
+                                                                                           effectiveness.
+                                                                                           C.   Observed Improvement in Interview Skill
+    Fig. 6.  Evaluation of the answers given by the interviewee
+                                                                                                 Improvement  in  Skills  A  scoring  system  tracked  users’
+                                                                                           progress, showing improvement over time:
+                                                                                           Example Observations:
+                                                                                           Initial  Interactions:  In  initial  responses,  users  averaged  a
+                                                                                           baseline score of around 60%, indicating areas for growth in
+                                                                                           interview readiness.
+                                                                                           Subsequent Interactions: As users continued practicing and
+                                                                                           incorporating  feedback,  average  scores  increased  to  around
+                                                                                           75%, indicating substantial progress.
+
+                                                                                           Advanced Practice: Many users achieved an average score of
+    Fig. 7.  Evaluation done by All individual Interviewers                                85%  or  higher  after  repeated  e          ngagement,  demonstrating
+                                                                                           significant improvement in clarity, structure, and confidence
+                                                                                           in their responses.
+                                                                                           D.   Quantitative Insights from User Experience
+                                                                                                Table    III.  presents   the   observed   response   times   for
+                                                                                           different  interaction  types,  highlighting  the              efficiency  of
+                                                                                           Smart Prep.
+
+                                                                                                            TABLE III.      EFFICIENCY OF RESPONSE
+                                                                                             Interaction Type                        Average Response Time
+                                                                                             Short Question                          3.0 Sec
+    Fig. 8. Conclusion and Overall evaluation and improvements                               Long Question                           5.0 Sec
+                                                                                             Agent Switching                         1.5 Sec
+                     IV.  EXPERIMENTS AND RESULTS
+         Smart Prep is an interactive platform that uses the OpenAI                                        V.   DISCUSSION AND FUTURE WORK
+    ChatGPT  API  for  realistic  interview  practice.  A  study  was                            Smart  Prep  is  a  significant  step  forward  in            interview
+    conducted to assess its effectiveness in improving interview                           preparation,  providing  realistic  simulations  and  valuable
+    skills,     with     participants     from     various     professional                feedback.   Its   strengths   include   adaptive   feedback   and
+    backgrounds.  The  platform  allows  users  to  practice  at  their                    interactive design that mimic real-world scenarios, boosting
+    own pace, making it flexible for different learning styles.                            users'   confidence   and   skills.   However,   it   has   some
+    A.  User Feedback Mechanism                                                            limitations,  such  as  reliance  on  internet  connectivity  and
+          Post-session   surveys   were   collected   to   gather   user                   potential variations in responses, which should be considered
+    insights. Feedback focused on usability, question relevance,                           when evaluating its effectiveness.
+    and   feedback   quality.   This   helps   Smart   Prep   improve
+    continuously based on user needs.
+
+
+
+
+
+
+
+
+Authorized licensed use limited to: GOVERNMENT COLLEGE OF ENGINEERING. Downloaded on March 14,2026 at 07:20:39 UTC from IEEE Xplore.  Restrictions apply.
+
+===== PDF PAGE 6 =====
+    A.   Strengths of Smart Prep                                                                                          VI.  CONCLUSION
+          Smart Prep’s strengths are rooted in its ability to deliver                              In conclusion, Smart Prep marks a notable progress in the
+    automated, objective feedback within a realistic and engaging                            field   of   interview   preparation   by   integrating   innovative
+    practice  environment.  By  leveraging  OpenAI’s  advanced                               technologies  that  enhance  users'  readiness  for  professional
+    language    models,    Smart    Prep    can    provide    nuanced                        roles.  Through  the  use  of  OpenAI's  advanced  language
+    evaluations that account for various factors in user responses,                          models,   the   platform   provides   personalized,   unbiased
+    including clarity, relevance, and engagement. This capability                            feedback   aligned   with   specific   professional   sectors.   Its
+    significantly reduces the potential for biases that might arise                          distinctive   multi-agent   system   creates   diverse   interview
+    in traditional human feedback mechanisms, fostering a fairer                             scenarios, helping users adapt to various interview  formats
+    assessment of user performance. Additionally, the platform’s                             with greater confidence. By utilizing the OpenAI API, Smart
+    session  tracking  allows  users  to  build  on  their  previous                         Prep  ensures  real-time,  context-sensitive  feedback,  which
+    interactions,  facilitating  continuous  skill  development  and                         allows the platform to evolve based on user needs, offering a
+    enabling candidates to progressively enhance their interview                             highly responsive and effective learning environment.
+    readiness  over  time.  By  simulating  real-world  interview
+    scenarios, Smart Prep instills confidence and prepares users                                   Looking  to  the  future,  Smart  Prep  has  considerable
+    for diverse professional challenges.                                                     potential for growth. Plans to develop a custom model suited
+    B.   Use of OpenAI Models                                                                to    particular    user    needs    and    expand    the    platform's
+          The decision to utilize OpenAI’s models stems from their                           multilingual capabilities will improve both accessibility and
+    proven reliability and sophisticated understanding of human                              its overall impact. With these enhancements, Smart Prep aims
+    language. OpenAI’s technology offers a scalable solution that                            to  become  an  indispensable  tool  in  the  hiring  process,
+    can  quickly  adapt  to  various interview  contexts,  providing                         fostering  a  better  alignment  between  employers  and  job
+    high-quality, context-aware feedback. This approach not only                             candidates.  As  the  platform  evolves,  it  will  contribute  not
+    accelerates the development process but also minimizes the                               only to individual performance but also to a more inclusive
+    significant  resource  investment  typically  required  to  train  a                     and effective recruitment system.
+    custom model from the ground up. By integrating OpenAI’s                                                                  REFERENCES
+    established API, Smart Prep can prioritize user experience and
+    functionality,  ensuring  that  candidates  receive  immediate,                          [1]   Jose Barambones, Cristian Moral, Angélica de Antonio,      Ricardo
+    relevant  feedback  that  enhances  their  preparation  efforts.                               Imbert, Loïc Martínez-Normand, and Elena Villalba-Mora. "ChatGPT
+    Furthermore,  the  adaptability  of  OpenAI’s  models  allows                                  for  Learning  HCI  Techniques:  A  Case  Study  on  Interviews  for
+    Smart     Prep  to  remain  at  the  forefront  of  advancements  in                           Personas," IEEE Transactions on Learning Technologies, vol. 17, pp.
+    natural language processing, continually evolving to meet user                                 1486-1502, 2024. DOI: 10.1109/TLT.2024.3386095.
+    needs.                                                                                   [2]   Zhiqiu Jiang, Mashrur Rashik, Kunjal Panchal, Mahmood Jasim, Ali
+                                                                                                   Sarvghad, Pari Riahi, Erica Dewitt, Fey Thurber, and Narges Mahyar.
+    C.   Limitations                                                                               "CommunityBots:  Creating  and  Evaluating  a  Multi-Agent  Chatbot
+                                                                                                   Platform  for  Public  Input  Elicitation,"  Proceedings  of  the  ACM  on
+          Despite the advantages of using OpenAI’s models, Smart                                   Human-Computer Interaction, vol. 7, no. CSCW1, article 36, 32 pages,
+    Prep faces certain limitations. The reliance on an external                   API              2023. DOI: 10.1145/3579469.
+    can restrict the extent to which the system can be customized                            [3]   Shereen  Gul,  Sumaira  Gul,  Muhammad  Sheraz  Gul,  Mirza  Adnan
+                                                                                                   Baig,   and   Shahbaz   Younis.   "Self-Assessment   Interview   Bot,"
+    for   specific   interview   scenarios,   potentially   limiting   its                         International   Journal   of   Emerging   Engineering   and   Technology
+    effectiveness    in    niche    fields   or    specialized    interview                        (IJEET), vol. 2, no. 1, pp. 110-119, 2023.
+    techniques.  Additionally,  the  current  focus  on  English  may                        [4]   K. Waghmare, G. Patil, P. Bhalerao, S. Shelke, and S. R. Bhujbal, "AI
+    hinder  accessibility  for  non-native  speakers,  as  nuances  in                             Bot  for  Interview  Preparation,"  International  Journal  of  Creative
+    language and cultural context may not be fully captured in the                                 Research Thoughts (IJCRT), vol. 12, no. 1, pp. 167–170, Jan. 2024.
+    feedback.   This   limitation   can   affect   the   overall   user                      [5]   J. Jöhnk, M. Weißert, and K. Wyrtki, “Ready or Not, AI Comes—An
+    experience and the relevance of insights provided to a diverse                                 Interview Study of Organizational AI Readiness Factors,” Business &
+    user base.                                                                                     Information Systems Engineering, vol. 63, no. 1, pp. 5–20, 2021, doi:
+                                                                                                   10.1007/s12599-020-00676-7.
+    D.   Future Work                                                                         [6]   Albassam, W. A. "The Power of Artificial Intelligence in Recruitment:
+                                                                                                   An Analytical Review of Current AI-Based Recruitment Strategies,"
+          Looking   ahead,   Smart   Prep   aims   to   explore   the                              International Journal of Professional Business Review, vol. 8, no. 6, pp.
+    development of a custom model tailored to the specific needs                                   1-25, 2023. doi: 10.26668/businessreview/2023.v8i6.2089
+    of  interview  preparation.  This  would  enable  greater  control                       [7]   Nawaz, N., Arunachalam, H., Pathi, B. K., and Gajenderan, V., "The
+    over  the  training  data  and  the  adaptability  of  the  model  to                          Adoption of Artificial Intelligence in Human Resources Management
+                                                                                                   Practices,"  International  Journal  of  Information  Management  Data
+    different   interview   formats   and   user   demographics.   In                              Insights,       vol.       4,       2024,       Art.       no.       100208.       doi:
+    conjunction with this effort, expanding language support will                                  10.1016/j.jjimei.2023.100208
+    be  a  key  focus,  allowing  Smart  Prep  to  reach  a  broader                         [8]   B C Lee and B Y Kim, “Development of an AI-Based Interview System
+    audience and provide more inclusive feedback. Additionally,                                    for  Remote  Hiring,”  International  Journal  of  Advanced  Research  in
+    implementing  advanced  techniques  for  bias  reduction  will                                 Engineering and Technology (IJARET), 12(3), 2021, pp. 654-663.
+    further enhance the platform’s effectiveness, ensuring that all                          [9]   Suen, HY., Hung, KE. &  Lin, CL.  Intelligent video interview agent
+    users  receive  fair  and  relevant  assessments.  Through  these                              used to predict communication skill and perceived personality traits.
+    future   enhancements,   Smart   Prep   aspires   to   solidify   its                          Hum. Cent. Comput. Inf. Sci., 10, 3 (2020)
+    position   as   a   leading   tool   for   comprehensive   interview                     [10]  R. Mandal, P. Lohar, D. Patil, A. Patil, and S. Wagh, “AI -Based mock
+                                                                                                   interview  evaluator:  An  emotion  and  confidence  classifier  model,”
+    preparation, offering an enriching experience for users from                                   2023    International    Conference    on    Intelligent    Systems    for
+    diverse backgrounds.                                                                           Communication,  IoT  and  Security  (ICISCoIS),  Coimbatore,  India,
+                                                                                                   2023, pp. 521-526, doi: 10.1109/ICISCoIS56541.2023.10100589.
+
+
+
+
+
+
+
+Authorized licensed use limited to: GOVERNMENT COLLEGE OF ENGINEERING. Downloaded on March 14,2026 at 07:20:39 UTC from IEEE Xplore.  Restrictions apply.

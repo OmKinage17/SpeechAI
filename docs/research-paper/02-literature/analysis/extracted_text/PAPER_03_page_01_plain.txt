@@ -1,0 +1,135 @@
+2024 4th International Conference on Innovative Sustainable Computational Technologies (CISCT) 
+ 
+979-8-3503-7814-6/24/$31.00 ©2024 IEEE 
+ 
+AI-Driven Cross-Cultural Communication Enhancer 
+for English Learners: Bridging Language and 
+Cultural Understanding  
+1M. Sarada Devi 
+Department of English  
+Shri Vishnu Engineering College for Women (A),  
+Bhimavaram, India. 
+saradadevi211@gmail.com  
+ 
+ 
+4P.Kavitha  
+Department of English  
+Nandha Engineering College(Autonomous),  
+Erode, India 
+kavithaenglish85@gmail.com  
+ 
+ 
+ 
+2Bhuvaneswari Pagidipati 
+Dept.of English and Foreign Languages,  
+Sagi Rama Krishnam Raju Engineering 
+College (A), 
+Bhimavaram, Andhra Pradesh, India 
+pbsrkrec@gmail.com  
+ 
+5K.R.Praneeth 
+School of Management,  
+The Apollo University, The Apollo 
+Knowledge City Campus,  
+Chittoor, Andhra Pradesh, India 
+dr.praneeth@apollouniversity.edu.in 
+ 
+ 
+3K.Chandra Sekhar 
+Dept. of BS&H,  
+Vignan Institute of Technology and Science,  
+Hyderabad, India  
+teachenglishk@gmail.com  
+ 
+ 
+6Fredrick Ruban Alphonse 
+Department of Languages 
+Institute of Finance and International 
+Management 
+Bengaluru, India 
+fredrickraedge@gmail.com  
+ 
+In today's globalized world, effective cross -cultural 
+communication is a critical skill, especially for English learners 
+striving to navigate diverse cultural contexts. This research 
+presents the development of an AI -driven Cross -Cultural 
+Communication Enhancer, which leverages Graph Neural 
+Networks (GNN) to bridge language barriers and promote 
+cultural understanding among English language learners. 
+Unlike conventional language learning tools, this model 
+incorporates cultural nuances, idiomatic expressions, and 
+context-specific communication styles to improve not only 
+language proficiency but also intercultural competence. By 
+employing GNN, the model captures complex relationships 
+between linguistic elements, cultural features, and 
+communication patterns. This neural network architecture 
+excels in representing structured data, allowing the AI to learn 
+from a rich set of interconnected cultural and linguistic inputs. 
+The model is trained using a diverse corpus of English 
+communication in various cultural contexts, capturing how 
+different cultures interpret meaning, respond to tone, and use 
+non-verbal cues. The result is a highly personalized learning 
+experience where learners can practice and refine their 
+communication skills in culturally sensitive ways. These 
+experiments demonstrate that the GNN -based model 
+significantly enhances learners' ability to comprehend and 
+engage in cross-cultural conversations compared to traditional 
+language learning platforms. Additionally, the system fosters a 
+deeper understanding of cultural subtleties, improving the 
+learner’s overall communicative competence. This research 
+opens new avenues in language education by integrating AI -
+driven cultural intelligence into English learning, making 
+language acquisition more relevant and practical in today's 
+multicultural environments. The findings underscore the 
+potential of GNN in transforming language learning through 
+advanced AI applications, promoting better communication 
+and collaboration across cultural divides. 
+Keywords—Deep learning, Graph Neural Networks, Cross -
+cultural Communications, English Learners, Educational 
+Platforms 
+I. INTRODUCTION  
+The rate at which globalization continue to advance has 
+intensified the need for intercultural communication and 
+hence important for persons learning English as a second or 
+foreign language. Since English still continues to dominate 
+the world as being the most spoken language it is necessary 
+to understand and embrace the various cultural uses of the 
+language to enhance spoken communication in different 
+educational settings, workplaces and societies. However, the 
+control of any language does not only delimit itself for the 
+syntax of the language and the words of the language, the 
+cultural environments of the language by which the 
+knowledge and apprehension of some of the cultural models 
+that define the patterns of the communication, the proverbs 
+and even the gestures. In this respect, AI has become a 
+popular concept in the task of modern language learning. In 
+particular, the emerging and sophisticated GNN 
+technologies are capable to build language models and/or 
+cross-cultural interrelation models simultaneously, thereby 
+supporting language learning and cross -cultural 
+communication [1], [2], [3], [4] . Many previous approaches 
+to language acquisition are limited to orienting learners to 
+the language as a tool, while ignoring the culture that makes 
+up the context of the language. It can serve the learning 
+process that may give learners good language and 
+communicative skills, while they fail to be ready to navigate 
+the intercultural communication challenges. For instance, 
+what is to be said, what is permitted to be said and who to 
+say what is said – and, how what is said, even the eye 
+contact and body language accompanying such verbal 
+communication are different in each culture. These 
+subtleties are usually not captured by conventional learning 
+technologies because such platforms do not have built -in 
+features for teaching inter contextual culture language use 
+patterns. As a result, learners could be poorly prepared in 
+terms of the intercultural communicative competence 
+needed for successful participation in international 
+communication. In order to fill this gap, this research 
+introduces an AI -Driven Cross -Cultural Communication 
+Enhancer – a new application that uses GNN for developing 
+both language and culture knowledge for the English 
+learners. The purpose of this research is to design and 
+implement a GNN based system that will successfully 
+capture the complex interaction between language and 
+2024 4th International Conference on Innovative Sustainable Computational Technologies (CISCT) | 979-8-3503-7814-6/24/$31.00 ©2024 IEEE | DOI: 10.1109/CISCT62494.2024.11134221
+Authorized licensed use limited to: GOVERNMENT COLLEGE OF ENGINEERING. Downloaded on March 14,2026 at 07:16:04 UTC from IEEE Xplore.  Restrictions apply. 

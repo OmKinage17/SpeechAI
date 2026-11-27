@@ -1,0 +1,85 @@
+DYSFLUENCY CLASSIFICATION IN STUTTERED SPEECH
+USING DEEP LEARNING FOR REAL-TIME APPLICATIONS
+Melanie Jouaiti*, Kerstin Dautenhahn
+Department of Electrical and Computer Engineering, University of Waterloo,
+Waterloo, ON, N2L3G5, Canada
+ABSTRACT
+Stuttering detection and classiﬁcation are important issues in
+speech therapy as they could help therapists track the pro-
+gression of patients’ dysﬂuencies. This is also an important
+tool for technology-assisted speech therapy. In this paper, we
+combine MFCC and phoneme probabilities to train a neural
+network for stuttering detection and classiﬁcation of four dys-
+ﬂuency types. We evaluate our system on the UCLASS, Flu-
+encyBank and SEP-28K datasets and show that our system is
+effective and suitable for real-time applications.
+Index Terms— dysﬂuency, stuttering, deep learning, re-
+current neural network
+1. INTRODUCTION
+Stuttering is a neuro-developmental disorder that concerns
+1% of the population. It is identiﬁable by core anomalies of
+speech such as pauses, repetition and prolongation of words
+or sounds and the use of interjections as ﬁller words (”hum”).
+Automatic tools to detect and identify dysﬂuencies would be
+a valuable addition for therapists in order to track patients’
+progress but also to pave the way towards technology-assisted
+speech therapy.
+The stuttering detection problem has been tackled from
+different angles with many different input features and many
+different methods (See [1, 2] for a review).
+Mel-frequency cepstral coefﬁcients (MFCC) are the most
+popular input features for stuttering detection but reported
+results have not been optimal or the size of the test dataset
+has been too small to effectively allow generalization ability
+which is paramount for real world applications. Besides, most
+of the works using MFCC only detect one type of dysﬂuency.
+For example, [3] selected 10 ﬁles from UCLASS and classi-
+ﬁed prolongation versus repetition using MFCC features with
+K-nearest neighbours and Linear Discriminant Analysis. [4]
+detected syllable repetitions using MFCC as the input feature
+and a combination of perceptron and dynamic time warping.
+This research was undertaken, in part, thanks to funding
+from the Canada 150 Research Chairs Program. {mjouaiti, ker-
+stin.dautenhahn}@uwaterloo.ca
+Surprisingly, few studies employ recurrent neural net-
+works (RNN) and prefer methods that do not take the tem-
+poral aspect of the signal into account. Using RNNs, [2]
+proposed a network based on ResNet and BiLSTM using
+audio spectrograms as the input features. They tested their
+network on 25 ﬁles of UCLASS and report an average accu-
+racy of 91.15%. [5] introduced a network based on ResNet
+and BiLSTM and took the audio spectrogram as an input for
+dysﬂuency detection. [6] used an LSTM-based network to
+classify dysﬂuency from FluencyBank and from their dataset
+SEP-28K. They used a combination of mel-ﬁlterbank en-
+ergy features, pitch information and articulatory features to
+achieve a F1-score of 83.6. They also tested phonemes’
+probabilities as an input feature.
+Besides, other machine learning have been proposed. [7]
+investigated the detection of syllable repetition, word repe-
+tition and prolongation using three speech parameterization
+techniques as an input feature: Linear Prediction Coefﬁcients,
+Linear Prediction Cepstral Coefﬁcients and MFCC. They em-
+ployed a multi-class Support Vector Machine (SVM) for clas-
+siﬁcation. SVMs are also used in [8] to detect stuttering us-
+ing MFCC features. [9] also explored the use of MFCC and
+linear predictive cepstral coefﬁcients to detect repetitions in
+dysarthric speech with a deep neural network. [10] introduced
+StutterNet, a network based on Time Delay Neural Networks
+to classify dysﬂuency from the UCLASS datasets. They used
+MFCC as input and reported a total accuracy of 50.79%.
+Real-time stuttering detection is also another important
+and overlooked aspect for the system to be usable in real-time
+technology-assisted therapy. For example, some works han-
+dle text transcripts [11, 12] and [5] reported excellent results,
+however, they trained one network for each type of dysﬂu-
+ency which is very impractical for real-time applications as
+six networks would need to run simultaneously.
+In this paper, we undertake stuttering detection and dys-
+ﬂuency classiﬁcation using a deep neural network based
+on BiLSTM. We use phoneme probabilities combined with
+MFCC as our input features and test our system on the
+UCLASS, FluencyBank and SEP-28K datasets.
+6482978-1-6654-0540-9/22/$31.00 ©2022 IEEE ICASSP 2022
+ICASSP 2022 - 2022 IEEE International Conference on Acoustics, Speech and Signal Processing (ICASSP) | 978-1-6654-0540-9/22/$31.00 ©2022 IEEE | DOI: 10.1109/ICASSP43922.2022.9746638
+Authorized licensed use limited to: GOVERNMENT COLLEGE OF ENGINEERING. Downloaded on March 14,2026 at 07:11:56 UTC from IEEE Xplore.  Restrictions apply. 

@@ -1,0 +1,122 @@
+Deep Analysis of MFCC, LPC, MEL Spectrogram, 
+and Weighted Features to Classify Stuttered and 
+Non-Stuttered Speech 
+ 
+Nilanjan Banerjee 
+Department of Computer Science and 
+Engineering 
+ GIET University 
+Odisha, India  
+nilanjan.banerjee@giet.edu
+Nilambar Sethi 
+Department of Computer Science and 
+Engineering 
+ GIET University 
+Odisha, India  
+nilambar@giet.edu
+Samarjeet Borah 
+Department of Computer Applications 
+Sikkim Manipal Institute of 
+Technology, Sikkim Manipal University 
+Sikkim, India 
+samarjeet.b@smit.smu.edu.in 
+Abstract—Speech serves as the verbal tool for expressing 
+thoughts, ideas, and emotions, and is essential for human 
+interaction. Stuttering is a speech disorder that impacts millions 
+of individuals worldwide. The determination of whether an 
+individual stutters or does not stutter is conducted through 
+assessments in Speech Language Pathology (SLP). Traditionally, 
+this evaluation involved manually counting the instances of 
+stuttering within speech to classify individuals as either 
+stutterers or non-stutterers. Therefore, the process is time-
+consuming and susceptible to mistakes. Stuttering speech 
+recognition has been a well-focused area of study within speech 
+signal processing for researchers in recent decades. The present 
+research focuses on identifying stuttered and fluent speech and 
+highlighting its performance in deep learning methodologies. 
+This study examines an in-depth evaluation of the CNN & Bi-
+LSTM model utilizing MFCC, LPC, and MEL spectrogram 
+features. Additionally, the weighted features of these have also 
+been evaluated by our deep learning methods for the 
+classification of stuttered and fluent speech. A comparison has 
+been carried out on the efficiency achieved from the CNN & Bi-
+LSTM models utilizing different types of features. Research 
+indicates that the CNN model achieves an impressive accuracy 
+rate of 92% compared to the Bi-LSTM model when utilizing 
+weighted MFCC.   
+Keywords—Stuttering, SLP , CNN, Bi-LSTM, feature 
+extraction methods 
+I. INTRODUCTION  
+Speech is the communication gateway for expressing 
+thoughts, ideas, and emotions. Stuttering is a speech disorder 
+that means a disruption of the flow of speech. Worldwide, 
+many people are affected by stuttering, with approximately 70 
+million individuals, which is around 1% of the total population. 
+Speech-Language Pathologists (SLPs) play a significant role 
+in diagnosing individuals who stutter by assessing their 
+fluency and evaluating their treatment progress. Stuttering 
+speech recognition is one of the most relevant subjects 
+nowadays. Researchers have shown interest in this area in 
+recent decades [1, 2]. Manually counting speech disruptions 
+has been done in the traditional approach, and then classified 
+accordingly, which is a time-consuming method that increases 
+the probability of error. The challenges can be addressed by 
+implementing an Automatic Speech Recognition (ASR) 
+system to distinguish between stuttering and non-stuttering 
+instances by identifying the dysfluency in a speech. This 
+automation can be beneficial in Speech-Language Pathology 
+(SLP). In recent decades, researchers have focused on 
+utilizing Artificial Intelligence to improve the recognition of 
+stuttering within this field. The efficiency of stuttered speech 
+recognition is improving with the advancement of deep 
+learning and machine learning. Initial studies on stutter 
+detection mainly relied on machine learning models. However, 
+in recent years, there has been a shift towards employing deep 
+learning methods for distinguishing between stuttering and 
+non-stuttering speech [3]. UCLASS, a frequently utilized 
+public dataset, is the most popular choice among researchers 
+for their work in this field. Recent studies have also 
+emphasized the increasing use of SEP-28k and Fluency Bank 
+datasets [4, 5]. This study concentrates on the classification of 
+stuttering and non-stuttering speech. 
+This study focuses on classifying fluent and stuttering 
+speech through a CNN deep learning framework. Furthermore, 
+we employ a Bi-LSTM method and evaluate its accuracy 
+against that of our CNN model. Following the labeling of the 
+dataset obtained from the UCLASS Database, we extracted 
+features using MFCC, LPC, and MEL Spectrogram. Our study 
+emphasizes the derivation of weighted features across various 
+types within a single feature extraction technique, specifically 
+MFCC, Mel-Spectrogram, and LPC. The algorithms utilized 
+to calculate these weighted values are discussed in detail in 
+our work. We demonstrate the results accomplished by our 
+CNN model approach in relation to classifying stutter & non-
+stutter based on different types of features and compare the 
+accuracy achieved from these models. The CNN model 
+achieved more recognition accuracy compared to the Bi-
+LSTM model by utilizing weighted MFCC features over other 
+features to classify fluent & stutter speech.  The rest of the 
+paper is structured as follows: Section II outlines relevant 
+work in the field, while Section III discusses the dataset 
+utilized for our model. The proposed method, including 
+feature extraction and classifiers, is illustrated in Section IV . A 
+summary of the results and discussion is highlighted in 
+Section V , whereas the analysis is presented in Section VI. 
+Finally, the paper concludes with some possible future 
+directions in Section VII. 
+II. LITERATURE REVIEW 
+In recent decades, numerous techniques for stuttering 
+recognition have been developed. Most researchers have 
+conducted extensive experiments using the UCLASS 
+stuttering database. Various classifiers, such as SVM, HMM, 
+ANN, and CNN, have been applied alongside features like 
+MFCC, LPC, and Mel-Spectrogram [6]. In recent years, a 
+substantial number of studies on stuttering speech recognition 
+have focused on deep learning algorithms. Some studies focus 
+on distinguishing between stuttered and non-stuttered speech, 
+while others explore different types of stuttering. The analysis 
+2025 5th International Conference on Emerging Research in Electronics, Computer Science and Technology (ICERECT) 
+Karnataka, India. Sep 12-13, 2025
+979-8-3315-3200-0/25/$31.00 ©2025 IEEE 1
+2025 5th International Conference on Emerging Research in Electronics, Computer Science and Technology (ICERECT) | 979-8-3315-3200-0/25/$31.00 ©2025 IEEE | DOI: 10.1109/ICERECT65215.2025.11376013
+Authorized licensed use limited to: GOVERNMENT COLLEGE OF ENGINEERING. Downloaded on March 16,2026 at 11:34:21 UTC from IEEE Xplore.  Restrictions apply. 

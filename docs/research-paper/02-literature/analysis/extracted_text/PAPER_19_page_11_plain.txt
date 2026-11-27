@@ -1,0 +1,127 @@
+IEEE TRANSACTIONS ON VISUALIZATION AND COMPUTER GRAPHICS, VOL. 30, NO. 1, JANUARY  2024
+616
+skills using multimodal analysis and low-cost sensors. In Proceedings of
+the 8th International Conference on Learning Analytics and Knowledge,
+LAK ’18, p. 360–364. Association for Computing Machinery, New Y ork,
+NY , USA, 2018.doi: 10.1145/3170358.3170406 3
+[40] O. Pakov and D. Miniotas. Visualization of eye gaze data using heat maps.
+Elektronika Ir Elektrotechnika, 115(2), 2007. 3
+[41] Pallets. Flask’s documentation (1.1.x). https://flask.
+palletsprojects.com/en/1.1.x/. Accessed Januray 12, 2022.
+4
+[42] S. Plagenhoef, F. G. Evans, and T. Abdelnour. Anatomical data for analyz-
+ing human motion. Research quarterly for exercise and sport, 54(2):169–
+178, 1983. 5
+[43] R. L. Potter. 9.5 presenting virtually. Technical Writing Essentials, 2022.
+1
+[44] J. Quoidbach, J. Gruber, M. Mikolajczak, A. Kogan, I. Kotsou, and M. I.
+Norton. Emodiversity and the emotional ecosystem. Journal of experi-
+mental psychology: General, 143(6):2057, 2014. 5
+[45] V . Ramanarayanan, C. W. Leong, L. Chen, G. Feng, and D. Suendermann-
+Oeft. Evaluating speech, face, emotion and body movement time-series
+features for automated multimodal presentation scoring. In Proceedings
+of the 2015 ACM on International Conference on Multimodal Interaction,
+ICMI ’15, p. 23–30. Association for Computing Machinery, New Y ork,
+NY , USA, 2015.doi: 10.1145/2818346.2820765 1, 2
+[46] S. Ren, K. He, R. Girshick, and J. Sun. Faster r-cnn: Towards real-time
+object detection with region proposal networks. IEEE Transactions on
+Pattern Analysis & Machine Intelligence, 39(06):1137–1149, jun 2017.
+doi: 10.1109/TPAMI.2016.2577031 5
+[47] M. Rimol. Gartner says the majority of technology products and services
+will be built by professionals outside of it by 2024, Jun 2021. 2
+[48] P . Sanchez. Presenting Virtually: Communicate and Connect with Online
+Audiences. Duarte Guide. DUARTE Press, 2021. 1, 4
+[49] R. S. Schaefer, L. J. Beijer, W. Seuskens, T. C. Rietveld, and M. Sadakata.
+Intuitive visualizations of pitch and loudness in speech. Psychonomic
+bulletin & review, 23:548–555, 2016. 7
+[50] J. Schneider, D. Börner, P . van Rosmalen, and M. Specht. Presentation
+trainer: what experts and computers can tell about your nonverbal commu-
+nication. Journal of Computer Assisted Learning, 33(2):164–177, 2017.
+doi: 10.1111/jcal.12175 4
+[51] R. Sharma, T. Guha, and G. Sharma. Multichannel attention network
+for analyzing visual behavior in public speaking. In 2018 IEEE Winter
+Conference on Applications of Computer Vision (WACV), pp. 476–484,
+2018. doi: 10.1109/W ACV.2018.00058 1, 2
+[52] B. Sievers, C. Lee, W. Haslett, and T. Wheatley. A multi-sensory
+code for emotional arousal. Proceedings of the Royal Society B,
+286(1906):20190513, 2019. 6
+[53] L. South, M. Schwab, N. Beauchamp, L. Wang, J. Wihbey, and M. A.
+Borkin. Debatevis: Visualizing political debates for non-expert users. In
+2020 IEEE Visualization Conference (VIS), pp. 241–245, 2020. doi: 10.
+1109/VIS47514.2020.00055 2
+[54] M. Stein, H. Janetzko, A. Lamprecht, T. Breitkreutz, P . Zimmermann,
+B. Goldlücke, T. Schreck, G. Andrienko, M. Grossniklaus, and D. A. Keim.
+Bring it to the pitch: Combining video and movement data to enhance
+team sport analysis. IEEE Transactions on Visualization and Computer
+Graphics, 24(1):13–22, 2018. doi: 10.1109/TVCG.2017.2745181 3
+[55] K. Sun, B. Xiao, D. Liu, and J. Wang. Deep high-resolution representation
+learning for human pose estimation. In Proceedings of the IEEE/CVF
+conference on computer vision and pattern recognition, pp. 5693–5703,
+2019. 5
+[56] M. I. Tanveer, J. Liu, and M. E. Hoque. Unsupervised extraction of human-
+interpretable nonverbal behavioral cues in a public speaking scenario. In
+Proceedings of the 23rd ACM International Conference on Multimedia,
+MM ’15, p. 863–866. Association for Computing Machinery, New Y ork,
+NY , USA, 2015.doi: 10.1145/2733373.2806350 1, 2
+[57] M. I. Tanveer, S. Samrose, R. A. Baten, and M. E. Hoque. Awe the
+Audience: How the Narrative Trajectories Affect Audience Perception in
+Public Speaking, p. 1–12. Association for Computing Machinery, New
+Y ork, NY , USA, 2018.1, 2
+[58] H.-N. Teodorescu and M. Hagan. Experimental, ad hoc, online, inter-
+university student e-contest during the pandemic – lessons learned. In
+2020 12th International Conference on Electronics, Computers and Artifi-
+cial Intelligence (ECAI), pp. 1–6, 2020. doi: 10.1109/ECAI50035.2020.
+9223243 3
+[59] T. Tsai. Are you ted talk material? comparing prosody in professors and
+ted speakers. In Sixteenth Annual Conference of the International Speech
+Communication Association, 2015. 1, 2
+[60] Z. Tu, Z. Huang, Y . Chen, D. Kang, L. Bao, B. Y ang, and J. Y uan. Consis-
+tent 3d hand reconstruction in video via self-supervised learning. IEEE
+Transactions on Pattern Analysis and Machine Intelligence, 45(8):9469–
+9485, 2023. doi: 10.1109/TPAMI.2023.3247907 9
+[61] X. Wang, Y . Ming, T. Wu, H. Zeng, Y . Wang, and H. Qu. Dehumor: Visual
+analytics for decomposing humor. IEEE Transactions on Visualization and
+Computer Graphics, pp. 1–1, 2021. doi: 10.1109/TVCG.2021.3097709 2,
+3
+[62] X. Wang, H. Zeng, Y . Wang, A. Wu, Z. Sun, X. Ma, and H. Qu. V oice-
+Coach: Interactive Evidence-Based Training for V oice Modulation Skills
+in Public Speaking, p. 1–12. Association for Computing Machinery, New
+Y ork, NY , USA, 2020.2, 3
+[63] E. Wood, T. Baltruaitis, X. Zhang, Y . Sugano, P . Robinson, and A. Bulling.
+Rendering of eyes for eye-shape registration and gaze estimation. In
+2015 IEEE International Conference on Computer Vision (ICCV), pp.
+3756–3764, 2015. doi: 10.1109/ICCV.2015.428 5
+[64] T. Wörtwein, M. Chollet, B. Schauerte, L.-P . Morency, R. Stiefelhagen,
+and S. Scherer. Multimodal public speaking performance assessment. In
+Proceedings of the 2015 ACM on International Conference on Multimodal
+Interaction, ICMI ’15, p. 43–50. Association for Computing Machinery,
+New Y ork, NY , USA, 2015.doi: 10.1145/2818346.2820762 1, 2
+[65] A. Wu and H. Qu. Multimodal analysis of video collections: Visual
+exploration of presentation techniques in ted talks. IEEE Transactions on
+Visualization and Computer Graphics, 26(7):2429–2442, July 2020. doi:
+10.1109/TVCG.2018.2889081 1, 2, 3
+[66] L. Y uan, Y . Chen, S. Fu, A. Wu, and H. Qu. Speechlens: A visual analytics
+approach for exploring speech strategies with textural and acoustic features.
+In 2019 IEEE International Conference on Big Data and Smart Computing
+(BigComp), pp. 1–8, Feb 2019. doi: 10.1109/BIGCOMP.2019.8679261 2
+[67] H. Zeng, X. Shu, Y . Wang, Y . Wang, L. Zhang, T.-C. Pong, and H. Qu.
+Emotioncues: Emotion-oriented visual summarization of classroom videos.
+IEEE Transactions on Visualization and Computer Graphics, 27(7):3168–
+3181, 2021. doi: 10.1109/TVCG.2019.2963659 3
+[68] H. Zeng, X. Wang, Y . Wang, A. Wu, T.-C. Pong, and H. Qu. Gesturelens:
+Visual analysis of gestures in presentation videos. IEEE Transactions on
+Visualization and Computer Graphics, 2022. 2, 3
+[69] H. Zeng, X. Wang, A. Wu, Y . Wang, Q. Li, A. Endert, and H. Qu. Emoco:
+Visual analysis of emotion coherence in presentation videos. IEEE Trans-
+actions on Visualization and Computer Graphics, 26(1):927–937, Jan
+2020. doi: 10.1109/TVCG.2019.2934656 2, 3
+[70] F. Z. Zhang, D. Campbell, and S. Gould. Efficient two-stage detection
+of human-object interactions with a novel unary-pairwise transformer. In
+Proceedings of the IEEE/CVF Conference on Computer Vision and Pattern
+Recognition (CVPR), pp. 20104–20112, June 2022. 9
+[71] J. R. Zhang. Upper body gestures in lecture videos: Indexing and cor-
+relating to pedagogical significance. In Proceedings of the 20th ACM
+International Conference on Multimedia, MM ’12, p. 1389–1392. Asso-
+ciation for Computing Machinery, New Y ork, NY , USA, 2012. doi: 10.
+1145/2393347.2396499 1, 2
+Authorized licensed use limited to: COLLEGE OF ENGINEERING - Pune. Downloaded on March 15,2026 at 11:44:16 UTC from IEEE Xplore.  Restrictions apply. 

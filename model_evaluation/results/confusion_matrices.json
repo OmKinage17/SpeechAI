@@ -1,0 +1,262 @@
+{
+  "LibriStutter": {
+    "filler_count": {
+      "labels": [
+        "zero target",
+        "nonzero target"
+      ],
+      "matrix": [
+        [
+          971,
+          2
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "orientation": "rows actual; columns predicted",
+      "threshold": 0.5,
+      "scope": "proxy-target nonzero agreement",
+      "n": 973,
+      "both_actual_classes": false
+    },
+    "stammer_count": {
+      "labels": [
+        "zero target",
+        "nonzero target"
+      ],
+      "matrix": [
+        [
+          220,
+          1
+        ],
+        [
+          14,
+          738
+        ]
+      ],
+      "orientation": "rows actual; columns predicted",
+      "threshold": 0.5,
+      "scope": "proxy-target nonzero agreement",
+      "n": 973,
+      "both_actual_classes": true
+    },
+    "pause_count": {
+      "labels": [
+        "zero target",
+        "nonzero target"
+      ],
+      "matrix": [
+        [
+          704,
+          10
+        ],
+        [
+          50,
+          209
+        ]
+      ],
+      "orientation": "rows actual; columns predicted",
+      "threshold": 0.5,
+      "scope": "proxy-target nonzero agreement",
+      "n": 973,
+      "both_actual_classes": true
+    }
+  },
+  "SEP-28k": {
+    "filler_count": {
+      "labels": [
+        "zero target",
+        "nonzero target"
+      ],
+      "matrix": [
+        [
+          3296,
+          291
+        ],
+        [
+          570,
+          1382
+        ]
+      ],
+      "orientation": "rows actual; columns predicted",
+      "threshold": 0.5,
+      "scope": "proxy-target nonzero agreement",
+      "n": 5539,
+      "both_actual_classes": true
+    },
+    "stammer_count": {
+      "labels": [
+        "zero target",
+        "nonzero target"
+      ],
+      "matrix": [
+        [
+          2515,
+          459
+        ],
+        [
+          855,
+          1710
+        ]
+      ],
+      "orientation": "rows actual; columns predicted",
+      "threshold": 0.5,
+      "scope": "proxy-target nonzero agreement",
+      "n": 5539,
+      "both_actual_classes": true
+    },
+    "pause_count": {
+      "labels": [
+        "zero target",
+        "nonzero target"
+      ],
+      "matrix": [
+        [
+          2733,
+          739
+        ],
+        [
+          956,
+          1111
+        ]
+      ],
+      "orientation": "rows actual; columns predicted",
+      "threshold": 0.5,
+      "scope": "proxy-target nonzero agreement",
+      "n": 5539,
+      "both_actual_classes": true
+    }
+  },
+  "UCLASS": {
+    "filler_count": {
+      "labels": [
+        "zero target",
+        "nonzero target"
+      ],
+      "matrix": [
+        [
+          754,
+          26
+        ],
+        [
+          82,
+          100
+        ]
+      ],
+      "orientation": "rows actual; columns predicted",
+      "threshold": 0.5,
+      "scope": "proxy-target nonzero agreement",
+      "n": 962,
+      "both_actual_classes": true
+    },
+    "stammer_count": {
+      "labels": [
+        "zero target",
+        "nonzero target"
+      ],
+      "matrix": [
+        [
+          440,
+          47
+        ],
+        [
+          49,
+          426
+        ]
+      ],
+      "orientation": "rows actual; columns predicted",
+      "threshold": 0.5,
+      "scope": "proxy-target nonzero agreement",
+      "n": 962,
+      "both_actual_classes": true
+    },
+    "pause_count": {
+      "labels": [
+        "zero target",
+        "nonzero target"
+      ],
+      "matrix": [
+        [
+          606,
+          85
+        ],
+        [
+          43,
+          228
+        ]
+      ],
+      "orientation": "rows actual; columns predicted",
+      "threshold": 0.5,
+      "scope": "proxy-target nonzero agreement",
+      "n": 962,
+      "both_actual_classes": true
+    }
+  },
+  "Combined": {
+    "filler_count": {
+      "labels": [
+        "zero target",
+        "nonzero target"
+      ],
+      "matrix": [
+        [
+          5021,
+          319
+        ],
+        [
+          652,
+          1482
+        ]
+      ],
+      "orientation": "rows actual; columns predicted",
+      "threshold": 0.5,
+      "scope": "proxy-target nonzero agreement",
+      "n": 7474,
+      "both_actual_classes": true
+    },
+    "stammer_count": {
+      "labels": [
+        "zero target",
+        "nonzero target"
+      ],
+      "matrix": [
+        [
+          3175,
+          507
+        ],
+        [
+          918,
+          2874
+        ]
+      ],
+      "orientation": "rows actual; columns predicted",
+      "threshold": 0.5,
+      "scope": "proxy-target nonzero agreement",
+      "n": 7474,
+      "both_actual_classes": true
+    },
+    "pause_count": {
+      "labels": [
+        "zero target",
+        "nonzero target"
+      ],
+      "matrix": [
+        [
+          4043,
+          834
+        ],
+        [
+          1049,
+          1548
+        ]
+      ],
+      "orientation": "rows actual; columns predicted",
+      "threshold": 0.5,
+      "scope": "proxy-target nonzero agreement",
+      "n": 7474,
+      "both_actual_classes": true
+    }
+  }
+}

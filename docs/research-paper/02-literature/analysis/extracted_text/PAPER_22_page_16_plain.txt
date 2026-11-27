@@ -1,0 +1,54 @@
+A. Al-Ali et al.: Detection of Dysarthria Severity Levels Using AI Models: A Review
+PRAKASH RAMACHANDRAN received the
+bachelor’s degree in engineering from the Govern-
+ment College of Technology (GCT), Coimbatore,
+India, the master’s degree in engineering (embed-
+ded systems) from the College of Engineering
+Guindy, Anna University, and the Ph.D. degree
+in compressive sensing from V ellore Institute of
+Technology (VIT), Chennai. He is currently an
+Associate Professor with the School of Electronics
+Engineering, VIT, V ellore. He is also a Tech Lead
+with Visteon in a speech recognition project for two years. His research
+interests include image processing, machine learning, artificial intelligence,
+data science, embedded systems, and the Internet of Things (IoT).
+RAJEEV KHOODEERAM received the B.Eng. degree (Hons) in computer
+science and engineering from the University of Mauritius in 2001, the
+M.Sc. degree in information and communication technologies from the
+Electrical and Engineering Department, University of Mauritius in 2005,
+and the Ph.D. degree in computer science (specialisation bioinformatics)
+from the Université de Côte d’Azur, France, in 2021. Prior to joining
+the University, he has worked in the industry for almost three years both
+full time and as freelancer as a Software Engineer. He is working as
+a Senior lecturer with the Université des Mascareignes (UdM). He is
+currently supervising undergraduate projects and is the Founder/Head of the
+Emerging Technologies Department, Faculty of Sustainable Development
+and Engineering. Being enthusiastic and futuristic, he founded the Center
+of Research on Emerging Technologies and Innovation in 2023, under which
+there are three laboratory’s namely: Remote Sensing, Intelligent Systems and
+BioInformatics (he is the Head of this laboratory). His main areas of expertise
+are artificial intelligence, the Internet of Things, and bioinformatics.
+RAJESH KUMAR M (Member, IEEE) received
+the B.E. degree in electronics and communication
+engineering from the University of Madras, Chen-
+nai, India, in 2000, the M.E. degree in electrical
+drives and embedded control from the College of
+Engineering Guindy, Anna University, Chennai,
+in 2005, and the M.B.A. degree in systems from
+Alagappa University, Karaikudi, India, in 2008.
+He was a Senior Research Assistant with the
+Department of Mathematics and Information Sci-
+ence, Northumbria University, Newcastle upon Tyne, U.K. Since 2000,
+he has been teaching and researching in India and the U.K. He is currently
+an Associate Professor with VIT University, V ellore, India. He has published
+appreciable several papers in refereed international journals and IEEE
+conferences. His research group includes speech processing, biomedical
+signal processing, acoustic signal, image security, data analytics, perceptual
+hashing, pattern recognition, machine intelligence, and optimization tech-
+niques. He received the Research Scholarships Award for his Ph.D. degree
+from Northumbria University, from 2010 to 2013. He also received an e-
+COST Grant 2013 to participate in the 10th edition of the International
+Summer School on Biometrics, Alghero, Italy. He was awarded the VIT
+University SEED Grant 2019. He received a grant from the Royal Academy
+of Engineering, U.K. He is a Chartered Engineer of IET, U.K.
+48238 VOLUME 12, 2024

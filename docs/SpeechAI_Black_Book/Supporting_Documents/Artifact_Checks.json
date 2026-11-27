@@ -1,0 +1,52 @@
+{
+  "reference_copies_sha256_verified": true,
+  "python_sources_parsed": 41,
+  "metadata_counts": {
+    "UCLASS": 4712,
+    "LibriStutter": 4736,
+    "SEP-28k": 27922
+  },
+  "epochs": 25,
+  "selected_epoch": 10,
+  "selected_validation_loss": 0.25959766175660554,
+  "recorded_validation_rows": [
+    {
+      "parameter": "wpm",
+      "epoch": "10",
+      "mae": "13.431",
+      "rmse": "19.763"
+    },
+    {
+      "parameter": "filler_count",
+      "epoch": "10",
+      "mae": "0.302",
+      "rmse": "0.537"
+    },
+    {
+      "parameter": "stammer_count",
+      "epoch": "10",
+      "mae": "0.413",
+      "rmse": "0.659"
+    },
+    {
+      "parameter": "pause_count",
+      "epoch": "10",
+      "mae": "0.391",
+      "rmse": "0.562"
+    },
+    {
+      "parameter": "clarity",
+      "epoch": "10",
+      "mae": "0.969",
+      "rmse": "1.537"
+    },
+    {
+      "parameter": "wer",
+      "epoch": "10",
+      "mae": "0.116",
+      "rmse": "0.189"
+    }
+  ],
+  "checkpoint_evidence": "Existing checkpoint inspection JSON cross-checked with original history and extracted CSV.",
+  "generated_design_diagrams": 16
+}

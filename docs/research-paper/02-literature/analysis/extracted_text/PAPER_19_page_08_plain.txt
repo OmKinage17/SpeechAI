@@ -1,0 +1,119 @@
+613huang ET aL.: SpEEchMirror: a MuLTiModaL  ViSuaL  anaLyTicS SySTEM  for pErSonaLizEd...
+Fig. 6: Questions and results of our user experience questionnaire. The
+white overlay in the bars indicates the Mean±SD. The target of each
+question is indicated by the labels in Figure 1.
+participants analyze speeches with our system by allowing them to use
+the system on their own. They were encouraged to think aloud while
+using the system and voice their findings during the analysis. Both
+phases took about 30 minutes.
+Reflection. Based on their experience with the system, participants
+were requested to complete a user experience questionnaire, and were
+encouraged to provide their opinions for each question. We further
+conducted a follow-up interview to gather additional feedback and
+insights about our system and its potential actual applications. This
+session took about 10 minutes.
+6.2 Participants
+We recruited 8 participants for the evaluation: four experts (EE1 -
+EE4) and four amateurs (EA1 - EA4) in public speaking. None of
+the participants participated in the previous domain interviews. The
+experts all have more than 3 years in coaching for public speaking and
+have participated in the contest. The amateurs did not coach public
+speaking as an occupation, and all had participated in the contest. The
+participants were compensated for $94 per expert user and $54 per
+amateur user. Detailed information of the participants in the user study
+is provided in the Sect. 5.1 of the supplemental material.
+6.3 User Experience Questionnaire
+A user experience questionnaire was employed to assess the partici-
+pants’ subjective feedback of our system and visualization approaches
+(UE). We adopted a 7-point Likert scale to score the experiences of
+participants. The questions with their evaluation target and correspond-
+ing scores are illustrated in Figure 6. We present the ratings of all
+participants for each question in the supplemental material.
+In general, participants appreciated that our system helped them
+become aware of the usage of presentation techniques in speeches
+(Q1) and discover new ways of expression (Q2). On both of these
+questions, our system received an average score of 5.81 out of 7, which
+indicates the participants’ overall acceptance of SpeechMirror. For
+the usefulness and user-friendliness of use of different parts of our
+system (Q3-Q20), we received an average score of 5.69, indicating the
+participants’ general approval of the methods we adopted.
+The participants acknowledged the usefulness of our system, with an
+average score of 6.01/7 for usability. Specifically, the participants were
+satisfied with the usefulness of viewing techniques over time (Q17 for
+the Time Slice Panel and the visualizations of modality features) and the
+summary of presentation techniques (Q19 for the SpeechTwin). One
+amateur participant rated 3/7 on the usefulness of the Speaker Panel and
+SpeechPlayer (Q11), while other participants provided positive ratings.
+She suggested providing an option to enhance the original video with
+an on/off toggle or in a separate window.
+The participants’ satisfaction with the ease of use was lower, with an
+average score of 5.38. There are two questions in our questionnaire that
+were rated below 5.0 on average. The concept of factor effectiveness
+and related charts required more effort to understand for participants,
+especially those without a STEM background. Additionally, providing
+users with multiple factors could also result in cognitive burden, as
+users reported feeling unsure about where to start exploring factors.
+(Q4 for the Factor Panel) Recommendation based on speech content
+was rated as 4.63. Several participants found the recommendation
+results inaccurate. This is likely due to our limited database and lack of
+samples for comparison. (Q10 for the Mirror Panel)
+6.4 Follow-up Interview
+We conducted a semi-structured interview to gather further feedback
+and insights on SpeechMirror from the participants (UE).
+Factor Analysis. Our system received positive feedback on pro-
+viding nearly comprehensive speech effectiveness analysis. EA3 said
+“It is amazing to be aware of so many factors. I didn’t imagine this
+was possible.” EE3 commented that “all these factors are very useful ”.
+EE4 considered the analysis of our system to be very interesting. Af-
+ter watching the whole speech of his “student”, he confirmed that the
+result of our system matched his judgment of the speech as an expert
+coach. However, EA1 mentioned feeling information overload, feeling
+“overwhelmed due to a lot of factors”.
+Speech Recommendation. The participants appreciated the recom-
+mendation function since it took less effort to find other speeches for
+comparison. EA2 said that “I have never thought about who is the most
+similar or different to myself. Before, it was hard for me to find someone
+to compare to.” EE1 and EE2 both mentioned that the SpeechTwin
+demonstrated the “speech style”, allowing users to compare it with
+others and “find a personalized speech style”. EE2 and EA1 stated the
+benefit of the Mirror Panel and SpeechTwin in enabling users to “find a
+comparison and reference” and “know who to learn from”.
+System Complexity. The participants indicated a preference for
+a simplified system to improve user experience, suggesting that the
+current system is overly complex. EE1 reported a high learning curve
+and instead wished for more “visual reminders for key functions and
+terms.” EA2 and EA3, with non-STEM backgrounds, also suggested
+adding tooltips in the system for better understanding. EE4 suggested a
+potential simplification of the interface by “filtering the most important
+elements”. EA2 and EE4 observed that the text script within the Time
+Slice Panel was not very legible, potentially because there were too few
+words on each line in each slice.
+Potential Application. In the interview, we gathered valuable in-
+sights from the participants regarding the potential applications of our
+system. We also observed a notable level of anticipation for further
+utilization of the system. EE3 stated that she planned to have stu-
+dents review the system-generated results and analyze presentation
+techniques with the system in tandem with her class material. EA3
+noted “I want to put all my speech videos into the system and see where
+to improve. The system directly tells me how differently others present,
+so I can learn from others”. We see a promising application in the
+future of our system or other similar systems.
+6.5 Case Study
+During the free exploration phase of our evaluation, both experts and
+amateurs found unexpected uses of SpeechMirror (VDAR). We provide
+more details in our supplemental document (Section 5.5) and video.
+6.5.1 Expert user: Coaching with SpeechMirror
+EE1, a district champion for the Toastmasters speech evaluation contest
+and a university and youth speech coach noticed from the Factor Panel
+that the speaker he was analyzing had exceptionally low arousal, most
+similar to speakers at the club level. He then used the Mirror Panel
+to find one of the most different SpeechTwins. He noted the speaker
+was the previous year’s world 2nd place winner. He then switched the
+video to the comparison video and used the timeline to find a moment
+of especially high arousal. After noticing the changes in arousal over
+time, he said “I think the tool could be very useful. In order to build a
+connection to the audience, you need contrast, you need the twists and
+turns of emotions. Then you can elicit emotions of the audience. I can
+use this to show my student that there is strong contrast [for this expert
+speaker]. I could let the student see where they are and compare with
+Authorized licensed use limited to: COLLEGE OF ENGINEERING - Pune. Downloaded on March 15,2026 at 11:44:16 UTC from IEEE Xplore.  Restrictions apply. 

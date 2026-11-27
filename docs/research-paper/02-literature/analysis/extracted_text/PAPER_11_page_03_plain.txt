@@ -1,0 +1,48 @@
+F . Evaluation and Inference
+Upon completing the training phase, the weights derived
+from the most effective model are employed to assess the de-
+tection performance on the test images. During this evaluation
+process, inference is conducted using a confidence threshold
+established at 0.25. The output produced by the model includes
+class predictions along with their respective bounding boxes,
+which are then superimposed on the test images to verify
+their accuracy. The outcomes of this visualization distinctly
+demonstrated that the model was proficient in accurately
+recognizing areas linked to emotions, attaining a significant
+level of precision.
+Fig. 1: Sample Emotion
+IV. R ESULT AND DISCUSSION
+The evaluation of results is conducted through a confusion
+matrix, precision, recall, mean Average Precision (mAP), and
+various performance metrics. Fig.1 illustrates the accuracy and
+effectiveness of the model via precision-recall and precision-
+confidence curves. These curves depict the overall accuracy of
+the model for each emotion category: anger (0.821), contempt
+(0.833), disgust (0.791), fear (0.844), happy (0.950), neutral
+(0.701), sad (0.776), and surprise (0.849). The mean Average
+Precision at 0.5 (mAP50) for all classes is 0.820, which
+signifies a high degree of precision and recall for the majority
+of emotion categories, although there is potential for en-
+hancement in the detection of neutral and sad. These findings
+underscore the effectiveness of YOLOv12 in the detection of
+emotional facial expressions, while also pinpointing areas that
+require further improvement, especially in the identification of
+emotions with lower accuracy rates.
+To asses model performance, both the confusion matrix and
+the normalized confusion matrix were utilized. In confusion
+matrix (Fig.5), the model correctly classified 705 images
+labeled as happy and 671 images labeled as surprise. However,
+there were also notable misclassifications for example, 36 im-
+ages of fear were incorrectly predicted as sad, indicating some
+Fig. 2: Our Proposed Model
+Fig. 3: Precision-Recall Curve
+level of confusion between these classes. In this normalized
+confusion matrix (Fig.6), the diagonal entries represent the
+percentage of correct predictions for each emotion classes. For
+example, the model classified 89% of the happy images and
+77% of the surprise images. Misclassification patterns are also
+more clearly visible for example, fear is frequently misclassi-
+fied as sad, with only 61% of fear instances being correctly
+identified. These matrices offer a comprehensive view of both
+absolute prediction counts and relative classification accuracy
+Authorized licensed use limited to: Govt College of Engineering Karad. Downloaded on March 16,2026 at 11:27:19 UTC from IEEE Xplore.  Restrictions apply. 

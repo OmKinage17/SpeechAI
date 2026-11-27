@@ -1,0 +1,118 @@
+366
+2024 IEEE 7th Eurasian Conference on Educational Innovation
+ 
+III. VIRTUAL COMMUNICATION PARTNER SYSTEM  
+A. System Design and Functions 
+In the virtual communication partner system based on 
+speech recognition, the dialogue management system 
+integrates key technologies to provide a smarter, 
+personalized learning experience. An advanced speech 
+recognition engine was used in  the speech input processing 
+stage to achieve an accuracy ra te of up to 90% or higher, 
+considering variations in the user's accent and speed of 
+speech. Using Natural Language Processing (NLP) 
+technology, precise analysis of the user's intention and key 
+information was conducted,  and the entity recognition 
+accuracy rate reached 85%, cove ring multiple entities such 
+as location, time, and people. In terms of context 
+management, the system tr aced the context of the 
+conversation for an accurate understanding of the content of 
+previous conversations and maintained consistency in the 
+conversation, which improved the consistency of the user's 
+interaction [5]. 
+The system allows for user  feedback and improvement. 
+Feedback on user satisfaction, learning progress, and other 
+parameters were collected to improve the performance and 
+user experience of the Dialogue Management System. The 
+dialogue management system combined advanced speech 
+recognition, NLP, machine learning, deep learning, and 
+speech synthesis technologies to  provide non-professional 
+English learners with efficient, intelligent, and personalized 
+virtual communication for language learning. With machine 
+learning and deep learning technologies, the system achieved 
+80% accuracy in the intent r ecognition and learning phase. 
+By adjusting the dialog strate gy, the system learned the 
+user's learning style and needs. In dialog generation and 
+speech synthesis, the system responded naturally and 
+fluently, and the synthesis quality of the speech synthesis 
+technology achieved an 85% satisfaction rate in subjective 
+evaluation [6,7] (Table I). 
+TABLE I. MAIN FUNCTIONS OF VIRTUAL COMMUNICATION 
+PARTNER SYSTEM FOR NON-SPECIALIZED ENGLISH LANGUAGE LEARNING 
+1 Voice communication  
+Provides a real-time voice 
+communication environment where 
+learners can talk to a virtual 
+communication partner. 
+2 Pronunciation correction      Detects learners' pronunciation through speech recognition technology and provides instant correction and feedback. 
+3 Speech evaluation      Evaluates learners' oral expression, providing analysis of voice quality, intonation, and more. 
+4 Grammar Learning       Analyzes learners' grammar usage using speech recognition to provide grammar correction and suggestions. 
+5 Vocabulary learning        Vocabulary learning is supported and learners can learn, memorize and practice words through voice input. 
+6 Dialogue simulation      
+Provides virtual conversation simulation 
+scenarios, allowing learners to 
+participate in various daily conversations 
+and improve practical communication 
+skills. 
+7 Progress tracking        Record learners' progress to help them track learning outcomes and develop learning plans. 
+8 text-to-speech   
+Supports text-to-speech function so that 
+learners can hear the correct 
+pronunciation and imitate it. 
+B. Integration With Existing Systems 
+To build an integrated system in the school's assessment 
+of English proficiency, previous school management systems 
+such as U Campus and Criticize.com were integrated with 
+the developed system. By inco rporating these systems, the 
+system provided students with  personalized assessment and 
+feedback. 
+1) U Campus System 
+Information about a student's academic record, test scores, 
+and participation in extracurricular activities was integrated. 
+This provided rich contextual  information for evaluating a 
+student's oral presentation skills, including English learning 
+history, academic performance, and subject interests. These 
+data contributed to creating a student's overall academic 
+profile and a holistic context for oral language assessment. 
+2) Online learning platforms  
+Data were collected on students' performance in various 
+types of speaking exercises and assignments. By analyzing 
+this data, students' pronunci ation accuracy, conversational 
+communication skills, and respons e to speaking challenges 
+were assessed. Real-time feedback helped to identify 
+students' speaking problems promptly and provide 
+personalized suggestions for improvement [8,9]. 
+In the system, students' performance in the online 
+classroom was included, incl uding answers to teachers' 
+questions and discussions with classmates. This was a direct 
+reference for evaluating students' accents and intonations in 
+conversations. It was also used to convert students' oral 
+expressions into texts with speech recognition technology for 
+automatic scoring. These features improved the objectivity 
+and efficiency of the evaluation. By integrating these 
+existing systems, schools can establish an evaluation 
+platform to assess students' speaking ability and support 
+personalized learning and feedback. Such functions help 
+students develop spoken English ability and the quality of 
+English education in school [10] (Fig. 2). 
+ 
+Fig. 2. Networking between virtual partne r in learning in existing school 
+system. 
+C. Rating System 
+Oral Expression, Pronunciation Accuracy, Listening 
+Comprehension, Conversational Communication, and 
+Response to Speaking Challenge s, Accent, and Intonation 
+were assessed by the system that provides an in-depth 
+assessment of the language proficiency of non-specialized 
+English language learners. Oral Expression reflected whether 
+learners can express their though ts clearly and fluently with 
+accurate grammatical structur e, vocabulary use, logical 
+expression, and pronunciation.  Pronunciation accuracy was 
+the key element in assessing in the English context. 
+Listening comprehension involved sensitivity to English 
+accents, speech rates, and language changes, measuring 
+whether learners can effectively understand them. The 
+conversational communication evaluation system examined 
+learners' responses and performance in actual conversations, 
+including flexible use of language for interaction, asking 
+Authorized licensed use limited to: GOVERNMENT COLLEGE OF ENGINEERING. Downloaded on March 14,2026 at 07:20:31 UTC from IEEE Xplore.  Restrictions apply. 

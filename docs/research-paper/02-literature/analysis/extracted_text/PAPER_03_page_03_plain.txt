@@ -1,0 +1,124 @@
+ 
+ 
+various data gathering methods in a variety of settings 
+where conventional neural network methods might not be 
+immediately useful. It accomplishes this by outlining a 
+machine learning feature extraction methodology and using 
+deep learning concepts to extract various types of data. In 
+this study, a multimode neural system is introduced. It is 
+composed of a single sub -neural framework with many 
+degrees of structure for every step. It is employed to 
+transform variables from various phases into same -modal 
+parameters. 
+III. EMPLOYING GNN FOR BRIDGING LANGUAGE AND 
+CULTURAL UNDERSTANDING 
+This research unfolds Cross Culture Communication 
+Enhancer implemented through GNN to support the English 
+learners relate in diverse cultural environments. Because of 
+the complex relationships between language and culture it 
+embodies, the system contributes to both the effectiveness 
+of expression in target language as well as cultural 
+comprehensiveness. Esteem Learning students get 
+individual instant feedbacks on their communicative 
+behaviors and develop cross cultural communication 
+expertise through role -play case studies. The intentions of 
+the study are therefore to fill the existing gap that exists 
+between language acquisition and culture enabling good 
+inter-country understanding. The work flow diagram for the 
+proposed GNN framework is depicted in Fig 1. 
+ 
+Data 
+Collection
+Data Pre-
+processing
+Training 
+Data
+Testing 
+Data
+Model 
+Development 
+Model 
+Evaluation
+Output
+`
+ 
+Fig. 1. Proposed Methodology for GNN 
+A. Data Collection 
+The data have been collected from Kaggle [16]. With the 
+use of this information, it is possible to examine the 
+participants' linguistic and cultural backgrounds and identify 
+the factors that most strongly forecast each accent. The 
+speech accent collection shows that accents are not only 
+errors in speech; they are organized. Everyone can review 
+any language evaluation of the accents that has been done. 
+The team  appreciate feedback on the correctness of 
+the analysis and recordings on this website. The goal of the 
+spoken accent library is to consistently display a wide range 
+of spoken styles from different linguistic origins. The 
+identical English text is read aloud by native and non -native 
+speakers, and their responses are meticulously documented. 
+The repository is designed to be both a research and 
+teaching instrument.  
+B. Data Preprocessing 
+In the context of the AI -Driven Cross -Cultural 
+Communication Enhancer, data preprocessing is of primary 
+significance, which dramatically improves the quality of 
+inputs for the GNN model. First, textual data is cleaned in 
+which text is segmented and preprocessed, including 
+removing punctuation marks and stop words, and other 
+forms of useless symbols for analysis and then creating word 
+embeddings from other viable pre -trained models such as 
+Word2Vec or BERT. These features indicate cultural context 
+of the certain string, and the data is divided in categories as 
+categorical features. For the speech data the audio signals are 
+transformed as spectrograms or phoneme depending on the 
+situation. Furthermore, when data is missing, it is imputed, 
+and node features of the graph nodes are also standardized. 
+This preprocessing enables the enhancement of the learning 
+of the linguistic and cultural relations in the given GNN.  
+Equation (1) represents the normalization process 
+theoretically, and it is carried out using the MinMax 
+approach.                  
+             (1) 
+C. Employing GNN for Bridging Language and Cultural 
+Understanding 
+In this research, GNN capable of facilitating the correlation 
+of linguistic data with cultural parameters is envisaged. In 
+this model every word or phrase of the given dataset is 
+represented as node connected to other nodes reflecting 
+words or expressions or cultural references relevant to the 
+given node. For instance, there may be a need to remind that 
+they all can point to some certain behavioral profiles or 
+particular periods of history. These relationships are the 
+edges between nodes in the GNN so that it can identify how 
+language and culture mutually interact. The GNN is trained 
+in a large store of English language data coming from 
+different cultures of verbal and nonverbal communication 
+processes including gestures, intonation, and idiomatic 
+expressions. The training includes the distinctions of 
+communication patterns of different cultures and language 
+in different situations. The model has been developed to 
+identify cultural features and thus enable learners to shift 
+their attitude to communication for a proper cultural match. 
+The GNN comprises of syntax, semantics, and pragmatics in 
+the language as well as norms, idioms, and communicational 
+styles in culture. This leads to a system that not only 
+optimizes the language description but also optimizes the 
+user’s ability to interpret the cultural context of the 
+expression in use. For example, some of the expressions that 
+may be overt in a given sociolegal culture may be vulgar or 
+rather translated or inflected in the second language since 
+the concept of politeness is not carried right through into the 
+second culture. The given system supported and powered by 
+GNN is the one used to provide, instantly, feedbacks on 
+learners’ communication behaviors with recommendations 
+of how to enhance both linguistic and culturally appropriate 
+communications. For instance, if a learner type something 
+that may be ambiguous or is ethnopharmacology incorrect in 
+a given context, the system produced by GNN will offer 
+sample words and he/she will be given reasons based on 
+cultural relations. This also increases the inter cultural 
+communication competence of the user by giving him or her 
+a better understanding of how messages sent across are 
+perceived culturally. It is represented in equation (2). 
+Authorized licensed use limited to: GOVERNMENT COLLEGE OF ENGINEERING. Downloaded on March 14,2026 at 07:16:04 UTC from IEEE Xplore.  Restrictions apply. 

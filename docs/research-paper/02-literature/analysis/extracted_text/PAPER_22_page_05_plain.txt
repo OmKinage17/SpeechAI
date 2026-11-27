@@ -1,0 +1,109 @@
+A. Al-Ali et al.: Detection of Dysarthria Severity Levels Using AI Models: A Review
+can provide insights into difficulties in speech production or
+planning. Additionally, changes in stress patterns, including
+variations in intensity, duration, and pitch of syllables, can
+indicate the presence of dysarthria.
+Spectral features offer valuable information for dysarthria
+classification. Mel-Frequency Cepstral Coefficients (MFCCs)
+capture the speech signal’s short-term power spectrum,
+providing insights into the speaker’s vocal tract shape
+and function. Linear Predictive Coding (LPC) coefficients
+represent the spectral envelope of the speech signal, offering
+information about the vocal tract shape and articulatory
+movements. Formant frequencies, such as F1, F2, F3, etc.,
+represent the resonant frequencies of the vocal tract during
+speech production, revealing details about the shape and
+position of the articulators (tongue, lips, etc.).
+The audio-based features mentioned above are not the
+only types in each group. They represent typical features for
+dysarthria classification, but additional features can be within
+each category [26], [40]. Table 11 summarizes some studies
+that used this type of feature for classifying dysarthria based
+on severity levels or estimating intelligibility for severity
+classification of dysarthria.
+2) IMAGE-BASED FEATURES
+Image-based features in the context of dysarthria analysis
+involve spectrograms, which are visual representations of the
+frequency content of an audio signal over time.
+Spectrograms provide a 2D visual representation of the
+frequency content of an audio signal over time. They are com-
+monly used in speech and audio analysis, including dysarthria
+classification. By analyzing spectrograms, various features
+can be extracted to characterize dysarthric speech. These
+features include spectral envelope, spectral patterns, spectral
+variations, and spectral entropy. Spectrograms offer valuable
+insights into the frequency components and dynamics of
+speech signals [41].
+Mel spectrograms, also known as Mel-frequency spectro-
+grams or Mel-scaled spectrograms, are a type of spectro-
+gram that uses the Mel scale to warp the frequency axis
+perceptually. The mel scale better aligns with the human
+auditory system’s frequency perception. To generate a mel
+spectrogram, the audio signal is divided into frames, and
+the power spectrum is calculated using techniques like
+the Fast Fourier Transform (FFT). The resulting power
+spectrum is then transformed to the mel scale using triangular
+filter banks. Mel spectrograms are particularly useful in
+speech analysis tasks, including dysarthria classification.
+They capture essential spectral information, such as formant
+frequencies and spectral patterns, while aligning with human
+perception. Mel spectrograms can be used as image-based
+features for dysarthria analysis or further processed to
+extract specific characteristics [42]. Additionally, log Mel
+spectrograms, obtained by taking the logarithm of the values
+in the Mel spectrogram, can compress the dynamic range and
+enhance the visualization and analysis of the mel-frequency
+content of the audio signal [43].
+Table 2 summarizes some of the studies in the literature
+within the collected papers for this review that have utilized
+image-based features to classify dysarthria based on severity
+levels.
+3) VIDEO-BASED FEATURES
+Video-based features in dysarthria analysis involve analyzing
+the movement of the lips during speech. Lip Movement
+Analysis aims to extract visual features that provide informa-
+tion about lip shape, lip dynamics, and lip synchronization.
+By analyzing the visual cues from lip movements, researchers
+can gain insights into the articulatory aspects of speech pro-
+duction [44]. However, it is essential to note that classifying
+the severity of dysarthria solely based on video-based features
+can be challenging. Dysarthria affects speech mechanisms,
+including articulation, phonation, resonance, and respiration,
+which may not be directly observable in video footage. While
+lip movements can provide valuable information [45], they
+may not capture the complete picture of dysarthria symptoms.
+It is worth mentioning that research and advancements in
+computer vision techniques, such as facial landmark tracking
+and optical flow analysis, continue to improve the estimation
+of video-based features for dysarthria. These techniques
+enable more precise extraction and interpretation of lip
+movements and other facial cues, enhancing the potential for
+video-based research in dysarthria assessment.
+4) TEXT-RELATED FEATURES
+Text-related features play a crucial role in classifying
+dysarthria, providing valuable insights into the phonetic char-
+acteristics and speech production patterns of individuals with
+this condition. These features are derived from the analysis of
+voice signals and focus on the phonetic content of the speech
+rather than the textual information. Phoneme-level intelligi-
+bility serves as a prominent text-related feature, assessing
+the accuracy of phoneme production by transcribing and
+comparing the phonetic content of the speech. Additionally,
+phonetic distance and articulation errors contribute to the
+classification process, quantifying the dissimilarity between
+intended and produced phonemes and identifying specific
+articulation difficulties. By incorporating these text-related
+features, dysarthria classification models can capture and
+analyze the phonetic intricacies of speech, enabling improved
+understanding and identification of different dysarthria
+subtypes and severity levels. Such as in [46], [47], and
+lexical frequency, phonological neighborhood, word class,
+and lexical familiarity in [48].
+C. EVALUATION
+The evaluation techniques used in machine learning and
+deep learning models play a crucial role in assessing their
+performance and effectiveness. These techniques provide
+insights into the model’s predictive capabilities and help
+practitioners make informed decisions [49], [50], [51], [52].
+These evaluation metrics include Accuracy, which measures
+VOLUME 12, 2024 48227

@@ -1,0 +1,115 @@
+M. S. Remya et al.: AI for Speech Classification and Enhancement of Speech and Language Disorders
+[112] L. V erde, N. Brancati, G. De Pietro, M. Frucci, and G. Sannino, ‘‘A deep
+learning approach for voice disorder detection for smart connected living
+environments,’’ ACM Trans. Internet Technol., vol. 22, no. 1, pp. 1–16,
+Feb. 2022, doi: 10.1145/3433993.
+[113] S. Dhahbi, N. Saleem, T. Surya Gunawan, S. Bourouis, I. Ali, A.
+Trigui, and A. D. Algarni, ‘‘Lightweight real-time recurrent models for
+speech enhancement and automatic speech recognition,’’ Int. J. Inter-
+act. Multimedia Artif. Intell., vol. 8, no. 6, pp. 74–85, Jun. 2024, doi:
+10.9781/ijimai.2024.04.003.
+[114] X. Xu, J. Li, Y . Zhang, W. Tu, and Y . Y ang, ‘‘Spatial information aided
+speech and noise feature discrimination for monaural speech enhance-
+ment,’’ Expert Syst. Appl., vol. 269, Apr. 2025, Art. no. 126349, doi:
+10.1016/j.eswa.2024.126349.
+[115] S. Y echuri and S. V anambathina, ‘‘A nested U-Net with efficient channel
+attention and D3Net for speech enhancement,’’ Circuits, Syst., Signal
+Process., vol. 42, no. 7, pp. 4051–4071, Jul. 2023, doi: 10.1007/s00034-
+023-02300-x.
+[116] S. Pascual, A. Bonafonte, J. Serrá, and J. A. G. López, ‘‘Whispered-
+to-voiced alaryngeal speech conversion with generative adversarial net-
+works,’’ in Proc. 4th Int. Conf., IberSPEECH, Aug. 2018, pp. 117–121,
+doi: 10.21437/IberSPEECH.2018-25.
+[117] V . Karishma, J. Sathika, K. B. Arthiya, S. Sasikala, and S. A. Kumar,
+‘‘Dysarthric speech enhancement using hybrid model involving dynamic
+time warping and feed forward neural network,’’ in Proc. 1st IEEE
+Int. Conf. Innov. High Speed Commun. Signal Process. (IHCSP), 2023,
+pp. 342–346, doi: 10.1109/IHCSP56702.2023.10127166.
+[118] M. K. Y agnavajjula, K. R. Mittapalle, P . Alku, K. S. Rao, and P .
+Mitra, ‘‘Automatic classification of neurological voice disorders using
+wavelet scattering features,’’ Speech Commun., vol. 157, Feb. 2024,
+Art. no. 103040, doi: 10.1016/j.specom.2024.103040.
+[119] G. Sharma, X.-P . Zhang, K. Umapathy, and S. Krishnan, ‘‘Audio texture
+and age-wise analysis of disordered speech in children having spe-
+cific language impairment,’’ Biomed. Signal Process. Control, vol. 66,
+Apr. 2021, Art. no. 102471, doi: 10.1016/j.bspc.2021.102471.
+[120] S. P . Kumar, N. Narayanan, J. Ramachandran, and B. Thangavel,
+‘‘Convolutional neural network for voice disorders classification using
+kymograms,’’ Biomed. Signal Process. Control, vol. 86, Sep. 2023,
+Art. no. 105159, doi: 10.1016/j.bspc.2023.105159.
+[121] A. Jain, K. Abedinpour, O. Polat, M. M. Çalışkan, A. Asaei, F. M.
+J. Pfister, U. M. Fietzek, and M. Cernak, ‘‘V oice analysis to differen-
+tiate the dopaminergic response in people with Parkinson’s disease,’’
+Frontiers Human Neurosci., vol. 15, May 2021, Art. no. 667997, doi:
+10.3389/fnhum.2021.667997.
+[122] L. Ali, C. Chakraborty, Z. He, W. Cao, Y . Imrana, and J. J. P . C.
+Rodrigues, ‘‘A novel sample and feature dependent ensemble approach
+for Parkinson’s disease detection,’’Neural Comput. Appl., vol. 35, no. 22,
+pp. 15997–16010, Aug. 2023, doi: 10.1007/s00521-022-07046-2.
+[123] D. R. Rizvi, I. Nissar, S. Masood, M. Ahmed, and F. Ahmad,
+‘‘An LSTM based deep learning model for voice-based
+detection of Parkinson’s disease,’’ Int. J. Adv. Sci. Technol.,
+vol. 29, no. 5, pp. 337–343, 2020. [Online]. Available:
+https://www.researchgate.net/publication/341463528
+M. S. REMYA received the M.Tech. degree
+in computer science from Amrita Vishwa
+Vidyapeetham, India. She is currently pursuing
+the Ph.D. degree in computer science and engi-
+neering with the Amrita School of Computing,
+Amrita Vishwa Vidyapeetham. She is a Research
+Associate with the Amrita Center for Research
+in Analytics, Technologies and Education (Amri-
+taCREA TE), Amrita University.
+RAGHU RAMAN (Senior Member, IEEE)
+received the Ph.D. degree in management from
+Amrita Vishwa Vidyapeetham, India, and the
+M.B.A. degree from the Haas School of Business,
+UC Berkeley, Berkeley, CA, USA. He is cur-
+rently the Dean of the School of Business, Amrita
+Vishwa Vidyapeetham. He has over 30 years of
+executive management experience at a variety of
+Fortune 500 companies and has been with Amrita
+Vishwa Vidyapeetham, since its founding in 2003.
+He established the Center for Research in Analytics and Technologies for
+Education (CREA TE), with over U.S. $5 million in research funding. He was
+a recipient of the President of India Gold Medal in 1986. He serves on the
+Board of Directors for Amrita Technology Business Incubator. He is the Past
+Chair of the IEEE Education Society Chapter in India.
+RAVI SANKARAN received the M.B.B.S. degree
+from Manipal University, the M.D. degree in
+internal medicine from Michigan State University,
+and the M.D. degree in physical medicine and
+rehabilitation from the Amrita Institute. He is cur-
+rently a Professor with the Department of Physical
+Medicine and Rehabilitation, Amrita Institute of
+Medical Sciences, Kochi. He received advanced
+certifications in hyperbaric medicine, spasticity
+surgery, neural therapy, and noninvasive brain
+stimulation from assistance for India’s first hand-transplants and introduced
+groundbreaking therapies in Southeast Asia, including hyperbaric oxygen
+therapy (HBOT), pelvic floor rehabilitation, and neural therapy.
+VINOD NAMBOODIRI is currently a Full Pro-
+fessor with Lehigh University. He holds a joint
+appointment between the Department of Bio-
+statistics and Health Data Science, College of
+Health, and the Department of Computer Science
+and Engineering, Rossin College of Engineer-
+ing and Applied Science. He holds the Forlenza
+Endowed Chair in Health Innovation and Tech-
+nology and serves as the Director for the Cen-
+ter for Community-Driven Assistive Technologies
+(CDA T). He also directs the Assistive and Accessible Computing (ACCESS)
+Research Laboratory.
+PREMA NEDUNGADI received the Ph.D. degree
+in computer science and engineering from Amrita
+Vishwa Vidyapeetham, India. She is currently
+the Director of the Amrita Center for Research
+in Analytics, Technologies and Education (Amri-
+taCREA TE), Amrita University, and a Professor
+with the Amrita School of Computing, Amrita
+Vishwa Vidyapeetham. She was a recipient of the
+Digital India Award from the Ministry of Elec-
+tronics and Information Technology, India, in the
+category of digital empowerment. She was a Finalist in the U.S. $7 million
+Barbara Bush Foundation Adult Literacy XPRIZE Competition.
+VOLUME 13, 2025 177159

@@ -1,0 +1,22 @@
+[7] Wang, Y. H., & Young, S. C. (2015). Effectiveness of feedback for
+enhancing English pronunciation in an ASR-based CALL system. Journal
+of Computer Assisted Learning, 31(6), 493–504. doi:10.1111/jcal.12079
+[8] Ladefoged, P. (2006). A course in phonetics. California, Thomson
+Wadsworth Corporation.
+[9] Bartha-Doering, L., Birkholz, P., Casanova, C., de Jong, F., Decoster, W.,
+Denizoglu, I., & Pantev, C. (2019). Basics of Phoniatrics. Phoniatrics I:
+Fundamentals–Voice Disorders–Disorders of Language and Hearing
+Development, 3-124.
+[10] Peterson, G. E., & Barney, H. L. (1952). Control Methods Used in a Study
+of the Vowels. The Journal of the Acoustical Society of America, 24(2),
+175–184. doi:https://doi.org/10.1121/1.1917300
+[11] Panayotov, V., Chen, G., Povey, D., & Khudanpur, S. (2015, April).
+Librispeech: an asr corpus based on public domain audio books. In 2015
+IEEE international conference on acoustics, speech and signal processing
+(ICASSP) (pp. 5206-5210). IEEE.
+[12] Lindblom, B., Sundberg, J. (2007). The Human Voice in Speech and
+Singing. In: Rossing, T. (eds) Springer Handbook of Acoustics. Springer
+Handbooks. Springer, New York, NY. https://doi.org/10.1007/978-0-387-
+30425-0_16
+66
+Authorized licensed use limited to: GOVERNMENT COLLEGE OF ENGINEERING. Downloaded on March 14,2026 at 07:14:44 UTC from IEEE Xplore.  Restrictions apply. 

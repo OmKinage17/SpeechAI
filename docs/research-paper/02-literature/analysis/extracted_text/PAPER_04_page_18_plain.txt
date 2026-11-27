@@ -1,0 +1,103 @@
+M. S. Remya et al.: AI for Speech Classification and Enhancement of Speech and Language Disorders
+A. IMPLICATIONS FOR PRACTICE AND POLICY
+The following can be used to help build AI systems that are
+more adaptive, inclusive, and ethical, addressing the needs of
+patients, clinicians, and researchers:
+1) DYNAMIC AI MODELS FOR EVOLVING NEEDS
+AI systems designed for neurodegenerative disorders must
+be capable of adapting to the progressive nature of these
+conditions. Techniques such as lifelong learning and adaptive
+modeling help models remain effective as patients’ symptoms
+evolve, while incorporating explainability ensures that clini-
+cians can trust and understand AI decisions, particularly in
+monitoring disease progression.
+2) LIMITED DATASETS
+A significant obstacle in tackling illnesses such as MS
+and LBD is the scarcity of publicly accessible and longi-
+tudinal datasets. In contrast to PD, which has advantages
+over well-organized datasets such as PC-GITA and the UCI
+repository, MS and LBD encounter difficulties in dataset
+development due to episodic symptoms and overlapping
+speech impairments, emphasizing the necessity for teamwork
+to create multimodal datasets that accurately reflect compli-
+cated illness development.
+Moreover, AI models for illnesses such as myasthe-
+nia gravis must consider symptom variability affected by
+treatment responses, introducing an additional layer of com-
+plexity.
+3) LONGITUDINAL DATASETS
+Documenting temporal alterations in speech resulting from
+neurodegeneration necessitates varied and longitudinal
+datasets. These datasets must include consistent recordings
+of natural speech and task-specific prompts from the same
+participants for longitudinal progress analysis. Moreover,
+to enhance generalizability, datasets should encompass varied
+linguistic and cultural contexts to facilitate cross-cultural and
+multilingual applications.
+4) PERSONALIZATION FOR PATIENT-SPECIFIC CARE
+The advancement of neurodegenerative diseases differs
+markedly among individuals, requiring customized AI sys-
+tems. Multimodal methodologies that integrate acoustic and
+linguistic characteristics are inadequately employed in cer-
+tain illnesses, such as specific language impairment (SLI)
+and stuttering, which could benefit from tailored instruments
+for improved results. These systems must incorporate carer
+and physician feedback to customize interventions, whereas
+mobile and telehealth platforms are employed for real-time
+progress monitoring and adaptive treatment modification.
+5) MANAGING ETHICAL CHALLENGES WITH PUBLIC
+DATASETS
+Publicly available datasets are vital for advancing AI research
+in neurodegenerative disorders but raise significant privacy
+and security concerns. Ensuring privacy and minimizing
+bias in speech data remain significant challenges owing to
+the scarcity of publicly accessible, well-annotated datasets.
+Anonymization techniques such as differential privacy or
+synthetic data, tiered access models, and dynamic consent
+systems can safeguard patient identities and empower them
+to control their data, ensuring ethical and effective research.
+6) EXPLAINABLE AND ETHICAL AI IN PRACTICE
+Models used for integrating AI into clinical workflows need
+to be both explainable and ethical. Transparent systems build
+trust with clinicians and facilitate sensible decisions. Enforc-
+ing ethics committees can ensure that datasets and models are
+developed based on high standards of privacy and inclusivity.
+We recommend integrating post-hoc explanations (e.g.,
+SHAP/LIME/Grad-CAM) into model-selection criteria to
+support clinical auditability and stakeholder trust.
+B. FUTURE WORK
+To address the challenges and gaps identified in this review,
+the following areas represent future directions for advancing
+AI in speech and language disorder classification.
+1) CREATING COMPREHENSIVE DATASETS
+Future research needs longitudinal, multimodal datasets cap-
+turing the temporal progression of speech impairment across
+diverse demographics and languages. The lack of multimodal
+datasets represents a significant research gap and an opportu-
+nity for interdisciplinary collaboration. Future work should
+prioritize collecting and curating such datasets while ensur-
+ing ethical data handling, anonymization, and accessibility.
+Cross-cultural datasets enhance AI generalizability, ensuring
+inclusive diagnostics, whereas variations in speaking styles
+and noise conditions improve adaptability to real-world sce-
+narios.
+2) DEVELOPMENT OF ADAPTIVE AI SYSTEMS
+speech and language disorders, particularly neurodegenera-
+tive disorders, show variability and progression; therefore,
+adaptive AI models are needed. Techniques such as lifelong
+learning and transfer learning can be pursued to allow AI sys-
+tems to adapt dynamically to individual patient trajectories,
+enhancing clinical relevance and personalization. Moreover,
+reinforcement learning can be used to train interactive AI
+models that refine their predictions based on clinician feed-
+back, thus creating a dynamic loop between the AI system
+and medical experts.
+3) INTEGRATION OF MULTIMODAL DATA
+Future research should use wearable sensors that encom-
+pass acoustic, linguistic, and physiological data alongside
+real-time speech processing. The multimodal framework
+facilitates a comprehensive understanding of speech and
+language impairments, enhancing diagnosis and therapeu-
+tic strategies. Advanced multimodal fusion techniques, such
+as attention-based transformers or joint embedding spaces,
+VOLUME 13, 2025 177153

@@ -1,0 +1,118 @@
+One of the key points raised was the importance of posi-
+tioning EaseTalk as a practice tool, not a clinical or therapy
+solution. They emphasized that the app could serve as a
+helpful complement to therapy, especially for encouraging
+self-guided practice outside of clinical settings. They also
+suggested ways clinicians could engage with the app in a
+coaching capacity, such as customizing scenarios or guiding
+users through voluntary stuttering exercises.
+Further suggestions included introducing more nuanced
+difficulty levels within scenarios and incorporating environ-
+mental challenges like background noise, time pressure, or
+conversational interruptions. These features could make the
+practice more realistic and transferable to daily situations.
+Their feedback strongly reinforced the idea that EaseTalk
+should focus on empowering users to take ownership of
+their speech journey without placing pressure on fluency.
+Going forward, we aim to explore these recommendations in
+collaboration with clinicians and expand the app’s capabilities.
+IV. D ISCUSSION
+We recognize the sensitive nature of stuttering and the valid
+concerns many clinicians have about using AI in this context.
+Feedback related to stuttering must be handled with sensitivity
+and nuance, as individual goals can vary greatly. For some
+people, speaking more, even if it involves more noticeable
+disfluency, can represent meaningful progress, especially when
+it reflects reduced avoidance or increased self-acceptance. On
+the other hand, non-clinically informed feedback can lead to
+increased anxiety in some situations, which can unintentionally
+undermine a person’s communication confidence [14]. An-
+other issue is that language models can sometimes produce
+responses that are inaccurate, inconsistent, or misaligned with
+clinical practices. With these concerns in mind and after
+discussions with clinicians, we made a deliberate decision
+to exclude AI-generated feedback from the current version
+of the app. In future iterations, we aim to explore safer
+and more transparent approaches, such as retrieval-augmented
+generation, which can limit AI responses to trusted, therapist-
+approved knowledge sources for any stutter specific feedback.
+One of the most important future steps for EaseTalk is
+formal clinical validation. While initial expert feedback has
+been positive, we plan to conduct an ethically approved study
+involving individuals who stutter to understand real-world
+outcomes better. Currently, the app supports only the English
+language, which limits accessibility for multilingual users.
+Future versions should expand language support to better
+reflect diverse user backgrounds.
+During our discussions with experts, we found that the
+app has potential use cases beyond stuttering. EaseTalk could
+be beneficial for individuals with social anxiety, especially
+those who experience stress in everyday conversations or when
+speaking with strangers. Possible scenarios include practicing
+introductions during networking events, preparing for dating
+conversations, or handling difficult conversations at work. The
+structure of scenario-based role play could also be adapted
+to support language learners, individuals preparing for inter-
+views, or students building confidence in classroom presen-
+tations. These possibilities open new directions for extending
+EaseTalk into a broader speech support platform.
+V. C ONCLUSION
+EaseTalk provides a flexible way for individuals who stutter
+to practice speaking in realistic everyday scenarios. By com-
+bining speech recognition with prompt-engineered language
+models, the app can detect disfluencies and support tech-
+niques like voluntary stuttering to build confidence and self-
+awareness. Feedback from early expert evaluations has high-
+lighted the app’s potential to complement traditional therapy
+and serve as a valuable tool for independent speech practice.
+As we continue development, our focus will remain on user
+empowerment, safety, and transparency. Future work includes
+adaptive scenario complexity, ethical clinical validation, and
+trusted feedback mechanisms.
+VI. A CKNOWLEDGMENTS
+This publication has emanated from research conducted
+with financial support of Research Ireland under Grant
+12/RC/2289-P2, which is co-funded under the European Re-
+gional Development Fund. For the purpose of Open Access,
+the author has applied a CC BY public copyright license to
+any Author Accepted Manuscript version arising from this
+submission.
+REFERENCES
+[1] M. E. Wingate, “A standard definition of stuttering,” Journal of Speech
+and Hearing Disorders, vol. 29, no. 4, pp. 484–489, 1964.
+[2] J. S. Yaruss and R. W. Quesal, “Stuttering and the international classifi-
+cation of functioning, disability, and health (ICF): An update,” Journal
+of Communication Disorders, vol. 37, no. 1, pp. 35–52, 2004.
+[3] E. Yairi and N. G. Ambrose, Early Childhood Stuttering: For Clinicians
+by Clinicians. Austin, TX, USA: Pro-Ed, 2005.
+[4] R. Wolraich, “Stuttering: Diagnosis and Treatment,” American Family
+Physician, 2008.
+[5] M. Klompas and E. Ross, “Life experiences of people who stutter, and
+the perceived impact of stuttering on quality of life: Personal accounts
+of South African individuals,” Journal of Fluency Disorders, vol. 29,
+no. 4, pp. 275–305, 2004.
+[6] A. Craig, E. Blumgart, and Y . Tran, “The impact of stuttering on the
+quality of life in adults who stutter,” Journal of Fluency Disorders, vol.
+34, no. 2, pp. 61–71, 2009.
+[7] Stamurai. [Online]. Available: https://stamurai.com/
+[8] BeneTalk. [Online]. Available: https://benetalk.com/
+[9] B. Arachchi, J. Sanjeewa, H. Wijesooriya, M. Chandrasena, J. Kishara,
+T. Kelegama, and V . Rajapakse, “StutterAI: Virtual assistant for stutter
+detection and analysis through machine learning and natural language
+processing approaches,” in Proc. 5th Int. Conf. Advancements in Com-
+puting (ICAC), pp. 525–530, 2023.
+[10] C. Herring, “Exposure and voluntary stuttering as a mechanism of
+desensitization,” Ph.D. dissertation, Michigan State University, 2024.
+[11] C. D. Constantino, W. H. Manning, and S. N. Nordstrom, “Rethinking
+covert stuttering,” Journal of Fluency Disorders, vol. 53, pp. 26–40,
+2017.
+[12] L. Plexico, W. H. Manning, and H. Levitt, “Coping responses by adults
+who stutter: Part II. Approaching the problem and achieving agency,”
+Journal of Fluency Disorders, vol. 34, no. 2, pp. 108–126, 2009.
+[13] K. J. Logan, Fluency disorders: Stuttering, cluttering, and related fluency
+problems, 1st ed., Plural Publishing, 2020.
+[14] K. R. Bauerly, “Characteristics associated with social anxiety in adults
+with developmental stuttering: A review,” Medical Research Archives,
+vol. 12, no. 10, p. 5876, 2024.
+248
+Authorized licensed use limited to: GOVERNMENT COLLEGE OF ENGINEERING. Downloaded on March 14,2026 at 07:10:42 UTC from IEEE Xplore.  Restrictions apply. 

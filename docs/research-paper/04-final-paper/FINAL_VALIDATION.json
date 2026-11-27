@@ -1,0 +1,51 @@
+{
+  "date": "2026-11-12",
+  "python_audit_interpreter": "3.12.10",
+  "protected_existing_files": 372,
+  "changed_existing_files": [],
+  "missing_existing_files": [],
+  "all_outputs_directory": "research-paper/04-final-paper",
+  "manuscript_formats": [
+    "docx",
+    "tex",
+    "md",
+    "html",
+    "PDF reading preview"
+  ],
+  "pdf_pages": 12,
+  "pdf_text_characters": 39127,
+  "main_sections": [
+    "Abstract",
+    "Keywords",
+    "1 Introduction",
+    "2 Literature Survey",
+    "3 Methodology",
+    "4 Results and Discussion",
+    "5 Conclusion",
+    "References"
+  ],
+  "figures": 3,
+  "tables": 5,
+  "equations": 10,
+  "references": 25,
+  "cited_keys": 25,
+  "missing_citation_keys": [],
+  "uncited_reference_keys": [],
+  "embedded_bibliography_matches": true,
+  "original_verified_bib_prefix_unchanged": true,
+  "docx_xml_parts_parsed": 5,
+  "docx_zip_integrity": true,
+  "docx_math_objects": 10,
+  "docx_explicit_columns": "1",
+  "broken_local_markdown_links": [],
+  "longest_identical_old_survey_word_sequence_excluding_references": 4,
+  "visual_preview_pages_inspected": [
+    1,
+    6,
+    9
+  ],
+  "latex_compilation": "NOT VERIFIED; no installed TeX engine",
+  "word_visual_pagination": "NOT VERIFIED",
+  "new_model_inference_or_training": "Not performed",
+  "clinical_or_comparative_efficacy": "NOT VERIFIED"
+}

@@ -1,0 +1,92 @@
+ 
+ 
+TABLE II.  KANNADA DIACRITIC REPLACEMENT ALPHABETS USED 
+FOR IN THE DATASET . 
+ 
+III.  METHODOLOGY  
+The system is designed to extract all Kannada words from 
+the input website which is entered by admin, using web 
+scraping technology. The selection of Kannada words is done 
+using regular expression ‘/^\p{Kannada}+$/u’. The extracted 
+unique words are stored into the database. Algorithm2 is used 
+to code diacritic and Algorithm3 is used to code co nsonants. 
+The algorithm1 splits word into individual characte rs and 
+generates phonetic and numeric code representation of the 
+word.  The phonetic words and numeric forms are sto red to 
+database.  The randomly selected word from the data base is 
+presented to user. The speech recordings collected from 
+different users for each word in the database. Henc e the 
+generated crowd sourced dataset contains a vast amo unt of 
+speech data with their phonetic representation and actual 
+Kannada representation. 
+The table-1 displayed above shows Kannada phonetic 
+alphabets used for the dataset developed. Here intr oduced 
+long vowels which are found in some of the words. In modern 
+Kannada the letter  ‘’ is represented as ‘yogavahaka’ but here 
+in this work it is included as a swara(vowel) in this table. Since 
+the phone of this letter matches more with the letter ‘ ಋ’ it is 
+added next in the table. Each letter in the table r epresents 
+unique phones of Kannada language. The table-2 cont ains 
+diacritic replacement alphabets which are found in Unicode. 
+In this work three variations added for each diacri tic symbol 
+to represent short, long and extra-long phonemes.   
+The proposed method to construct dataset provides a user 
+registration form in which it collects user’s name,  age and 
+gender information. Once user updates his/her information the 
+details are stored into database and also stored in  user’s 
+browser as cookie. Next time when they do any recording, the 
+details are read from cookies and collected speech data is 
+mapped to user’s details in the database. The user has to utter 
+the word presented to him/her on the screen. The uttered word 
+in recorded through JavaScript and sent to database  as blob 
+data. Each recorded word is linked to its textual representation 
+in the database. Since there is different number of recordings 
+for each word it is linked to its numeric representation as well 
+as phonetic script representation. The recordings collected are 
+stored in raw data format which makes it easy convert to any 
+standard audio format. 
+Three algorithms are designed to construct phonetic -text 
+and code representation of Kannada words. Algoritm1 reads a 
+Kannada word in Unicode form and generates phonetic  code 
+and text for it. The input Unicode Kannada word is separated 
+into individual root letters of Kannada alphabet. T his 
+algorithm uses Algorithm2 and Algorithm3 to process  
+diacritic symbols and vyañjana  (consonant)s. Algothim1 
+produces phonetic text and phonetic code for the gi ven input 
+word. Algorithm2 replaces any diacritic symbols form table 2 
+present in the input, by the phonetic character fro m table 1. 
+Algorithm3 is used to replace a vyañjana  (consonant) by its 
+phonetic equivalent. 
+Algorithm 1:  GETSCRIPT  
+INPUT: KANNADA WORD  
+OUTPUT: PHONETIC WORD AND PHONETIC 
+NUMERIC CODES 
+STEP 1: SPLIT THE WORD INTO INDIVIDUAL CHAR 
+ARRAY.   
+STEP 2: FOR EACH CHAR IN THE WORD DO 
+STEP 3: CHECK WHETHER THE CHAR IS A DIACRITIC 
+REPLACEMENT CHARACTER IN TABLE2. 
+OTHERWISE GOTO STEP 5. 
+STEP 4: USING ALGORITHM 2, REPLACE THE 
+DIACRITIC REPLACEMENT CHARACTER WITH 
+PHONETIC CHARACTER FROM TABLE1. 
+STEP 5: ADD THE CHAR TO OUTPUT WORD. GO TO 
+STEP2  
+STEP 6: FOR EACH LETTER IN THE GENERATED 
+WORD DO 
+STEP 7: IF THE LETTER IS A 
+VYAÑJANA   (CONSONANT) THEN REPLACE IT WITH 
+EQUIVALENT PHONETIC CHARACTER USING 
+ALGORITHM3. 
+STEP 8: FOR EACH CHARACTER IN THE OUTPUT 
+WORD FIND THE PHONETIC CODE AND ADD TO 
+OUTPUT. 
+STEP 9: RETURN PHONETIC WORD AND PHONETIC 
+CODE. 
+Algorithm 2: CHECK_DIACRITIC 
+INPUT: A KANNADA CHARACTER  
+OUTPUT: PHONETIC REPRESENTATION OF 
+DIACRITIC  
+STEP 1: IF INPUT MULTI-BYTE CHARACTER IS 
+0XCCD( ◌್ )  RETURN 0XCCD 
+Authorized licensed use limited to: GOVERNMENT COLLEGE OF ENGINEERING. Downloaded on March 14,2026 at 07:13:10 UTC from IEEE Xplore.  Restrictions apply. 

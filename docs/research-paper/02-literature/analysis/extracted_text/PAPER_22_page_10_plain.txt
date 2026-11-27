@@ -1,0 +1,61 @@
+A. Al-Ali et al.: Detection of Dysarthria Severity Levels Using AI Models: A Review
+TABLE 2. Summary of the related works used image-based features for classifying dysarthria based on the severity levels.
+were frequently seen and generally delivered a strong
+performance. For example, SVM was widely utilized across
+various studies, including [31], [40], [54], [56], [57], [58],
+[60], [63], [66], [72], [74], and [76].
+ANN-based models, seen in studies such as [31], [55],
+[56], [58], [59], and [60]. RF showed in [31], [58], [60],
+and [76], and Deep learning techniques (CNN, DNN, LSTM,
+etc.), applied in studies [53], [61], [71], [77], yielded high
+accuracies, typically above 90%.
+Newer techniques like self-supervised learning with
+Wav2vec 2.0 XLS-R, as seen in [54], didn’t perform as well,
+achieving only a 65.52% accuracy rate. This highlights the
+potential challenges in adapting these models for dysarthria
+severity classification.
+From Figure 4 , audio-based classification, SVM and RF
+demonstrated relatively high mean accuracies across most
+datasets. In the TORGO dataset, SVM achieved a mean
+accuracy of 77.28%, while RF achieved 79.17% of mean
+accuracy. In the UA Speech dataset, both SVM and RF
+achieved accuracies above 80%, with SVM reaching 80.25%
+and RF reaching 82.69%. However, in the Qolt dataset, the
+mean accuracies for SVM and RF dropped to 70% and
+70%, respectively. It’s important to note that RF achieved a
+high accuracy of 95.8% in the Numours dataset, while SVM
+achieved a remarkable accuracy of 96% in the Others dataset.
+For image-based classification in Figure 5, CNN and
+LSTM were the prominent techniques, as deep learning
+techniques is a direct way to extract features and classify
+them into several severity levels using their different layers
+functions. In the TORGO dataset, CNN achieved an accuracy
+of 88.15%, while LSTM achieved 99.2% accuracy. In the
+UA Speech dataset, CNN demonstrated a high accuracy of
+96.23%, and LSTM achieved 96.94% accuracy. Notably,
+ResNet only yields accuracy for the UA Speech datasets
+around 97%.
+These results suggest that SVM and RF show consis-
+tent performance across various datasets for audio-based
+classification. Despite the effectiveness of using SVM,
+it is reported in kadi2016fully that it is not adequate to
+process utterances with diverse time lengths and needs
+to unify the time lengths for all speech utterances. For
+image-based classification, CNN and LSTM exhibit high
+accuracies. However, further investigation and evaluation
+are needed to determine these techniques’ generalizability
+and performance on more extensive and diverse dysarthria
+datasets.
+The mean accuracies presented in the tables were obtained
+by calculating the average of the highest accuracies reported
+in the original papers for each dataset group. To ensure
+accuracy and reliability, only the highest accuracy value
+from each paper was considered. This approach allows
+for a comprehensive analysis of the performance of the
+classification techniques across different datasets, taking into
+account the number of papers that reported the respective
+accuracies. By aggregating the highest accuracies, we provide
+a representative measure of the overall performance of the
+techniques for each dataset group, considering the number of
+papers that contributed to calculating the mean accuracies.
+48232 VOLUME 12, 2024

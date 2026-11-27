@@ -1,0 +1,177 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="238.110236pt" height="133.2pt" viewBox="0 0 238.110236 133.2" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-11-12T12:36:23.201032</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.11.2, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 133.2 
+L 238.110236 133.2 
+L 238.110236 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 60.489732 104.699174 
+L 235.109996 104.699174 
+L 235.109996 15.458912 
+L 60.489732 15.458912 
+z
+" style="fill: #ffffff"/>
+   </g>
+   <g id="matplotlib.axis_1">
+    <g id="xtick_1">
+     <g id="line2d_1">
+      <path d="M 60.489732 104.699174 
+L 60.489732 15.458912 
+" clip-path="url(#pe2b29827b3)" style="fill: none; stroke: #e4e4e4; stroke-width: 0.45; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_2">
+      <defs>
+       <path id="m4eb6dd8711" d="M 0 0 
+L 0 3.5 
+" style="stroke: #000000; stroke-width: 0.8"/>
+      </defs>
+      <g>
+       <use xlink:href="#m4eb6dd8711" x="60.489732" y="104.699174" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_1">
+      <text style="font-size: 7px; font-family: 'DejaVu Serif'; text-anchor: middle" x="60.489732" y="117.017533" transform="rotate(-0 60.489732 117.017533)">0</text>
+     </g>
+    </g>
+    <g id="xtick_2">
+     <g id="line2d_3">
+      <path d="M 101.099096 104.699174 
+L 101.099096 15.458912 
+" clip-path="url(#pe2b29827b3)" style="fill: none; stroke: #e4e4e4; stroke-width: 0.45; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_4">
+      <g>
+       <use xlink:href="#m4eb6dd8711" x="101.099096" y="104.699174" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_2">
+      <text style="font-size: 7px; font-family: 'DejaVu Serif'; text-anchor: middle" x="101.099096" y="117.017533" transform="rotate(-0 101.099096 117.017533)">100</text>
+     </g>
+    </g>
+    <g id="xtick_3">
+     <g id="line2d_5">
+      <path d="M 141.70846 104.699174 
+L 141.70846 15.458912 
+" clip-path="url(#pe2b29827b3)" style="fill: none; stroke: #e4e4e4; stroke-width: 0.45; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_6">
+      <g>
+       <use xlink:href="#m4eb6dd8711" x="141.70846" y="104.699174" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_3">
+      <text style="font-size: 7px; font-family: 'DejaVu Serif'; text-anchor: middle" x="141.70846" y="117.017533" transform="rotate(-0 141.70846 117.017533)">200</text>
+     </g>
+    </g>
+    <g id="xtick_4">
+     <g id="line2d_7">
+      <path d="M 182.317823 104.699174 
+L 182.317823 15.458912 
+" clip-path="url(#pe2b29827b3)" style="fill: none; stroke: #e4e4e4; stroke-width: 0.45; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_8">
+      <g>
+       <use xlink:href="#m4eb6dd8711" x="182.317823" y="104.699174" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_4">
+      <text style="font-size: 7px; font-family: 'DejaVu Serif'; text-anchor: middle" x="182.317823" y="117.017533" transform="rotate(-0 182.317823 117.017533)">300</text>
+     </g>
+    </g>
+    <g id="xtick_5">
+     <g id="line2d_9">
+      <path d="M 222.927187 104.699174 
+L 222.927187 15.458912 
+" clip-path="url(#pe2b29827b3)" style="fill: none; stroke: #e4e4e4; stroke-width: 0.45; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_10">
+      <g>
+       <use xlink:href="#m4eb6dd8711" x="222.927187" y="104.699174" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_5">
+      <text style="font-size: 7px; font-family: 'DejaVu Serif'; text-anchor: middle" x="222.927187" y="117.017533" transform="rotate(-0 222.927187 117.017533)">400</text>
+     </g>
+    </g>
+    <g id="text_6">
+     <text style="font-size: 7.5px; font-family: 'DejaVu Serif'; text-anchor: middle" x="147.799864" y="128.398002" transform="rotate(-0 147.799864 128.398002)">File size (MiB; 1 MiB = 2^20 bytes)</text>
+    </g>
+   </g>
+   <g id="matplotlib.axis_2">
+    <g id="ytick_1">
+     <g id="line2d_11">
+      <defs>
+       <path id="m8e1f378ed6" d="M 0 0 
+L -3.5 0 
+" style="stroke: #000000; stroke-width: 0.8"/>
+      </defs>
+      <g>
+       <use xlink:href="#m8e1f378ed6" x="60.489732" y="60.079043" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_7">
+      <text style="font-size: 7px; font-family: 'DejaVu Serif'" transform="translate(29.697388 58.887881)">Stored</text>
+      <text style="font-size: 7px; font-family: 'DejaVu Serif'" transform="translate(14.500826 67.289795)">checkpoint</text>
+     </g>
+    </g>
+    <g id="text_8">
+     <text style="font-size: 7.5px; font-family: 'DejaVu Serif'; text-anchor: middle" x="8.699068" y="60.079043" transform="rotate(-90 8.699068 60.079043)">Artifact</text>
+    </g>
+   </g>
+   <g id="patch_3">
+    <path d="M 60.489732 100.642799 
+L 207.536049 100.642799 
+L 207.536049 19.515287 
+L 60.489732 19.515287 
+z
+" clip-path="url(#pe2b29827b3)" style="fill: #0072b2"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 60.489732 104.699174 
+L 60.489732 15.458912 
+" style="fill: none; stroke: #000000; stroke-width: 0.65; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 60.489732 104.699174 
+L 235.109996 104.699174 
+" style="fill: none; stroke: #000000; stroke-width: 0.65; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="text_9">
+    <text style="font-size: 8px; font-family: 'DejaVu Serif'; text-anchor: middle; fill: #ffffff" x="134.012891" y="62.157168" transform="rotate(-0 134.012891 62.157168)">362.10 MiB</text>
+   </g>
+   <g id="text_10">
+    <text style="font-size: 8.5px; font-family: 'DejaVu Serif'; text-anchor: middle" x="147.799864" y="9.458912" transform="rotate(-0 147.799864 9.458912)">Checkpoint file storage footprint</text>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="pe2b29827b3">
+   <rect x="60.489732" y="15.458912" width="174.620264" height="89.240262"/>
+  </clipPath>
+ </defs>
+</svg>

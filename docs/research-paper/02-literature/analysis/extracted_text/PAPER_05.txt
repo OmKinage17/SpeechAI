@@ -1,0 +1,257 @@
+===== PDF PAGE 1 =====
+                Boli: A dataset for understanding stuttering
+                   experience and analyzing stuttered speech
+
+                                Ashita Batra1, Mannas Narang2, Neeraj Kumar Sharma2, Pradip K. Das1
+            1Department of Computer Science and Engineering,  2Mehta Family School of Data Science and AI,
+                                     Indian Institute of Technology Guwahati, Guwahati-781039, India
+                           b.ashita@iitg.ac.in, n.mannas@op.iitg.ac.in, neerajs@iitg.ac.in, pkdas@iitg.ac.in
+
+
+      Abstract—There  is  a  growing  need  for  diverse,  high-quality                KSoF  [9]:  A  German  speech  therapy-based  stuttered  speech
+  stuttered   speech   data,   particularly   in   the   context   of   Indian         dataset  containing  214  recordings  from  37  individuals.  Sep-
+  languages.  This  paper  introduces  Project  Boli,  a  multi-lingual                28k [10]: The largest publicly available English stutter dataset,
+  stuttered  speech  dataset  designed  to  advance  scientific  under-                comprising 28,177 audio files (≈   3 seconds each) from natural
+  standing and technology development for individuals who stutter,                     conversations  in  podcasts.  It  provides  file-level  annotations
+  particularly  in  India.  The  dataset  constitutes  (a)  anonymized
+  metadata  (gender,  age,  country,  mother  tongue)  and  responses                  for various stutter types: prolongation (PR), interjection (IN),
+  to  a  questionnaire  about  how  stuttering  affects  their  daily  lives,          sound  repetition  (SR),  word  repetition  (WR)  and  block  (B).
+  (b)  captures  both  read  speech  (using  the  Rainbow  Passage)  and               FluencyBank [11]: An interview-based dataset of 32 individ-
+  spontaneous  speech  (through  image  description  tasks)  for  each                 uals (≈   3.5    hours) with labeling similar to the Sep-28k dataset.
+  participant  and  (c)  includes  detailed  annotations  of  five  stutter            Recent additions to stutter datasets include a Mandarin corpus
+  types: blocks, prolongations, interjections, sound repetitions and
+  word  repetitions.  We  present  a  comprehensive  analysis  of  the                 [12], which is twice the size of Sep-28k, and a syllable-level
+  dataset,   including   the   data   collection   procedure,   experience             stutter  dataset  in  Kannada  [13].  Additionally,  LibriStutter
+  summarization  of  people  who  stutter,  severity  assessment  of                   [8]  is  a  publicly  available,  synthetically  generated  English
+  stuttering  events  and  technical  validation  of  the  collected  data.            dataset derived from the LibriSpeech ASR corpus, containing
+  The  dataset  is  released  as  an  open  access  to  further  speech                time-aligned  transcriptions  from  20  hours  of  audio  data  (50
+  technology development.
+      Index  Terms—Indian  stuttered  speech  dataset,  Intelligibility                individuals: 23 male, 27 female).
+  assessment,  read  speech,  spontaneous  speech,  Stuttering  event                     This  paper  introduces  the  Boli  dataset,  documenting  de-
+  detection                                                                            mographic information, experiential data, and read and spon-
+                              I.  INTRODUCTION                                         taneous  speech  recordings  from  individuals  who  stutter.  The
+                                                                                       Hindi word Boli means  a person’s unique speaking style and
+  Stuttering  (or  stammering)  refers  to  atypical  speech  patterns                 hence is considered an appropriate name for this dataset. The
+  characterized by significant uncontrollable pauses, filler words                     dataset was collected through crowd-sourcing1 and is manually
+  (e.g. umm,         uhh, syllable or word repetitions, and other speech               curated and validated. Section II documents the data collection
+  disturbances.  Table  I  details  these  atypicalities,  while  Figure               and  curation  procedures.  Section  III  presents  the  validation
+  1 presents spectrographic visualizations of some examples.                           of  the  dataset  for  the  detection  of  stuttering  from  speech
+      Stuttering  affects  approximately  12  million  individuals  in                 recordings. SectionIV presents a summary of the experiential
+  India  [1].  Despite  the  recent  proliferation  of  voice-based  AI                data  collected  using  a  questionnaire.  Section  V  presents  the
+  assistants like Cortana, Siri, Alexa and Google Assistant, these                     conclusion.
+  technologies are significantly challenged when processing and                                               TABLE I: Types of Stutter
+  recognizing  stuttered  speech  [2]–[5].  While  several  datasets
+  have been created in this field, there remains a lack of balanced                     Stuttering Type      Definition & Examples
+  classes, word-level transcriptions and speaker information re-                        Prolongation (PR)    Extended phonemes within a word. Eg: ”S[sss]ee.”
+                                                                                        Block (B)            Pauses or stoppages in speech. Eg: ”My . . . name.”
+  lated to stuttering experiences.                                                      Sound Repetition (SR)Repetition of phonemes or syllables. Eg: ”[bu-bu-]butterfly.”
+                                                                                        Word Repetition (WR) Repetition of whole words. Eg: ”I [I] am.”
+      Existing research on stutter analysis focuses primarily on the                    Interjection (IN)    Insertion of unnecessary phonemes or syllables. Eg: ”[Um, uh,] yes!”
+  following datasets (tabulated in II): UCLASS [6]: A publicly
+  available clinical English dataset from the University College
+  of  London  (UCL),  focusing  on  stuttered  speech  in  children                                  II.  DATA COLLECTION AND CURATION
+  aged  7-17  years.  It  comprises  1  hour  of  audio  recordings,                   Data   are   collected   from   participants   in   a   crowd-sourcing
+  with 138 recordings in release 1, containing annotations for 25                      manner, through a custom-designed website for this task. No
+  children  (2  female,  23  male).  Studies  using  this  dataset  have               person  identification  data  is  collected. A  participant  first  fills
+  employed spectrograms as features and trained Bi-LSTMs for                           the  demographic  information  (namely,  age,  gender,  country,
+  multi-class  classification  of  different  stutter  types  [7].  This
+  work  was  extended  in  [8],  replacing  residual  layers  with                        1The project website used for collecting the data can be accessed through
+  squeeze & excitation (SE) layers and an attention mechanism.                         https://project-boli.vercel.app/
+
+
+
+
+
+
+Authorized licensed use limited to: GOVERNMENT COLLEGE OF ENGINEERING. Downloaded on March 16,2026 at 11:33:43 UTC from IEEE Xplore.  Restrictions apply.
+
+===== PDF PAGE 2 =====
+   Fig. 1: Spectrograms illustrating a few stutter types associated with a male speaker: (a) Sound Repetition (SR), (b) Prolongation
+   (PR), and (c) Block (B).
+
+       Dataset                                         Duration (hours)        Speakers        Transcription                          Tasks                                                               Language                                           Questionnaire
+       LibriStutter [7]                                          20                           50                       Yes                               audiobook                                                              English                                                       No
+       UCLASS [6]                                            0.88                         25                       Yes                              conversation                                                            English                                                       No
+       SEP-28k [10]                                            23                   not reported               No                                  podcast                                                                English                                                       No
+       FluencyBank [11]                                     3.5                          32                       Yes                   conversation and reading                                                  English                                                       No
+       KSoF [9]                                                   4.6                          37                       No                    spontaneous and reading                                                  German                                                      No
+       AS-70 [12]                                              48.8                         72                       Yes               conversation, voice commands                                           Mandarin                                                     No
+       Kannada Stutter Dataset [13]                  1.4                          80                       Yes                        read & spontaneous                                                     Kannada                                                      No
+       Boli (Proposed)                                        2.5                         28                        Yes                     read & spontaneous             English, Hindi, Telugu, Bengali, Marathi, Assamese               Yes
+   TABLE  II:  Comparison  of  stuttered  speech  datasets.  Here,  PWS  stands  for  people  who  stutter  and  CWS  for  children  who
+   stutter.
+
+                                                   TABLE III: Description on metadata relating to stuttered speech utterances
+
+                                                   Variable                                                              Mean      Standard Deviation      Min      Max
+                                                   Age                                                                      26.23                    7.26                     17         48
+                                                                                                         Counts by Category
+                                                   Gender (Male/Female)                                                                         25 / 3
+                                                   Stuttering Severity (Mild/Moderate/Severe)                                       9/14/5
+
+
+   TABLE IV: Average Stuttering Rate for Read & Spontaneous                                                                  recording, the participant also describes an image (in English
+   speech                                                                                                                    and  their  mother  tongue)  and  this  is  stored  as  spontaneous
+       Speech Type      Avg.Stuttering events/minute      Total stuttering events                                            speech audio recording. Participants were encouraged to relax,
+       Read                                        6.76                                            220                       take time and not produce artificial stutter. In total, as of 05-
+       Spontaneous                            2.02                                             60                            Sep-2024, 67 individuals who stutter (in the age group 17−48
+                                                                                                                             years) participated in the data collection.
+
+                                                                                                                             Manual annotation of stuttered speech recordings is a laborious
+   city  and  mother  tongue),  and  then  completes  a  questionnaire                                                       task  due  to  variations  in  speaking  style  and  duration  across
+   on   experiential   information   in   relation   to   stuttering.   The                                                  stutter  types,  necessitating  repeated  listening  of  audio  files.
+   questionnaire  is  composed  of  25  multiple  choice  questions                                                          Consequently, most stuttered speech datasets provide only file-
+   (MCQs). Subsequently, the participant’s speech is collected as                                                            level  stutter-type  annotations.  In  contrast,  the  Boli  dataset
+   audio files corresponding to a few (fixed) sentences from the                                                             offers  word-level  annotations,  including  specific  timestamps
+   widely used Rainbow passage (in English and also translated                                                               and  stutter  types.  After  manual  analysis  of  67  participants
+   to  their  respective  mother  tongues).  As  a  follow-up  to  this                                                      data, 28 were identified as containing stutter (25 male and 3 fe-
+
+
+
+
+
+
+Authorized licensed use limited to: GOVERNMENT COLLEGE OF ENGINEERING. Downloaded on March 16,2026 at 11:33:43 UTC from IEEE Xplore.  Restrictions apply.
+
+===== PDF PAGE 3 =====
+  male). The target languages were English and the participants’                     coefficients  (MFCCs).  Specifically,  13  dimensional  MFCCs
+  mother tongues, distributed as follows: Hindi (22), Telugu (2),                    were  extracted  which  were  averaged  across  frames  and  then
+  Bengali (2), Marathi (1), and Assamese (1). Each participant                       fed as input vector, with  25 ms temporal window and  10 ms
+  recorded on average  4 − 7 minutes, producing approximately                        hop  duration,  resulting  in ≈ 465  frames  per  file.  We  use  the
+  2.8  hours  of  audio  data.  Five  types  of  stutter  (see  Table  I)            machine learning models: random forest (RF), support vector
+  were identified, with the following distribution of occurrences:                   machine  (SVM),  LSTM,  and  BiLSTM.  The  classification
+  Sound Repetition (SR = 140), Block (B = 70), Prolongation                          methodology  is  shown  in  Figure  2.  Owing  to  the  small  size
+  (PR  =  41),  Word  Repetition  (WR  =  21),  and  Interjection                    of  the  Boli  dataset,  we  have  focused  on  performing  cross-
+  (IN  =  8).  Following  are  the  observations  post  listening  and               dataset  evaluation,  that  is,  training  on  Sep-28k  and  testing
+  manual annotations of all the audio recordings.                                    on the Boli dataset (English utterances only). The results are
+      •  Description  on  metadata  relating  to  stuttered  speech  ut-             shown  in  Table  V.  Our  experiments  maintain  consistency  in
+         terances is provided in Table reftable:demographics.                        class  types  and  duration  (≈  5    s)  to  help  the  model  learn
+      •  Stuttering was significantly less frequent in spontaneous                   characteristics  more  efficiently.  As  the  Sep-28k  dataset  is
+         speech  compared  to  read  speech.  Table  IV  depicts  the                imbalanced  in  relation  to  stutter-types,  we  have  used  hybrid
+         Average Stuttering Rate (number of stuttering events per                    sampling before training to balance the classes by combining
+         minute)  for  both  read  and  spontaneous  speech,  across                 up-sampling  and  down-sampling.  This  takes  the  average  of
+         participants.                                                               minority  and  majority  samples,  computed  by  dividing  these
+      •  Some  speakers  with  severe  stuttering  produced  longer                  samples by two. It is computed as follows:
+         duration samples compared to others.
+      •  A few participants who self-reported moderate stuttering                                                Navg  = N1 + N2
+         severity showed no stuttering during recording.                                                                         2                                      (1)
+
+      •  Phonemes  such  as /r/, /t/, /p/, /f/, /sh/, /th/  and                      where  N1  is  the  number  of  samples  in  the  minority  class
+         words such as hebrews, boiling, pot, beyond, his were                       and  N2   is  the  number  of  samples  in  the  majority  class.
+         identified as common stuttering triggers for some speak-                    Balancing classes prevents the model bias towards the majority
+         ers.                                                                        class,  as  shown  in  Table  V.  Comparative  analysis  between
+                                                                                     an  imbalanced  and  balanced  dataset  has  been  demonstrated
+                       Stuttered Speech Signal                                       using different learning techniques, namely SVM, RF, LSTM
+                                                                                     and  BiLSTM.  Table  V  indicates  that  the  RF  best  captures
+                                                                                     the  characteristics  of  all  stutter  classes.  Furthermore,  statis-
+                         Data Pre-processing                                         tical  technique,  i.e.,  F1-score,  is  used  to  assess  the  model’s
+                              Amplification                                          effectiveness.
+                             Normalization                                              In another analysis, we compared two ASR models, namely
+                                                                                     Wav2Vec2.0 [14] and Whisper [15], to assess their effective-
+                                                                                     ness  in  capturing  stuttered  speech  by  calculating  the  word
+                         Feature Extraction                                          error rate (WER) for English audio recordings. We evaluated
+                                  MFCC                                               ASR  for  two  settings:  concatenated  speech  (grouping  utter-
+                                                                                     ances  from  all  participants),  ASR  evaluation,  and  speaker-
+                        Classification Models                                        wise  speech  evaluation  (averaging  the  performance  obtained
+                      RF/SVM/LSTM/BiLSTM                                             across  participants).  The  results  are  shown  in  Table  VI.  On
+                                                                                     manually  verifying  the  ASR  transcriptions,  it  was  found  that
+                                                                                     word repetition (WR) stutter type was well identified by both
+                                                                                     models.
+            IN            B         PR              SR             WR
+  Fig.  2:  Proposed  methodology  for  stutter-type  classification                                       IV.  QUESTIONNAIRE DATA
+  from stuttered speech signals.                                                        From the questionnaire responses of 67 participants, it was
+                                                                                     observed that language plays a crucial role in stuttering. Most
+                 III.  STUTTER-TYPE CLASSIFICATION                                   participants reported difficulties with stop consonants (and stop
+                                                                                     consonant clusters or blends) such as /p/, /t/, /k/,/str/,/br/
+  To  validate  the  utility  of  the  audio  dataset,  we  analyzed  the            and /pl/ (see Figure 3). Many use speech therapy techniques
+  performance of stutter-type classification by applying a variety                   to  manage  their  stuttering  and  experience  similar  levels  of
+  of machine learning models on its audio files. We do not aim to                    stuttering  in  their  mother  tongue.  In  general,  most  have  un-
+  achieve state-of-the-art results. Instead, we show the effect of                   dergone speech therapy and feel hesitant to speak in front of
+  class imbalance (and balancing) and performance comparison                         crowds, often experiencing facial muscle tension. Stuttering is
+  amongst traditional machine learning and deep learning-based                       more pronounced when speaking to unfamiliar people, leading
+  classification  models.  Each  audio  file  had  a  sampling  rate                 some  to  either  minimize  their  stutter  or  avoid  the  situation,
+  of  16  kHz.  As  features,  we  used  the  mel-frequency  cepstral                while only a few disclose it upfront. Singing, however, tends
+
+
+
+
+
+
+Authorized licensed use limited to: GOVERNMENT COLLEGE OF ENGINEERING. Downloaded on March 16,2026 at 11:33:43 UTC from IEEE Xplore.  Restrictions apply.
+
+===== PDF PAGE 4 =====
+   TABLE  V:  Comparison  of  F1-scores  for  stuttering  event  detection  using  RF,  SVM,  LSTM  and  BiLSTM  with  balanced  (B)
+   and imbalanced (ImB) dataset, trained on Sep-28k and testing on Boli dataset, using MFCC features
+
+                                     Dataset     Method            PR                   B                   SR                 WR                 IN              Avg. F1
+
+                                                                  B       ImB      B      ImB      B      ImB      B      ImB      B      ImB      B      ImB
+
+                                                     RF          0.93    0.66    0.76    0.67    0.75    0.78    0.94    0.32    0.99    0.71    0.87    0.71
+                                     Boli           SVM        0.70     0.47    0.51    0.48    0.50    0.72    0.64    0.20    0.88    0.51    0.65    0.61
+                                                   LSTM       0.62     0.35    0.38    0.43    0.44    0.69    0.55    0.10    0.88    0.38    0.58    0.56
+                                                  BiLSTM     0.66     0.40    0.43    0.48    0.45    0.70    0.60    0.10    0.91    0.49    0.61    0.58
+
+
+   TABLE  VI:  Word  Error  Rate  (WER)  performance  for:  con-                                                                          REFERENCES
+   catenated speech (pooling utterances from all participants) and                                     [1]“Redcliffe           labs,           international           stammering/           stut-
+   speaker-wise speech                                                                                      tering          awareness          day          2022,”          2022,          available:
+                                                                                                            https://redcliffelabs.com/myhealth/health/general-Health/international-
+         ASR Model      Concatenated Speech      Speakers-wise Speech                                       stammering-stuttering-awareness-day-2022/.
+         Wav2Vec2.0                  29.22%                               55.81%                       [2]C. Lea, Z. Huang, J. Narain, L. Tooley, D. Yee, D. T. Tran, P. Georgiou,
+         Whisper                         4.55%                                21.27%                        J.  P.  Bigham,  and  L.  Findlater,  “From  user  perceptions  to  technical
+                                                                                                            improvement:  Enabling  people  who  stutter  to  better  use  speech  recog-
+                                                                                                            nition,” in Proc. ACM Conf. on Human Factors in Computing Systems
+                                                                                                            (CHI), 2023, pp. 1–16.
+                                                                                                       [3]O.  Shonibare,  X.  Tong,  and  V.  Ravichandran,  “Enhancing  ASR  for
+                                                                                                            stuttered speech with limited data using detect and pass,” arXiv preprint
+                                                                                                            arXiv:2202.05396, 2022.
+                                                                                                       [4]R.  L.  MacDonald      et  al.,  “Disordered  speech  data  collection:  Lessons
+                                                                                                            learned  at  1  million  utterances  from  project  euphonia,”  in  Proc.  Inter-
+                                                                                                            speech Conf., vol. 2021, 2021, pp. 4833–4837.
+                                                                                                       [5]V.  Mitra       et  al.,  “Analysis  and  tuning  of  a  voice  assistant  system  for
+                                                                                                            dysfluent speech,” arXiv preprint arXiv:2106.11759, 2021.
+                                                                                                       [6]P.  Howell,  S.  Davis,  and  J.  Bartrip,  “The  university  college  london
+                                                                                                            archive of stuttered speech (uclass),” 2009.
+                                                                                                       [7]T. Kourkounakis, A. Hajavi, and A. Etemad, “Detecting multiple speech
+                                                                                                            disfluencies using a deep residual network with bidirectional long short-
+                                                                                                            term memory,” Proc. IEEE Intl. Conf. on Acoustics, Speech and Signal
+                                                                                                            Processing (ICASSP), pp. 6089–6093, 2020.
+                                                                                                       [8]——, “Fluentnet: End-to-end detection of stuttered speech disfluencies
+   Fig.  3:  Most  stuttered  sounds  based  on  information  shared                                        with deep learning,” IEEE Trans. Audio, Speech, Lang. Process., vol. 29,
+   through the questionnaire form (collected from 67 subjects)                                              pp. 2986–2999, 2021.
+                                                                                                       [9]S. P. Bayerl      et al., “Ksof: The kassel state of fluency dataset–a therapy
+                                                                                                            centered dataset of stuttering,” arXiv preprint arXiv:2203.05383, 2022.
+                                                                                                     [10]C.  Lea        et  al.,  “Sep-28k:  A  dataset  for  stuttering  event  detection  from
+                                                                                                            podcasts with people who stutter,” in Proc. IEEE Intl. Conf. on Acous-
+   to reduce stuttering, which participants attribute to the rhythm                                         tics, Speech and Signal Processing (ICASSP), 2021, pp. 6798–6802.
+   and timing of music, as well as different breathing techniques                                    [11]N. B. Ratner and B. MacWhinney, “Fluency bank: A new resource for
+   that  help  alleviate  pressure  and  anxiety.  Additionally,  many                                      fluency  research  and  practice,”  Journal  of  Fluency  Disorders,  vol.  56,
+                                                                                                            pp. 69–80, 2018.
+   report being able to anticipate when they might stutter.                                          [12]R. Gong, H. Xue, L. Wang, X. Xu, Q. Li, L. Xie, H. Bu, S. Wu, J. Zhou,
+                                                                                                            Y. Qin, B. Zhang, J. Du, J. Bin, and M. Li, “As-70: A mandarin stuttered
+                                                                                                            speech  dataset  for  automatic  speech  recognition  and  stuttering  event
+                                    V.  CONCLUSION                                                          detection,” arXiv preprint arXiv:2406.07256, 2024.
+                                                                                                     [13]V.  Narasinga,  H.  Fathima,  K.  S.  Motepalli,  S.  Mahesh,  S.  A.  C,
+                                                                                                            P. Barche, S. G. Mirishkar, A. K. Abraham, and A. Vuppala, “Enhancing
+   We  present  the  Boli  data  set  to  facilitate  the  development                                      stuttering detection: A syllable-level stutter dataset,” in Proc. IEEE Intl.
+   of  technology  for  people  who  stutter.  It  includes  both  read                                     Conf.  on  Signal  Processing  and  Communications  (SPCOM),  2024,  pp.
+   and spontaneous speech with manual word-level annotations.                                               1–5.
+                                                                                                     [14]A.  Baevski,  Y.  Zhou,  A.  Mohamed,  and  M.  Auli,  “wav2vec  2.0:
+   Every  file  contains  a  single  stuttered  word  along  with  a  few                                   A  framework  for  self-supervised  learning  of  speech  representations,”
+   non-stuttered  words.  Additionally,  we  collected  individuals                                         Advances in neural information processing systems, vol. 33, pp. 12 449–
+   who stutter life experiences through a questionnaire to cross-                                           12 460, 2020.
+                                                                                                     [15]A.  Radford,  J.  W.  Kim,  T.  Xu,  G.  Brockman,  C.  McLeavey,  and
+   validate severity, intelligibility, and identifying common stut-                                         I.  Sutskever,  “Robust  speech  recognition  via  large-scale  weak  supervi-
+   tered words, syllables across individuals. Despite its small size,                                       sion,” in International conference on machine learning.    PMLR, 2023,
+   the data set includes various types of stutter in both read and                                          pp. 28 492–28 518.
+   spontaneous modes, which is rare in the Indian speech context.
+   This can help improve the performance of the ASR model in
+   multiple languages when the data set expands.
+
+
+
+
+
+
+Authorized licensed use limited to: GOVERNMENT COLLEGE OF ENGINEERING. Downloaded on March 16,2026 at 11:33:43 UTC from IEEE Xplore.  Restrictions apply.

@@ -1,0 +1,202 @@
+{
+  "capture": {
+    "x": 7,
+    "y": 190,
+    "w": 44,
+    "h": 11,
+    "status": "I",
+    "text": "React browser client [I]\nMicrophone / camera capture\nPractice input and recording"
+  },
+  "session": {
+    "x": 56,
+    "y": 190,
+    "w": 46,
+    "h": 11,
+    "status": "P",
+    "text": "Session protocol [P]\nSession ID, timestamps, sequence\nChunk buffers and reconnect"
+  },
+  "dashboard": {
+    "x": 107,
+    "y": 190,
+    "w": 44,
+    "h": 11,
+    "status": "M",
+    "text": "Feedback dashboard [I/P]\nReports and practice history [I]\nLive incremental updates [P]"
+  },
+  "ingress": {
+    "x": 7,
+    "y": 162,
+    "w": 32,
+    "h": 11,
+    "status": "P",
+    "text": "HTTPS / WSS ingress [P]\nTLS termination\nRequest limits"
+  },
+  "gateway": {
+    "x": 44,
+    "y": 162,
+    "w": 65,
+    "h": 11,
+    "status": "P",
+    "text": "WebSocket gateway [P]\nIdentity / ownership checks; session routing\nMultiplex audio, video and status events"
+  },
+  "rest": {
+    "x": 114,
+    "y": 162,
+    "w": 37,
+    "h": 11,
+    "status": "M",
+    "text": "REST API [I/P]\nUploads / report access [I]\nStreaming fallback [P]"
+  },
+  "api": {
+    "x": 7,
+    "y": 137,
+    "w": 144,
+    "h": 10,
+    "status": "M",
+    "text": "FastAPI orchestration [I/P]\nExisting validation, session APIs and model adapters [I]\nStream synchronization, input-quality checks and worker dispatch [P]"
+  },
+  "queue": {
+    "x": 7,
+    "y": 123,
+    "w": 144,
+    "h": 9,
+    "status": "P",
+    "text": "Bounded job queue + independent CPU/GPU workers [P]\nOrdering, backpressure, timeout / retry policy and resource limits\nCurrent implementation instead uses process-local background coroutine tasks"
+  },
+  "audio_pre": {
+    "x": 9,
+    "y": 106.5,
+    "w": 29,
+    "h": 8,
+    "status": "I",
+    "text": "Audio preparation [I]\nFFmpeg; 16 kHz mono"
+  },
+  "asr": {
+    "x": 9,
+    "y": 95,
+    "w": 29,
+    "h": 8,
+    "status": "I",
+    "text": "Whisper base [I]\nASR text + timestamps"
+  },
+  "audio_rules": {
+    "x": 9,
+    "y": 83.5,
+    "w": 29,
+    "h": 8,
+    "status": "I",
+    "text": "Event / timing rules [I]\nRate, fillers, repeats\nLong-pause features"
+  },
+  "ml_pre": {
+    "x": 46,
+    "y": 106.5,
+    "w": 29,
+    "h": 8,
+    "status": "I",
+    "text": "Waveform input [I]\nNormalize; <=15 s"
+  },
+  "model": {
+    "x": 46,
+    "y": 95,
+    "w": 29,
+    "h": 8,
+    "status": "I",
+    "text": "ML model [I: optional]\nWav2Vec2-base backbone\nAttn pool; 256-128-6 head"
+  },
+  "ml_output": {
+    "x": 46,
+    "y": 83.5,
+    "w": 29,
+    "h": 8,
+    "status": "I",
+    "text": "Six proxy predictions [I]\nWPM; filler/repeat/pause\nClarity; proxy WER"
+  },
+  "video_pre": {
+    "x": 83,
+    "y": 106.5,
+    "w": 29,
+    "h": 8,
+    "status": "I",
+    "text": "Video frames [I]\nOpenCV sampling"
+  },
+  "landmarks": {
+    "x": 83,
+    "y": 95,
+    "w": 29,
+    "h": 8,
+    "status": "I",
+    "text": "MediaPipe landmarks [I]\nFace, head and posture"
+  },
+  "expression": {
+    "x": 83,
+    "y": 83.5,
+    "w": 29,
+    "h": 8,
+    "status": "P",
+    "text": "Expression model [P]\nDeepFace candidate\nReplace fixed E values"
+  },
+  "text_pre": {
+    "x": 120,
+    "y": 106.5,
+    "w": 29,
+    "h": 8,
+    "status": "P",
+    "text": "Aligned ASR text [P]\nShared session clock"
+  },
+  "language": {
+    "x": 120,
+    "y": 95,
+    "w": 29,
+    "h": 8,
+    "status": "P",
+    "text": "Language encoder [P]\nBERT / RoBERTa candidate"
+  },
+  "text_output": {
+    "x": 120,
+    "y": 83.5,
+    "w": 29,
+    "h": 8,
+    "status": "P",
+    "text": "Task-specific heads [P]\nGrammar G; vocabulary V\nCalibration required"
+  },
+  "fusion": {
+    "x": 7,
+    "y": 61,
+    "w": 144,
+    "h": 10,
+    "status": "M",
+    "text": "Multimodal alignment + feature fusion [I/P]\nExisting batch feature summaries and partial fusion [I]\nSynchronized streaming windows and genuine missing-signal masks [P]"
+  },
+  "scores": {
+    "x": 7,
+    "y": 47,
+    "w": 144,
+    "h": 10,
+    "status": "M",
+    "text": "Scoring service [I/P]\nExisting heuristic scores / optional regression / available-weight fusion [I]\nUnified calibration; valid G/V/E producers; quality-gated weighting [P]"
+  },
+  "feedback": {
+    "x": 7,
+    "y": 35,
+    "w": 144,
+    "h": 9,
+    "status": "M",
+    "text": "Feedback and recommendation service [I/P]\nRule advice and optional provider-generated practice content [I]\nIncremental evidence-linked feedback and stream delivery [P]"
+  },
+  "atlas": {
+    "x": 7,
+    "y": 9,
+    "w": 101,
+    "h": 12,
+    "status": "M",
+    "text": "MongoDB Atlas persistence [P hosting]\nMongoDB-backed users, sessions, reports and history [I data paths]\nProposed: transcripts, feature provenance, availability masks and job state\nAPI-owned reads/writes; retention and access controls require verification"
+  },
+  "artifacts": {
+    "x": 114,
+    "y": 9,
+    "w": 37,
+    "h": 12,
+    "status": "P",
+    "text": "Model artifact store [P]\nVersioned weights + scaler\nExisting local .pt / JSON [I]\nHash/config validation"
+  }
+}

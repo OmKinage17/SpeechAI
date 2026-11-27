@@ -1,0 +1,76 @@
+2. METHODS
+Our method extracts speech features from 3-second audio
+clips, applies a temporal model and outputs both a stuttering
+detection score and a dysﬂuency label for each clip. The code
+is written in Tensorﬂow (2.4.1) using Keras backend.
+2.1. Datasets
+In this work, we used three different datasets:
+• UCLASS [13]: this dataset contains recordings from
+128 children and adults who stutter. We used the anno-
+tations provided by [5]. Because [5] annotated only 25
+ﬁles and did not annotate for the block class, we only
+used those ﬁles and did not use the block class for sub-
+sequent datasets. This dataset is extremely unbalanced
+with 85% of the ﬁles being ﬂuent speech, so we over-
+sampled the dysﬂuent data.
+• FluencyBank [14]: this dataset contains recordings
+from 32 adults who stutter. We used the dataset anno-
+tated by [6] (4 144 clips) who found inaccuracies in
+temporal alignments for the original annotations. We
+removed all ﬁles where the annotations were labelled
+as ”unsure”. This dataset is mostly balanced except for
+prolongations which are under-represented.
+• SEP-28K: this dataset, manually curated by [6], con-
+tains 28 177 clips extracted from publicly available
+podcasts. We removed all ﬁles where the annotations
+were labelled as ”unsure”.
+We had approval from the University of Waterloo Ethics
+Board to process those datasets.
+2.2. Speech features
+Our input is the raw audio signal, it is subsampled to8000Hz
+and from that we extract several speech features that will be
+used as inputs for the network:
+• MFCC (20x47 dims) extracted with librosa [15]
+• phoneme class probability (18x299 dims) and phoneme
+estimation (1x299 dims) extracted using [16]. The En-
+glish phonetic alphabet includes 44 different phonemes,
+divided into 20 vowels and 24 consonants. These
+phonemes can be grouped into the following phono-
+logical classes considering the mode and manner of ar-
+ticulation: ”consonantal”, ”back”, ”anterior”, ”open”,
+”close”, ”nasal”, ”stop”, ”continuant”, ”lateral”, ”ﬂap”,
+”trill”, ”voice”, ”strident”, ”labial”, ”dental”, ”velar”,
+”pause”, ”vocalic”. The phoneme class probability
+provides the posterior probability over time for those
+classes and the phoneme feature provides the estimated
+IPA phoneme over time. Though the network was
+trained on Spanish languages, it has previously been
+used to process English language [17, 18].
+We also attempted to use pitch, jitter and shimmer infor-
+mation as pitch often changes through dysﬂuency and individ-
+uals who stutter can be recognized from shimmer [19]. There
+were, however, no signiﬁcant improvements so we will not
+report these results here.
+2.3. Network Architecture
+Fig. 1. Network architecture with the three input features:
+MFCCs, phoneme classes, phoneme
+For this stuttering detection and dysﬂuency classiﬁcation
+task, we propose a bidirectional LSTM (BiLSTM)-based net-
+work. LSTMs are directional models that can predict a state
+given the previous states. For dysﬂuency detection, it is use-
+ful to consider also what comes after the dysﬂuency and not
+only before so BiLSTM are a relevant option. The MFCC
+and phoneme class probabilities go through a BiLSTM layer
+with ReLU activation, then a time distributed Dense layer
+with ReLU activation, followed by another Dense layer. Each
+Dense layer is followed by batch normalisation and dropout
+(0.5) layers. The phoneme estimation provides string data.
+This data is one-hot encoded before going through an Embed-
+ding layer. After that, the architecture is the same as described
+previously. See Figure 2.3 for the network architecture. The
+networks had 128 neurons in recurrent and embedding layers.
+All the outputs are combined and fed through two dense
+layers, each followed by batch normalisation and dropout
+(0.5) layers. This is followed by either a binary classiﬁcation
+6483
+Authorized licensed use limited to: GOVERNMENT COLLEGE OF ENGINEERING. Downloaded on March 14,2026 at 07:11:56 UTC from IEEE Xplore.  Restrictions apply. 

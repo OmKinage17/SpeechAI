@@ -1,0 +1,116 @@
+611huang ET aL.: SpEEchMirror: a MuLTiModaL  ViSuaL  anaLyTicS SySTEM  for pErSonaLizEd...
+Fig. 3: Consistently used icons for the presentation techniques.
+The Factor Panel presents an overall view of factors that appear in
+a speech, and how they relate to all speeches in our video collection
+(DC1), as shown in Figure 1-A. The 23 speech factors considered in
+our study are categorized into 6 groups of presentation techniques. The
+panel provides a summary of the factors when a group is closed, and
+more detailed information when opened. Each factor is represented
+by colored icons and text that indicate its effectiveness, as explained
+in subsection 5.1. (DP4) When a user hovers over a factor, the factor
+effectiveness board (A2) will be displayed, showing the effectiveness
+trend and the factor distribution in the video collection. Factors selected
+in this panel will filter the results in the other three panels. If no factor
+is selected, then the aggregated results of all factors are shown.
+The Speaker Panel supports understanding speaking techniques
+with direct reference to the original context in the video. The techniques
+are visually presented, overlaid on the video with reference to the
+regions they correspond to. Users can directly interact with the layered
+visualizations to focus on a specific technique, thereby displaying the
+presentation technique board (B1). Data shown in the panel comes
+from the current playing sentence. Once a factor is focused, more
+detailed information about the use of the factor is shown, as well as a
+recommendation of speeches for reference ( DC2). Users are allowed
+to play the recommended videos and set one to the comparison video.
+The comparison video will be displayed at the top-right corner of the
+Speaker Panel and can be switched to the main video in the panel.
+The Time Slice Panel enables users to select different parts of a
+speech, as well as provides different views of speech data with script
+context over time ( DC3, DC4), as shown in Figure 1-C. At the top
+of the panel, the timeline (C1) shows the use of selected factors over
+time. Each rectangle represents a sentence, with the color encoded
+as described in subsection 5.1. White blanks indicate the intervals
+between sentences. A brush tool is provided for convenient selection
+of speech periods on the timeline. The selected period is divided into 8
+time slices, using glyphs (C2) to show more detailed use of the factor
+and raw data. At the panel bottom is a text module (C3) highlighting
+the effectiveness of factors in reference to the speech script. Words that
+coincide with the time slice segmentation points are split into two parts
+based on time, allowing for a better comprehension of the speaking
+pace within shorter selected time periods.
+The Mirror Panel allows speakers to find the most similar and
+most different speeches compared to the whole or a part of a speech
+(DC2), as shown in Figure 1-D. At the top of the panel, a visual sum-
+mary of speech factors (D1) for the selected part of the speech, named
+SpeechTwin, is presented to facilitate quick comprehension of speech
+factors. Below, the panel demonstrates the SpeechTwins of similar
+and different speeches (D2) according to the selected recommendation
+mode and granularity level (D3). Hovering over a SpeechTwin will
+trigger the speech comparison board (D4) while clicking on it will
+set the speech as the comparison video. Users are allowed to switch
+between the original video and the comparison video by clicking the
+video name located at the panel top.
+5.3 Visual Design
+5.3.1 SpeechT win: A Multimodal Speech Summary
+Our system provides a visual summary of crucial speech techniques in
+an intuitive way by mapping the technique to symbols on a figure (DC5,
+DP2). We display the visual encoding used and the demonstration
+of SpeechTwin in Figure 4. More demonstrations are shown in the
+supplemental material (Sect. 4.2) and supplemental video for reference.
+Facial and vocal data are represented on a Chernoff face [11], which
+allow these features to be combined and closely associated with cor-
+responding facial regions. Eye gaze direction is communicated by the
+angle the eyes are looking at (Figure 4 A-V). The positivity or nega-
+tivity of facial expression, namely valence, is given by the upward or
+downward turn of the mouth as a smile or frown (A-III). The intensity
+Fig. 4: SpeechT win: a novel visualization of multimodal speech summary .
+of facial expression, arousal, is conveyed by the protrusion of spikes
+outside the face, as inspired by the coding of arousal in shape [52]
+(A-II). The emotional diversity is indicated by the area of face given
+to emotions (A-I), with a neutral gray emotion in the center, and other
+emotions shown in the area of the outside circle and with different
+colors displaying different emotions (Figure 4 B). The loudness of
+voice is represented by the width of the mouth (A-IV). The eyes and
+the mouth maintain a fixed proportion in relation to the face. To ensure
+the readability of the elements inside the face in rare cases of scarce
+neutral emotion, we set a minimum size to the face.
+To better describe various gestures in the speech while minimizing
+visual distractions, the representative body gestures are given in the
+arms and shoulders of SpeechTwin. The upper body keypoints of the
+speaker in each frame are aligned by the position of the thorax, and
+normalized to a fixed shoulder width. Inspired by PoseTrans [26], we
+use a Gaussian Mixture Model (GMM) to classify the poses into 10
+clusters. We identify the pose with the smallest sum of cosine distances
+to all other poses in the cluster as the most representative one. We
+visualize the most representative gestures with the opacity indicating
+the amount of gestures in the corresponding cluster (A-VII).
+The use of the stage is described by the “footprints” or dots beneath
+the character, with each dot representing the center of the speaker’s
+bounding box on the screen (A-VI).
+Hovering over a SpeechTwin in the Mirror Panel (Figure 1-D2) will
+trigger the speech comparison board (D4). On the board all factors of
+the compared speaker are contrasted with the original speaker. Factor
+differences between the speeches are shown on a bar chart, with the
+higher differences polarized at the top and the bottom. The placement
+of the speech in the contest is also shown.
+5.3.2 SpeechPlayer: An Augmented Speech Video Player
+Considering the potential information omission when viewing speech
+videos, we offer SpeechPlayer (Figure 1-B), an interactive approach to
+enhancing users’ understanding of techniques during video playback,
+as well as augmenting their sense of expressive possibilities (DC4).
+SpeechPlayer integrates the visualization elements of critical presen-
+tation techniques directly in the video feed. (DP2, DP3) The facemark
+keypoints are displayed on the video frame to emphasize the facial
+expressions of the speaker (Figure 1-B4). The direction of eye gaze is
+depicted through a ray, which becomes increasingly transparent along
+the direction of the gaze (B3). We found with traditional methods of an
+opaque line, confusion about the direction of eye gaze can occur when
+viewing eye gaze over time, such as when speakers change their head
+angle to act different characters. The skeleton of the speaker’s upper
+body (B5) and the bounding box of the speaker (B2) are also visualized
+to enhance the understanding of body gestures and the positions in
+video frames.
+To enhance the understanding of eye gaze and body gestures across
+time, SpeechPlayer displays 10 skeletons and eye gaze rays at fixed
+time intervals. The transparency of color corresponds to the temporal
+Authorized licensed use limited to: COLLEGE OF ENGINEERING - Pune. Downloaded on March 15,2026 at 11:44:16 UTC from IEEE Xplore.  Restrictions apply. 

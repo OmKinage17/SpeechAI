@@ -1,0 +1,508 @@
+{
+  "note": "Use the SVG as the editable master for each diagram. Grid definitions below describe the diagrams generated with a shared node-grid layout.",
+  "grid_diagrams": {
+    "01_System_Workflow": {
+      "rows": [
+        [
+          "Choose practice mode",
+          "Capture and stop recording",
+          "Upload completed media"
+        ],
+        [
+          "Audio: convert and transcribe",
+          "Video: extract audio and frames"
+        ],
+        [
+          "Calculate indicators and scores",
+          "Review feedback and next drill",
+          "Retrieve session history"
+        ]
+      ],
+      "directed_edges_zero_indexed": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          2,
+          4
+        ],
+        [
+          3,
+          5
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          5,
+          6
+        ],
+        [
+          6,
+          7
+        ]
+      ]
+    },
+    "02_System_Architecture": {
+      "rows": [
+        [
+          "React / TypeScript browser",
+          "FastAPI application",
+          "MongoDB reports and users"
+        ],
+        [
+          "Audio route and FFmpeg",
+          "Whisper and audio rules",
+          "Optional Wav2Vec2 scorer"
+        ],
+        [
+          "Video route and job state",
+          "FFmpeg + Whisper speech stream",
+          "OpenCV + MediaPipe vision"
+        ],
+        [
+          "Practice, feedback and reporting",
+          "Video score fusion"
+        ]
+      ],
+      "directed_edges_zero_indexed": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          1,
+          6
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          6,
+          7
+        ],
+        [
+          6,
+          8
+        ],
+        [
+          7,
+          10
+        ],
+        [
+          8,
+          10
+        ],
+        [
+          1,
+          9
+        ]
+      ]
+    },
+    "04_DFD_Level_1": {
+      "rows": [
+        [
+          "Learner",
+          "P1 Identity and practice",
+          "D1 Users / D2 Exercises"
+        ],
+        [
+          "P2 Audio analysis",
+          "P3 Video analysis",
+          "D3 Audio / D4 Video reports"
+        ],
+        [
+          "P4 Search and aggregate history",
+          "Reports and progress dashboard"
+        ]
+      ],
+      "directed_edges_zero_indexed": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          0,
+          3
+        ],
+        [
+          0,
+          4
+        ],
+        [
+          3,
+          5
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          5,
+          6
+        ],
+        [
+          6,
+          7
+        ]
+      ]
+    },
+    "05_DFD_Level_2": {
+      "rows": [
+        [
+          "Audio blob and optional target",
+          "P2.1 Convert with FFmpeg",
+          "P2.2 Transcribe with Whisper"
+        ],
+        [
+          "P2.3 Extract timing / text metrics",
+          "P2.4 Score with rules or local ML",
+          "P2.5 Compose advice"
+        ],
+        [
+          "D3 Analysis sessions",
+          "Response payload"
+        ]
+      ],
+      "directed_edges_zero_indexed": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          5,
+          6
+        ],
+        [
+          5,
+          7
+        ]
+      ]
+    },
+    "06_ER_Diagram": {
+      "rows": [
+        [
+          "users\n_id · email · password_hash\nstreak fields",
+          "exercises\n_id · title · trigger_condition"
+        ],
+        [
+          "analysis_sessions\nsession_id · user_id\nexercise_id (optional)",
+          "video_sessions\n_id · user_id · status\nspeech / visual / scores",
+          "practice_sessions\nuser_id · created_at\nqueried by report reader"
+        ]
+      ],
+      "directed_edges_zero_indexed": [
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          3
+        ],
+        [
+          0,
+          4
+        ],
+        [
+          1,
+          2
+        ]
+      ]
+    },
+    "12_Component_Diagram": {
+      "rows": [
+        [
+          "Frontend App",
+          "VideoAnalysisModule",
+          "videoApi"
+        ],
+        [
+          "backend/main.py",
+          "video_module/router.py",
+          "video_module/jobs.py"
+        ],
+        [
+          "audio_utils + ml_model",
+          "Vision, speech and scoring helpers",
+          "MongoDB collections"
+        ]
+      ],
+      "directed_edges_zero_indexed": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          0,
+          3
+        ],
+        [
+          2,
+          4
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          3,
+          6
+        ],
+        [
+          5,
+          7
+        ],
+        [
+          3,
+          8
+        ],
+        [
+          5,
+          8
+        ]
+      ]
+    },
+    "13_Deployment_Diagram": {
+      "rows": [
+        [
+          "Browser host\nmicrophone and optional camera",
+          "Application host\nFastAPI process and React assets",
+          "MongoDB service\nconfigured connection"
+        ],
+        [
+          "Application host storage\nmodel artifacts and temp media",
+          "Optional HTTPS services\ntext assistance and TTS"
+        ]
+      ],
+      "directed_edges_zero_indexed": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          1,
+          4
+        ]
+      ]
+    },
+    "14_ML_Model_Architecture": {
+      "rows": [
+        [
+          "Mono 16 kHz waveform\n≤ 15 s · input mask",
+          "Pretrained wav2vec 2.0 base\nsequence of acoustic embeddings"
+        ],
+        [
+          "Masked attention pooling\nLinear → Tanh → Linear",
+          "Project regression head\n256 → 128 → 6"
+        ],
+        [
+          "WPM · filler · stammer · pause\nclarity proxy · WER proxy",
+          "Inverse scaling and score mapping"
+        ]
+      ],
+      "directed_edges_zero_indexed": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          4,
+          5
+        ]
+      ]
+    },
+    "15_Audio_Processing_Pipeline": {
+      "rows": [
+        [
+          "Browser audio blob",
+          "FFmpeg\nPCM WAV · mono · 16 kHz",
+          "Whisper\nEnglish + word timestamps"
+        ],
+        [
+          "Optional Wav2Vec2\nwaveform inference",
+          "Rules\nrate · gaps · fillers · repetitions",
+          "Optional target\nword alignment and jiwer"
+        ],
+        [
+          "Compose score and advice",
+          "Persist structured report / return JSON"
+        ]
+      ],
+      "directed_edges_zero_indexed": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          2,
+          4
+        ],
+        [
+          2,
+          5
+        ],
+        [
+          3,
+          6
+        ],
+        [
+          4,
+          6
+        ],
+        [
+          5,
+          6
+        ],
+        [
+          6,
+          7
+        ]
+      ]
+    },
+    "16_Video_Analysis_Pipeline": {
+      "rows": [
+        [
+          "Recorded video and task",
+          "Probe duration and metadata"
+        ],
+        [
+          "Extract mono WAV",
+          "Sample frames at 5 fps"
+        ],
+        [
+          "Whisper + speech features",
+          "OpenCV decode + MediaPipe landmarks"
+        ],
+        [
+          "Five-second timeline",
+          "Score fusion and feedback"
+        ],
+        [
+          "Persist and return job result"
+        ]
+      ],
+      "directed_edges_zero_indexed": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          2,
+          4
+        ],
+        [
+          3,
+          5
+        ],
+        [
+          4,
+          6
+        ],
+        [
+          5,
+          6
+        ],
+        [
+          4,
+          7
+        ],
+        [
+          5,
+          7
+        ],
+        [
+          6,
+          8
+        ],
+        [
+          7,
+          8
+        ]
+      ]
+    }
+  }
+}

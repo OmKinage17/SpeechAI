@@ -120,6 +120,7 @@ interface AnalysisResult {
     clarity_score: number;
   };
   final_score: number;
+  score_source?: string;
   feedback: string[];
   recommended_exercises: string[];
   target_text?: string;

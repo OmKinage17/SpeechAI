@@ -1,0 +1,105 @@
+ 
+Recognition (FER) detects emotions from facial expressions. 
+Manual FER is subjective, prompting automated CNN-based 
+solutions. VGG-16 transfer learning model can be used to 
+improve accuracy, analyzing facial muscle movements. 
+Trained on 35,887 Kaggle images, it achieves 91% accuracy, 
+20% higher than traditional methods, demonstrating deep 
+learning’s superiority for FER tasks [8]. Lu et al. used limited-
+data face recognition by proposing a CNN-based approach 
+with data augmentation. The original small dataset is 
+expanded through image transformations, enabling effective 
+feature extraction. The enhanced CNN achieves superior 
+recognition accuracy compared to conventional methods [12]. 
+Facial expressions provide critical insights into human 
+emotions and mental states. Deep CNNs can be used to 
+develop an emotion recognition system for improved 
+accuracy. A new an Xception-based ensemble model 
+employing Max V oting technique, where multiple CNN 
+predictions are aggregated for final classification is proposed. 
+Evaluated on FER-2013 dataset, this approach demonstrates 
+enhanced performance in emotion categorization compared to 
+conventional methods [13]. The COVID-19 pandemic shifted 
+education online, necessitating interactive engagement 
+solutions. Deep learning-based approach is proposed 
+using facial emotion recognition to assess real-time student 
+engagement. By analyzing expressions, an Engagement Index 
+(EI) classifies learners as Engaged/Disengaged. Models 
+(Inception-V3, VGG19, ResNet-50) are evaluated on FER-
+2013, CK+, RAF-DB, achieving optimal accuracy for live 
+detection [21]. While student expressions are well-studied, 
+instructor facial analysis remains unexplored in classroom 
+communication. An automated feedforward learning model is 
+used to recognize instructor expressions from lecture videos. 
+Using CNN-extracted features and a RELM classifier, this 
+method achieves superior accuracy on a new classroom 
+dataset and benchmarks (CK+, JAFFE, FER2013), 
+outperforming state-of-the-art techniques in F1-score and 
+recall [22]. Researchers have proposed various algorithms and 
+feature extraction methods for facial recognition across static 
+and dynamic frames. Current FER techniques typically 
+involve four stages: face detection, preprocessing, feature 
+extraction, and expression classification. Multiple datasets are 
+employed to implement these methods, with studies focusing 
+on improving accuracy at each processing stage [23]. 
+Facial expression recognition (FER) remains challenging 
+due to occlusion, pose variations, and illumination changes. 
+Using modified homomorphic filtering for illumination 
+normalization, local region cropping, and a blended feature 
+attention network (BFAN) combining residual dilated 
+multiscale features with spatial/channel attention. The method 
+outperforms 18 existing approaches across seven benchmark 
+datasets [24]. 
+These seminal works collectively contribute to advancing 
+the field of facial expression recognition, offering insights into 
+novel methodologies, architectures, and performance 
+benchmarks. By leveraging these contributions, researchers 
+and practitioners continue to refine and innovate in this critical 
+domain, ultimately enhancing our understanding and 
+utilization of facial expression analysis in various 
+applications. 
+III. SYSTEM BLOCK DIAGRAM 
+Fig. 1 indicates the block schematic of real time facial 
+expression analysis system workflow developed for user to 
+give complete insight of their facial expression during social 
+interaction, presentation or public speaking. 
+1) Image/Video Feed Capture 
+The workflow starts by acquiring video or an image using 
+camera of the laptop. This serves as the primary input to the 
+facial analysis pipeline for monitoring real time facial 
+expressions of the user. 
+2) Face Detection 
+The system uses advanced face detection algorithm which 
+isolates the face from the background which helps subsequent 
+analysis focus on the facial features which reduces the 
+interference from other extraneous elements. 
+3) Feature Extraction 
+Sophisticated filters and algorithms are used to extract the 
+information related to facial expression. shades of users 
+emotional state and expression dynamics are captured by 
+analyzing various facial regions. 
+4) Face Recognizer Component 
+In the face recognizer component extracted data of facial 
+features subjected to comprehensive analysis and comparison 
+existing dataset. Utilizing machine learning techniques, the 
+system classifies and identifies the user facial expressions 
+based on the facial models and patterns. 
+5) Model Updating and Training 
+For adaptability and continuous improvement, the scheme 
+undergoes periodic training and updating processes. During 
+this the model is fine tuned with feedback from interaction of 
+the user and real-world data which enhances the robustness 
+and accuracy of the model. 
+ 
+Fig. 2. Facial expression activation map 
+6) Result Generation 
+A comprehensive result is generated after completion of 
+analysis and classification process showing the detected facial 
+expression with great precision. The actionable insights are 
+provided by the results for their presentation thereby helping 
+the user timely adjustment or improvement in the facial 
+expression for improved communication and involvement. 
+B. System Specifications 
+1) System Architecture 
+3
+Authorized licensed use limited to: Govt College of Engineering Karad. Downloaded on March 16,2026 at 11:26:01 UTC from IEEE Xplore.  Restrictions apply. 

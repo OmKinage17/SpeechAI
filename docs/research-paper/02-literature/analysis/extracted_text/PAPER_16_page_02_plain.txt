@@ -1,0 +1,65 @@
+ 
+      
+Fig. 1. Facial detection flow 
+state-of-the-art performance, outperforming existing methods 
+on benchmark datasets such as Fer2013, FERG, and JAFEE, 
+with accuracy rates reaching approximately 70.02%, 99.3%, 
+and 92.8% respectively [1]. 
+Another notable contribution to the field comes from 
+Arriaga, Ploger, and Valdenegro's work in 2017, which 
+introduced real-time Convolutional Neural Networks for 
+Emotion and Gender Classification [2]. The authors proposed 
+two models, the first of which eliminates fully connected 
+layers and utilizes nine convolutional layers with ReLUs, 
+Batch Normalization, and Global Average Pooling. Trained on 
+IMDB gender and FER 2013 datasets, this model achieves a 
+significant reduction in parameters while maintaining 
+competitive accuracy. The second model, inspired by 
+Xception, further reduces parameters by incorporating 
+residual modules and depth-wise separable convolutions, 
+achieving an accuracy of 88% with just 60,000 parameters [2]. 
+Savoiu and Wong (2017) contributed to the field with their 
+deep learning approach for recognizing facial expressions [3]. 
+Employing convolutional neural networks (CNNs), their 
+methodology involves training models on labeled datasets to 
+extract discriminative features from facial images and classify 
+them into different emotion categories. Through ensemble 
+learning and transfer learning techniques, their models 
+achieve competitive accuracy rates, demonstrating CNNs' 
+effectiveness in capturing facial features and discerning subtle 
+emotional cues, with reported accuracies of 67.2% and 73.3% 
+respectively [3]. 
+Additionally, He et al. (2016) introduced the concept of 
+deep residual learning to address the degradation problem 
+encountered when training very deep neural networks [4]. 
+Their proposed ResNet architecture, incorporating residual 
+blocks, achieves state-of-the-art performance in image 
+recognition tasks by learning hierarchical features from large-
+scale datasets. Although the reported accuracy in their paper 
+is 62%, ResNet models have since become foundational in 
+deep learning research, surpassing previous methods in 
+accuracy and convergence speed [4]. 
+To enhance human-robot interaction (HRI), robots must 
+recognize human emotions. Deep neural network-based 
+system can be used for a humanoid robot, using a camera to 
+capture facial images and to identify six basic emotions: 
+happiness, anger, disgust, fear, sadness, and surprise. 
+Combining CNN model for feature extraction from static 
+images and LSTM to analyze facial expression changes in 
+sequences, can leverage both networks' strengths for accurate 
+emotion recognition [5]. 
+Most existing methods perform well on datasets captured 
+under controlled conditions but struggle with more 
+challenging datasets containing greater image variation and 
+partial faces. Recent studies have introduced end-to-end deep 
+learning frameworks for facial expression recognition, yet 
+significant room for improvement remains. Attentional 
+convolutional network can be used that focuses on critical 
+facial regions, achieving substantial performance gains over 
+previous models on FER-2013, CK+, FERG, and JAFFE 
+datasets. Additionally, it uses a visualization technique to 
+identify emotion-sensitive facial areas based on classifier 
+outputs. Experiments demonstrate that different emotions 
+depend on distinct facial regions [6].  Facial Emotion 
+2
+Authorized licensed use limited to: Govt College of Engineering Karad. Downloaded on March 16,2026 at 11:26:01 UTC from IEEE Xplore.  Restrictions apply. 

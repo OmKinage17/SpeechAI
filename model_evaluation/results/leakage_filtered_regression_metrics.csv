@@ -1,0 +1,49 @@
+dataset,parameter,prediction_variant,units,n,excluded_pairs,mae,mse,rmse,r2,r2_reason,evaluation_scope
+LibriStutter,wpm,predicted,words/min (estimated for UCLASS/SEP),973,0,10.48379059308357,198.0249022616392,14.072132114986669,0.809656635208093,,file_hash_leakage_filtered_supplement_not_independent_test
+LibriStutter,wpm,raw_predicted,words/min (estimated for UCLASS/SEP),973,0,10.483789825298976,198.0248828587832,14.072131425579538,0.8096566538582973,,file_hash_leakage_filtered_supplement_not_independent_test
+LibriStutter,filler_count,predicted,annotation/proxy units,973,0,0.007593467571262466,0.002031558931773707,0.045072818103305975,N/A,Fewer than two finite pairs or constant actual target,file_hash_leakage_filtered_supplement_not_independent_test
+LibriStutter,filler_count,raw_predicted,annotation/proxy units,973,0,0.015965540160994565,0.0022052935700024143,0.04696055334003651,N/A,Fewer than two finite pairs or constant actual target,file_hash_leakage_filtered_supplement_not_independent_test
+LibriStutter,stammer_count,predicted,annotation/proxy units,973,0,0.28566385023027874,0.21629833883725702,0.465078852279113,0.8392085822864768,,file_hash_leakage_filtered_supplement_not_independent_test
+LibriStutter,stammer_count,raw_predicted,annotation/proxy units,973,0,0.2915011590070547,0.21676788232077465,0.4655833784842138,0.8388595340099213,,file_hash_leakage_filtered_supplement_not_independent_test
+LibriStutter,pause_count,predicted,annotation/proxy units,973,0,0.14887411284422214,0.09744059092805907,0.31215475477406884,0.7019834428203549,,file_hash_leakage_filtered_supplement_not_independent_test
+LibriStutter,pause_count,raw_predicted,annotation/proxy units,973,0,0.15011251877407472,0.09746977469274422,0.3122014969418696,0.7018941859203898,,file_hash_leakage_filtered_supplement_not_independent_test
+LibriStutter,clarity,predicted,score (0–10),973,0,0.4364005800386373,0.48240498322881087,0.694553801536505,0.8406181191272938,,file_hash_leakage_filtered_supplement_not_independent_test
+LibriStutter,clarity,raw_predicted,score (0–10),973,0,0.43640058620911604,0.4824049819669957,0.6945538006281412,0.8406181195441851,,file_hash_leakage_filtered_supplement_not_independent_test
+LibriStutter,wer,predicted,disfluency ratio (0–1),973,0,0.010284096568792232,0.0002387357877938368,0.015451077237326749,0.7651588716207427,,file_hash_leakage_filtered_supplement_not_independent_test
+LibriStutter,wer,raw_predicted,disfluency ratio (0–1),973,0,0.0114281574839411,0.0002491934724099181,0.015785863055592434,0.7548717903323866,,file_hash_leakage_filtered_supplement_not_independent_test
+SEP-28k,wpm,predicted,words/min (estimated for UCLASS/SEP),5539,0,14.656934927206732,452.97609525454106,21.283235074925546,0.44505521177529095,,file_hash_leakage_filtered_supplement_not_independent_test
+SEP-28k,wpm,raw_predicted,words/min (estimated for UCLASS/SEP),5539,0,14.656934805816512,452.9761182014871,21.28323561401055,0.44505518366279617,,file_hash_leakage_filtered_supplement_not_independent_test
+SEP-28k,filler_count,predicted,annotation/proxy units,5539,0,0.3778630667783913,0.3737570762440573,0.6113567503872491,0.6802450617799795,,file_hash_leakage_filtered_supplement_not_independent_test
+SEP-28k,filler_count,raw_predicted,annotation/proxy units,5539,0,0.3780871280838456,0.37382235011398546,0.6114101324920822,0.6801892189784036,,file_hash_leakage_filtered_supplement_not_independent_test
+SEP-28k,stammer_count,predicted,annotation/proxy units,5539,0,0.4566494929357908,0.5066119508231778,0.7117667812023667,0.37702057559599145,,file_hash_leakage_filtered_supplement_not_independent_test
+SEP-28k,stammer_count,raw_predicted,annotation/proxy units,5539,0,0.45906336876371207,0.5072358302642724,0.7122049074980265,0.3762533926377546,,file_hash_leakage_filtered_supplement_not_independent_test
+SEP-28k,pause_count,predicted,annotation/proxy units,5539,0,0.46898109498254703,0.390737719458041,0.6250901690620649,0.16258484095136616,,file_hash_leakage_filtered_supplement_not_independent_test
+SEP-28k,pause_count,raw_predicted,annotation/proxy units,5539,0,0.4695417317450561,0.39078773604225536,0.6251301752773221,0.1624776471900803,,file_hash_leakage_filtered_supplement_not_independent_test
+SEP-28k,clarity,predicted,score (0–10),5539,0,1.135106649620909,2.9620388933512314,1.7210574927500915,0.24646339362658043,,file_hash_leakage_filtered_supplement_not_independent_test
+SEP-28k,clarity,raw_predicted,score (0–10),5539,0,1.1351066331668633,2.9620390115731077,1.7210575270957993,0.24646336355117815,,file_hash_leakage_filtered_supplement_not_independent_test
+SEP-28k,wer,predicted,disfluency ratio (0–1),5539,0,0.13937591677066932,0.04425507323434095,0.2103688979729203,0.43632653219709183,,file_hash_leakage_filtered_supplement_not_independent_test
+SEP-28k,wer,raw_predicted,disfluency ratio (0–1),5539,0,0.13944581264499437,0.04425701501235759,0.21037351309601118,0.43630179991967477,,file_hash_leakage_filtered_supplement_not_independent_test
+UCLASS,wpm,predicted,words/min (estimated for UCLASS/SEP),914,0,9.228244318221279,223.0871581856738,14.936102509881009,0.7187612506901273,,file_hash_leakage_filtered_supplement_not_independent_test
+UCLASS,wpm,raw_predicted,words/min (estimated for UCLASS/SEP),914,0,9.228244916087322,223.0871710046104,14.936102939006895,0.7187612345297094,,file_hash_leakage_filtered_supplement_not_independent_test
+UCLASS,filler_count,predicted,annotation/proxy units,914,0,0.15839155432431912,0.08824951639668345,0.2970682015912902,0.41445301616517416,,file_hash_leakage_filtered_supplement_not_independent_test
+UCLASS,filler_count,raw_predicted,annotation/proxy units,914,0,0.15907463993194146,0.08827183365910186,0.29710576173999365,0.41430493823534376,,file_hash_leakage_filtered_supplement_not_independent_test
+UCLASS,stammer_count,predicted,annotation/proxy units,914,0,0.2894778892365274,0.2380989261980805,0.4879538156404564,0.7042597747007809,,file_hash_leakage_filtered_supplement_not_independent_test
+UCLASS,stammer_count,raw_predicted,annotation/proxy units,914,0,0.30097863361211774,0.2386640772281407,0.4885325754012118,0.7035578064238679,,file_hash_leakage_filtered_supplement_not_independent_test
+UCLASS,pause_count,predicted,annotation/proxy units,914,0,0.18201888644460515,0.10146077937847191,0.3185290871780345,0.4702769283432209,,file_hash_leakage_filtered_supplement_not_independent_test
+UCLASS,pause_count,raw_predicted,annotation/proxy units,914,0,0.1827715639515619,0.10149315981914127,0.31857991119833856,0.4701078712297426,,file_hash_leakage_filtered_supplement_not_independent_test
+UCLASS,clarity,predicted,score (0–10),914,0,0.5435343388655515,0.7949849016654924,0.8916192582405857,0.7335331744982694,,file_hash_leakage_filtered_supplement_not_independent_test
+UCLASS,clarity,raw_predicted,score (0–10),914,0,0.543534361603551,0.794984922754026,0.8916192700665604,0.7335331674297142,,file_hash_leakage_filtered_supplement_not_independent_test
+UCLASS,wer,predicted,disfluency ratio (0–1),914,0,0.08931333215948789,0.023180266718172797,0.15225067066575698,0.6795095971205578,,file_hash_leakage_filtered_supplement_not_independent_test
+UCLASS,wer,raw_predicted,disfluency ratio (0–1),914,0,0.09072680220746322,0.02319344959024017,0.15229395782577906,0.6793273307113163,,file_hash_leakage_filtered_supplement_not_independent_test
+Combined,wpm,predicted,words/min (estimated for UCLASS/SEP),7426,0,13.441974968451744,391.27585296218473,19.78069394541518,0.6292366234432536,,file_hash_leakage_filtered_supplement_not_independent_test
+Combined,wpm,raw_predicted,words/min (estimated for UCLASS/SEP),7426,0,13.441974850893802,391.2758691136341,19.780694353678136,0.6292366081385374,,file_hash_leakage_filtered_supplement_not_independent_test
+Combined,filler_count,predicted,annotation/proxy units,7426,0,0.3023352883766194,0.2899107473933501,0.5384336053714981,0.6992349768655959,,file_hash_leakage_filtered_supplement_not_independent_test
+Combined,filler_count,raw_predicted,annotation/proxy units,7426,0,0.30368344922311646,0.28998494531233465,0.5385025026054518,0.6991580009720819,,file_hash_leakage_filtered_supplement_not_independent_test
+Combined,stammer_count,predicted,annotation/proxy units,7426,0,0.4136702475636403,0.43552441392987856,0.659942735341392,0.5522986696355311,,file_hash_leakage_filtered_supplement_not_independent_test
+Combined,stammer_count,raw_predicted,annotation/proxy units,7426,0,0.41765110401528965,0.43612084297312675,0.6603944601320689,0.5516855649103085,,file_hash_leakage_filtered_supplement_not_independent_test
+Combined,pause_count,predicted,annotation/proxy units,7426,0,0.3917191030320664,0.3167036190954772,0.5627642660079593,0.2479331099161184,,file_hash_leakage_filtered_supplement_not_independent_test
+Combined,pause_count,raw_predicted,annotation/proxy units,7426,0,0.3923921818414715,0.3167487353607309,0.5628043490954302,0.24782597363078485,,file_hash_leakage_filtered_supplement_not_independent_test
+Combined,clarity,predicted,score (0–10),7426,0,0.9707465502761814,2.3704187555987564,1.5396164313226708,0.3764866705413754,,file_hash_leakage_filtered_supplement_not_independent_test
+Combined,clarity,raw_predicted,score (0–10),7426,0,0.9707465416103382,2.370418846209872,1.5396164607491931,0.37648664670708953,,file_hash_leakage_filtered_supplement_not_independent_test
+Combined,wer,predicted,disfluency ratio (0–1),7426,0,0.11629975956745814,0.03589387346444221,0.18945678521616005,0.5077630278302476,,file_hash_leakage_filtered_supplement_not_independent_test
+Combined,wer,raw_predicted,disfluency ratio (0–1),7426,0,0.1166757676663237,0.03589831461454122,0.18946850560064388,0.5077021233341125,,file_hash_leakage_filtered_supplement_not_independent_test

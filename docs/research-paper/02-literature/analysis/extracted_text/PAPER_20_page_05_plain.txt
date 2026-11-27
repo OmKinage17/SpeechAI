@@ -1,0 +1,69 @@
+Fig. 2. Flow of Model Outputs
+domain expertise, it aims to provide comprehensive and
+accurate insights, offering meaningful support to individuals
+with stuttering to improve their communication skills and
+self-confidence in daily life.
+Fig. 3. Stuttering Type Detection Approach
+2) Stuttering Words and Syllables Detection : The system
+employs speech recognition and natural language processing,
+including the Wav2Vec2 model, to identify stuttered words
+and syllables. Stuttered words are singled out by comparing
+transcriptions, and stuttering syllables are detected. This aids
+researchers and clinicians in studying stuttering patterns,
+advancing treatment. Machine learning models assess the
+likelihood of stuttered words and phrases, facilitating tailored
+vocal exercises and therapy interventions.
+3) Stuttering Severity Detection: After identifying
+various types of stuttering in user-submitted voice clips, the
+system proceeds to assess the stuttering severity. This is
+accomplished by analyzing the frequency and characteristics
+of the stuttering, resulting in the assignment of a severity
+label, ranging from ”very mild” to ”very severe.” This
+information enables more precise and tailored treatment
+recommendations, ultimately improving the effectiveness of
+therapy and support for individuals with stuttering [17].
+Severity Index =
+Number of stutter events
+Total number of words
+
+× 100% [17]
+TABLE III
+STUTTERING SEVERITY INDEX (SSI-4)
+Total Score Percentile
+Rank
+Severity Equivalent
+10-12 1-4
+13-17 5-11 Very Mild
+18-20 12-23
+21-24 24-40 Mild
+25-27 41-60
+28-31 61-77 Moderate
+32-34 78-88
+35-36 89-95 Severe
+37-46 96-99 Very Severe
+4) Therapy Recommendation: The next step in stuttering
+therapy involves tailoring recommendations to the individual’s
+needs, considering the type and severity of their stuttering and
+making adjustments as they progress. The StutterAI app offers
+a variety of treatment techniques, such as relapse prevention,
+controlled prolongation, air flow methods, RCTO (Response
+Cost Time Out) strategies, metronome guidance, structured
+monologues, phrase-based exercises, and context-driven
+conversations. This approach ensures a comprehensive and
+customized treatment plan for stuttering.
+5) Personalized Patient Profile : Patient progress will be
+closely tracked, with updates made to their profile after each
+therapy session and the conclusion of specific progress-related
+tasks. This profile will encompass advancements related to
+activities, accompanied by visual representations of statistical
+progress.
+6) User Interfaces: The web application’s user interface is
+designed to engage patients during therapy for stuttering, pro-
+moting active participation and enhancing the overall therapy
+experience.
+Fig. 4. Chatbot Interface
+IV. R ESULTS & DISCUSSIONS
+”StutterAI” was developed using sophisticated deep-
+learning classification models, resulting in its foundational
+529
+Authorized licensed use limited to: Govt College of Engineering Karad. Downloaded on March 16,2026 at 11:31:15 UTC from IEEE Xplore.  Restrictions apply. 

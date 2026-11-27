@@ -1,0 +1,14 @@
+{
+  "frontend": "Fresh production Vite build of the repository frontend at capture time",
+  "browser": "157.0.4341.60",
+  "real_backend": false,
+  "fixture_data": true,
+  "files": [
+    "01_Dashboard.png",
+    "02_Speech_Analysis.png",
+    "03_Feedback.png",
+    "04_Exercises.png",
+    "05_Session_Reports.png"
+  ],
+  "capture": "Headless Edge using local browser request fixtures and simulated microphone media for the result view"
+}

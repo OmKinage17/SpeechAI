@@ -1,0 +1,108 @@
+DEMO: EaseTalk: An LLM-Driven Speech Practice 
+Tool for Real-Life Scenarios
+Marco Faggiani
+School of Computer Science & IT
+University College Cork, Ireland
+Malik Muhammad Qirtas
+Insight Centre for Data Analytics
+School of Computer Science & IT
+University College Cork, Ireland
+Pauline Frizelle
+Department of Speech and Hearing Sciences
+School of Clinical Therapies
+University College Cork, Ireland
+Fiona Ryan
+HSE
+South Eastern Community Healthcare
+County Wexford, Ireland
+Nicole Muller
+Department of Speech and Hearing Sciences
+School of Clinical Therapies
+University College Cork, Ireland
+Andrea Visentin
+Insight Centre for Data Analytics
+School of Computer Science & IT
+University College Cork, Ireland
+Abstract—Stuttering can make everyday conversations chal-
+lenging, especially in situations that involve unfamiliar people or
+social pressure. While traditional therapy provides structured
+support, many individuals struggle to apply those techniques
+in real-world scenarios. Digital speech tools exist, but most
+focus on repetitive drills and rarely provide realistic, context-
+driven speaking practice. We present EaseTalk, an AI-driven
+mobile application that allows users to practice real-life con-
+versational scenarios in a supportive, self-paced environment.
+The app uses speech recognition and prompt-engineered large
+language models (LLMs) to detect speech disfluencies such as
+repetitions, prolongations and blocks. EaseTalk aims to empower
+users through independent, scenario-based speech practice with
+potential applications extending beyond stuttering into areas like
+social anxiety, interview preparation and language learning.
+Index Terms—stuttering, stammering, speech therapy, large
+language models, mobile application
+I. I NTRODUCTION
+Stuttering is commonly defined as a speech disorder that
+involves involuntary disruptions in the flow of speech, such
+as repetitions, prolongations or blocks, particularly in short
+speech elements such as sounds, syllables or single syllable
+words [1]. While these features are observable, stuttering also
+includes internal experiences such as loss of control, anxiety or
+avoidance, which may impact an individual’s ability to com-
+municate effectively in daily life [2], [3]. This dual perspective
+reflects both the behavioural characteristics of stuttering and
+its broader social and emotional consequences. It affects about
+1% of people worldwide and can significantly disrupt everyday
+activities [4]. Simple situations, such as ordering a coffee,
+answering a phone call or participating in job interviews can
+become sources of stress, embarrassment or frustration for
+individuals who stutter [5]. These experiences often lead to
+decreased self-confidence and can negatively impact personal
+and professional lives [6].
+Traditionally, stuttering is addressed through speech ther-
+apy sessions conducted by qualified clinicians. While these
+sessions can be highly beneficial, they are often limited by ac-
+cessibility imitations, high costs and less opportunities for real-
+istic, everyday practice outside clinical settings. Consequently,
+individuals may struggle to practice and reinforce techniques
+learned in therapy during real-life social interactions.
+Digital speech therapy apps like Stamurai [7] and BeneTalk
+[8] have emerged to improve accessibility and convenience.
+These tools make speech practice more readily available, but
+typically, such apps rely on repetitive drills or structured exer-
+cises. More advanced approaches, such as StutterAI [9] have
+used machine learning and voice analysis techniques to detect
+stuttering and provide tailored suggestions. However, StutterAI
+still primarily emphasizes clinical assessments and structured
+therapy recommendations rather than enabling flexible, user-
+driven practice in real conversational scenarios.
+EaseTalk addresses these limitations by providing a mobile
+app specifically designed to encourage independent speech
+practice in realistic, everyday scenarios outside a clinical
+environment. It enables users to practice real-life situations,
+such as ordering in cafes or participating in job interviews, in a
+comfortable and stress-free manner. The app uses advanced AI
+techniques, mainly large language models (LLMs), to detect
+instances of stuttering in real-time. This detection allows users
+to practice speech and even voluntarily stutter, which is a
+technique shown to reduce emotional distress and negative
+perceptions associated with stuttering through desensitization
+similar to exposure therapy [10]. By facilitating voluntary
+stuttering in realistic scenarios, EaseTalk supports users in
+building confidence and managing anxiety around speech
+without overly emphasizing fluency. This empowers users to
+become self-reliant by enabling them to practice speech inde-
+pendently in their own time and space. Avoidance of stuttering
+and of speaking situations altogether is well documented in
+the literature and is often a greater barrier to communication
+than disfluency itself [11]. Studies in neurodiversity support
+approaches which emphasize that speech tools should not only
+support fluency, but also help individuals reduce avoidance
+and increase participation in everyday communication [12].
+EaseTalk aligns with this view by allowing users to engage
+with speaking scenarios in a safe and supportive environment
+246
+2025 IEEE International Conference on Smart Computing (SMARTCOMP)
+2693-8340/25/$31.00 ©2025 IEEE
+DOI 10.1109/SMARTCOMP65954.2025.00045
+2025 IEEE International Conference on Smart Computing (SMARTCOMP) | 979-8-3315-8646-1/25/$31.00 ©2025 IEEE | DOI: 10.1109/SMARTCOMP65954.2025.00045
+Authorized licensed use limited to: GOVERNMENT COLLEGE OF ENGINEERING. Downloaded on March 14,2026 at 07:10:42 UTC from IEEE Xplore.  Restrictions apply. 

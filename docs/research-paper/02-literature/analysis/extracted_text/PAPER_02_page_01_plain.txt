@@ -1,0 +1,88 @@
+AI-Based English Vowel Formant Recognition and
+Pronunciation Correction Platform
+Jianying Deng
+School of Foreign Languages, Shenzhen University
+Shenzhen, China
+Faculty of Foreign Studies
+Beijing Language and Culture University
+Beijing, China
+506513879@qq.com
+Zixin Zhou
+College of Letters & Science, University of Wisconsin-Madison
+Madison, USA
+zhou588@wisc.edu
+Chuang Liu*
+Shenzhen Nanshan District Arts and Sciences Experimental
+School
+Shenzhen, China
+* Corresponding author: Liuchuang618@outlook.com
+Abstract—English vowel pronunciation is very challenging for
+non-native English learners, as it requires precise articulation
+often guided by subjective feedback without objective standard.
+Existing tools give overall scores based on speech recognition, but
+lack real-time corrective feedback for articulatory details like
+tongue position, placement, and lip shape. They also show that
+there is no well-established digital standard for the measurement
+of English vowel pronunciation, which can hinder reliability in
+training for this reason. In this study, we present a pronunciation
+correction platform based on AI and formant analysis (F1, F2, F3)
+for providing real-time feedback and visualization of the
+articulatory adjustments. Over the course of their study, learners
+get feedback that gives them precise direction on tongue height,
+front-back location, as well as degree of lip rounding, to conform
+more closely to standard pronunciation. It introduces three
+principal innovations: (1) Fine-Grained Formant Analysis, which
+provides informative feedback that connects different articulatory
+features to very specific linguistic patterns; (2) Visualization
+Feedback, modeling in a visual interface the detailed deviations
+from target pronunciation; (3) AI-Driven Personalization, offering
+automated personalized feedback generated dynamically based on
+an individual's learning needs. This platform fills a significant gap
+by creating a digital standard for vowel pronunciation and
+enhancing pedagogy through detailed feedback as well as
+visualization. Its applications include, but are not limited to,
+language learning, speech therapy, and accent modification.
+Keywords-AI-assisted pronunciation; formant analysis;
+pronunciation correction; vowel
+I. INTRODUCTION
+In the context of increasing globalization, English has
+emerged as a primary language for international
+communication. For non-native speakers, accurate English
+pronunciation is crucial, not only for enhancing communication
+clarity and confidence [1] but also for meeting practical needs
+in academic, business, and social settings [2], [3]. However,
+standardized pronunciation training remains a significant
+challenge in language learning. Traditional teaching methods
+lack precise quantitative metrics, making it difficult for learners
+to identify specific areas for improvement. Consequently,
+developing a scientific and objective pronunciation correction
+tool is an urgent need in the field.
+Currently, English pronunciation correction primarily relies
+on teacher feedback and imitation exercises, which falls short
+when addressing subtle differences in vowel sounds. The
+articulation of vowels involves complex mechanisms, such as
+tongue height, front-back position, and lip rounding. These
+intricacies make it challenging to correct specific pronunciation
+errors. Although some speech recognition technologies have
+been applied to pronunciation training, such as automated
+pronunciation scoring systems [4], [5], [6], [7] , they often focus
+on overall speech quality and lack fine-grained analysis and
+real-time feedback for specific articulatory features like vowel
+formants (F1, F2).
+Moreover, there is a noticeable gap in the digital standards
+for pronunciation training. There is no widely accepted
+quantitative standard to guide learners in adjusting their
+pronunciation accurately, which limits the consistency and
+scientific foundation of training methods. Therefore, a
+pronunciation correction tool that offers visual and personalized
+guidance is needed to help learners improve pronunciation
+systematically. As shown in Figure 1 and Table 1.
+Fig.1: Spectrograms of British Vowels [8]
+ACKNOWLEDGMENT. The author acknowledges the financial support
+of School of Foreign Languages, Shenzhen University (Grant number: 202305)
+and Beijing Language and Culture University (Grant number: 401230171).
+2024 5th International Conference on Information Science and Education (ICISE-IE)
+979-8-3315-0676-6/24/$31.00 ©2024 IEEE
+61
+2024 5th International Conference on Information Science and Education (ICISE-IE) | 979-8-3315-0676-6/24/$31.00 ©2024 IEEE | DOI: 10.1109/ICISE-IE64355.2024.11025451
+Authorized licensed use limited to: GOVERNMENT COLLEGE OF ENGINEERING. Downloaded on March 14,2026 at 07:14:44 UTC from IEEE Xplore.  Restrictions apply. 

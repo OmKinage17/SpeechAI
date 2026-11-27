@@ -1,0 +1,138 @@
+IEEE TRANSACTIONS ON VISUALIZATION AND COMPUTER GRAPHICS, VOL. 30, NO. 1, JANUARY  2024
+614
+different speakers.” While EE1’s mouse was hovering on a SpeechTwin
+with a smooth spread of positional footprints, EE1 added, “With the
+SpeechTwin we can see where they are and compare with the other
+speakers to see possibilities.”
+He then moved his mouse to indicate a SpeechTwin with a smooth
+distribution of footprints and commented “this speaker had constant
+stage movement.” He then pointed at a SpeechTwin with a clear three
+part distribution of footprints, stating “if like this there is a clear stage
+design”. He noted the possible use of our system for coaching, “ Overall
+I feel like this is a tool that I could use and discuss with my students
+and find out different insights so that they can improve.”
+6.5.2 Amateur user: Improving with SpeechMirror
+EA2 was a previous district contestant that had attended 2-5 online
+contests. During evaluation, she used our system to better observe
+changes in her valence and to find more possibilities of improving her
+gestures. She first noted that while overall, the average valence in her
+face was indicated by the system as performing well, the system found
+her speech most similar to someone that was smiling throughout their
+speech. She guessed it might be that her sadness wasn’t expressed
+obviously enough. When looking at the Time Slice panel, she observed
+that the ending of the speech was happy, “This is correct.” However,
+she then pointed to earlier time slices in her speech “F or these two parts
+I really wanted to show my sadness, my anger , but I guess I failed.”
+While comparing by selecting both the valence average and gesture
+energy change, she stated “I want to see who is the most similar to me.”
+She selected the most similar speech, noting that the gestures, similar
+to hers, were mostly below the screen or on the screen border.
+She then looked at the Mirror Panel to find the most different speaker.
+When she played the video, she saw a speaker that had many different
+gestures and stage changes. While looking at the speech comparison
+board to compare to her speech across factors, she noted “Ahhh... much
+more pose diversity than me.” With the Mirror Panel EA2 was quickly
+able to find speakers that use gestures very differently, more often over
+the border of the screen, and with a wider variety.
+7D ISCUSSION
+In this section, we discuss the lessons learned in our research, the
+limitations of our work, and the implications for future work.
+Analysis of Online Public Speaking. Our system has received high
+appreciation from domain users for its ability to evaluate and analyze
+online speech techniques. This demonstrates the value and potential
+of our system. Users have also expressed their expectation for addi-
+tional features and capabilities in our system. Most of the participants
+mentioned that a report of the analysis results can offer an intuitive
+understanding of a speech, alleviate the analysis burden for users, and
+provide clear guidance for future exploration. Our system can be further
+simplified for better user experience by putting less on the interface.
+Improving text visualization and analysis is a potential area for future
+work, addressing SpeechMirror’s limitations in readability and support-
+ing advanced analysis. This can be achieved through exploring text
+feature analysis and incorporating text visualizations [29].
+Visualization of Human Body Language. We have employed novel
+approaches to visualize data in different modalities of presentation
+techniques. Combining multiple modalities of data to provide a unified
+visualization analysis while preserving the distinctive characteristics of
+each modality poses significant challenges. Balancing the amount of
+information and complexity in multimodal visualization requires further
+consideration. Additionally, the color-emotion mapping scheme in our
+system may hinder visual accessibility, particularly for individuals with
+red-green color blindness. To address this, an optional color scheme
+is provided in Section 4.3 of the supplementary material, enabling
+individuals with color blindness to utilize our system.
+Scope of Presentation Techniques. We are compiling a compre-
+hensive list of speech techniques for users to explore and improve, and
+it’s been positively received. However, domain experts have suggested
+more techniques to consider. Our evaluation revealed that background
+scenery, lighting, and visual aids are crucial for online speeches. Ex-
+tracting these features requires further investigation. Initial attempts to
+detect prop usage via human-object interaction models [18, 70] had sub-
+optimal outcomes due to the limited recognizable objects and interac-
+tion classes. As relevant models advances, we expect more presentation
+techniques to be quantified and analyzed in future work. Expanding on
+body gestures in our work, advances in hand pose estimation [14, 60]
+enable the analysis of hand gestures in public speaking.
+Recommendation of Speeches. The recommendation function in
+our system simplifies the process of discovering new videos for users,
+and has been well-received by our participants. More recommendation
+approaches can be further considered, such as based on the themes or
+topics of speeches, on the placements of speeches, or on other tags for
+users to filter. Moreover, recommendations made by fusing multimodal
+raw features of presentation techniques could be promising.
+Model Accuracy. We utilized state-of-the-art models for multi-
+modal feature extraction. However, apart from the aforementioned
+limitations regarding the extraction of presentation techniques, we ob-
+served inaccuracies of the models in certain situations. For instance,
+when a webcam is positioned too low, capturing an upward-facing view
+of the speaker’s face, it can result in inaccurate eye gaze and facial
+emotion recognition. Overall, our models meet practical accuracy re-
+quirements, but the performance can be enhanced by incorporating
+more precise feature extraction models. For the factor effectiveness
+estimation model, we may explore more precise models or models
+that consider multiple factors simultaneously. To address potential
+inaccuracies, we suggest introducing uncertainty visualization in future
+research. Accurately assessing and visually encoding uncertainty may
+pose significant challenges.
+V olume of Data. SpeechMirror is the first visual analytics system
+that analyzes the effectiveness of speeches and recommends speech
+samples based on a collection of videos. We anticipate that as the vol-
+ume of speech video data increases, our effectiveness estimation model
+will generate more accurate and robust results. With larger volume
+of video, the system will also provide more diverse recommendation
+results in both expression and speech content.
+Generalization of Our Methods. Our work focuses on online
+speech contests in the WCPS. Our work can also be extended to other
+speaking and presentation scenarios in the future. Furthermore, one
+participant in the evaluation (EE1) suggested that our system could be
+adapted and applied to other fields that require the analysis of body
+language, such as behavior analysis during suspect interrogations.
+Privacy Issue. SpeechMirror provides users with other speakers’
+speech videos as a basis for analysis, which inevitably raises privacy
+concerns for the speakers. Therefore, we obtain the consent of the
+speakers in actual usage and restrict users’ access to the data and
+system. However, when deploying similar systems in public use, ethical
+considerations should be addressed. It is also important to consider the
+potential for imitation and plagiarism of presentation techniques with
+such systems, which requires further exploration in future work.
+8C ONCLUSION
+In this paper, we propose SpeechMirror, a visual analytics system for
+public speaking experts and amateurs to evaluate a speech and explore
+potential improvements. Our system is the first to evaluate speaker
+performance on a single speech for speaking techniques and provide
+an in-depth analysis using a comprehensive set of factors, allowing
+users to identify and understand areas for improvement of their speech.
+Additionally, the system recommends users speeches by similarity and
+difference of techniques and content to enhance their understanding of
+different ways of expression. Novel visualizations are employed for
+intuitive understanding of presentation techniques. We designed the
+system based on insights from literature review and domain interviews.
+A user study was conducted to evaluate the system, indicating the
+effectiveness of our system in user experience and gaining insights.
+In future work, we plan to further improve our system in usability and
+functionality based on the aforementioned reflections on our system,
+including (1) making the interface easier to use, (2) expanding the
+scope of presentation techniques, (3) improving the accuracy of models.
+Furthermore, we intend to promote our system for applications and
+collect more speech data for more potential research.
+Authorized licensed use limited to: COLLEGE OF ENGINEERING - Pune. Downloaded on March 15,2026 at 11:44:16 UTC from IEEE Xplore.  Restrictions apply. 

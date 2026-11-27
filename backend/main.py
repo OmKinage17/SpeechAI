@@ -6,6 +6,7 @@ import re
 import difflib
 import hashlib
 import hmac
+import math
 import secrets
 from datetime import datetime, timezone
 from typing import List, Dict, Any, Optional
@@ -32,15 +33,21 @@ import numpy as np
 
 # In-House 6-Parameter Speech Scoring Model Integration
 try:
-    from ml_model.service import evaluate_speech_with_inhouse_model, is_local_model_available
+    from ml_model.service import (
+        evaluate_speech_with_inhouse_model_result,
+        is_local_model_available,
+    )
 except ImportError:
     try:
-        from speech_scoring_model.service import evaluate_speech_with_inhouse_model, is_local_model_available
+        from speech_scoring_model.service import (
+            evaluate_speech_with_model_result as evaluate_speech_with_inhouse_model_result,
+            is_local_model_available,
+        )
     except ImportError:
         def is_local_model_available():
             return False
-        async def evaluate_speech_with_inhouse_model(*args, **kwargs):
-            return None, "model_not_found", None
+        async def evaluate_speech_with_inhouse_model_result(*args, **kwargs):
+            return None, "model_not_found", None, None, None
 
 # Logging Setup
 logging.basicConfig(level=logging.INFO)
@@ -817,8 +824,12 @@ async def evaluate_results_with_gemini(
     long_pauses: int,
     target_sentence: Optional[str] = None,
     wer: Optional[float] = None,
-    wav_path: Optional[str] = None
-) -> tuple[Optional[str], Optional[str]]:
+    wav_path: Optional[str] = None,
+    include_model_score: bool = False
+) -> (
+    tuple[Optional[str], Optional[str]]
+    | tuple[Optional[str], Optional[str], Optional[float], Optional[Dict[str, float]]]
+):
     """
     Evaluates speech session results and provides small and concise suggestions.
     Prioritizes the In-House Trained 6-Parameter Model, falling back to Google Gemini, Groq, or rule-based suggestions.
@@ -826,7 +837,7 @@ async def evaluate_results_with_gemini(
     # 0. Primary: In-House Trained Speech Scorer Model (if trained checkpoint is available)
     if wav_path and is_local_model_available():
         logger.info("Evaluating speech results using In-House Trained 6-Parameter Model...")
-        fb_text, src, _ = await evaluate_speech_with_inhouse_model(
+        fb_text, src, _, model_score, model_sub_scores = await evaluate_speech_with_inhouse_model_result(
             audio_path=wav_path,
             transcript=transcript,
             target_sentence=target_sentence,
@@ -834,6 +845,8 @@ async def evaluate_results_with_gemini(
         )
         if fb_text:
             logger.info("Successfully evaluated speech using In-House Model.")
+            if include_model_score:
+                return fb_text, src, model_score, model_sub_scores
             return fb_text, src
 
     gemini_key = os.getenv("GEMINI_API_KEY")
@@ -883,6 +896,8 @@ async def evaluate_results_with_gemini(
                                 if text.startswith('"') and text.endswith('"'):
                                     text = text[1:-1]
                                 logger.info(f"Successfully received Gemini evaluation results ({model}).")
+                                if include_model_score:
+                                    return text, "Google Gemini", None, None
                                 return text, "Google Gemini"
                     else:
                         logger.warning(f"Gemini API ({model}) returned status {res.status_code}: {res.text[:120]}")
@@ -910,6 +925,8 @@ async def evaluate_results_with_gemini(
                     text = res.json()["choices"][0]["message"]["content"].strip()
                     if text.startswith('"') and text.endswith('"'):
                         text = text[1:-1]
+                    if include_model_score:
+                        return text, "Groq Cloud", None, None
                     return text, "Groq Cloud"
         except Exception as e:
             logger.warning(f"Error in Groq evaluation fallback: {e}")
@@ -937,6 +954,8 @@ async def evaluate_results_with_gemini(
         f"Your pace of {round(wpm, 1)} WPM demonstrates steady communication. "
         "Suggestions:\n" + "\n".join(suggestions[:3])
     )
+    if include_model_score:
+        return fallback_eval, "Local Evaluation", None, None
     return fallback_eval, "Local Evaluation"
 
 
@@ -1671,7 +1690,7 @@ async def analyze_speech(
             recommended_exercises.append("advanced_impromptu_speaking")
 
         # Evaluation: In-House Trained Model -> Google Gemini API -> Groq / Rule-based fallback
-        ai_pathologist_feedback, source_name = await evaluate_results_with_gemini(
+        ai_pathologist_feedback, source_name, model_score, model_sub_scores = await evaluate_results_with_gemini(
             transcript=transcript,
             wpm=wpm,
             filler_count=filler_count,
@@ -1680,8 +1699,23 @@ async def analyze_speech(
             long_pauses=long_pauses,
             target_sentence=target_sentence,
             wer=wer_val,
-            wav_path=temp_wav_path
+            wav_path=temp_wav_path,
+            include_model_score=True,
         )
+
+        score_source = "Rule-based"
+        sub_scores = {
+            "filler_score": float(filler_score),
+            "stammer_score": float(stammer_score),
+            "pause_score": float(pause_score),
+            "rate_score": float(rate_score),
+            "clarity_score": float(clarity_score),
+        }
+        if model_score is not None and math.isfinite(model_score):
+            final_score = round(max(0.0, min(10.0, model_score)), 1)
+            score_source = "In-House Speech Scorer"
+            if model_sub_scores:
+                sub_scores = model_sub_scores
 
         streak_count = update_user_streak(user_id)
 
@@ -1698,14 +1732,9 @@ async def analyze_speech(
             "stammer_details": stammer_details,
             "long_pauses": int(long_pauses),
             "pause_details": pause_details,
-            "sub_scores": {
-                "filler_score": float(filler_score),
-                "stammer_score": float(stammer_score),
-                "pause_score": float(pause_score),
-                "rate_score": float(rate_score),
-                "clarity_score": float(clarity_score)
-            },
+            "sub_scores": sub_scores,
             "final_score": float(final_score),
+            "score_source": score_source,
             "feedback": feedback,
             "recommended_exercises": recommended_exercises,
             "ai_pathologist_feedback": ai_pathologist_feedback,

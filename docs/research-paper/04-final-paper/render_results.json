@@ -1,0 +1,6 @@
+{
+  "pdf_preview_pages": 12,
+  "latex_compilation": "NOT RUN: no local LaTeX engine",
+  "docx_layout": "A4, single column, 11-point Times New Roman; visual rendering in Word NOT VERIFIED",
+  "pdf_preview": "Matplotlib reading preview, not compiled Springer template output"
+}

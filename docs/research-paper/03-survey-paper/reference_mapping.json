@@ -1,0 +1,217 @@
+{
+  "references": [
+    {
+      "survey_ref": 1,
+      "locator": "P123",
+      "doi": "10.1109/ICDCECE53908.2022.9793010",
+      "matched_paper": "PAPER_15",
+      "text": "N. Praveen and S. Kini, “Phoneme Based Kannada Speech Corpus for Automatic Speech Recognition System,” in Proc. 2022 IEEE Int. Conf. Distributed Computing and Electrical Circuits and Electronics (ICDCECE), 2022, doi: 10.1109/ICDCECE53908.2022.9793010."
+    },
+    {
+      "survey_ref": 2,
+      "locator": "P124",
+      "doi": "10.1109/I2ITCON65200.2025.11210575",
+      "matched_paper": "PAPER_01",
+      "text": "S. Bhaskar and C. M. Abraham, “AI-Based Communication Interface for Special Needs Children,” in Proc. 2025 Int. Conf. Information, Implementation, and Innovation in Technology (I2ITCON), Pune, India, 2025, doi: 10.1109/I2ITCON65200.2025.11210575."
+    },
+    {
+      "survey_ref": 3,
+      "locator": "P125",
+      "doi": "10.1109/ECEI60433.2024.10510812",
+      "matched_paper": "PAPER_23",
+      "text": "W. Xiaoyu, “Virtual Communication Partner for English Learning Based on Speech Recognition,” in Proc. 2024 IEEE 7th Eurasian Conf. Educational Innovation (ECEI), 2024, pp. 365–368, doi: 10.1109/ECEI60433.2024.10510812."
+    },
+    {
+      "survey_ref": 4,
+      "locator": "P126",
+      "doi": "10.1109/ICASSP49660.2025.10888349",
+      "matched_paper": "PAPER_05",
+      "text": "A. Batra, M. Narang, N. K. Sharma, and P. K. Das, “Boli: A Dataset for Understanding Stuttering Experience and Analyzing Stuttered Speech,” in Proc. 2025 IEEE Int. Conf. Acoustics, Speech and Signal Processing (ICASSP), 2025, doi: 10.1109/ICASSP49660.2025.10888349."
+    },
+    {
+      "survey_ref": 5,
+      "locator": "P127",
+      "doi": "10.1109/ICASSP43922.2022.9746638",
+      "matched_paper": "PAPER_09",
+      "text": "M. Jouaiti and K. Dautenhahn, “Dysfluency Classification in Stuttered Speech Using Deep Learning for Real-Time Applications,” in Proc. 2022 IEEE Int. Conf. Acoustics, Speech and Signal Processing (ICASSP), 2022, pp. 6482–6486, doi: 10.1109/ICASSP43922.2022.9746638."
+    },
+    {
+      "survey_ref": 6,
+      "locator": "P128",
+      "doi": "10.1109/ACCESS.2024.3429343",
+      "matched_paper": "PAPER_21",
+      "text": "M. Abubakar, M. Mujahid, K. Kanwal, S. Iqbal, M. N. Asghar, and A. Alaulamie, “StutterNet: Stuttering Disfluencies Detection in Synthetic Speech Signals via Mel Frequency Cepstral Coefficients Features Using Deep Learning,” IEEE Access, vol. 12, pp. 99308–99320, 2024, doi: 10.1109/ACCESS.2024.3429343."
+    },
+    {
+      "survey_ref": 7,
+      "locator": "P129",
+      "doi": "10.1109/COSMIC67569.2025.11380940",
+      "matched_paper": "PAPER_06",
+      "text": "Suketha, V. U. N, T. K, B. Hegde, and K. Rai, “ClearFlow: Deep Learning-Based Fluency Enhancer for Stuttered Speech,” in Proc. 2025 Second Int. Conf. Computing, Semiconductor, Mechatronics, Intelligent Systems and Communications (COSMIC), 2025, pp. 263–268, doi: 10.1109/COSMIC67569.2025.11380940."
+    },
+    {
+      "survey_ref": 8,
+      "locator": "P130",
+      "doi": "10.1109/ICERECT65215.2025.11376013",
+      "matched_paper": "PAPER_07",
+      "text": "N. Banerjee, N. Sethi, and S. Borah, “Deep Analysis of MFCC, LPC, MEL Spectrogram, and Weighted Features to Classify Stuttered and Non-Stuttered Speech,” in Proc. 2025 5th Int. Conf. Emerging Research in Electronics, Computer Science and Technology (ICERECT), 2025, doi: 10.1109/ICERECT65215.2025.11376013."
+    },
+    {
+      "survey_ref": 9,
+      "locator": "P131",
+      "doi": "10.1109/AISP61711.2024.10870651",
+      "matched_paper": "PAPER_12",
+      "text": "M. Sen and P. K. Das, “Enhancing Stuttering Detection and Classification using Wav2Vec2.0,” in Proc. 2024 4th Int. Conf. Artificial Intelligence and Signal Processing (AISP), 2024, doi: 10.1109/AISP61711.2024.10870651."
+    },
+    {
+      "survey_ref": 10,
+      "locator": "P132",
+      "doi": "10.1109/ICECSP61809.2024.10698081",
+      "matched_paper": null,
+      "text": "M. Sen, A. Batra, and P. K. Das, “Comparative Analysis of Classifiers using Wav2Vec2.0 Layer Embeddings for Imbalanced Stuttering Datasets,” in Proc. 2024 First Int. Conf. Electronics, Communication and Signal Processing (ICECSP), 2024, pp. 1–6, doi: 10.1109/ICECSP61809.2024.10698081."
+    },
+    {
+      "survey_ref": 11,
+      "locator": "P133",
+      "doi": "10.1109/SLT61566.2024.10832222",
+      "matched_paper": null,
+      "text": "X. Zhou, C. J. Cho, A. Sharma, B. Morin, D. Baquirin, J. Vonk, Z. Ezzes, Z. Miller, B. L. Tee, M. L. Gorno-Tempini, J. Lian, and G. Anumanchipatla, “Stutter-Solver: End-to-End Multi-Lingual Dysfluency Detection,” in Proc. 2024 IEEE Spoken Language Technology Workshop (SLT), 2024, pp. 1039–1046, doi: 10.1109/SLT61566.2024.10832222."
+    },
+    {
+      "survey_ref": 12,
+      "locator": "P134",
+      "doi": "10.1109/ICAC60630.2023.10417150",
+      "matched_paper": "PAPER_20",
+      "text": "B. A. T. P. Benthota Arachchi et al., “StutterAI: Virtual Assistant for Stutter Detection and Analysis Through Machine Learning and Natural Language Processing Approaches,” in Proc. 2023 5th Int. Conf. Advancements in Computing (ICAC), 2023, pp. 525–530, doi: 10.1109/ICAC60630.2023.10417150."
+    },
+    {
+      "survey_ref": 13,
+      "locator": "P135",
+      "doi": "10.1109/SMARTCOMP65954.2025.00045",
+      "matched_paper": "PAPER_08",
+      "text": "M. Faggiani, M. M. Qirtas, P. Frizelle, F. Ryan, N. Muller, and A. Visentin, “DEMO: EaseTalk: An LLM-Driven Speech Practice Tool for Real-Life Scenarios,” in Proc. 2025 IEEE Int. Conf. Smart Computing (SMARTCOMP), 2025, pp. 246–248, doi: 10.1109/SMARTCOMP65954.2025.00045."
+    },
+    {
+      "survey_ref": 14,
+      "locator": "P136",
+      "doi": "10.1109/ICEEI68459.2025.11330266",
+      "matched_paper": "PAPER_11",
+      "text": "H. Helen, M. U. Mia, A. T. A. Ghani, R. Islam, M. S. Hosain, and M. O. Faruk, “Enhancing Real-Time Facial Emotion Detection with YOLOv12 Architecture,” in Proc. 2025 Int. Conf. Electrical Engineering and Informatics (ICEEI), 2025, doi: 10.1109/ICEEI68459.2025.11330266."
+    },
+    {
+      "survey_ref": 15,
+      "locator": "P137",
+      "doi": "10.1109/HSWTech64936.2025.11277426",
+      "matched_paper": "PAPER_16",
+      "text": "R. Komati, S. Shamkuwar, and V. Satfale, “Real Time Analysis and Recognition of Facial Expressions,” in Proc. 2025 Int. Conf. Sustainable Technologies for Humanity and Smart World (HSWTech), 2025, doi: 10.1109/HSWTech64936.2025.11277426."
+    },
+    {
+      "survey_ref": 16,
+      "locator": "P138",
+      "doi": "10.1109/ESCI56872.2023.10099941",
+      "matched_paper": "PAPER_14",
+      "text": "S. V. Jadhav, S. R. Shinde, D. K. Dalal, T. M. Deshpande, S. A. Dhakne, and Y. M. Gaherwar, “Improve Communication Skills using AI,” in Proc. 2023 Int. Conf. Emerging Smart Computing and Informatics (ESCI), 2023, doi: 10.1109/ESCI56872.2023.10099941."
+    },
+    {
+      "survey_ref": 17,
+      "locator": "P139",
+      "doi": "10.1109/IFE63672.2025.11024614",
+      "matched_paper": "PAPER_10",
+      "text": "R. Gomez Tobias, M. L. Martinez Torres, J. Alvarez, and J. A. Gonzalez Lozano, “Enhancing Communication Skills in Higher Education through Artificial Intelligence and Virtual Reality,” in Proc. 2025 Institute for the Future of Education Conf. (IFE), 2025, doi: 10.1109/IFE63672.2025.11024614."
+    },
+    {
+      "survey_ref": 18,
+      "locator": "P140",
+      "doi": "10.1109/OTCON65728.2025.11070972",
+      "matched_paper": "PAPER_18",
+      "text": "R. M. Marvaniya, V. K. Dabhi, A. S. Acharya, H. B. Prajapati, and D. M. Detroja, “Smart Prep: AI Based Interactive Interview Preparation System,” in Proc. 2025 4th OPJU Int. Technol. Conf. (OTCON) on Smart Computing for Innovation and Advancement in Industry 5.0, 2025, doi: 10.1109/OTCON65728.2025.11070972."
+    },
+    {
+      "survey_ref": 19,
+      "locator": "P141",
+      "doi": "10.1109/CISCT62494.2024.11134221",
+      "matched_paper": "PAPER_03",
+      "text": "M. S. Devi, B. Pagidipati, K. C. Sekhar, P. Kavitha, K. R. Praneeth, and F. R. Alphonse, “AI-Driven Cross-Cultural Communication Enhancer for English Learners: Bridging Language and Cultural Understanding,” in Proc. 2024 4th Int. Conf. Innovative Sustainable Computational Technologies (CISCT), 2024, doi: 10.1109/CISCT62494.2024.11134221."
+    },
+    {
+      "survey_ref": 20,
+      "locator": "P142",
+      "doi": "10.1109/TVCG.2023.3326932",
+      "matched_paper": "PAPER_19",
+      "text": "Z. Huang, Q. He, K. Maher, X. Deng, Y.-K. Lai, C. Ma, S. Qin, S. Y.-J. Liu, and H. Wang, “SpeechMirror: A Multimodal Visual Analytics System for Personalized Reflection of Online Public Speaking Effectiveness,” IEEE Trans. Visualization and Computer Graphics, vol. 30, no. 1, pp. 606–616, 2024, doi: 10.1109/TVCG.2023.3326932."
+    },
+    {
+      "survey_ref": 21,
+      "locator": "P143",
+      "doi": "10.1109/ICIDCA66325.2025.11280424",
+      "matched_paper": "PAPER_13",
+      "text": "S. Kanagamalliga, P. Vinayagam, R. Sowmithra, and S. Reshma, “Gamified Conversational AI Tool for Improving Social and Emotional Skills in Children with Autism Spectrum Disorder,” in Proc. 2025 7th Int. Conf. Innovative Data Communication Technologies and Application (ICIDCA), 2025, pp. 1443–1448, doi: 10.1109/ICIDCA66325.2025.11280424."
+    },
+    {
+      "survey_ref": 22,
+      "locator": "P144",
+      "doi": "10.1109/ICAECA63854.2025.11012593",
+      "matched_paper": "PAPER_17",
+      "text": "M. S. S. Bandhavi, Y. Gireesha, A. Navya Sree, Y. Bhavya Sree, and B. G. Gutam, “Simplifying Techniques For Speech Therapy With Cutting-Edge Application,” in Proc. 2025 3rd Int. Conf. Advancements in Electrical, Electronics, Communication, Computing and Automation (ICAECA), 2025, doi: 10.1109/ICAECA63854.2025.11012593."
+    },
+    {
+      "survey_ref": 23,
+      "locator": "P145",
+      "doi": "10.1109/AIST68591.2025.11441575",
+      "matched_paper": null,
+      "text": "Azad, N. Mani, and S. Nimmagadda, “An AI-Driven Approach for Evaluating and Recommending Personalized Therapy for Articulation Speech Disorders Using Audio-to-Text,” in Proc. 2025 7th Int. Conf. Artificial Intelligence and Speech Technology (AIST), 2025, pp. 1–6, doi: 10.1109/AIST68591.2025.11441575."
+    },
+    {
+      "survey_ref": 24,
+      "locator": "P146",
+      "doi": "10.1109/ICISE-IE64355.2024.11025451",
+      "matched_paper": "PAPER_02",
+      "text": "J. Deng, Z. Zhou, and C. Liu, “AI-Based English Vowel Formant Recognition and Pronunciation Correction Platform,” in Proc. 2024 5th Int. Conf. Information Science and Education (ICISE-IE), 2024, pp. 61–66, doi: 10.1109/ICISE-IE64355.2024.11025451."
+    },
+    {
+      "survey_ref": 25,
+      "locator": "P147",
+      "doi": "10.1109/ACCESS.2025.3620114",
+      "matched_paper": "PAPER_04",
+      "text": "M. S. Remya, R. Raman, R. Sankaran, V. Namboodiri, and P. Nedungadi, “Artificial Intelligence for Speech Classification and Enhancement of Speech and Language Disorders: Techniques, Applications, and Future Directions,” IEEE Access, vol. 13, pp. 177136–177159, 2025, doi: 10.1109/ACCESS.2025.3620114."
+    },
+    {
+      "survey_ref": 26,
+      "locator": "P148",
+      "doi": "10.1109/ACCESS.2024.3382574",
+      "matched_paper": "PAPER_22",
+      "text": "A. Al-Ali, S. Al-Maadeed, M. Saleh, R. Chinnappa Naidu, Z. C. Alex, P. Ramachandran, R. Khoodeeram, and R. Kumar M, “The Detection of Dysarthria Severity Levels Using AI Models: A Review,” IEEE Access, vol. 12, pp. 48223–48238, 2024, doi: 10.1109/ACCESS.2024.3382574."
+    },
+    {
+      "survey_ref": 27,
+      "locator": "P149",
+      "doi": "10.48550/arXiv.2212.04356",
+      "matched_paper": null,
+      "text": "A. Radford, J. W. Kim, T. Xu, I. Brockman, C. McLeavey, and I. Sutskever, “Robust Speech Recognition via Large-Scale Weak Supervision,” in Proc. ICML, 2023, doi: 10.48550/arXiv.2212.04356."
+    },
+    {
+      "survey_ref": 28,
+      "locator": "P150",
+      "doi": "10.48550/arXiv.2006.11477",
+      "matched_paper": null,
+      "text": "A. Baevski, Y. Zhou, A. Mohamed, and M. Auli, “wav2vec 2.0: A Framework for Self-Supervised Learning of Speech Representations,” in Proc. NeurIPS, 2020, doi: 10.48550/arXiv.2006.11477."
+    },
+    {
+      "survey_ref": 29,
+      "locator": "P151",
+      "doi": "10.18653/v1/N19-1423",
+      "matched_paper": null,
+      "text": "J. Devlin, M.-W. Chang, K. Lee, and K. Toutanova, “BERT: Pre-training of Deep Bidirectional Transformers for Language Understanding,” in Proc. NAACL-HLT, 2019, doi: 10.18653/v1/N19-1423."
+    }
+  ],
+  "matched": 23,
+  "additional_refs": [
+    10,
+    11,
+    23,
+    27,
+    28,
+    29
+  ],
+  "missing_reviewed_papers": []
+}

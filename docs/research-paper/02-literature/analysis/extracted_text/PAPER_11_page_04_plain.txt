@@ -1,0 +1,51 @@
+Fig. 4: Precision-Confidence Curve
+emotion classes.
+Fig. 5: Confusion matrix
+Fig.7 shows the training and validation curves of the im-
+proved YOLOv12 model. The first three columns present
+the trends for box loss, classification loss, and Distribution
+Focal Loss (DFL) during training. As observed, all loss values
+consistently decrease over time, indicating effective learning,
+high model stability, and strong fitting capability. The fourth
+and fifth columns depict the Precision and Recall metrics,
+which show a rising trend as training progress, with values
+approaching 0.8, reflecting the model’s increasing confidence
+and accuracy in predicting infant facial expressions. The lower
+row shows the corresponding validation losses, which also
+decrease steadily, further supporting the model’s generalization
+of performance.
+After evaluating the proposed YOLOv12-based real time
+facial expression detection mode, we observed that it is
+capable of accurately recognizing different human emotions.In
+fig.8, one test case, the model correctly detected the “Happy”
+emotion with a confidence score of 0.99%, indicating a high
+level of certainty. In another case, it successfully identified the
+“Disgust” emotion with a confidence score of 0.86%. These
+Fig. 6: Normalized Confusion matrix
+Fig. 7: Performance metrics curve
+results demonstrate that the model performs well in real time
+scenarios under normal indoor lighting conditions, effectively
+identified facial expression with high accuracy. This makes
+model suitable for various human centered applications in the
+future.
+TABLE II: Data description and classification for our proposed
+method
+Class Images Box(p) R mAP50 mAP50-95
+All 5404 0.737 0.743 0.82 0.82
+Anger 712 0.716 0.764 0.82 0.82
+Contempt 618 0.702 0.799 0.833 0.833
+Disgust 672 0.704 0.702 0.791 0.79
+Fear 622 0.802 0.686 0.843 0.842
+Happy 791 0.868 0.879 0.85 0.95
+Neutral 514 0.648 0.631 0.701 0.7
+Sad 603 0.725 0.677 0.776 0.776
+Surprise 874 0.734 0.803 0.849 0.849
+Table 02 provides a comprehensive assessment of our pro-
+posed facial expression detection method based on YOLOv12.
+The dataset comprises a total of 5404 images categorized into
+eight emotion classes: Anger, Contempt, Disgust, Fear, Happy,
+Neutral, Sad, and Surprise. The overall bounding box precision
+(Box(p)) and recall (R) attained by the model are 0.737
+and 0.743, respectively. The model achieved a mean Average
+Precision (mAP) of 0.82 at an IoU threshold of 0.50 and sus-
+Authorized licensed use limited to: Govt College of Engineering Karad. Downloaded on March 16,2026 at 11:27:19 UTC from IEEE Xplore.  Restrictions apply. 

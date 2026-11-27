@@ -1,0 +1,73 @@
+to help them reduce fear and avoidance rather than striving
+for fluency as the sole goal. It is important to emphasize that
+EaseTalk is designed strictly as a supplementary practice tool,
+not as a therapy intervention or a replacement for professional
+clinical treatments.
+II. S YSTEM DESIGN AND USAGE
+A. Overview
+EaseTalk is developed using the Flutter framework and
+Firebase backend to provide a cross-platform, responsive ex-
+perience. The app’s core components are structured to support
+interaction flows and data handling across platforms. A simpli-
+fied architecture of the app is presented in Figure 1, showing
+the flow from user authentication to scenario engagement and
+data handling via Firebase.
+Fig. 1. System architecture of EaseTalk, including Firebase backend and
+scenario interaction flow.
+B. Scenario Based Practice
+Users can either select pre-built scenarios or create their own
+based on personal speech goals. Each scenario includes a title,
+description, difficulty level, and objectives, which help guide
+the conversation. This supports user-driven customization and
+provides diverse practice opportunities. Figure 2 shows the
+interface for creating a new scenario.
+C. LLM-Based Interaction and Stutter Detection
+Once a scenario is selected, the user begins a role-play
+conversation with the system. The app uses speech recognition
+to transcribe spoken input, which is then processed by a
+large language model (LLM) using custom prompts. For
+this purpose, we used OpenAI’s GPT 3.5 model for stutter
+detection and conversational flow generation. These prompts
+were developed based on patterns in the stuttering literature
+[13] and help the LLM detect speech disfluencies such as
+Fig. 2. Screenshot of the scenario creation screen where users define
+objectives and difficulty (left) and Example scenario to practice how to order
+at a cafe (right)
+repetitions (“I-I want”), prolongations (“sssssometimes”) and
+filler words such as ’um’ or ’uh’.
+To improve the reliability and clarity of the model, we used
+a technique called chain-of-thought prompting. This involves
+guiding the model to reason step by step before giving its
+final output. For example, when processing a user’s spoken
+sentence, the model might first identify repeated phrases, then
+recognize signs of blocking and finally summarize its findings
+in simple terms such as noting that the user repeated words
+twice and experienced one block. This structured approach
+helps produce clearer, more reliable results and allows users to
+reflect on their speech patterns in a low-pressure, non-clinical
+way.
+D. Practical Example: Ordering Coffee
+A typical usage example is the “Ordering at a Cafe” scenario
+(Figure 2). The app provides a conversational starting prompt
+and the user responds verbally. As the conversation continues,
+the app detects stutter events and keeps the dialogue flowing
+in context. Users can practice at their own pace, in their own
+space and without any pressure.
+This setup allows individuals to practice common real-
+world situations while engaging naturally with the app to build
+confidence in speech without any external judgment.
+III. P RELIMINARY EXPERTS EVALUATION
+Since this is an early stage prototype, we have not yet
+conducted formal testing with individuals who stutter. How-
+ever, we did engage with domain experts, including speech
+and language professionals to get initial impressions and
+suggestions.
+Overall, the response was encouraging. Experts highlighted
+the app’s flexibility and potential to provide meaningful, real-
+life speaking practice. They appreciated the replayable nature
+of scenarios, the ability for users to define their own conver-
+sational goals, and the inclusion of voluntary stuttering as a
+feature. They viewed this as a valuable step towards helping
+users build confidence and reduce fear around stuttering.
+247
+Authorized licensed use limited to: GOVERNMENT COLLEGE OF ENGINEERING. Downloaded on March 14,2026 at 07:10:42 UTC from IEEE Xplore.  Restrictions apply. 

@@ -1,0 +1,84 @@
+[32] Even when feedback is offered, these systems typically
+rely on high-end devices or strong internet connections, lim-
+iting their use on mobile or low-resource platforms. [7]
+6. Summary and Research Gap
+Although deep learning-based stuttering detection has
+shown promising results, most existing systems fall short
+in terms of real-time performance, contextual accuracy, and
+mobile readiness. This study addresses these gaps by:
+1) Utilizing balanced and labeled datasets for robust model
+training.
+2) Implementing and evaluating both CNN and BiLSTM
+architectures for disfluency classification.
+3) Integrating real-time feedback mechanisms such as DAF
+and AAF.
+4) Optimizing the system for deployment on smartphones
+to enhance accessibility.
+III. METHODOLOGY
+A. Architecture Diagram
+Fig. 1. Data Flow Diagram for the ClearFlow System.
+The proposed system in Fig.1 begins with audio input, from
+which MFCC features are extracted to form a structured
+dataset.This dataset is then split into training and testing data.
+Various deep learning models like SVM,RFC, LSTM, and
+CNN are trained using the training data. The trained model is
+tested on unseen data to evaluate its performance. The cycle
+of fine-tuning and model refining continues until optimized
+models are achieved, which are then used for prediction and
+evaluation of stuttering events.
+Fig. 2. Architecture Diagram of Speech Stutter Detection and handling
+fluency
+The system in Fig.2 starts with the user’s speech input, which
+is first cleaned using noise removal techniques. Then, key
+speech features like MFCCs, pitch, and energy are extracted.
+These features are processed and analyzed by a trained ma-
+chine learning model to identify stuttering events such as
+repetitions or blocks. Once detected, the system generates
+corrective feedback both auditory and visual and provides it
+to the user in real time to support smoother speech.
+B. Dataset
+For this purpose, well-known public datasets such as
+UCLASS and FluencyBank were used. These datasets pro-
+vided a wide variety of speech recordings, including different
+types of stuttering events like repetitions, prolongations, and
+blocks. The diversity of speakers in terms of age, gender, and
+accents ensured that the system would be able to generalize
+well to real-world scenarios. Having annotated data where
+stuttering moments were clearly marked helped in training the
+model effectively is shown in Table I.
+TABLE I
+SUMMARY OF SPEECH D ATASET
+Dataset Name Stuttering Type Number of Samples
+UCLASS Repetitions 120
+UCLASS Prolongations 90
+FluencyBank Repetitions 300
+FluencyBank Prolongations 200
+FluencyBank Blocks 150
+Total – 860 Samples
+C. Audio Preprocessing and Feature Extraction
+•Noise Reduction : Remove unwanted background sounds
+to ensure clarity of speech signals.
+•Feature Computation (MFCCs) : Extract Mel-
+Frequency Cepstral Coefficients to capture essential
+frequency characteristics.
+•Additional Features (Pitch & Energy) : Extract pitch
+variation and energy levels to provide dynamic speech
+patterns.
+Noise is eliminated to ensure only relevant speech informa-
+tion is retained. The cleaned audio is then transformed into
+numerical features, primarily through Mel-Frequency Cepstral
+Coefficients (MFCCs), which effectively capture the key fre-
+quency components of speech.
+D. Model Architecture Design (CNN-BiLSTM)
+•CNN Layers for Feature Extraction : Capture localized
+patterns in spectrograms, such as frequency peaks indi-
+cating disfluencies.
+•BiLSTM Layers for Sequence Learning : Analyze tem-
+poral dependencies and context in speech sequences.
+•End-to-End Hybrid Architecture : Enable the system to
+learn spatial and sequential speech features for accurate
+detection.
+The CNN–BiLSTM model consists of three convolutional
+layers with filter sizes of 64, 128, and 256, each followed
+265
+Authorized licensed use limited to: Govt College of Engineering Karad. Downloaded on March 16,2026 at 11:24:35 UTC from IEEE Xplore.  Restrictions apply. 

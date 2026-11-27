@@ -1,0 +1,93 @@
+A. Al-Ali et al.: Detection of Dysarthria Severity Levels Using AI Models: A Review
+FIGURE 1. Search study process.
+III. CLASSIFICATION BASED ON CLINICAL TECHNIQUES
+When a dysarthric patient is admitted to the hospital,
+a specific procedure will be followed based on the clinical
+setting, available resources, and individual needs. The main
+points regarding each procedure are explained in the sub-
+sections below:
+A. METHODS
+As a clinical procedure, speech-language pathologists (SLPs)
+follow up on dysarthrias cases. Other rehabilitation pro-
+fessionals, physicians, and nurses may also be involved in
+such treatment. Each SLPs will search for some descriptive
+patterns in the patient to confirm his diagnosis and decide the
+type of treatment based on the severity of the case [19].
+The procedure followed by speech-language pathologists
+(SLPs) to measure the severity of dysarthria in a patient
+typically involves employing a comprehensive approach to
+assess dysarthria in patients. This process includes gathering
+the patient’s medical history to provide context, visually
+observing their speech and oral motor movements, making
+perceptual assessments of speech characteristics and severity,
+evaluating speech intelligibility through tests and measure-
+ments, assessing the impact of dysarthria on functional
+communication abilities, and collaborating with patients,
+family members, and healthcare professionals to gain a
+comprehensive understanding of the condition. By following
+this systematic approach, SLPs can develop tailored treatment
+plans to address the specific challenges faced by each patient
+[2], [20].
+B. FEATURES
+Speech-language pathologists (SLPs) use various features to
+assess the severity of dysarthria in patients. These features
+include articulation, by assessing the accuracy and precision
+of speech sound production; phonation, by evaluating voice
+quality, pitch, loudness, and presence of abnormalities;
+resonance, by examining the control of the velopharyn-
+geal mechanism for speech clarity; prosody, by analyzing
+rhythm, stress, intonation, and melodic contour; speech rate,
+by observing speed, pacing, and pauses; and intelligibility,
+by determining the percentage of intelligible speech.
+SLPs employ clinical observation, perceptual judgments,
+and instrumental assessments like acoustic analysis to
+assess these features. By considering these aspects, SLPs
+can determine dysarthria severity and develop customized
+treatment plans to address patients’ specific speech
+challenges [19], [21].
+C. EVALUATION
+Several standardized rating scales and perceptual judg-
+ments are commonly used to assess dysarthria’s severity
+and specific features. These include formal and informal
+assessments. The formal ones are represented by the most
+famous Frenchay Dysarthria Assessment (FDA) [22], which
+evaluates respiration, phonation, articulation, and prosody;
+other measurements like the Assessment of Intelligibility of
+Dysarthric Speech (AIDS), which measures overall speech
+intelligibility [23] and dysarthria profile [24]; the and V oice
+Physical Disability Index [25]. Informal assessments, such
+as oral motor examinations [26], are often used with formal
+assessments. Perceptual assessment [27] is used by speech-
+language pathologists, relying on their expertise in active
+listening and analyzing speech. It’s important to note that
+these perceptual judgments are subjective, emphasizing the
+need for skilled clinicians to accurately assess and interpret
+the speech characteristics of individuals with dysarthria.
+Finally, Communication Activities of Daily Living-Second
+Edition (CADL-2) [28], Although not specific to dysarthria,
+this assessment measures functional communication abilities
+in daily life situations. It evaluates the impact of dysarthria
+on communication in various contexts [29].
+The inclusion of the section on clinical assessment in our
+review serves two essential purposes. Firstly, it provides a
+comprehensive understanding of the traditional approaches
+and methods used in dysarthria classification based on
+severity levels. By examining the techniques clinicians
+employ and the features they consider, we gain insights
+into the established practices and evaluation tools that have
+been relied upon for decades. This knowledge is crucial for
+contextualizing and appreciating the advancements brought
+by AI-based techniques.
+Secondly, incorporating the clinical assessment perspec-
+tive allows for a comparative analysis between human-based
+approaches and AI-based methods. By juxtaposing the
+strengths and limitations of clinical judgment with the capa-
+bilities of AI models, we can critically evaluate the potential
+of AI to augment and enhance dysarthria classification.
+This comparative analysis enables us to identify the unique
+contributions of AI techniques, such as increased objectivity,
+scalability, and potential for automated assessment.
+IV. CLASSIFICATION BASED ON AI TECHNIQUES
+Despite the effectiveness of SLPs’ efforts, this process
+is time-consuming, mainly subjective, and suffers from
+VOLUME 12, 2024 48225

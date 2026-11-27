@@ -1,0 +1,11 @@
+A. Al-Ali et al.: Detection of Dysarthria Severity Levels Using AI Models: A Review
+TABLE 1. Summary of the related works used the audio-based features for classifying dysarthria based on the severity levels.
+measures, potentially overlooking subjective experiences
+and perceptions of individuals with dysarthria. Moreover,
+distinguishing between dysarthria subtypes solely based on
+acoustic analysis can be challenging due to shared acoustic
+characteristics [86], [87]. Despite the promising results of
+the studies in Table 1, it shows some limitations due to the
+above-mentioned drawbacks of the audio-based features and
+other reasons related to the type and size of the dataset used
+VOLUME 12, 2024 48229

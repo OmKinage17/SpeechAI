@@ -1,0 +1,111 @@
+M. Abubakar et al.: StutterNet: Stuttering Disfluencies Detection in Synthetic Speech Signals
+without any stuttering. However, this approach only achieved
+a 62% accuracy rate. By utilizing additional training data
+and adding other parameters like energy and frequency of the
+audio input for training, its accuracy may be increased even
+further. Even though the average amount of stuttering was
+reduced by 62%, certain non-stuttering portions of the output
+speech sample were also cleaned. This research intends to
+enhance this approach by increasing the neural network’s
+output of an adequate threshold required to eliminate the
+stutter and increasing the accuracy of the neural network by
+utilizing additional training data. But an issue with voice
+recognition software is its inability to detect when a user
+stutters due to its assumption that the user has completed
+speaking before analyzing the following sound.
+The last technique for identifying stuttering speech is to
+translate the stuttering speech into comparable text before
+translating it back into speech, as suggested in the study [14].
+Using this technique, comparable texts are created from
+words. Each word in the voice is recognized using robust
+artificial neural networks. The speech material that was
+previously in writing form is then converted back to speech.
+The reversion process creates the text corresponding audio
+for each word using machine learning algorithms. The speech
+that was stuttered may be improved with this technique.
+It had an accuracy rate of 80%. Here, full phrases as
+well as single taught words were recognized. In order to
+eliminate any prolongations from the sample of stuttering
+speech, this approach needs strong neural networks. It failed
+to eliminate any repeats from the stuttering speech. The
+approach which was now being used can be truly terrible in
+terms of performanc. The research [15] suggests employing
+signal processing methods to automatically fix stutters in
+dis-fluent speech via repeats, prolongations, and extended
+pauses. The features were extracted using linear predictive
+coefficients and mel frequency cepstral coefficients (MFCC).
+The features taken into consideration for the elimination
+of repeats and prolongations, respectively, were short time
+energy and correlation between frames. In order to eliminate
+lengthy pauses while preserving the natural gap between
+syllables, the input voice samples were transformed to
+a sampling rate of 22.05 kHz. The amount of work on
+concurrently correcting the three forms of stutters had not
+been documented, although there had been some limited work
+on automated stutter correction utilizing signal processing
+techniques. Therefore, it is required to identify each word
+in the speech sample that was stuttering. Based on the
+voice signal’s energy and the appropriate threshold, words
+are isolated. The prolongations may be totally eliminated
+to produce speech that is stutter-free by comparing the
+correlation factor values for each of the coefficients with a
+predetermined threshold. e, and it was only utilized for certain
+cases of silent pause stuttering sentences.
+The objective of the study [1] is to improve the fluency of
+speech in individuals with stuttering and develop an advanced
+speech recognition system that effectively reduces accidental
+prolongations of sounds as well as repetitions of syllables
+or sentences. A strategy was created to enhance the quality
+of speech signals by employing a classification algorithm
+known as CNN to analyse stuttering voice signals. The
+process of converting data into intelligible speech involves
+several steps. First, the input audio, which is the speech signal
+produced by an individual, is captured using a microphone.
+Next, any extraneous noises and speech impediments are
+eliminated. Following this, relevant features are extracted
+from the speech data. Finally, the speech data is categorised
+based on its characteristics. The performance of the algorithm
+is evaluated by employing various filters, including the
+Median Filter and Gaussian Filter. These systems are unable
+to recognize when individuals who have a speech impediment
+are using them because they presume that the speaker has
+completed their speech and do not analyze any further words
+when stuttering occurs.
+The study [16] presents a novel method that inte-
+grates many features and is based on attention processes.
+To improve the model’s ability to detect stuttering core
+behaviors, it uses a plethora of acoustic variables derived
+from artificial speech recognition. The authors discussed
+FluentNet, an all-encompassing deep neural network capable
+of identifying various forms of stammering. This network
+facilitates the acquisition of precise spectral frame-level
+representations [17]. They offered StutterNet, which was
+able to identify and categorize a wide range of stuttering
+types. They utilize a TDNN, trained on the MFCC input
+characteristics, within the process framework. This research
+focused solely on the fluent portion of stuttering speech and
+the basic behaviors associated with it. The results show that
+StutterNet is much better than the previously thought-to-be-
+the-best method, which used residual neural networks and
+BiLSTM, with overall average accuracy going up by 4.69%
+and MCC going down by 0.03% [18].
+Mean Square Error (MSE), Signal to Noise ratio (SNR),
+Cross-correlation (CC), Mean Absolute Error (MAE), and
+Peak Signal to Noise ratio (PSNR) are the metrics that form
+the basis of the evaluation. The empirical findings show that,
+when it comes to maintaining the overall intelligibility of
+stuttering speech signals, the suggested technique performs
+better than current approaches. This is accomplished by
+precisely recognizing stuttering words and eliminating any
+instances of extension or repetition.
+III. MATERIALS AND METHODS
+This section describes the methodology of the proposed
+system. The proposed methodology diagram is shown in
+Figure 1. Firstly, a sound dataset containing stuttering
+and normal speech is downloaded from the University
+College London’s (UCL) database. Then MFCC features
+were extracted from the dataset and stored along with labels.
+The dataset was then divided into training and testing sets.
+The hybrid and individual models were trained and evaluated
+on this dataset.
+VOLUME 12, 2024 99311

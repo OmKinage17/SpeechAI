@@ -1,0 +1,86 @@
+if input<0 else if input>0 then the output remains the same 
+as the input. 
+Then we used MaxPooling Layer to lower the 
+dimension of the Matrix and hence less Computation 
+power required. This layer does it by selecting a 2x2 matrix 
+and taking only the largest value from it. In our model, we
+have a BatchNormalization layer to standardize the output 
+of the previous layer for each mini-batch. We used the 
+Flatten array to convert our tw o-dimensional (2-D) array 
+into a one-dimensional (1-D)  array[7]. The Dropout Layer 
+was used to drop neurons randomly to avoid overfitting. 
+We have a Dense Layer which represents a fully 
+connected Layer in the last Layer with the Activation 
+Function SoftMax. We have 4 neurons in this layer 
+because our output has Four Categories - Fear, Happiness, 
+Neutral, and Sadness, so, here the output of the SoftMax 
+function is a vector that has the probability distribution for 
+all 4 categories. The category with the maximum 
+probability is given as the output.  
+Fig. 4. CNN Model Architecture 
+We have also used Adam as an optimizer, the important 
+property of Adam is that it updates the learning rate as well 
+as the momentum for every parameter[10]. We used 
+categorical cross Entropy as the loss Function, also known 
+as SoftMax loss. 
+2) Speech emotion model: 
+To build the speech emotion model, data was in the 
+form of a table. The first column of the table contains the 
+path to the voice clips on the device. The second column 
+contains the emotion associated with the clip. 
+Additionally, these audio clips were converted into 
+MFCCs (Mel-frequency cepstra l coefficients)[8], which 
+represent the real cepstral of a windowed short-time signal 
+derived from its Fast Four ier Transform (FFT). In the 
+dataset, the voice clip path was replaced with MFCCs, 
+which were then stored in a NumPy array. These MFCCs 
+are the input data for the neural network.
+In LSTM models, the training set is used to build the 
+model. LSTM is a type of recurrent neural network (RNN) 
+that stands for Long Short-Term Memory[7]. This paper 
+proposes a three-layer LSTM model composed of two hidden 
+layers, each consisting of 64 and 32 neurons, respectively, each 
+with a ReLU activation function[10]. A rectified linear unit is a 
+non-linear activation function commonly used in neural networks. 
+Mathematically, it can be expressed as follows: F(x) = max(0,x) 
+[9]. Due to the fact that all neurons are not activated at the same 
+time, the ReLU is more efficient than other activation functions. 
+After each hidden layer dropout layers were added to prevent the 
+overfitting of the model.
+The final layer consists of four output neurons and a softmax 
+activation function, which is a combination of multiple sigmoid 
+functions[10]. A sigmoid function returns a value from 0 to 1, 
+which can be used as a probability of a specific class being 
+represented by the data points of that class. In contrast to sigmoid
+functions used only for binary classification, SoftMax functions 
+can be used for multiclass classification as well [9].
+Fig. 5. Voice Emotion Model Architecture 
+The model is then trained over categorical cross-entropy using 
+the Adam optimizer. Adaptive Moment Estimation [10] is the most 
+popular optimizer. It is closely related to RMSprop and Adagrad.
+Model Conversion: 
+After achieving satisfactory results for the models, every model 
+was converted into a deployable format for the smooth functioning 
+of the web app. 
+User Interface:  
+The frontend design of the website was created using Figma, 
+online software for designing and prototyping as shown in figure 
+10. After finalizing the design team developed the front end of the 
+website using HTML, CSS and JavaScript. 
+Backend:
+After converting the models into the deployable format, we 
+used Flask as a backend framework to run these models by taking 
+instantaneous inputs of audio and video from the front end. The 
+real-time video was divided into video frames of 2 seconds which 
+were taken as inputs for the facial emotion recognition model, 
+whereas for voice emotion recognition we converted the audio 
+from users into a 2-second-long file and collected output from the 
+model iteratively with instantaneous output on the screen. Finally, 
+after a user has ended his practice, a collective output based on the 
+time duration user was using the ap p is displayed on an explicit 
+page, based on the final output we have provided feedback as well 
+as some tips to improvise the facial as well as vocal expressions so 
+that user can work on himself accordingly in order to develop 
+decent communication skills. 
+3
+Authorized licensed use limited to: GOVERNMENT COLLEGE OF ENGINEERING. Downloaded on March 14,2026 at 07:17:59 UTC from IEEE Xplore.  Restrictions apply. 

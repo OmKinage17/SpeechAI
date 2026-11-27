@@ -1,0 +1,146 @@
+M. S. Remya et al.: AI for Speech Classification and Enhancement of Speech and Language Disorders
+[5] M. Vissani, A. Bush, W. J. Lipski, L. Bullock, P . Fischer, C. Neudorfer,
+L. L. Holt, J. A. Fiez, R. S. Turner, and R. M. Richardson, ‘‘Spike-phase
+coupling of subthalamic neurons to posterior perisylvian cortex predicts
+speech sound accuracy,’’ Nature Commun., vol. 16, no. 1, pp. 1–20,
+Apr. 2025, doi: 10.1038/s41467-025-58781-8.
+[6] W. Zhang, D. Xiao, Q. Mao, and H. Xia, ‘‘Role of neuroinflammation
+in neurodegeneration development,’’Signal Transduction Targeted Ther-
+apy, vol. 8, no. 1, pp. 1–32, Jul. 2023, doi: 10.1038/s41392-023-01486-5.
+[7] S. S. Senjam, S. Manna, J. Kishore, A. Kumar, R. Kumar, P .
+V ashist, J. S. Titiyal, P . K. Jena, D. S. Christian, U. S. Singh, and
+R. Kamath, ‘‘Assistive technology usage, unmet needs and barriers
+to access: A sub-population-based study in India,’’ Lancet Regional
+Health-Southeast Asia, vol. 15, Aug. 2023, Art. no. 100213, doi:
+10.1016/j.lansea.2023.100213.
+[8] G. P . Usha and J. S. R. Alex, ‘‘Speech assessment tool methods for speech
+impaired children: A systematic literature review on the state-of-the-art
+in speech impairment analysis,’’ Multimedia Tools Appl., vol. 82, no. 22,
+pp. 35021–35058, Sep. 2023, doi: 10.1007/s11042-023-14913-0.
+[9] H. Umeno, M. Hyodo, T. Haji, H. Hara, M. Imaizumi, M. Ishige,
+M. Kumada, K. Makiyama, N. Nishizawa, K. Saito, O. Shiromoto, A.
+Suehiro, G. Takahashi, I. Tateya, K. Tsunoda, A. Shiotani, and K. Omori,
+‘‘A summary of the clinical practice guideline for the diagnosis and
+management of voice disorders, 2018 in Japan,’’ Auris Nasus Larynx,
+vol. 47, no. 1, pp. 7–17, Feb. 2020, doi: 10.1016/j.anl.2019.09.004.
+[10] K. Bhatt, N. Jayanthi, and M. Kumar, ‘‘A two-stage ensemble approach
+for the analysis of Parkinson’s disease using speech signals,’’ Multi-
+media Tools Appl., vol. 84, no. 28, pp. 33453–33473, Jan. 2025, doi:
+10.1007/s11042-025-20599-3.
+[11] J. H. V an Stan, D. D. Mehta, and R. E. Hillman, ‘‘Recent innovations
+in voice assessment expected to impact the clinical management of
+voice disorders,’’ Perspect. ASHA Special Interest Groups, vol. 2, no. 3,
+pp. 4–13, Jan. 2017, doi: 10.1044/persp2.sig3.4.
+[12] S. A. Mahmood, ‘‘Multi-dimensional features extraction for voice pathol-
+ogy detection based on deep learning methods,’’ J. V oice, Feb. 2025, doi:
+10.1016/j.jvoice.2024.12.048.
+[13] M. A. Myszczynska, P . N. Ojamies, A. M. B. Lacoste, D. Neil, A. Saffari,
+R. Mead, G. M. Hautbergue, J. D. Holbrook, and L. Ferraiuolo, ‘‘Applica-
+tions of machine learning to diagnosis and treatment of neurodegenerative
+diseases,’’ Nature Rev. Neurol., vol. 16, no. 8, pp. 440–456, Aug. 2020,
+doi: 10.1038/s41582-020-0377-8.
+[14] A. Dixit, K. S. Nataraj, and N. Tiwari, ‘‘Noise-aware self-supervised
+variational autoencoder for speech enhancement,’’ Circuits, Syst., Signal
+Process., vol. 44, no. 3, pp. 1–11, Mar. 2025, doi: 10.1007/s00034-025-
+03036-6.
+[15] N. Saleem and S. Bourouis, ‘‘MFFR-Net: Multi-scale feature fusion
+and attentive recalibration network for deep neural speech enhance-
+ment,’’ Digit. Signal Process., vol. 156, Jan. 2025, Art. no. 104870, doi:
+10.1016/j.dsp.2024.104870.
+[16] X. Hao, C. Ma, Q. Y ang, J. Wu, and K. C. Tan, ‘‘Toward ultralow-
+power neuromorphic speech enhancement with spiking-FullSubNet,’’
+IEEE Trans. Neural Netw. Learn. Syst. , vol. 36, no. 9, pp. 17350–17364,
+Sep. 2025.
+[17] S. K. Chelliah, N. Arivazhagan, O. Alfarraj, and A. Tolba, ‘‘Integrating
+LangChain and large language models for enhanced dysarthria speech
+recognition and communication,’’ J. Circuits, Syst. Comput., vol. 34,
+no. 11, Jul. 2025, Art. no. 2550234, doi: 10.1142/s0218126625502342.
+[18] F. Li, F. Shen, D. Ma, J. Zhou, S. Zhang, L. Wang, F. Fan, T. Liu, X.
+Chen, T. Toda, and H. Niu, ‘‘End-to-end Mandarin speech reconstruc-
+tion based on ultrasound tongue images using deep learning,’’ IEEE
+Trans. Neural Syst. Rehabil. Eng., vol. 33, pp. 140–149, 2024, doi:
+10.1109/TNSRE.2024.3520498.
+[19] M. Kinnula, N. Iivari, S. Sharma, G. Eden, M. Turunen, K. Achuthan,
+P . Nedungadi, T. Avellan, B. Thankachan, and R. Tulaskar, ‘‘Researchers’
+toolbox future: Understanding designing accessible inclusive artificial
+intelligence (AIAI),’’ in Proc. MINDTREK, 2021, pp. 1–4.
+[20] M. S. Sidhu, N. A. A. Latib, and K. K. Sidhu, ‘‘MFCC in audio signal
+processing for voice disorder: A review,’’Multimedia Tools Appl., vol. 84,
+no. 10, pp. 8015–8035, Apr. 2024, doi: 10.1007/s11042-024-19253-1.
+[21] X. Y ang, K. Hong, D. Zhang, and K. Wang, ‘‘Early diagnosis of
+Alzheimer’s disease based on multi-attention mechanism,’’ PLoS ONE,
+vol. 19, no. 9, Sep. 2024, Art. no. e0310966, doi: 10.1371/jour-
+nal.pone.0310966.
+[22] A. B. Silva, K. T. Littlejohn, J. R. Liu, D. A. Moses, and E. F. Chang,
+‘‘The speech neuroprosthesis,’’ Nature Rev. Neurosci. , vol. 25, no. 7,
+pp. 473–492, Jul. 2024, doi: 10.1038/s41583-024-00819-9.
+[23] C. Walton, R. King, L. Rechtman, W. Kaye, E. Leray, R. A. Marrie,
+N. Robertson, N. La Rocca, B. Uitdehaag, I. van der Mei, M. Wallin,
+A. Helme, C. A. Napier, N. Rijke, and P . Baneke, ‘‘Rising prevalence
+of multiple sclerosis worldwide: Insights from the atlas of MS, third
+edition,’’Multiple Sclerosis J., vol. 26, no. 14, pp. 1816–1821, Dec. 2020,
+doi: 10.1177/1352458520970841.
+[24] S.-K. Y ang, W. Chen, C.-H. Su, and C.-H. Liu, ‘‘Incidence and
+comorbidity of dementia with lewy bodies: A population-based cohort
+study,’’ Behavioural Neurol. , vol. 2018, pp. 1–6, May 2018, doi:
+10.1155/2018/7631951.
+[25] A. Jayam Trouth, A. Dabi, N. Solieman, M. Kurukumbi, and J. Kalyanam,
+‘‘Myasthenia gravis: A review,’’ Autoimmune Diseases, vol. 2012,
+pp. 1–10, Oct. 2012, doi: 10.1155/2012/874680.
+[26] H. Kheddar, Y . Himeur, S. Al-Maadeed, A. Amira, and F. Bensaali, ‘‘Deep
+transfer learning for automatic speech recognition: Towards better gener-
+alization,’’Knowl.-Based Syst., vol. 277, Oct. 2023, Art. no. 110851, doi:
+10.1016/j.knosys.2023.110851.
+[27] A. Hamza, D. Addou, and H. Kheddar, ‘‘Machine learning approaches
+for automated detection and classification of dysarthria severity,’’ inProc.
+2nd Int. Conf. Electron., Energy Meas. (IC2EM), Nov. 2023, pp. 1–6, doi:
+10.1109/ic2em59347.2023.10419588.
+[28] D. R. Y erramreddy, J. Marasani, P . S. V . Gowtham, G. Harshit,
+and Anjali, ‘‘Speech recognition paradigms: A comparative evalua-
+tion of speechbrain, whisper and Wav2 V ec2 models,’’ in Proc. IEEE
+9th Int. Conf. Converg. Technol. (I2CT) , Apr. 2024, pp. 1–6, doi:
+10.1109/I2CT61223.2024.10544133.
+[29] Z. Brahmi, M. Mahyoob, M. Al-Sarem, J. Algaraady, K. Bousselmi,
+and A. Alblwi, ‘‘Exploring the role of machine learning in diagnosing
+and treating speech disorders: A systematic literature review,’’ Psychol.
+Res. Behav. Manage., vol. V olume 17, pp. 2205–2232, May 2024, doi:
+10.2147/prbm.s460283.
+[30] L. van Gelderen and C. Tejedor-García, ‘‘Innovative speech-based deep
+learning approaches for Parkinson’s disease classification: A system-
+atic review,’’ Appl. Sci., vol. 14, no. 17, p. 7873, Sep. 2024, doi:
+10.3390/app14177873.
+[31] M. Lounis, B. Dendani, and H. Bahi, ‘‘Mispronunciation detection and
+diagnosis using deep neural networks: A systematic review,’’ Multi-
+media Tools Appl., vol. 83, no. 23, pp. 62793–62827, Jan. 2024, doi:
+10.1007/s11042-023-17899-x.
+[32] S. Dhanalakshmi, R. S. Maanasaa, R. S. Maalikaa, and R. Senthil, ‘‘A
+review of emergent intelligent systems for the detection of Parkinson’s
+disease,’’Biomed. Eng. Lett., vol. 13, no. 4, pp. 591–612, Nov. 2023, doi:
+10.1007/s13534-023-00319-2.
+[33] B. Sonawane and P . Sharma, ‘‘Speech-based solution to Parkin-
+son’s disease management,’’ Multimedia Tools Appl., vol. 80, no. 19,
+pp. 29437–29451, Aug. 2021, doi: 10.1007/s11042-021-11061-1.
+[34] R. Alnashwan, N. Alhakbani, A. Al-Nafjan, A. Almudhi, and W. Al-
+Nuwaiser, ‘‘Computational intelligence-based stuttering detection: A
+systematic review,’’Diagnostics, vol. 13, no. 23, p. 3537, Nov. 2023, doi:
+10.3390/diagnostics13233537.
+[35] X. Qi, Q. Zhou, J. Dong, and W. Bao, ‘‘Noninvasive automatic detection
+of Alzheimer’s disease from spontaneous speech: A review,’’ Fron-
+tiers Aging Neurosci., vol. 15, Aug. 2023, Art. no. 1224723, doi:
+10.3389/fnagi.2023.1224723.
+[36] A. Idrisoglu, A. L. Dallora, P . Anderberg, and J. S. Berglund, ‘‘Applied
+machine learning techniques to diagnose voice-affecting conditions and
+disorders: Systematic literature review,’’ J. Med. Internet Res., vol. 25,
+Jul. 2023, Art. no. e46105, doi: 10.2196/46105.
+[37] S. Abid Syed, M. Rashid, and S. Hussain, ‘‘Meta-analysis of
+voice disorders databases and applied machine learning techniques,’’
+Math. Biosciences Eng., vol. 17, no. 6, pp. 7958–7979, 2020, doi:
+10.3934/mbe.2020404.
+[38] S. A. Syed, M. Rashid, S. Hussain, and H. Zahid, ‘‘Comparative analysis
+of CNN and RNN for voice pathology detection,’’ BioMed Res. Int.,
+vol. 2021, no. 1, pp. 1–8, Jan. 2021, doi: 10.1155/2021/6635964.
+[39] A. R. Y uliani, M. F. Amri, E. Suryawati, A. Ramdan, and H. F. Pardede,
+‘‘Speech enhancement using deep learning methods: A review,’’ Jurnal
+Elektronika dan Telekomunikasi, vol. 21, no. 1, p. 19, Aug. 2021, doi:
+10.14203/jet.v21.19-26.
+177156 VOLUME 13, 2025

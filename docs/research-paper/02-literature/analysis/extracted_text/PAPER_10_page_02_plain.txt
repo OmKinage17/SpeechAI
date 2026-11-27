@@ -1,0 +1,112 @@
+skills and report higher engagement and satisfaction compared 
+to those following traditional methods. 
+The significance of this study lies in its potential to provide 
+empirical evidence supporting the integration of AI  and VR 
+technologies in educational practices. By demonstra ting the 
+effectiveness of these immersive learning environme nts, this 
+research can inform educators and institutions about innovative 
+approaches to enhance communication skills training , 
+ultimately contributing to the broader body of know ledge on 
+technology-enhanced learning. 
+II.  THEORETICAL FRAMEWORK  
+In modern education, AI and VR significantly improve soft 
+skills, particularly communication. Carvalho and Rabechini [1] 
+highlight the importance of soft skills in project performance, 
+emphasizing psychological factors in risk management. Bian et 
+al. [2] discuss an AI-based professional evaluation  system 
+showcasing AI’s transformative potential in talent assessment. 
+Singh and Sunita [3] explore the intersection of em otional 
+intelligence and personality development, crucial for designing 
+effective AI and VR interventions for soft skills enhancement. 
+The integration of VR with AI presents novel pathways for 
+immersive learning experiences targeting communicat ion 
+proficiency. Veneziano et al. [4] illustrate how VR  combined 
+with machine learning enhances clinical competence and 
+educational outcomes. Fernandez-Garcia [5] highligh ts VR’s 
+role in school journalism, showcasing its potential  for 
+experiential learning and communication skill devel opment. 
+Quigley [6] demonstrates VR’s versatility in fostering empathy 
+and communication skills in healthcare, while Makhl ouf [7] 
+emphasizes AI’s impact on English language speaking  skills, 
+illustrating technology-enhanced learning’s transfo rmative 
+effects on oral communication. 
+Laschi [8] discusses the evolving landscape of soft robotics, 
+where AI and VR converge to drive innovation and ad dress 
+complex challenges, emphasizing interdisciplinary s kills 
+including communication. Shmatko and Volkova [9] highlight 
+the critical role of soft skills in bridging gaps i n robotics, 
+underscoring the importance of communication alongs ide 
+technical expertise. Kim [10] sheds light on the transformative 
+impact of ICT technologies, including AI and VR, on customer 
+interactions and organizational practices, emphasizing the need 
+for AI-augmented communication skills in business settings. 
+Brookhart [11] argues that effective assessment too ls 
+should offer clear criteria reflecting learning objectives. AI and 
+VR provide opportunities for immersive, interactive , and 
+personalized learning environments that traditional  methods 
+may lack. AI-driven platforms can analyze performan ce, 
+provide real-time feedback, and tailor content to i ndividual 
+needs [7]. VR offers immersive experiences that replicate real-
+life situations, allowing safe practice and instant feedback [6]. 
+De Grez, Valcke, and Roozen [12] demonstrate that d etailed 
+assessment criteria significantly enhance students’  oral 
+presentation skills. This study builds on such find ings using a 
+rubric that incorporates traditional and contempora ry 
+communication assessment elements. In conclusion, 
+integrating AI and VR holds immense potential for developing 
+communication skills. Leveraging AI algorithms and VR 
+simulations, individuals can enhance interpersonal abilities and 
+overall proficiency [13]. As research explores AI a nd VR’s 
+multifaceted impact on skill development, the future promises 
+a transformative landscape for communication excellence [14]. 
+III.  METHODOLOGY  
+A.  Research Design 
+This study uses an experimental design to evaluate the 
+impact of AI and VR on communication skills. Eight students 
+from the Tecnologico de Monterrey, Campus Tampico, were 
+randomly assigned to control and experimental group s. The 
+experimental group used Meta Quest 3 headsets and the Virtual 
+Speech platform for immersive practice. The AI system used in 
+this study was designed to provide real-time feedba ck during 
+the VR practice sessions. The AI algorithms analyzed students' 
+performance across various communication aspects, s uch as 
+speaking pace, use of filler words, and content cla rity. Based 
+on this analysis, the AI provided immediate suggest ions for 
+improvement, allowing students to dynamically adjus t and 
+refine their skills during practice. Both groups completed pre- 
+and post-intervention assessments, focusing on speaking pace, 
+eye contact, listenability, filler words, content, and body 
+language. Surveys gauged their interest and perceiv ed 
+improvement. The rubric, developed from established  
+assessment principles, ensured reliable, objective evaluations 
+by two professors. 
+B.  Data Simulation and Noise Addition 
+To ensure the robustness of our data and avoid prec ision 
+errors such as catastrophic cancellation, we introd uced slight 
+variations by adding small random noise to the communication 
+skill scores. This practice enhances the reliabilit y of our 
+statistical analyses and helps simulate more realis tic data 
+variations. 
+Calculation of Noise:  Random noise was generated using a 
+normal distribution with a mean of zero and a stand ard 
+deviation of 0.5% of the average score for each communication 
+criterion. This level of noise was chosen to be minimal enough 
+not to distort the overall trends while still intro ducing 
+variability. 
+Application of Noise:  The generated noise was added to the 
+pre- and post-intervention scores for both control and 
+experimental groups. Specifically, if  represents the original 
+score for a student in a given criterium, the adjus ted score  , 
+was calculated as: 
+                                    , =+   
+Where   is the noise term drawn from the aforementioned 
+normal distribution. This adjustment was applied co nsistently 
+across all communication criteria to ensure uniformity. 
+By adding this noise, we aimed to simulate realisti c 
+variations in student performance, thereby increasi ng the 
+validity and reliability of our conclusions. The no ise addition 
+ensured that minor differences in scores did not le ad to 
+significant errors in statistical calculations, pro viding a more 
+accurate representation of the intervention’s impac t on 
+communication skills. 
+Authorized licensed use limited to: GOVERNMENT COLLEGE OF ENGINEERING. Downloaded on March 14,2026 at 07:13:49 UTC from IEEE Xplore.  Restrictions apply. 

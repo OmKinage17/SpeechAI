@@ -1,0 +1,125 @@
+M. Abubakar et al.: StutterNet: Stuttering Disfluencies Detection in Synthetic Speech Signals
+[12] S. Girirajan, R. Sangeetha, T. Preethi, and A. Chinnappa, ‘‘Automatic
+speech recognition with stuttering speech removal using long short-term
+memory (LSTM),’’ Int. J. Recent Technol. Eng. (IJRTE), vol. 8, no. 5,
+pp. 1677–1681, Jan. 2020.
+[13] A. A. Surya and S. M. V arghese, ‘‘Automatic speech recognition system
+for stuttering disabled persons,’’Int. J. Control Theory Appl., vol. 9, no. 43,
+pp. 16–20, 2016.
+[14] C. O. Prakash, Y . P . Sai, and V . N. Kumar, ‘‘Design and implementation of
+silent pause stuttered speech recognition system,’’ Int. J. Adv. Res. Elect.,
+Electron. Instrum. Eng., vol. 4, no. 3, pp. 1253–1260, 2018.
+[15] K. N. Arjun, S. Karthik, D. Kamalnath, P . Chanda, and S. Tripathi,
+‘‘Automatic correction of stutter in disfluent speech,’’ Proc. Comput. Sci.,
+vol. 171, pp. 1363–1370, Jan. 2020.
+[16] A.-K. Al-Banna, H. Fang, and E. Edirisinghe, ‘‘A novel attention model
+across heterogeneous features for stuttering event detection,’’ Expert Syst.
+Appl., vol. 244, Jun. 2024, Art. no. 122967.
+[17] T. Kourkounakis, A. Hajavi, and A. Etemad, ‘‘FluentNet: End-to-end
+detection of stuttered speech disfluencies with deep learning,’’ IEEE/ACM
+Trans. Audio, Speech, Language Process., vol. 29, pp. 2986–2999, 2021.
+[18] S. A. Sheikh, M. Sahidullah, F. Hirsch, and S. Ouni, ‘‘StutterNet: Stuttering
+detection using time delay neural network,’’ in Proc. 29th Eur . Signal
+Process. Conf. (EUSIPCO), Aug. 2021, pp. 426–430.
+[19] S. A. Waheed and P . S. A. Khader, ‘‘A machine learning approach for
+managing the potential risk of odds of developmental stuttering,’’ Int.
+J. Syst. Assurance Eng. Manage., vol. 12, pp. 1–18, Jun. 2021, doi:
+10.1007/s13198-021-01151-6.
+[20] U. Mehrotra, S. Garg, K. Gurugubelli, and A. K. Vuppala, ‘‘Towards
+improving disfluency detection from speech using shifted delta cepstral
+coefficients,’’ in Proc. 14th Int. Conf. Contemp. Comput., Aug. 2022,
+pp. 350–355.
+[21] S. Gupta, R. S. Shukla, R. K. Shukla, and R. V erma, ‘‘Deep learning
+bidirectional LSTM based detection of prolongation and repetition in
+stuttered speech using weighted MFCC,’’ Int. J. Adv. Comput. Sci. Appl.,
+vol. 11, no. 9, 2020.
+[22] A.-K. Al-Banna, E. Edirisinghe, H. Fang, and W. Hadi, ‘‘Stuttering
+disfluency detection using machine learning approaches,’’ J. Inf. Knowl.
+Manage., vol. 21, no. 2, Jun. 2022, Art. no. 2250020.
+[23] P . Mahesha and D. S. Vinod, ‘‘Classification of speech dysfluencies
+using speech parameterization techniques and multiclass SVM,’’ in Proc.
+Int. Conf. Heterogeneous Netw. Quality, Rel., Secur . Robustness Berlin,
+Germany: Springer, Jan. 2013, pp. 298–308.
+[24] S. C. Pravin and M. Palanivelan, ‘‘A hybrid deep ensemble for speech
+disfluency classification,’’ Circuits, Syst., Signal Process., vol. 40, no. 8,
+pp. 3968–3995, Aug. 2021.
+[25] G. Manjula, M. Shivakumar, M. Latha, and M. K. Kumar, ‘‘Development of
+an adaptive optimization ANN model for an automatic identification and
+classification of stuttering in speech,’’ Social Netw. Comput. Sci., vol. 4,
+no. 4, p. 361, Apr. 2023.
+[26] K. Basak, N. Mishra, and H.-T. Chang, ‘‘TranStutter: A convolution-
+free transformer-based deep learning method to classify stuttered speech
+using 2D mel-spectrogram visualization and attention-based feature
+representation,’’ Sensors, vol. 23, no. 19, p. 8033, Sep. 2023.
+[27] N. M. Sharma, V . Kumar, P . K. Mahapatra, and V . Gandhi, ‘‘Comparative
+analysis of various feature extraction techniques for classification of
+speech disfluencies,’’ Speech Commun., vol. 150, pp. 23–31, May 2023.
+[28] A. Das, S. Guha, P . K. Singh, A. Ahmadian, N. Senu, and R. Sarkar,
+‘‘A hybrid meta-heuristic feature selection method for identification of
+Indian spoken languages from audio signals,’’ IEEE Access, vol. 8,
+pp. 181432–181449, 2020.
+[29] R. S. Chavan and G. S. Sable, ‘‘An overview of speech recognition using
+HMM,’’ Int. J. Comput. Sci. Mobile Comput., vol. 2, no. 6, pp. 233–238,
+Jun. 2013.
+MUHAMMAD ABUBAKAR received the mas-
+ter’s degree in computer science from the National
+University of Modern Languages, Islamabad,
+Pakistan, and the M.S. degree in computer science
+from the Khwaja Fareed University of Engi-
+neering and Information Technology, Rahim Y ar
+Khan, Pakistan. His research interests include
+data mining, health informatics, and pattern
+recognition.
+MUHAMMAD MUJAHID received the master’s
+degree in computer science from The Islamia Uni-
+versity of Bahawalpur, Pakistan. He is currently
+pursuing the Ph.D. degree. His research interests
+include text mining, machine learning, deep learn-
+ing, artificial intelligence, bio-informatics, the
+Internet of Things, natural language processing,
+transformers, and sentiment analysis. He is a
+reviewer of The Journal of Super Computing,
+PLOS One, IEEE JOURNALS, Indonesian Journal
+of Electrical Engineering and Computer Science, Signal, Image and Video
+Processing, Knowledge and Information System, Social Network Analysis
+and Mining, Scientific Reports, Applied Artificial Intelligence, Discover
+Artificial Intelligence, Journal of Computational Biology, and some other
+journals.
+KHADIJA KANWAL received the M.S. degree in computer science from
+Bahauddin Zakariya University, Multan, Pakistan, in 2010, and the Ph.D.
+degree from the University of Science and Technology of China (USTC),
+Hefei, China, in 2022. She is currently working as an Assistant Professor
+with the Institute of CS and IT, The Women University, Multan. Her research
+interests include pattern recognition, image enhancement, image processing
+and machine learning, deep learning, big data, and computer vision.
+SAJID IQBAL received the Ph.D. degree from the Department of Computer
+Science, University of Engineering and Technology, Lahore, Pakistan.
+He is currently an Assistant Professor with the Department of Information
+Systems, College of Computer Science and Information Technology, King
+Faisal University, Al-Ahsa, Saudi Arabia. He has published more than
+35 papers in local and international journals and conferences. His research
+interests include medical image analysis, natural language processing, and
+computer vision.
+MUHAMMAD NABEEL ASGHAR received the
+Ph.D. degree in machine vision modeling, from the
+University of Bedfordshire, U.K., with a focus on
+digital imagery’s widespread applications. With a
+rich academic and research background spanning
+prestigious institutions in Pakistan and U.K.,
+including Express Communication Services Ltd.,
+U.K., the Al-Hira Educational Centre, U.K., the
+University of Bedfordshire, U.K., the Government
+College University, Pakistan, the Central College,
+Pakistan, and Bahauddin Zakariya University, Pakistan, he brings a wealth
+of experience to his current role as an Associate Professor with King Faisal
+University, Saudi Arabia. His research interests include machine learning
+techniques for video content analysis across diverse domains, information
+retrieval, computer graphics, computer vision, image processing, visualiza-
+tion, graphics modeling, CR MAC protocol design, the Internet of Things,
+and wireless communication security.
+ABDULLAH ALAULAMIE is currently an Assistant Professor with the
+Department of Information Systems, College of Computer Science and
+Information Technology, King Faisal University, Saudi Arabia. His research
+interests include E-commerce, E-learning, human–computer interaction, and
+the Internet of Things.
+99320 VOLUME 12, 2024

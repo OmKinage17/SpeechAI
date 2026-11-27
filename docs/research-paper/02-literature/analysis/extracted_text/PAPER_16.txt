@@ -1,0 +1,497 @@
+===== PDF PAGE 1 =====
+2025 International Conference on Sustainable Technologies for Humanity and Smart World (HSWTech)
+Pune, India. Sep 02 - 04, 2025
+            Real Time Analysis and Recognition of Facial
+                                                             Expressions
+
+
+              Rajkumar Komati                                      Shivani Shamkuwar                                         Vaidehi satfale
+     Dept. of Electrical and Electronics                   Dept. of Electrical and Electronics                    Dept. of Electrical and Electronics
+                 Engineering                                            Engineering                                           Engineering
+               MIT WPU PUNE                                          MIT WPU PUNE                                          MIT WPU PUNE
+                  Pune, India                                           Pune, India                                           Pune, India
+      rajkumar.komati@mitwpu.edu.in                            1032211216@mitwpu.edu.in                              1032201727@mitwpu.edu.in
+
+
+      Abstract: It is found that many people find it difficult to                extraction of complicated facial features and classifying into
+  maintain correct facial expressions in important situations like               different categories corresponding to identities or emotional
+  presentation, interviews, and during social interactions. To                   states of individuals.
+  overcome this some people, practice in front of mirror but it may                  The first step in training AI system involves obtaining
+  not be effective as our brains may not catch subtle expression.
+  This paper aims to address this problem by using AI system to                  annotated dataset including facial photos which are labeled
+  analyze the facial expressions in real time and provide feedback               with identities or emotion classifications. These datasets serve
+  in different situations for correctness of the facial expression. It           as basis for training CNN.  CNNs has inherent ability to
+  uses TensorFlow to track and evaluate key emotions shown by                    extract hierarchical features from raw data of the image so
+  the user and it gives the feedback about suitability based on the              they are fundamental in facial recognition.
+  situations. By using facial expression analysis, the AI system                     While training, a CNN goes through repeated optimization
+  provides practical insights to enhance non-verbal                              steps to reduce a set loss function, which measures how far the
+  communication skills. This innovative and real time approach
+  enables users to make a lasting positive impression in both social             model's predictions are from the true labels. This process
+  and professional life. By paying attention to facial expressions,              happens through backpropagation, where the network’s
+  one can enhance his or her awareness of non-verbal cues which                  parameters—its weights and biases—are updated. These
+  facilitate easier interactions and deeper connections.                         updates use gradients of the loss with respect to each
+                                                                                 parameter to adjust them layer by layer for better accuracy.
+      Keywords: Machine learning, Deep Learning, CNN, ResNet,                        Modern facial recognition architectures frequently
+  Confusion matrix, fer2013, Object detection, Facial recognition                integrate sophisticated components such as residual
+                            I.    INTRODUCTION                                   connections, attention modules, and depth-wise separable
+       Public speaking anxiety presents a pervasive challenge                    convolutions alongside standard convolutional and fully
+  affecting individuals across all age groups, particularly among                connected layers to enhance feature extraction, representation
+  youth, where apprehension and discomfort in speaking                           capacity, and computational efficiency.
+  scenarios can impede both personal and professional                                Residual connections enable deeper network training by
+  development. Despite widespread acknowledgment of this                         providing shortcut paths that alleviate the vanishing gradient
+  issue, current methods for tackling public speaking anxiety                    problem, allowing effective gradient flow and learning of
+  often rely on subjective evaluations from peers or experts,                    complex feature hierarchies. Attention mechanisms emulate
+  lacking personalized and easily accessible self-assessment                     human visual focus by adaptively weighting input features
+  tools.                                                                         according to their importance, improving the model’s
+       In response to this deficiency, our project introduces a                  sensitivity to key facial regions. Depth-wise separable
+  groundbreaking approach harnessing facial expression                           convolutions optimize computation by decomposing standard
+  recognition technology to empower individuals in conquering                    convolutions into depth-wise and point-wise steps,
+  their fear of public speaking. This AI system provides real-                   significantly reducing parameter count and enhancing
+  time feedback on facial expressions while doing the practice                   efficiency.
+  sessions or speaking sessions thereby the users to understand                      Through the intricate interplay of model training and
+  their emotional state and confidence level, helping them in                    layered architectures, facial recognition systems achieve
+  devising effective strategies to cope up with anxiety and                      remarkable performance in extracting discriminative facial
+  improve their interaction and communication.                                   features and accurately classifying facial attributes.
+       In this paper innovative self-analysis tool is suggested with                                   II.   LITERATURE REVIEW
+  design, implementation and impact on wide spectrum of users                        In recent years, significant strides have been made in facial
+  like students, employees, and persons struggling with low                      expression recognition, driven by innovative approaches
+  self-esteem and confidence levels.                                             proposed in research literature. One such advancement is the
+       Using this novel technique individuals can overcome                       "Deep-emotion" framework, introduced by Minaee, Minaei,
+  public speaking anxiety, thereby acquire newfound                              and Abdolrashidi in 2021 [1]. This framework, built upon an
+  confidence and proficiency in communication.                                   attentional convolutional network (ACN), integrates attention
+       The complex interaction between model training and                        mechanisms within convolutional layers to enhance model
+  layered architectures in deep learning frameworks is used in                   performance and interpretability. By focusing on salient facial
+  facial recognition. Facial recognition process involves the                    features during emotion recognition, Deep-emotion achieves
+
+
+
+
+
+979-8-3315-9651-4/25/$31.00 ©2025 IEEE                                        1
+    Authorized licensed use limited to: Govt College of Engineering Karad. Downloaded on March 16,2026 at 11:26:01 UTC from IEEE Xplore.  Restrictions apply.
+
+===== PDF PAGE 2 =====
+                                                            Fig. 1.   Facial detection flow
+
+state-of-the-art performance, outperforming existing methods                 encountered when training very deep neural networks [4].
+on benchmark datasets such as Fer2013, FERG, and JAFEE,                      Their proposed ResNet architecture, incorporating residual
+with accuracy rates reaching approximately 70.02%, 99.3%,                    blocks, achieves state-of-the-art performance in image
+and 92.8% respectively [1].                                                  recognition tasks by learning hierarchical features from large-
+    Another notable contribution to the field comes from                     scale datasets. Although the reported accuracy in their paper
+Arriaga, Ploger, and Valdenegro's work in 2017, which                        is 62%, ResNet models have since become foundational in
+introduced real-time Convolutional Neural Networks for                       deep learning research, surpassing previous methods in
+Emotion and Gender Classification [2]. The authors proposed                  accuracy and convergence speed [4].
+two models, the first of which eliminates fully connected                        To enhance human-robot interaction (HRI), robots must
+layers and utilizes nine convolutional layers with ReLUs,                    recognize human emotions. Deep neural network-based
+Batch Normalization, and Global Average Pooling. Trained on                  system can be used for a humanoid robot, using a camera to
+IMDB gender and FER 2013 datasets, this model achieves a                     capture facial images and to identify six basic emotions:
+significant reduction in parameters while maintaining                        happiness, anger, disgust, fear, sadness, and surprise.
+competitive accuracy. The second model, inspired by                          Combining CNN model for feature extraction from static
+Xception, further reduces parameters by incorporating                        images and LSTM to analyze facial expression changes in
+residual modules and depth-wise separable convolutions,                      sequences, can leverage both networks' strengths for accurate
+achieving an accuracy of 88% with just 60,000 parameters [2].                emotion recognition [5].
+Savoiu and Wong (2017) contributed to the field with their                       Most existing methods perform well on datasets captured
+deep learning approach for recognizing facial expressions [3].               under controlled conditions but struggle with more
+Employing convolutional neural networks (CNNs), their                        challenging datasets containing greater image variation and
+methodology involves training models on labeled datasets to                  partial faces. Recent studies have introduced end-to-end deep
+extract discriminative features from facial images and classify              learning frameworks for facial expression recognition, yet
+them into different emotion categories. Through ensemble                     significant room for improvement remains. Attentional
+learning and transfer learning techniques, their models                      convolutional network can be used that focuses on critical
+achieve competitive accuracy rates, demonstrating CNNs'                      facial regions, achieving substantial performance gains over
+effectiveness in capturing facial features and discerning subtle             previous models on FER-2013, CK+, FERG, and JAFFE
+emotional cues, with reported accuracies of 67.2% and 73.3%                  datasets. Additionally, it uses a visualization technique to
+respectively [3].                                                            identify emotion-sensitive facial areas based on classifier
+    Additionally, He et al. (2016) introduced the concept of                 outputs. Experiments demonstrate that different emotions
+deep residual learning to address the degradation problem                    depend on distinct facial regions [6].  Facial Emotion
+
+
+
+
+
+                                                                          2
+ Authorized licensed use limited to: Govt College of Engineering Karad. Downloaded on March 16,2026 at 11:26:01 UTC from IEEE Xplore.  Restrictions apply.
+
+===== PDF PAGE 3 =====
+Recognition (FER) detects emotions from facial expressions.                   give complete insight of their facial expression during social
+Manual FER is subjective, prompting automated CNN-based                       interaction, presentation or public speaking.
+solutions. VGG-16 transfer learning model can be used to                        1)    Image/Video Feed Capture
+improve accuracy, analyzing facial muscle movements.                              The workflow starts by acquiring video or an image using
+Trained on 35,887 Kaggle images, it achieves 91% accuracy,                    camera of the laptop. This serves as the primary input to the
+20% higher than traditional methods, demonstrating deep                       facial analysis pipeline for monitoring real time facial
+learning’s superiority for FER tasks [8]. Lu et al. used limited-             expressions of the user.
+data face recognition by proposing a CNN-based approach
+with data augmentation. The original small dataset is                           2)    Face Detection
+expanded through image transformations, enabling effective                        The system uses advanced face detection algorithm which
+feature extraction. The enhanced CNN achieves superior                        isolates the face from the background which helps subsequent
+recognition accuracy compared to conventional methods [12].                   analysis focus on the facial features which reduces the
+    Facial expressions provide critical insights into human                   interference from other extraneous elements.
+emotions and mental states. Deep CNNs can be used to                            3)    Feature Extraction
+develop an emotion recognition system for improved                                Sophisticated filters and algorithms are used to extract the
+accuracy. A new an Xception-based ensemble model                              information related to facial expression. shades of users
+employing Max Voting technique, where multiple CNN                            emotional state and expression dynamics are captured by
+predictions are aggregated for final classification is proposed.              analyzing various facial regions.
+Evaluated on FER-2013 dataset, this approach demonstrates
+enhanced performance in emotion categorization compared to                      4)    Face Recognizer Component
+conventional methods [13]. The COVID-19 pandemic shifted                          In the face recognizer component extracted data of facial
+education online, necessitating interactive engagement                        features subjected to comprehensive analysis and comparison
+solutions. Deep learning-based approach is proposed                           existing dataset. Utilizing machine learning techniques, the
+using facial emotion recognition to assess real-time student                  system classifies and identifies the user facial expressions
+engagement. By analyzing expressions, an Engagement Index                     based on the facial models and patterns.
+(EI) classifies    learners    as Engaged/Disengaged.    Models                 5)    Model Updating and Training
+(Inception-V3, VGG19, ResNet-50) are evaluated on FER-                            For adaptability and continuous improvement, the scheme
+2013, CK+, RAF-DB, achieving optimal accuracy for live                        undergoes periodic training and updating processes. During
+detection [21]. While student expressions are well-studied,                   this the model is fine tuned with feedback from interaction of
+instructor facial analysis remains unexplored in classroom                    the user and real-world data which enhances the robustness
+communication. An automated feedforward learning model is                     and accuracy of the model.
+used to recognize instructor expressions from lecture videos.
+Using CNN-extracted features and a RELM classifier, this
+method achieves superior accuracy on a new classroom
+dataset and benchmarks (CK+, JAFFE, FER2013),
+outperforming state-of-the-art techniques in F1-score and
+recall [22]. Researchers have proposed various algorithms and
+feature extraction methods for facial recognition across static
+and dynamic frames. Current FER techniques typically
+involve four stages: face detection, preprocessing, feature
+extraction, and expression classification. Multiple datasets are
+employed to implement these methods, with studies focusing
+on improving accuracy at each processing stage [23].
+    Facial expression recognition (FER) remains challenging
+due to occlusion, pose variations, and illumination changes.
+Using modified homomorphic filtering for illumination
+normalization, local region cropping, and a blended feature
+attention network (BFAN) combining residual dilated
+multiscale features with spatial/channel attention. The method
+outperforms 18 existing approaches across seven benchmark
+datasets [24].
+    These seminal works collectively contribute to advancing                                  Fig. 2.   Facial expression activation map
+the field of facial expression recognition, offering insights into              6)    Result Generation
+novel methodologies, architectures, and performance                               A comprehensive result is generated after completion of
+benchmarks. By leveraging these contributions, researchers                    analysis and classification process showing the detected facial
+and practitioners continue to refine and innovate in this critical            expression with great precision. The actionable insights are
+domain, ultimately enhancing our understanding and                            provided by the results for their presentation thereby helping
+utilization of facial expression analysis in various                          the user timely adjustment or improvement in the facial
+applications.                                                                 expression for improved communication and involvement.
+
+                 III.     SYSTEM BLOCK DIAGRAM                                B.  System Specifications
+    Fig. 1 indicates the block schematic of real time facial                    1)    System Architecture
+expression analysis system workflow developed for user to
+
+
+
+
+
+                                                                          3
+ Authorized licensed use limited to: Govt College of Engineering Karad. Downloaded on March 16,2026 at 11:26:01 UTC from IEEE Xplore.  Restrictions apply.
+
+===== PDF PAGE 4 =====
+    Data acquisition and preprocessing stages are involved in                     1)    CNN Model
+the system architecture which helps in continuous input                            CNN architecture is used in the proposed model to acquire
+processing for recognition of facial expression.                               features related to appearance which are very important for the
+  2)    Facial Expression Recognition                                          analysis of facial expressions. 128x128 pixels facial regions
+    To correctly analyze and interpret facial expressions this                 are used to reduce usage of the memory without losing facial
+module involves face feature extraction, expressions                           information which are essential for the analysis. For reducing
+classification and real time processing capacity.                              complexity in the computation and down sample future maps,
+                                                                               CNN consists of different layers of convolution with varying
+  3)    Feedback Mechanism                                                     strides and kernel sizes. For complex pattern learning
+    Percentage of a facial expression is evaluated by                          activation functions like Re LU which introduces non linearity
+complicated feedback mechanism providing detailed insights                     is used. During training dropout layers simplifies overfitting
+into dynamics of their facial expression.                                      while feature maps are transformed into vectors to carry out
+  4)    Testing and Validation                                                 the classification task.
+    For validating performance and ensuring reliability of the                    2)    ResNet50 Model
+system various testing scenarios and procedures are used                           Deep architectures effectively learned by powerful image
+across various use cases.                                                      classification model like ResNet50 which is used in the
+C.  Complexities Involved                                                      system. Its success is in utilization of residual functions that
+                                                                               map input to output. Fully connected layers, identity blocks,
+  1)    Dataset Selection                                                      convolution blocks and convolution layers are comprised in
+    The real challenge is in research and selection of                         the architecture. Features are extracted by Convolutional
+appropriate dataset because of different criteria and quality                  layers while convolutional and identity blocks transform and
+standards used in the research papers.                                         process features, to mitigate vanishing gradient by leveraging
+  2)    Environment Setup                                                      residual connections. Final classification is facilitated by fully
+    Environment setup involves installation and configuration                  connected layers with softmax activation that producing class
+of complex framework of TensorFlow and Keras requiring                         probabilities.
+integration which adds challenges.                                             C.  Complexities Involved
+  3)    Dataset Preprocessing                                                      Many challenges are faced while implementation of the
+    Due to complex structure and size of FER2013 dataset for                   system:
+training consumes lot of time requires attention for details for                  1)    Dataset Selection
+maximum performance.                                                               FER2013 involves complexity which makes it challenging
+  4)    Training Process                                                       for identifying required dataset involving navigating varied
+    Significant time and computational resources are required                  criteria and quality standards.
+for training the dataset using CNN model with integration of                      2)    Environment Setup
+Haar cascade classifier adding to process complications.                           TensorFlow and Keras are integrated in the system which
+  5)    Understanding Training Dynamics                                        posed difficulties in configuring the development
+    In order to optimize training process, it requires deep                    environment.
+understanding of relation between training time and epoch                         3)    Dataset Preprocessing
+count is required, which alleviates the challenges in obtaining                    FER2013 required outmost care due to size and
+peak performance. Based on earlier work and organization                       complexity which need cleaning of the data, normalization
+level this paper proposes domain ontology model for                            and augmentation while preprocessing.
+healthcare applications. The domain ontology approach                             4)    Training Process
+consists of a concept set, a subcategory set, and a URL [10].                      Substantial amount of time and computational resources
+The ontology model's name is represented by the domain                         are required for training CNN model which is increased by
+name. There are multiple categories in the category set,                       integration of Haar cascade classifier and model optimization.
+designated as "group1, group2, group3, and group4.
+            IV.    SYSTEM DESIGN AND DESCRIPTION                                  5)    Understanding Training Dynamics
+                                                                                   Optimizing the training process necessitated a deep
+A.  Dataset                                                                    understanding of the relationship between training time, epoch
+    The facial expression recognition uses two important                       count, and model performance, posing challenges in achieving
+datasets CK+ and FER2013 of which FER2013 is consisting                        optimal results.
+of 35887 grayscale face images which are registered                                The adoption of CNN and ResNet50 models in facial
+automatically for ensuring consistent framing. Seven emotion                   expression recognition underscores their effectiveness in
+categories are included in the dataset which are labeled with                  extracting discriminative features and achieving state-of-the-
+image counts. Additionally, 593 video sequences are involved                   art performance. These models, coupled with rigorous dataset
+in CK+ dataset showing transition of facial expressions from                   selection and meticulous implementation, lay the foundation
+neutral to peak expressions corresponding to seven emotion                     for a robust and efficient facial expression analysis system.
+classes.
+B.   Approach and Methodology                                                                               V.     RESULTS
+                                                                                  1)    ResNet-50 Model
+
+
+
+
+
+
+
+                                                                            4
+ Authorized licensed use limited to: Govt College of Engineering Karad. Downloaded on March 16,2026 at 11:26:01 UTC from IEEE Xplore.  Restrictions apply.
+
+===== PDF PAGE 5 =====
+    The FER2013 dataset served as the foundation for training                     more consistently and reaches lower values compared to the
+our model, while our custom dataset was curated to validate                       first run, indicating better generalization performance. The
+the obtained results.                                                             model is likely performing better on unseen data, which is
+    Training the model in an emotion classifier code using                        desirable for real-world applications.
+ResNet-50 Algorithm. Above are the steps representing the
+layers and operations in a Residual Network algorithm.
+    As shown in fig. 4 these steps are typically part of a
+ResNet50 architecture designed for tasks like image
+classification, object detection, or segmentation.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+                                                                                       Fig. 5.   Decreased model’s loss with increasing number of epochs
+
+                                                                                  B.  CNN-based Model
+                                                                                       We explored making our own dataset to assess the
+                                                                                  performance of our trained CNN model, analyzing its output
+                                                                                  in terms of accuracy and confusion matrix results.
+       Fig. 3.   ResNet50 architecture steps while training our model
+
+    The output shows the progress of training over epochs
+where each epoch represents one complete pass through the
+training dataset. The "loss" values indicate the training loss,
+which is a measure of how well the model is performing on                                             Fig. 6.   Accuracy after giving Epochs
+the training data. It represents the discrepancy between the
+actual output and the expected output during training. Lower                           As shown in the fig. 6, we get the accuracy of
+values indicate better performance. Additionally, it shows the                    approximately 49% by giving a 16 epochs which is very less
+validation loss ("val_loss") on a separate set of data that the                   for training the model accurately. And, as we increase the
+model hasn't seen during training.                                                number of epochs to train the CNN-based model, the accuracy
+    This output is from a subsequent training run, potentially                    increases gradually thus giving a better output.
+with more of the architecture modifications majorly the                                Fig. 7 accuracy graph illustrates the disparities between
+number of epochs.                                                                 Training accuracy vs Validation accuracy by the model during
+                                                                                  training, as well as the Tested accuracy vs Validation accuracy.
+                                                                                     1)    Confusion Matrix
+
+                                                                                           The fig. 8 shows the Confusion Matrix for above
+                                                                                       result,
+
+
+
+
+
+
+
+
+
+
+        Fig. 4.   Trained model on the Fer2013 dataset with 2 epoch
+
+    Similar to the first output, it shows the progress of training
+over epochs, including the training loss and validation loss.                       Fig. 7.   Training accuracy vs Validation accuracy and Tested accuracy vs
+    The model's loss (training loss) decreases over epochs, as                                                Validation accuracy graph.
+indicated by the "loss" values. The validation loss decreases
+
+
+
+
+
+                                                                               5
+  Authorized licensed use limited to: Govt College of Engineering Karad. Downloaded on March 16,2026 at 11:26:01 UTC from IEEE Xplore.  Restrictions apply.
+
+===== PDF PAGE 6 =====
+                                                                                 computational overload, 10 to 15 hours are required to
+                                                                                 complete the training epochs, ranging from 100 to 150.
+                                                                                     This proposed system provides deeper insights in the field
+                                                                                 of CV and ML. CNN and ResNet algorithm is used to
+                                                                                 implement the real-time analysis of facial expressions for
+                                                                                 aiding to overcome anxiety of public speaking.
+                                                                                     While handling sensitive data like facial images
+                                                                                 importance of the ethics are considered.
+                                                                                                           VII.    CONCLUSION
+                                                                                     This proposed system addresses the common problem of
+                                                                                 the individuals having anxiety issues with public speaking.
+                                                                                 This AI system uses CNN and ResNet50 algorithms for facial
+                                                                                 expression analysis in real time.
+                                                                                 In conclusion, our project presents a comprehensive solution
+                                                                                 to address the prevalent issue of public speaking anxiety
+               Fig. 8.   Confusion Matrix of proposed model                      among young individuals. This system provides real time
+                                                                                 insights for managing their anxiety efficiently.
+    Hence, we can conclude that we achieved a 49% accuracy                           The number of epochs is increased during experimentation
+by maximizing the number of epochs and improving our CNN                         and we observed that it increases accuracy of the model which
+model through training and testing, as demonstrated in the                       further refines the system. We have planned future work to
+displayed confusion matrix.                                                      compare CNN and RoseNet50 to find most effective
+                           VI.    DISCUSSION                                     algorithm for facial expression recognition. In order to
+                                                                                 enhance user speaking confidence webcam can be integrated
+    Loss Convergence: In Fig. 4 and Fig. 5, we see a gradual                     in the system to do real time analysis of facial expression. with
+decrease in both training loss and validation loss over the                      this cutting-edge technology and user centric design user can
+epochs. This indicates that the model is learning to better fit                  become effective communicator leading to personal and
+the training data and generalizing well to unseen data.                          professional growth.
+However, it's essential to monitor if the loss values stabilize or                   In future this system offers tremendous potential in
+continue to decrease over more epochs. Model Performance:                        multiple dimensions of growth. By using improved training,
+The second training run, that is, Fig. 5 seems to yield better                   larger datasets, new neural networks architecture model
+results compared to Fig. 4. This is evident from the                             performance can be enhanced to a great extent. Emotional
+consistently lower validation loss values achieved throughout                    understanding can be enhanced by using voice and body
+the epochs. Lower validation loss implies that the model is                      language while Real-time feedback will help in social
+performing better on unseen data, which is a crucial indicator                   interactions and public speaking. Cultural relevance can also
+of model effectiveness. Training Duration: Both training runs                    be ensured based on the context. For immersive training
+take a considerable amount of time, with each epoch lasting                      AR/VR also can be used to address anxiety of social
+several minutes. This suggests that the training process may                     interaction and public speaking and efficient computing.
+be resource-intensive, potentially due to the complexity of the
+model architecture and also due to the size of the Fer-2013                                                     REFERENCES
+dataset. Accuracy achieved: In Fig. 7, the graph on the left                     [1]  S. Minaee, M. Minaei, A. Abdolrashidi, "Deep-emotion: Facial
+shows how well the model performs on the training data                                expression recognition using attentional convolutional network,"
+(training accuracy) and data it hasn't seen before (validation                        Sensors 2021, 21(9), 3046; https://doi.org/10.3390/s21093046.
+accuracy) as training progresses. The graph on the right                         [2]   O. Arriaga, P. G. Ploger, M. Valdenegro, "Real-time Convolutional
+represents how the model's performance (training loss)                                Neural Networks for Emotion and Gender Classification", Free and
+changes during training, along with its performance on unseen                         Open-Source software Conference (FrOSCon) e.V, 2017,
+data (validation loss). These graphs help us see if the model is                 [3]    https://doi.org/10.48550/arXiv.1710.07557
+learning well over time and whether it's fitting the data too                    [4]   A. Savoiu, J. Wong, "Recognizing Facial Expressions Using Deep
+closely (overfitting) or not well enough (underfitting).                              Learning," 2017. https://api.semanticscholar.org/CorpusID:8374981
+                                                                                 [5]    K. He, X. Zhang, S. Ren, J. Sun, "Deep Residual Learning for Image
+A.  Confusion Matrix                                                                  Recognition," 2016.
+    Fig. 8 represents the model's performance in recognizing                     [6]    https://doi.org/10.48550/arXiv.1512.03385
+different facial expressions in CK+ dataset. Each row and                        [7]    T. -H. S. Li, P. -H. Kuo, T. -N. Tsai and P. -C. Luan, "CNN and LSTM
+column in the confusion matrix corresponds to a specific facial                       Based Facial Expression Analysis Model for a Humanoid Robot,"
+expression label. The numbers in the matrix indicate how                              in IEEE Access, vol. 7, pp. 93998-94011, 2019, doi:
+many instances of each expression were correctly or                                   10.1109/ACCESS.2019.2928364.
+incorrectly classified by the model. By analyzing this matrix,                   [8]   Minaee, S., Minaei, M., & Abdolrashidi, A. (2021). Deep-Emotion:
+                                                                                      Facial Expression Recognition Using Attentional Convolutional
+we have gained insights into which facial expressions the                             Network. Sensors, 21(9), 3046. https://doi.org/10.3390/s21093046.
+model is predicting accurately and where it may be struggling.                   [9]    Recognizing Facial Expressions Using Deep Learning [byA Savoiu, J
+    49% accuracy rate is achieved in special expression                               Wong
+                                                                                      http://vision.stanford.edu/teaching/cs231n/reports/2017/pdfs/224.pdf ]
+recognition after running 16 epochs, which is significant                        [10]  O. Khajuria, R. Kumar and M. Gupta, "Facial Emotion Recognition
+improvement for the system. As we increased the number of                             using CNN and VGG-16," 2023 International Conference on Inventive
+epoch the accuracy is increased gradually at the cost
+
+
+
+
+
+                                                                             6
+  Authorized licensed use limited to: Govt College of Engineering Karad. Downloaded on March 16,2026 at 11:26:01 UTC from IEEE Xplore.  Restrictions apply.
+
+===== PDF PAGE 7 =====
+      Computation Technologies (ICICT), Lalitpur, Nepal, 2023, pp. 472-                   [18]  Pramerdorfer, C. and Kampel, M., “Facial expression recognition using
+      477, doi: 10.1109/ICICT57646.2023.10133972.                                                convolutional neural networks: state of the art.”,
+[11] Octavio Arriaga, Paul G. Ploger, Matias Valdenegro, “Real-time                              https://doi.org/10.48550/arXiv.1612.02903.
+      Convolutional Neural Networks for Emotion and Gender                                [19]  K. He, X. Zhang, S. Ren, and J. Sun, "Deep Residual Learning for
+      Classification,” Free and Open-Source software Conference                                  Image Recognition," in Proc. IEEE Conf. on Computer Vision and
+      (FrOSCon) e.V , 2017. https://doi.org/10.48550/arXiv.1710.07557                            Pattern Recognition (CVPR), Las Vegas, NV, USA, pp. 770–778, June
+[12] Computer Recognition of Human Faces by Kanade,                                              2016. doi: 10.1109/CVPR.2016.90.
+      Available:https://www.ri.cmu.edu/pub_files/pub3/kanade_takeo_1977                   [20] O. Arriaga, M. Valdenegro-Toro, and P. Plöger, "Real-time
+      _1/kanade_takeo_1977_1.pdf                                                                 convolutional neural networks for emotion and gender classification,"
+[13]  Mengyi Liu, Shiguang Shan, Ruiping Wang, and Xilin Chen. 2014.                             arXiv preprint arXiv:1710.07557, 2017.
+      Learning Expressionlets on Spatio-temporal Manifold for Dynamic                     [21]  Arriaga O, Valdenegro-Toro M, Plöger P. Real-time convolutional
+      Facial Expression Recognition. In Proceedings of the 2014 IEEE                             neural networks for emotion and gender classification. arXiv preprint
+      Conference on Computer Vision and Pattern Recognition (CVPR '14).                          arXiv:1710.07557. 2017 Oct 20.
+      IEEE Computer Society, USA, 1749–1756. [22]  O. Arriaga, P. G. Plöger, and M. Valdenegro, “Real-time convolutional
+      https://doi.org/10.1109/CVPR.2014.226                                                      neural networks for emotion and gender classification,” in Proc. Free
+[14]  Lu, P., Song, B., & Xu, L. (2021). Human face recognition based on                         and Open-Source Software Conf. (FrOSCon), 2017.
+      convolutional neural network and augmented dataset. Systems Science                 [23] S. Gupta, P. Kumar, and R. K. Tekchandani, “Facial emotion
+      &amp; Control Engineering, 9(sup2), 29–37.                                                 recognition based real-time learner engagement detection system in
+      https://doi.org/10.1080/21642583.2020.1836526                                              online learning context using deep learning models,” Multimedia Tools
+[15]  S. Shirsath, V. Vikhe and P. Vikhe, "Xception CNN-Ensemble Learning                        and Applications, vol. 82, no. 8, pp. 11365–11394, Mar. 2023.
+      Based Facial Emotion Recognition," 2022 6th International                           [24]  Y. K. Bhatti, A. Jamil, N. Nida, M. H. Yousaf, S. Viriri, and S. A.
+      Conference on Computing, Communication, Control and Automation                             Velastin, “Facial expression recognition of instructor using deep
+      (ICCUBEA, Pune, India, 2022, pp. 1-4, doi:                                                 features and extreme learning machine,” Computational Intelligence
+      10.1109/ICCUBEA54992.2022.10011111.                                                        and Neuroscience, vol. 2021, pp. 1–7, Apr. 2021.
+[16]   Karan Sikka, Gaurav Sharma, Marian Bartlett, “LOMO: Latent Ordinal                 [25]  R. Banerjee, S. De, and S. Dey, “A survey on various deep learning
+      Model for Facial Analysis in Videos”,                                                      algorithms for an efficient facial expression recognition system,” Int. J.
+      https://doi.org/10.48550/arXiv.1604.01500                                                  Image Graphics, vol. 23, no. 03, p. 2240005, 2023.
+[17]  He, K., Zhang, X., Ren, S. and Sun, J., “Deep residual learning for                 [26]  M. Karnati, A. Seal, J. Jaworek-Korjakowska, and O. Krejcar, “Facial
+      image recognition.” In Proceedings of the IEEE conference on                               expression recognition in-the-wild using blended feature attention
+      computer vision and pattern recognition(CVPR 2016), (pp. 770-778).                         network,” IEEE Trans. Instrum. Meas., 2023.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+                                                                                      7
+  Authorized licensed use limited to: Govt College of Engineering Karad. Downloaded on March 16,2026 at 11:26:01 UTC from IEEE Xplore.  Restrictions apply.

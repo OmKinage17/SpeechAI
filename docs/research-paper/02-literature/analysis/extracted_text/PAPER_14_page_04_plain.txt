@@ -1,0 +1,44 @@
+IV. R ESULT AND DISCUSSION: 
+The LSTM model is built to detect the vocal emotion of 
+the user. The accuracy of the model on the training set is
+found to be 99.98 % and the validation accuracy is 90.68% 
+as shown in Fig 6.  
+Fig. 6. Accuracy Graph for voice model 
+The training loss for the model was nearly 7 x 10-5  and 
+for the validation, the loss was 0.47.  
+Fig. 7. Loss graph for voice model 
+TABLE I. C OMPARISON OF PROPOSED ARCHITECTURE WITH THE 
+LITERATURE[11] 
+Model Test Acc. Validation Acc.
+1D CNN + LSTM 48.8% 61.6%
+4 Layer 2D CNN 65% 70.31%
+1 Layer 2D CNN 53% 56%
+3 Layer 3D CNN 55% 66%
+2D CNN with Global Avg. Pool 66% 70%
+LSTM (proposed model) 90.68% 99.98%
+Here in fig 8, it can be seen that the Training Loss and 
+Validation Loss are decreasing with the number of epochs. 
+Fig. 8. Loss Function For Face Emotion Model 
+  
+Fig. 9. Accuracy of Mode l for Face Emotion Model 
+TABLE II. C OMPARISON OF PROPOSED FACE EMOTION MODEL
+ARCHITECTURE WITH THE LITERATURE[12] 
+Model Test Acc.
+DenseNet 63%
+Human Level 65%
+Proposed model 67.37%
+Here in table 2 accuracy of testing data is compared with the 
+existing architecture.
+Fig. 10. User Interface 
+Here, in fig 10 an image of the frontend side of the website 
+with a proper User Interface conveying the motive of the idea with 
+a concise explanation. 
+Fig. 11. Real-time image and voice capturing window with output 
+As shown in Fig 11, the web page opens a live camera which 
+sends data from the front end to the backend framework where the 
+input is provided in the form of images and voice recordings and 
+output is evaluated and results are displayed on the front end as per 
+Fig 12. Instantaneous outputs of the predictions are also provided 
+on this screen itself. 
+4
+Authorized licensed use limited to: GOVERNMENT COLLEGE OF ENGINEERING. Downloaded on March 14,2026 at 07:17:59 UTC from IEEE Xplore.  Restrictions apply. 

@@ -1,0 +1,111 @@
+A. Al-Ali et al.: Detection of Dysarthria Severity Levels Using AI Models: A Review
+is marked by ‘‘higher order’’ errors, including metathesis
+and segment addition, alongside errors that suggest a lack of
+coordination in articulation. These characteristics suggest a
+relatively significant level of damage to the neural system[3].
+Traditionally, dysarthria is classified into several subtypes,
+including spastic, flaccid, hypokinetic, hyperkinetic, ataxic,
+and mixed. More recently, additional subtypes such as
+unilateral upper motor neuron dysarthria and undetermined
+dysarthria have been recognized [4]. Dysarthria can occur at
+any stage of life. Common causes encompass stroke, severe
+head injury, brain tumors, Parkinson’s disease, multiple
+sclerosis, motor neuron disease, cerebral palsy, Down’s
+syndrome, and certain medications, including those used
+to treat epilepsy, which may induce a side effect [2].
+The severity of dysarthria is determined by the degree
+of involvement in the affected body regions caused by
+the underlying condition. Assessment of dysarthria means
+mainly grading its severity. This is typically performed by
+speech-language pathologists (SLPs) using some descriptive
+terms, but it can be a time-consuming and labor-intensive
+process with variations between different SLPs. Thus, it is
+essential to have objective methods of evaluating the level
+of intelligibility in dysarthria cases [5]. For this purpose,
+machine learning-based models were developed for auto-
+matic assessment of dysarthrias’ levels of severity to achieve
+enhanced diagnostic accuracy, consistency, and reliability,
+all while maintaining cost-effectiveness and expediency [6].
+In both paths, features are extracted from the candidate
+samples to help the underlying system for classification,
+where there are specific sets of features for each type of
+dysarthria. To our knowledge, this is the first comprehensive
+review that analyzes the works of classifying dysarthria cases
+based on the levels of severity. In the literature, several gaps
+warrant further research in conducting a systematic review
+on classifying dysarthria based on severity levels. These gaps
+include the absence of a review focused explicitly on severity-
+based classification, limited research on severity levels within
+specific populations [7], [8] [9], [10] (population-specific
+considerations), a lack of standardized measures for assessing
+severity [8], [11] [12], [13] (measurement challenges), the
+integration of technology in severity classification [14]
+(technological advancements), a need for a comparative
+analysis of existing classification systems [15] (evaluation
+of existing approaches), specific causes of dysarthria [16]
+(etiological factors), general treatment helping clinicians for
+stable dysarthria [17] (treatment approaches) and automated
+intelligibility assessment [18] (technology-driven assessment
+methods). Addressing these gaps through a systematic review
+would offer valuable insights for clinicians, researchers,
+and stakeholders involved in dysarthria assessment and
+treatment.
+In this systematic review, we aim to answer the below
+research questions:
+• What are the optimal set and type of features that
+are consistently effective across various severity levels
+of dysarthria, enabling automated classification of
+patients?
+• Which artificial intelligence techniques are most suit-
+able for accurately classifying dysarthria patients, con-
+sidering factors such as training time efficiency and high
+accuracy?
+The rest of the paper is organized as follows: Section 2 will
+show the strategy followed in our research, Section 3 presents
+how dysarthric cases are classified based on clinical tech-
+niques, Section 4 will show the same for Section 3, but based
+on machine learning techniques, Section 5 discusses the
+results shown in the two previous sections and analyses them.
+Section 6 refers to some common limitations of the related
+work. Section 7 suggests a few points to solve the gap in this
+research area, and finally, the Conclusion in Section 8 will
+summarize our work and highlight our findings in this
+review.
+II. SEARCH STRATEGY
+A comprehensive exploration was conducted on various elec-
+tronic databases, including ACM, EMBASE, SpringerLink,
+PubMed, Scopus, IEEE, MDPI, Elsevier, and some other con-
+ferences popular in the area, based on the search keywords:
+‘‘classification’’ AND ‘‘Dysarthria’’ AND ‘‘severity levels’’
+or ‘‘Assessment’’ AND ‘‘Dysarthria’’ AND ‘‘Intelligibility.’’
+Figure 1 shows the search strategy process.
+A total of 978 publications were found. After deleting
+the duplicates, 733 publications passed through a screening
+process where only the articles that contained the keywords
+in their titles, abstracts, and keywords were selected, and
+the excluded publications were based on the following
+criteria:(1) reviews and surveys are not considered, (2)
+articles do not have the main keywords in their titles
+and abstracts, (3) general chapters related to motor speech
+disorders are not considered, and (4) other types of disorders
+like Dysphagia or Dementia.
+The second stage of the study search is knowing the
+eligibility of each publication to be selected for the analysis
+later on in this study. The exclusion criteria in this stage
+are (1) The tools or software for rehabilitation or therapy,
+(2) automatic recognition systems or the identification of
+dysarthria, (3) reviews and surveys related to dysarthria or
+one of its specific types or causes, (4) the impact of specific
+features of dysarthric cases, and (5) the binary classification
+of dysarthria.
+The final publications are 44 articles mainly related to
+classifying dysarthria patients based on severity levels and
+assessing the intelligibility factor as severity levels.
+As our primary goal is to classify dysarthric cases based
+on severity levels, we will refer to both types: clinical or
+human-based and AI or machine learning-based techniques.
+We will highlight the methods, extracted features, and the
+datasets they evaluated the models on. Figure 2 shows the
+taxonomy of our review in classifying dysarthria based on
+the severity levels.
+48224 VOLUME 12, 2024

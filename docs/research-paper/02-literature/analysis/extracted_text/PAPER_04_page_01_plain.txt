@@ -1,0 +1,55 @@
+Received 10 September 2025, accepted 27 September 2025, date of publication 10 October 2025,
+date of current version 17 October 2025.
+Digital Object Identifier 10.1 109/ACCESS.2025.36201 14
+Artificial Intelligence for Speech Classification
+and Enhancement of Speech and Language
+Disorders: Techniques, Applications, and Future
+Directions
+M. S. REMYA
+ 1, RAGHU RAMAN
+ 2, (Senior Member, IEEE), RAVI SANKARAN
+ 3,
+VINOD NAMBOODIRI 4, AND PREMA NEDUNGADI
+ 1
+1Amrita School of Computing, Amrita Vishwa Vidyapeetham, Amritapuri 690525, India
+2Amrita School of Business, Amrita Vishwa Vidyapeetham, Amritapuri 690525, India
+3Amrita School of Medicine, Amrita Vishwa Vidyapeetham, Kochi 682024, India
+4Department of Computer Science and Engineering, Lehigh University, Bethlehem, PA 18015, USA
+Corresponding authors: M. S. Remya (remyams@am.amrita.edu) and Prema Nedungadi (mailto:prema@am.amrita.edu)
+ABSTRACT Artificial intelligence (AI) has advanced the classification and management of speech and
+language disorders, by learning diagnostic patterns from acoustic, prosodic, and linguistic signals. Speech
+production relies on coordinated respiratory, phonatory, articulatory, and cognitive mechanisms. Disruptions
+in these systems, particularly due to neurodegenerative diseases such as Parkinson’s disease, Alzheimer’s
+disease, and dysarthria, can lead to speech impairments affecting clarity, fluency, and timing. This systematic
+literature review synthesizes insights from 231 studies (2007–2024) on machine learning (ML) and deep
+learning (DL) techniques for classifying and analyzing 16 distinct speech and language disorders, with
+emphasis on neurodegenerative conditions. This review highlights the progression from traditional ML
+approaches, such as support vector machines, to advanced DL architectures, including convolutional and
+recurrent neural networks, and explores the potential of hybrid and multimodal models. Feature extraction
+methods—acoustic, prosodic, and linguistic—are analyzed for their ability to capture speech complexi-
+ties, whereas multimodal frameworks that integrate acoustic, linguistic, and physiological signals show
+promise for increased diagnostic accuracy. In addition to classification, emerging work has focused on
+deep learning-based speech enhancement methods aimed at improving intelligibility and signal quality
+for pathological speech. Techniques such as multi-scale feature fusion and attentive recalibration network
+(MFFR-net), noise-aware variational autoencoders, LLM (Large language models)-integrated communica-
+tion aids, and ultrasound-guided reconstruction for impaired articulation are enhancing the clarity of speech
+inputs for downstream diagnostic tasks. These approaches are especially beneficial for noisy environments
+and low-resource users, providing improved preprocessing pipelines for classification systems. The key
+challenges identified include the lack of longitudinal and cross-cultural datasets and the limited explainability
+of artificial intelligence (AI) models in clinical contexts. LLMs and adaptive techniques are identified
+as opportunities to enable disorder-agnostic frameworks and personalized care. Future research should
+prioritize multimodal feature integration, disorder-specific modeling, joint modeling of enhancement and
+classification and the creation of more comprehensive datasets to increase the accuracy, generalizability, and
+clinical adoption of AI-based speech and language disorder classification systems.
+INDEX TERMS Classification, speech enhancement, feature extraction, speech and language disorders,
+systematic review.
+The associate editor coordinating the review of this manuscript and
+approving it for publication was Md. Abdur Razzaque
+ .
+I. INTRODUCTION
+Speech and language disorders refer to difficulties in com-
+munication, but they differ in nature. Speech and language
+177136
+
+ 2025 The Authors. This work is licensed under a Creative Commons Attribution 4.0 License.
+For more information, see https://creativecommons.org/licenses/by/4.0/ VOLUME 13, 2025

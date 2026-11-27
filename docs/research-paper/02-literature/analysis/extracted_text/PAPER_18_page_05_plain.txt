@@ -1,0 +1,83 @@
+ 
+Fig. 5. The questions asked by DevOps Eng., Software Eng., and HR Manager 
+ 
+Fig. 6.  Evaluation of the answers given by the interviewee 
+ 
+Fig. 7.  Evaluation done by All individual Interviewers 
+ 
+Fig. 8. Conclusion and Overall evaluation and improvements 
+IV.  EXPERIMENTS AND RESULTS 
+Smart Prep is an interactive platform that uses the OpenAI 
+ChatGPT API for realistic interview practice. A study was 
+conducted to assess its effectiveness in improving interview 
+skills, with participants from various professional 
+backgrounds. The platform allows users to practice at their 
+own pace, making it flexible for different learning styles. 
+A.  User Feedback Mechanism 
+      Post-session surveys were collected to gather user 
+insights. Feedback focused on usability, question relevance, 
+and feedback quality. This helps Smart Prep improve 
+continuously based on user needs. 
+B.  Key Findings from User feedback  
+     Table  II. presents the summarized responses from the user 
+survey, highlighting overall satisfaction and effectiveness 
+TABLE II.      SUMMARY OF USER FEEDBACK RATINGS 
+Feedback 
+Criteria 
+Positive 
+Responses(%) 
+Neutral 
+Responses(%) 
+Negative 
+Responses(%) 
+Ease of Use 80% 15% 5% 
+Visual Design 
+& UI 
+85% 10% 5% 
+Relevance of 
+Questions 
+90% 7% 3% 
+Clarity of 
+Feedback 
+85% 12% 3% 
+ 
+The results indicate that the majority of users found Smart 
+Prep easy to use, visually engaging, and highly relevant to 
+their interview preparation needs. The clarity of feedback also 
+received a strong positive response, reinforcing the platform's 
+effectiveness. 
+C. Observed Improvement in Interview Skill 
+      Improvement in Skills A scoring system tracked users’ 
+progress, showing improvement over time: 
+Example Observations: 
+Initial Interactions : In initial responses, users averaged a 
+baseline score of around 60%, indicating areas for growth in 
+interview readiness. 
+Subsequent Interactions: As users continued practicing and 
+incorporating feedback, average scores increased to around 
+75%, indicating substantial progress. 
+Advanced Practice: Many users achieved an average score of 
+85% or higher after repeated e ngagement, demonstrating 
+significant improvement in clarity, structure, and confidence 
+in their responses. 
+D. Quantitative Insights from User Experience 
+     Table III. presents the observed response times for 
+different interaction types, highlighting the efficiency of 
+Smart Prep. 
+TABLE III.      EFFICIENCY OF RESPONSE 
+Interaction Type Average Response Time 
+Short Question 3.0 Sec 
+Long Question 5.0 Sec 
+Agent Switching 1.5 Sec  
+V. DISCUSSION AND FUTURE WORK 
+      Smart Prep is a significant step forward in interview 
+preparation, providing realistic simulations and valuable 
+feedback. Its strengths include adaptive feedback and 
+interactive design that mimic real -world scenarios, boosting 
+users' confidence and skills. However, it has some 
+limitations, such as r eliance on internet connectivity and 
+potential variations in responses, which should be considered 
+when evaluating its effectiveness. 
+ 
+ 
+Authorized licensed use limited to: GOVERNMENT COLLEGE OF ENGINEERING. Downloaded on March 14,2026 at 07:20:39 UTC from IEEE Xplore.  Restrictions apply. 

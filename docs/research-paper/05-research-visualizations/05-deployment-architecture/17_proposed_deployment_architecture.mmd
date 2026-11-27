@@ -1,0 +1,67 @@
+flowchart TB
+    subgraph client[Client / presentation layer]
+        capture[React browser client - source backed]
+        session[Session IDs, timestamps, chunk sequence and reconnect - proposed]
+        ui[Feedback dashboard / practice history - existing; live updates - proposed]
+    end
+    subgraph edge[Proposed edge / transport deployment]
+        tls[HTTPS / WSS ingress and request limits - proposed]
+        ws[WebSocket gateway: identity, ownership, routing and events - proposed]
+        rest[REST uploads and report retrieval - existing; stream fallback - proposed]
+    end
+    capture --> tls --> ws
+    session --> ws
+    rest <--> ui
+    ws --> ui
+    subgraph server[FastAPI AI server / proposed worker deployment]
+        api[Existing API and model adapters; stream synchronization and quality checks proposed]
+        queue[Bounded job queue / independent CPU or GPU workers - proposed]
+        api --> queue
+        subgraph speech[Speech / audio]
+            audio[FFmpeg 16 kHz mono preparation - existing]
+            asr[Whisper base ASR / timestamps - existing]
+            events[Rate, filler, repetition and pause rules - existing]
+            audio --> asr --> events
+        end
+        subgraph acoustic[Local ML scorer - optional existing component]
+            waveform[Peak-normalized waveform / maximum 15 seconds]
+            model[Pretrained Wav2Vec2-base + attentive pooling + 256-128-6 head]
+            predictions[Six proxy outputs: WPM, filler, stammer, pause, clarity, proxy WER]
+            waveform --> model --> predictions
+        end
+        subgraph visual[Visual signals]
+            frames[OpenCV / sampled frames - existing]
+            landmarks[MediaPipe face and pose geometry - existing]
+            expression[Expression inference - proposed; DeepFace candidate]
+            frames --> landmarks
+            frames -.-> expression
+        end
+        subgraph language[Language pipeline - proposed]
+            text[Aligned transcript / shared session clock]
+            encoder[BERT or RoBERTa candidate]
+            heads[Task-specific grammar / vocabulary heads and calibration]
+            text --> encoder --> heads
+        end
+        queue --> audio
+        queue --> waveform
+        queue --> frames
+        queue --> text
+        asr -. transcript route proposed .-> text
+        fusion[Batch features / partial fusion existing; synchronized validity-masked fusion proposed]
+        events --> fusion
+        predictions --> fusion
+        landmarks --> fusion
+        expression -.-> fusion
+        heads -.-> fusion
+        scoring[Existing heuristic / local-regression / available-weight paths; unified calibration proposed]
+        feedback[Rule advice and optional generation existing; incremental evidence-linked delivery proposed]
+        fusion --> scoring --> feedback
+    end
+    ws --> api
+    rest --> api
+    feedback -. stream events .-> ws
+    atlas[(MongoDB Atlas hosting proposed; existing MongoDB data paths)]
+    artifacts[Versioned model artifact store proposed; local checkpoint and scaler existing]
+    feedback -. persisted results .-> atlas
+    atlas -. history through API .-> api
+    artifacts -. approved model and scaler loads .-> api

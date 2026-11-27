@@ -1,0 +1,23 @@
+[12] S. Minaee, M. Minaei, and A. Abdolrashidi, “Deep-emotion: Facial ex-
+pression recognition using attentional convolutional network,” Sensors,
+vol. 21, no. 9, p. 3046, 2021.
+[13] Z. Shi and Z. Tan, “Expression recognition method based on attention
+neural network,” in Proc. 33rd Chinese Control and Decision Conference
+(CCDC), IEEE, May 2021, pp. 856–860.
+[14] A. Mollahosseini, B. Hasani, and M. H. Mahoor, “Affectnet: A database
+for facial expression, valence, and arousal computing in the wild,” IEEE
+Trans. Affective Computing , vol. 10, no. 1, pp. 18–31, 2017.
+[15] S. Minaee, M. Minaei, and A. Abdolrashidi, “Deep-emotion: Facial ex-
+pression recognition using attentional convolutional network,” Sensors,
+vol. 21, no. 9, p. 3046, 2021.
+[16] C. Pramerdorfer and M. Kampel, “Facial expression recognition us-
+ing convolutional neural networks: state of the art,” arXiv preprint
+arXiv:1612.02903, 2016.
+[17] P. Giannopoulos, I. Perikos, and I. Hatzilygeroudis, “Deep learning
+approaches for facial emotion recognition: A case study on FER-2013,”
+in Advances in Hybridization of Intelligent Methods: Models, Systems
+and Applications , Cham: Springer International Publishing, 2017, pp.
+1–16.
+[18] Y . Khaireddin and Z. Chen, “Facial emotion recognition: State of the
+art performance on FER2013,” arXiv preprint arXiv:2105.03588 , 2021.
+Authorized licensed use limited to: Govt College of Engineering Karad. Downloaded on March 16,2026 at 11:27:19 UTC from IEEE Xplore.  Restrictions apply. 

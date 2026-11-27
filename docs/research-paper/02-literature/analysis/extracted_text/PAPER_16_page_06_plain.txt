@@ -1,0 +1,110 @@
+ 
+ 
+Fig. 8. Confusion Matrix of proposed model 
+Hence, we can conclude that we achieved a 49% accuracy 
+by maximizing the number of epochs and improving our CNN 
+model through training and testing, as demonstrated in the 
+displayed confusion matrix. 
+VI. DISCUSSION 
+Loss Convergence: In Fig. 4 and Fig. 5, we see a gradual 
+decrease in both training loss and validation loss over the 
+epochs. This indicates that the model is learning to better fit 
+the training data and generalizing well to unseen data. 
+However, it's essential to monitor if the loss values stabilize or 
+continue to decrease over more epochs. Model Performance: 
+The second training run, that is, Fig. 5 seems to yield better 
+results compared to Fig. 4. This is evident from the 
+consistently lower validation loss values achieved throughout 
+the epochs. Lower validation loss implies that the model is 
+performing better on unseen data, which is a crucial indicator 
+of model effectiveness. Training Duration: Both training runs 
+take a considerable amount of time, with each epoch lasting 
+several minutes. This suggests that the training process may 
+be resource-intensive, potentially due to the complexity of the 
+model architecture and also due to the size of the Fer-2013 
+dataset. Accuracy achieved: In Fig. 7, the graph on the left 
+shows how well the model performs on the training data 
+(training accuracy) and data it hasn't seen before (validation 
+accuracy) as training progresses. The graph on the right 
+represents how the model's performance (training loss) 
+changes during training, along with its performance on unseen 
+data (validation loss). These graphs help us see if the model is 
+learning well over time and whether it's fitting the data too 
+closely (overfitting) or not well enough (underfitting).  
+A. Confusion Matrix 
+Fig. 8 represents the model's performance in recognizing 
+different facial expressions in CK+ dataset. Each row and 
+column in the confusion matrix corresponds to a specific facial 
+expression label. The numbers in the matrix indicate how 
+many instances of each expression were correctly or 
+incorrectly classified by the model. By analyzing this matrix, 
+we have gained insights into which facial expressions the 
+model is predicting accurately and where it may be struggling. 
+49% accuracy rate is achieved in special expression 
+recognition after running 16 epochs, which is significant 
+improvement for the system. As we increased the number of 
+epoch the accuracy is increased gradually at the cost 
+computational overload, 10 to 15 hours are required to 
+complete the training epochs, ranging from 100 to 150. 
+This proposed system provides deeper insights in the field 
+of CV and ML. CNN and ResNet algorithm is used to 
+implement the real-time analysis of facial expressions for 
+aiding to overcome anxiety of public speaking. 
+While handling sensitive data like facial images 
+importance of the ethics are considered.  
+VII. CONCLUSION 
+This proposed system addr esses the common problem of 
+the individuals having anxiety issues with public speaking. 
+This AI system uses CNN and ResNet50 algorithms for facial 
+expression analysis in real time.  
+In conclusion, our project presents a comprehensive solution 
+to address the prevalent issue of public speaking anxiety 
+among young individuals. This system provides real time 
+insights for managing their anxiety efficiently. 
+The number of epochs is increased during experimentation 
+and we observed that it increases accuracy of the model which 
+further refines the system. We have planned future work to 
+compare CNN and RoseNet50 to find most effective 
+algorithm for facial expression recognition. In order to 
+enhance user speaking confidence webcam can be integrated 
+in the system to do real time analysis of facial expression. with 
+this cutting-edge technology and user centric design user can 
+become effective communicator leading to personal and 
+professional growth. 
+In future this system offers tremendous potential in 
+multiple dimensions of growth. By using improved training, 
+larger datasets, new neural networks architecture model 
+performance can be enhanced to a great extent. Emotional 
+understanding can be enhanced by using voice and body 
+language while Real-time feedback will help in social 
+interactions and public speaking. Cultural relevance can also 
+be ensured based on the context. For immersive training 
+AR/VR also can be used to address anxiety of social 
+interaction and public speaking and efficient computing. 
+REFERENCES 
+[1] S. Minaee, M. Minaei, A. Abdolrashidi, "Deep-emotion: Facial 
+expression recognition using attentional convolutional network," 
+Sensors 2021, 21(9), 3046; https://doi.org/10.3390/s21093046. 
+[2] O. Arriaga, P . G. Ploger, M. Valdenegro, "Real-time Convolutional 
+Neural Networks for Emotion and Gender Classification", Free and 
+Open-Source software Conference (FrOSCon) e.V , 2017,  
+[3] https://doi.org/10.48550/arXiv.1710.07557 
+[4] A. Savoiu, J. Wong, "Recognizing Facial Expressions Using Deep 
+Learning," 2017. https://api.semanticscholar.org/CorpusID:8374981 
+[5] K. He, X. Zhang, S. Ren, J. Sun, "Deep Residual Learning for Image 
+Recognition," 2016. 
+[6] https://doi.org/10.48550/arXiv.1512.03385 
+[7] T. -H. S. Li, P. -H. Kuo, T. -N. Tsai and P. -C. Luan, "CNN and LSTM 
+Based Facial Expression Analysis Model for a Humanoid Robot," 
+in IEEE Access , vol. 7, pp. 93998-94011, 2019, doi: 
+10.1109/ACCESS.2019.2928364.  
+[8] Minaee, S., Minaei, M., & Abdolrashidi, A. (2021). Deep-Emotion: 
+Facial Expression Recognition Using Attentional Convolutional 
+Network. Sensors, 21(9), 3046. https://doi.org/10.3390/s21093046. 
+[9] Recognizing Facial Expressions Using Deep Learning [byA Savoiu, J 
+Wong 
+http://vision.stanford.edu/teaching/cs231n/reports/2017/pdfs/224.pdf ] 
+[10] O. Khajuria, R. Kumar and M. Gupta, "Facial Emotion Recognition 
+using CNN and VGG-16," 2023 International Conference on Inventive 
+6
+Authorized licensed use limited to: Govt College of Engineering Karad. Downloaded on March 16,2026 at 11:26:01 UTC from IEEE Xplore.  Restrictions apply. 

@@ -1,0 +1,112 @@
+M. S. Remya et al.: AI for Speech Classification and Enhancement of Speech and Language Disorders
+disorders comprise developmental, acquired, and neurode-
+generative conditions; some progress over time (e.g., Parkin-
+son’s Disease), while others are non-progressive (e.g., devel-
+opmental stuttering. Language disorders involve problems
+in understanding (receptive) or producing (expressive) lan-
+guage, affecting grammar, meaning, and other linguistic
+aspects. Speech disorders, on the other hand, involve dif-
+ficulties in producing speech sounds correctly, including
+issues with voice, articulation, and fluency. While language
+disorders affect both spoken and written communication,
+speech disorders mainly impact the vocal expression of
+language [1], [2]. Frequently observed disorders include
+stuttering, apraxia of speech, dysarthria, phonological dis-
+orders, aphasia, and various voice disorders. The etiology
+of these disorders may involve genetic predispositions, neu-
+rological dysfunctions, physical trauma, or developmental
+anomalies [3], [4], [5]. Neurodegenerative conditions such
+as Parkinson’s disease, Alzheimer’s disease, and amyotrophic
+lateral sclerosis markedly hinder communicative ability and
+diminish quality of life by disrupting both motor and cog-
+nitive systems, thereby resulting in articulation impairments,
+dysarthria and speech-related challenges [6]. Individuals with
+these conditions may encounter substantial challenges in
+articulating words, sustaining fluent speech, or modulating
+vocal qualities, which adversely affects their social interac-
+tions, educational development, and overall quality of life.
+In parallel with the growing clinical challenges, there has
+been a marked global increase in the demand for assistive
+technology (A T). Assistive technology (A T) is an umbrella
+term encompassing assistive products, their related systems,
+and services. Assistive products help maintain or improve
+an individual’s functioning related to cognition, communica-
+tion, hearing, mobility, self-care, and vision, thus enabling
+their health, well-being, inclusion, and participation [7].
+The World Health Organization estimates that approximately
+2.5 billion individuals globally require assistive technology
+(A T). Projections suggest that this figure may increase to
+approximately 3.5 billion by 2050 [7]. However, access to
+appropriate and specialized speech-related A T remains lim-
+ited in many settings. Proficient assessment and classification
+of speech and language disorders are pivotal for prompt diag-
+nosis and intervention, thereby assisting individuals in the
+restoration of communicative capabilities and enhancement
+of their daily functional activities [8]. A study conducted in
+China analyzed the service delivery and satisfaction levels
+of assistive devices among 872 individuals with disabilities
+via the World Health Organization’s Rapid Assistive Tech-
+nology Assessment (rA TA) questionnaire and revealed that
+AI-enhanced assistive solutions have demonstrated promis-
+ing outcomes in improving the accuracy, accessibility, and
+personalization of diagnostic and intervention tools, enhanc-
+ing the communicative abilities and autonomy of affected
+individuals [9].
+Artificial intelligence (AI) has introduced transformative
+possibilities for addressing speech and language disorders
+and developing assistive tools. Traditional methods of speech
+assessment have typically relied on clinical evaluations con-
+ducted by speech-language pathologists [9]. However, these
+processes can be subjective, time-consuming, and imprecise.
+To address these challenges, automated speech assessment
+tools based on machine learning (ML) [10], [11] and deep
+learning (DL) models [12] have evolved, providing more
+objective, scalable, and efficient solutions. These tools often
+rely on biomedical signal processing techniques to extract
+meaningful acoustic and physiological information from
+speech data. Machine learning could enable data to be used
+more efficiently to provide insights into disease mechanisms
+and to help with earlier diagnosis, prognosis, patient stratifi-
+cation and development of new therapies [13].
+In addition to classification, speech enhancement tech-
+niques have emerged as a complementary avenue to address
+signal distortion and improve intelligibility before diagnosis.
+Recent research has introduced noise-aware deep learning
+models [14], multi-scale fusion architecture (e.g., MFFR-net)
+[15], and neuromorphic or low-power transformer-based sys-
+tems [16] that aim to refine degraded or pathological speech.
+For instance, models like Noise-Aware V AE, LangChain-
+enhanced AAC devices [17], and ultrasound-tongue-based
+reconstruction networks [18] enhance disordered speech
+signals, enabling more reliable input for subsequent clas-
+sification or therapeutic interpretation. These enhancement
+techniques contribute not only to assistive communication
+but also to more robust downstream applications in AI
+pipelines, particularly in real-world noisy conditions or with
+low-quality input from impaired speakers.
+However, the efficacy of automated tools [8], [19] is deter-
+mined by the model’s ability to handle a range of disorders
+and adapt to different speech features [20], [21] and linguis-
+tic contexts. These tools employ sophisticated algorithms to
+analyze vocal characteristics, including acoustic, prosodic,
+and linguistic components, thus enabling the precise cate-
+gorization of different speech and language disorders. The
+classification of speech and language disorders is critical
+not only for identifying a particular disorder but also for
+developing customized therapeutic strategies. Recent devel-
+opments in multimodal AI frameworks that integrate features
+from different modalities, including acoustic signals, linguis-
+tic cues, and physiological data, offer a unique approach
+path for addressing the complexities related to neurodegen-
+erative speech and language disorders. Loss of speech after
+paralysis is devastating, but circumventing motor pathway
+injury by directly decoding speech from intact cortical activ-
+ity has the potential to restore natural communication and
+self-expression [22].
+Despite the considerable global prevalence of conditions
+such as multiple sclerosis (MS) (∼35–100 per 100,000) [23],
+Lewy body dementia (LBD) (∼1% of individuals over 65)
+[24], and myasthenia gravis (∼14–20 per 100,000) [25],
+research focusing on speech manifestations is disproportion-
+ately scarce in comparison with that of individuals with
+VOLUME 13, 2025 177137

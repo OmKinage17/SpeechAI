@@ -1,0 +1,70 @@
+Fig. 12. Final report based on facial expressions and voice emotions. 
+Fig. 13. Voice pitch visualization 
+Predictions of the models are displayed on the screen 
+with proper feedback based on the output as seen in fig 12. 
+Fig 13 displays the working of the voice emotion detection 
+model on one of the user’s inputs using data visualization.  
+Fig. 14. Burn-down chart 
+In Fig 14. Burn down chart displays how the scrum 
+framework was used throughout the development. It 
+visualizes the amount of work left as we move forward on 
+the X-axis. 
+V. C ONCLUSION: 
+Proper Communication Skills and Personality 
+Development are a vital part of any individual. So, to help 
+the individual to improve his facial and vocal emotions the 
+model has been implemented using CNN, LSTM, OpenCV 
+and Flask successfully. Web Application is also created so 
+that they can be used extensively with a good number of use cases. 
+The most significant advantage of this application is that people 
+will be able to focus on their facial and vocal expressions while 
+answering or communicating as that is a very important aspect that 
+is sometimes given the least attention.  
+VI. F UTURE SCOPE: 
+In this study, the model is using images captured after every 2 
+seconds to predict facial expressions. This has been done to record 
+audio in 2 seconds. This can sometimes be its limitation as the 
+model could miss some important emotions in the 2 seconds time 
+delay. In the future, this model can be improvised using a media 
+pipe to track body language. Analysis can be done on the speech 
+using Natural Language Processing. 
+REFERENCES:
+[1] Vineet Vashisht, Aditya Kumar Pandey,  Satya Prakash Yadav, “ Speech 
+Recognition using Machine Learni ng”, IEIE Transactions on Smart 
+Processing and Computing, June 2021 
+[2] Lydia K. Ajayi, Ambrose A. Azeta,  Isaac. A. Odun-Ayo, Felix C. Chidozie, 
+Aeeigbe. E. Azeta, “Systematic Review On Speech Recognition Tools And 
+Techniques Needed For Speech Applica tion Development”, International 
+Journal Of Scientific & Technology Research, March 2020. 
+[3] Varun Sundaram, Saad Ahmed, Shaik Abdul Muqtadeer, R.Ravinder Reddy, 
+“Emotion Analysis in Text using TF -IDF”, International Conference o n
+Cloud Computing, Data Science & Engineering (2021) 
+[4] Aliv Faizal Muhammad, Dio Ekky Pratama, Akhmad Alimudin, 
+“Development Of Web -Based Application With Speech Recognition As 
+English Learning Conversation Training Media”, 2019 International 
+Electronics Symposium (IES) 
+[5] Muhammad Zafar Iqbal, Ghazanfar Farooq Siddiqui, “MFCC and Machine 
+Learning-Based Speech Emotion Recognition on TESS and IEMOCAP 
+Datasets”, Foundation University Journal Of Engineering And Applied 
+Sciences  
+[6] Md. Forhad Ali, Mehenag Khatun, Nakib Aman Turzo, “Facial Emotion 
+Detection Using Neural Network ”, In ternational Journal of Scientific & 
+Engineering Research. 
+[7] Ruhul Amin Khalil, Edward Jones, Mohammad Inayatullah Babar, 
+Tariqullah Jan, Mohammad Haseeb Zafar, And Thamer Al- Hussain, “Speech 
+Emotion Recognition Using Deep Learning Techniques: A Review”, IEEE
+[8] Namrata Dave, “Feature Extraction Methods LPC PLP and MFCC”, 
+International Journal For Advance Research In Engineering And Technology, 
+July 2013 
+[9] Siddhart h Sharma, Simone Sharma, Anidhy a Athaiya, “Activation Functions 
+In Neural Networks”, International Jou rnal of Engineering Applied Sciences 
+and Technology, 2020 
+[10] Noor Fatima, “Enhancing Performan ce of a Deep Neural Network: A 
+Comparative Analysis of Optimization Algorithms”, Advances in Distributed 
+Computing and Artificial Intelligence Journal, 2022 
+[11] Haresh Rengaraj Rajamohan, Kannan Venkataramanan, “Emotion 
+Recognition from Speech”, Dec ArXiv abs/1912.10458, 2019
+[12] K. O’Nell, R. Saxe, and S. Anzellotti, “Recogn ition of identity and 
+expressions as integrated processes.” Apr. 2019
+5
+Authorized licensed use limited to: GOVERNMENT COLLEGE OF ENGINEERING. Downloaded on March 14,2026 at 07:17:59 UTC from IEEE Xplore.  Restrictions apply. 

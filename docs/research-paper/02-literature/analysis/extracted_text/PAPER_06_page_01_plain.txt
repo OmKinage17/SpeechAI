@@ -1,0 +1,103 @@
+ClearFlow: Deep Learning-Based Fluency Enhancer
+for Stuttered Speech
+Suketha
+Sahyadri College of Engineering &
+Management, Mangaluru, and
+Affiliated to Visvesvaraya
+Technological University, Belagavi,
+Karnataka, India
+suketha.bcroad@gmail.com
+Vrinda U N
+Sahyadri College of Engineering &
+Management, Mangaluru, and
+Affiliated to Visvesvaraya
+Technological University, Belagavi,
+Karnataka, India
+vrindaun@gmail.com
+Thejaswini K
+Sahyadri College of Engineering &
+Management, Mangaluru, and
+Affiliated to Visvesvaraya
+Technological University, Belagavi,
+Karnataka, India
+thejaswinikondankeeri@gmail.com
+Brundha Hegde
+Sahyadri College of Engineering &
+Management, Mangaluru, and
+Affiliated to Visvesvaraya
+Technological University, Belagavi,
+Karnataka, India
+hegdebrundha@gmail.com
+Khushi Rai
+Sahyadri College of Engineering &
+Management, Mangaluru, and
+Affiliated to Visvesvaraya
+Technological University, Belagavi,
+Karnataka, India
+khushisumi2004@gmail.com
+Abstract—Stuttering, a common speech disorder, disrupts the
+smooth flow of communication, often undermining an individual’s
+self-confidence and social engagement. While conventional speech
+therapy methods provide effective intervention, they frequently
+fall short in terms of accessibility, affordability, and the ability
+to offer immediate corrective feedback. In this work, we present
+ClearFlow, a deep learning-driven fluency enhancement system
+capable of detecting and addressing stuttering patterns such
+as repetitions, prolongations, and speech blocks in real-time
+scenarios. The system employs a hybrid architecture combining
+Convolutional Neural Networks (CNN) for acoustic feature ex-
+traction and Bi-directional Long Short-Term Memory (BiLSTM)
+networks for modeling temporal speech sequences. Furthermore,
+ClearFlow incorporates Delayed Auditory Feedback (DAF) and
+Altered Auditory Feedback (AAF) mechanisms to deliver real-
+time, context-sensitive corrections through auditory and visual
+prompts. Experimental validation on benchmark datasets like
+UCLASS and FluencyBank demonstrates an overall detection
+accuracy of 89.2, maintaining reliable performance even in noisy
+environments. ClearFlow offers a portable and scalable solution,
+making fluency enhancement tools more inclusive and widely
+accessible.
+Keywords—Stuttering, Speech Fluency, Deep Learning, Real-
+Time Feedback, CNN-BiLSTM, Assistive Technology.
+I. I NTRODUCTION
+Speech is a primary way humans communicate thoughts,
+feelings, and ideas. For most people, speaking fluently is a
+natural process. However, for individuals who stutter, pro-
+ducing smooth and uninterrupted speech can be a daily
+struggle.Stuttering is a speech disorder that causes disrup-
+tions such as repeating sounds or words, stretching sounds
+for too long,or suddenly blocking speech altogether. These
+979-8-3315-7364-5/25/$31.00 ©2025 IEEE
+interruptions can make communication difficult and lead to
+frustration,embarrassment, and social withdrawal [1].
+Beyond just affecting speech, stuttering often has a sig-
+nificant emotional and psychological impact on individuals.
+Many people who stutter experience low self-confidence,
+anxiety, and avoid situations where they need to speak. This
+can affect their personal lives, academic performance, career
+opportunities,and overall quality of life. Addressing stuttering
+is not only about improving how a person speaks but also
+about helping them regain confidence and participate fully in
+society [2].
+Speech therapy has been the most common method used
+to manage stuttering. Therapists work with individuals to
+practice speaking techniques, improve breathing control, and
+reduce disfluencies over time. While effective for some, these
+therapies have certain limitations. Regular sessions are costly
+and require consistent attendance, which is not always possible
+for individuals in remote or underprivileged areas. Moreover,
+therapy often lacks real-time feedback, meaning individuals
+do not receive corrective cues while speaking in everyday
+situations [3].
+With advancements in technology, there is now a grow-
+ing possibility to assist people who stutter using intelligent
+systems. [8] [34], [36], [38] Artificial Intelligence (AI) and
+deep learning have shown great promise in analyzing speech
+patterns, detecting irregularities, and offering instant feedback.
+These technologies can support individuals in real-time, even
+outside clinical settings, making therapy more accessible and
+practical [4],
+In this paper, we introduce ClearFlow, a deep learningbased
+fluency enhancer designed to detect and correct stuttering
+263
+2025 Second International Conference on Computing, Semiconductor, Mechatronics, Intelligent Systems and Communications (COSMIC) | 979-8-3315-7364-5/25/$31.00 ©2025 IEEE | DOI: 10.1109/COSMIC67569.2025.11380940Authorized licensed use limited to: Govt College of Engineering Karad. Downloaded on March 16,2026 at 11:24:35 UTC from IEEE Xplore.  Restrictions apply. 
