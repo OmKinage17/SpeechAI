@@ -228,7 +228,7 @@ def generate_figures(frame, regression, classification, comparison, confusion, f
     combined = classification[classification.dataset == 'Combined'].set_index('parameter')
     fig, ax = plt.subplots(figsize=(7.2, 3.8), layout='constrained')
     bars(ax, [combined.loc[p] for p in COUNTS], [LABELS[p] for p in COUNTS])
-    fig.suptitle('Proxy-target nonzero agreement (combined validation)\nActual > 0; predicted ≥ 0.5; not event detection', fontsize=10)
+    ax.set_ylabel('Percentage(%)')
     save(fig, folder, 'figure_1_classification_performance')
 
     # Six independent axes per metric prevent implying compatible units across outputs.
